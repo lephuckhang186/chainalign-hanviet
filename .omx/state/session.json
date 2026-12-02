@@ -1,0 +1,14 @@
+{
+  "session_id": "01a23730-ce23-7143-8b76-173ca4c9bafb",
+  "native_session_id": "01a23730-ce23-7143-8b76-173ca4c9bafb",
+  "started_at": "2026-12-02T14:40:21.070Z",
+  "cwd": "C:\\Users\\DELL\\OneDrive\\Máy tính\\NLP\\final",
+  "state_root": "C:\\Users\\DELL\\OneDrive\\Máy tính\\NLP\\final\\.omx\\state",
+  "pid": 12464,
+  "platform": "win32",
+  "identity_schema_version": 2,
+  "process_identity": {
+    "platform": "win32",
+    "birth": "134406958684854157"
+  }
+}

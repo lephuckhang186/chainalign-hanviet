@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "sessions": {
+    "01a23730-ce23-7143-8b76-173ca4c9bafb": {
+      "session_id": "01a23730-ce23-7143-8b76-173ca4c9bafb",
+      "updated_at": "2026-12-02T14:47:00.899Z",
+      "threads": {
+        "01a23737-ac16-74e1-939e-4f9070ae0b8b": {
+          "thread_id": "01a23737-ac16-74e1-939e-4f9070ae0b8b",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-02T14:47:00.899Z",
+          "last_seen_at": "2026-12-02T14:47:00.899Z",
+          "last_turn_id": "01a23737-ae83-7f32-9e59-8a2e29c95012",
+          "completed_at": "2026-12-02T14:47:00.899Z",
+          "last_completed_turn_id": "01a23737-ae83-7f32-9e59-8a2e29c95012",
+          "turn_count": 1,
+          "mode": "explore",
+          "completion_source": "native_stop_event",
+          "status": "closed"
+        }
+      }
+    }
+  }
+}

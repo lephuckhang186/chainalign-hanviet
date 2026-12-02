@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "last_triage": {
+    "lane": "HEAVY",
+    "destination": "autopilot",
+    "reason": "implementation_research_goal",
+    "prompt_signature": "sha256:3dc98d50c1e6b86b757ef65129575cf932dfc0aea87d1a98410ceb9dd5a2cf50",
+    "turn_id": "01a23732-f6d7-7482-bf79-f17763277633",
+    "created_at": "2026-12-02T14:40:24.587Z"
+  },
+  "suppress_followup": true
+}
