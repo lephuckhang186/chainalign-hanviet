@@ -1,14 +1,14 @@
 {
   "session_id": "01a23730-ce23-7143-8b76-173ca4c9bafb",
   "native_session_id": "01a23730-ce23-7143-8b76-173ca4c9bafb",
-  "started_at": "2026-12-02T14:40:21.018Z",
+  "started_at": "2026-12-04T19:18:18.193Z",
   "cwd": "C:\\Users\\DELL\\OneDrive\\Máy tính\\NLP\\final",
   "state_root": "C:\\Users\\DELL\\OneDrive\\Máy tính\\NLP\\final\\.omx\\state\\sessions\\01a23730-ce23-7143-8b76-173ca4c9bafb",
-  "pid": 12464,
+  "pid": 2632,
   "platform": "win32",
   "identity_schema_version": 2,
   "process_identity": {
     "platform": "win32",
-    "birth": "134406958684854157"
+    "birth": "134408854384528538"
   }
 }
