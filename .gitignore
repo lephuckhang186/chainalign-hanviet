@@ -1,1 +1,46 @@
 /docs
+
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Data & Large Artifacts (chỉ giữ manifest/sample nhỏ) ---
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+!data/manifest.json
+
+# Cache model / embedding nặng (LaBSE, numpy arrays, checkpoints)
+*.npy
+*.npz
+*.pt
+*.bin
+*.safetensors
+experiments/**/outputs/
+experiments/**/cache/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Secrets & Local Env ---
+.env
+.env.*
+!.env.example
+
+# --- Agent / Tooling & IDE / OS ---
+.omx/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+tree.txt
