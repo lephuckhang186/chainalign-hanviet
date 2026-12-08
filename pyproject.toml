@@ -1,7 +1,7 @@
 [project]
 name = "final"
 version = "0.1.0"
-description = "Add your description here"
+description = "Tái hiện ChainAlign (Seed - Chain - Extend) cho dữ liệu Hán - Việt"
 readme = "README.md"
 authors = [
     { name = "khangle", email = "khangle@example.com" }
@@ -9,9 +9,5 @@ authors = [
 requires-python = ">=3.12"
 dependencies = []
 
-[project.scripts]
-final = "final:main"
-
-[build-system]
-requires = ["uv_build>=0.13.0,<0.14.0"]
-build-backend = "uv_build"
+# Mã nguồn nằm trong src/<module>/ (extension, chaining, ...) và chạy với PYTHONPATH=src.
+# Chưa đóng gói thành thư viện nên không khai báo build-system hay script.
