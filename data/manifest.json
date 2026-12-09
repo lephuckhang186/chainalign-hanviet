@@ -2,13 +2,14 @@
   "dataset_name": "Dai Viet Su Ky Toan Thu (DVSKTT)",
   "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext?uiLang=vn",
   "license_or_terms": "Vietnamese Nom Preservation Foundation — academic/research use",
-  "retrieved_at": "2026-12-08",
+  "retrieved_at": "2026-12-09",
   "languages": ["lzh", "vi"],
   "variants": ["original", "phien_am", "dich_nghia"],
   "preprocessing_choices": {
     "unicode_normalization": "NFC",
     "strip_invisible_and_c1_control_chars": true,
     "extract_woodblock_citations_and_footnotes": true,
+    "merge_cross_page_sentences": true,
     "rare_cjk_handling": "preserve_and_audit",
     "dedup_mode": "adjacent"
   },
@@ -20,19 +21,14 @@
   "files": [
     {
       "doc_id": "dvsktt_100_tuc_bien_tu",
-      "section": "100-Tuc-bien-tu",
-      "variants_included": ["original", "phien_am"],
-      "format": "nom_interleaved",
-      "path": "data/raw/100_tuc_bien_tu_han_phienam.txt",
-      "sha256": "7e3b667981fa38614c3c69bfb418f7c7e8bf7574ed7d44ca2062700ecce83db8"
-    },
-    {
-      "doc_id": "dvsktt_100_tuc_bien_tu",
-      "section": "100-Tuc-bien-tu",
-      "variants_included": ["dich_nghia"],
-      "format": "txt",
-      "path": "data/raw/100_tuc_bien_tu_dich_nghia.txt",
-      "sha256": "882fe4c7f7dd85dab8780315b79f30d3d292fec3da325cd26d8d83ddbb44d8e0"
+      "section": "Quyển Thủ",
+      "slug": "100-Tuc-bien-tu",
+      "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/100-Tuc-bien-tu?uiLang=vn",
+      "total_pages_crawled": 12,
+      "variants_included": ["original", "phien_am", "dich_nghia"],
+      "format": "dvsktt_json",
+      "path": "data/raw/dvsktt/quyen_thu/100_tuc_bien_tu.json",
+      "sha256": "6be58cf68dee39341a0b9d6a1e4770cea425c30d619f620ba5b7d21b320ecacc"
     }
   ]
 }

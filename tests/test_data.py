@@ -10,8 +10,8 @@ import unicodedata
 import unittest
 from pathlib import Path
 
-from data import clean_text, mark_duplicates, run_pipeline
-
+from data import clean_text, mark_duplicates, split_into_sentences
+from data.pipeline import run_pipeline
 
 class TestDataCleaning(unittest.TestCase):
     def test_unicode_nfc_and_invisible_chars(self) -> None:
@@ -57,6 +57,15 @@ class TestDataCleaning(unittest.TestCase):
         ]
         self.assertEqual(mark_duplicates(lines, mode="adjacent"), [False, True, False, False])
         self.assertEqual(mark_duplicates(lines, mode="global"), [False, True, False, True])
+
+    def test_sentence_segmentation_vi_and_lzh(self) -> None:
+            vi_para = "Nước có sử đã từ lâu. Nước Việt ta, sử ký các đời do các tiên hiền làm ra trước."
+            vi_sents = split_into_sentences(vi_para, lang="vi")
+            self.assertEqual(len(vi_sents), 2)
+            self.assertEqual(vi_sents[0], "Nước có sử đã từ lâu.")
+    
+            lzh_clause = "國之有史尙矣"
+            self.assertEqual(split_into_sentences(lzh_clause, lang="lzh"), ["國之有史尙矣"])
 
 
 class TestDataPipelineEndToEnd(unittest.TestCase):

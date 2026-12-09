@@ -3,6 +3,7 @@ import hashlib
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Iterator, Tuple
+import json
 
 from .schema import Provenance
 
@@ -114,3 +115,49 @@ def load_nomfoundation_interleaved(
                 raw_locator=f"line:{idx}",
             )
             yield raw, prov
+
+def load_dvsktt_json(
+    path: Path, variant: str
+) -> Iterator[Tuple[str, Provenance]]:
+    """
+    Đọc file JSON đã bóc tách từ crawler DVSKTT.
+    variant: 'original' (Hán văn), 'phien_am', hoặc 'dich_nghia'.
+    """
+    sha = compute_sha256(path)
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    doc_id = payload["doc_id"]
+    section = payload.get("section", "default")
+
+    if variant in ("original", "phien_am"):
+        key = "lzh_raw" if variant == "original" else "phien_am_raw"
+        for idx, seg in enumerate(payload.get("segments", []), start=1):
+            raw = (seg.get(key) or "").strip()
+            if not raw:
+                continue
+            folio = seg.get("folio_ref", "")
+            locator = f"seg:{idx}" + (f"({folio})" if folio else "")
+            prov = Provenance(
+                doc_id=doc_id,
+                source_path=str(path),
+                source_sha256=sha,
+                source_format="dvsktt_json",
+                section=section,
+                raw_locator=locator,
+            )
+            yield raw, prov
+    elif variant == "dich_nghia":
+        for idx, para in enumerate(payload.get("dich_nghia_paragraphs", []), start=1):
+            raw = para.strip()
+            if not raw:
+                continue
+            prov = Provenance(
+                doc_id=doc_id,
+                source_path=str(path),
+                source_sha256=sha,
+                source_format="dvsktt_json",
+                section=section,
+                raw_locator=f"para:{idx}",
+            )
+            yield raw, prov
+    else:
+        raise ValueError(f"Unsupported variant: {variant}")
