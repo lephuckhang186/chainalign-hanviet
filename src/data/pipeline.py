@@ -5,7 +5,7 @@ from pathlib import Path
 from typing import List, Dict, Any
 
 from .cleaning import clean_text, mark_duplicates
-from .loaders import load_nomfoundation_interleaved, load_tsv, load_txt, load_xml
+from .loaders import load_nomfoundation_interleaved, load_tsv, load_txt, load_xml, load_dvsktt_json
 from .schema import SegmentRecord
 
 
@@ -31,6 +31,8 @@ def run_pipeline(
         raw_iter = load_nomfoundation_interleaved(
             input_path, doc_id=doc_id, target_lang=lang, section=section
         )
+    elif fmt == "dvsktt_json":
+        raw_iter = load_dvsktt_json(input_path, variant=variant)
     else:
         raise ValueError(f"Unsupported format: {fmt}")
 
@@ -98,7 +100,7 @@ def main() -> None:
     parser.add_argument("--lang", choices=["vi", "lzh"], required=True)
     parser.add_argument("--variant", choices=["original", "phien_am", "dich_nghia"], default="original")
     parser.add_argument("--section", type=str, default="default")
-    parser.add_argument("--format", choices=["txt", "tsv", "xml", "nom_interleaved"], required=True)
+    parser.add_argument("--format", choices=["txt", "tsv", "xml", "nom_interleaved", "dvsktt_json"], required=True)
     parser.add_argument("--dedup-mode", choices=["adjacent", "global"], default="adjacent")
     args = parser.parse_args()
 
