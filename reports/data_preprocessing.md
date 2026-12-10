@@ -41,8 +41,8 @@ PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -p "test_data.py" 
 # 2. Chạy pipeline trên dữ liệu mẫu (ví dụ luồng Hán văn)
 PYTHONPATH=src .venv/bin/python -m data.pipeline \
   --input data/raw/100_tuc_bien_tu_han_phienam.txt \
-  --output data/processed/100_tuc_bien_tu_lzh.tsv \
-  --report data/processed/100_tuc_bien_tu_lzh_report.json \
+  --output data/test/100_tuc_bien_tu_lzh.tsv \
+  --report data/test/100_tuc_bien_tu_lzh_report.json \
   --doc-id dvsktt_100_tuc_bien_tu --section 100-Tuc-bien-tu \
   --lang lzh --variant original --format nom_interleaved
 ```

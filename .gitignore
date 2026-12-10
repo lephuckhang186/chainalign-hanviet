@@ -1,4 +1,6 @@
-/docs
+/docs/*
+!/docs/specs/
+!/docs/specs/**
 
 # --- Python & Virtual Environments ---
 __pycache__/
@@ -16,8 +18,6 @@ build/
 # --- Data & Large Artifacts (chỉ giữ manifest/sample nhỏ) ---
 data/raw/*
 !data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
 !data/manifest.json
 
 # Cache model / embedding nặng (LaBSE, numpy arrays, checkpoints)
@@ -26,7 +26,8 @@ data/processed/*
 *.pt
 *.bin
 *.safetensors
-experiments/**/outputs/
+experiments/**/outputs/*
+!experiments/**/outputs/*.md
 experiments/**/cache/
 
 # --- Notebooks ---
@@ -44,3 +45,6 @@ experiments/**/cache/
 .DS_Store
 Thumbs.db
 tree.txt
+
+# Local agent skill copies
+.agents/

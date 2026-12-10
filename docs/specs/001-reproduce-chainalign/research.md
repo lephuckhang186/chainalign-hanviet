@@ -1,0 +1,31 @@
+# Nghiên cứu triển khai ChainAlign
+
+## Môi trường và kiểm thử
+
+- **Quyết định** — Dùng Python 3.12 theo `.python-version`, NumPy cho cosine và lưới điểm, `unittest` theo bộ kiểm thử hiện có. Lưu phiên bản phụ thuộc trong `uv.lock` lúc triển khai. Dùng `uv sync --no-install-project` và `PYTHONPATH=src` để chạy theo cấu trúc hiện tại.
+- **Lý do** — `pyproject.toml` có entry point trỏ đến module `final` chưa tồn tại. Cách chạy qua mã nguồn cho phép đưa vào ChainAlign mà không phải thay cách nhập `data` hay xây lại packaging. NumPy cho phép dùng tích ma trận trên vector đơn vị để tính cosine. Baseline hiện có đạt 7/7 kiểm thử với cả Python 3.12.14 và Python 3.14.9 của máy làm việc.
+- **Phương án đã cân nhắc** — Chuẩn hóa toàn bộ packaging và chuyển sang pytest làm tăng phạm vi. Tính cosine bằng vòng lặp Python đơn giản nhưng kém phù hợp với ma trận đa độ phân giải. [Hướng dẫn uv](https://docs.astral.sh/uv/concepts/projects/sync/#partial-installations) · [NumPy matmul](https://numpy.org/doc/stable/reference/generated/numpy.matmul.html)
+
+## LaBSE và lần chạy có thể tái lập
+
+- **Quyết định** — Adapter tùy chọn dùng Sentence Transformers với PyTorch, mặc định CPU, batch 16, float32 và tối đa 256 token cho LaBSE. Nạp `sentence-transformers/LaBSE` theo revision `836121a0533e5664b21c7aacc5d22951f2b8b25b`. Nối span bằng một dấu cách, cắt ở cuối theo giới hạn token đã chọn, và lưu vector đơn vị để Seed và Extend dùng lại. Giữ LaBSE ngoài đường chạy bộ kiểm thử cố định.
+- **Lý do** — Bài báo cho biết tên encoder. Commit của checkpoint và batch là lựa chọn dự án. Revision bất biến, cấu hình và môi trường được ghi cùng kết quả để chạy lại. Kiểm tra tính tái lập trên cùng đầu vào, phần mềm và thiết bị.
+- **Phương án đã cân nhắc** — Dùng nhánh `main` khiến trọng số truy xuất được thay đổi theo thời gian. Dùng GPU mặc định tăng yêu cầu môi trường cho ca nhỏ. [Bài báo, Phụ lục A](https://aclanthology.org/2026.wmt-main.11.pdf#page=13) · [Revision LaBSE](https://huggingface.co/sentence-transformers/LaBSE/commit/836121a0533e5664b21c7aacc5d22951f2b8b25b) · [Giới hạn token của checkpoint](https://huggingface.co/sentence-transformers/LaBSE/blob/836121a0533e5664b21c7aacc5d22951f2b8b25b/sentence_bert_config.json) · [Sentence Transformers](https://sbert.net/docs/package_reference/sentence_transformer/model.html)
+
+## Đầu vào và cấu hình
+
+- **Quyết định** — Dùng hai tệp JSON Lines UTF-8, mỗi dòng biểu diễn một câu và có thể kèm ID câu, ID đoạn và vị trí gốc. Giữ TSV đoạn của `src/data` ở bước chuẩn bị dữ liệu. Smoke sample hiện lấy sáu dòng `lzh/original` và `vi/phien_am` ở cùng section/trang, kiểm tra ranh giới thủ công và giữ locator gốc; mẫu `vi/dich_nghia` cũ được giữ riêng. Lưu mỗi cấu hình thành một tệp TOML độc lập trong `configs/chainalign/`. Đọc bằng `tomllib` và xuất cấu hình hiệu lực bằng TOML. Dùng cờ boolean để bật hoặc tắt từng bộ lọc.
+- **Lý do** — TSV hiện có chứa các biến thể theo đoạn. Tách câu thủ công trên mẫu nhỏ nằm trong phạm vi nghiệm thu và giữ phiên âm song song theo locator giúp kiểm tra liên kết gốc. Dùng cùng định dạng cho cấu hình đầu vào và bản xuất giúp replay trực tiếp.
+- **Phương án đã cân nhắc** — Tự động coi mỗi hàng TSV là một câu làm sai đơn vị dóng hàng. Tệp chỉ có văn bản theo dòng mất ID đoạn gốc. Một tệp dùng chung cho tất cả cấu hình làm khó việc sao chép riêng một cấu hình để sửa và chạy lại. [Báo cáo tiền xử lý](../../../reports/data_preprocessing.md) · [Manifest DVSKTT](../../../data/manifest.json)
+
+## Seed và Chain
+
+- **Quyết định** — Tính cosine lần lượt theo từng kiểu ghép, bỏ qua kiểu có một phía thiếu câu. Dùng dải theo `N_k,M_l`, ngưỡng bao gồm biên và xếp top-K theo cosine giảm dần rồi chỉ số đích tăng dần. Chấm trọng số sau khi lọc. Chain dùng thứ tự cạnh `(src_start, tgt_start, src_end, tgt_end)` để làm ổn định kết quả hòa. Cạnh đủ điều kiện ở nguồn được lấy khỏi heap trước truy vấn. Nén đầu mút đích và dùng `bisect_right` để bao gồm đầu mút bằng biên truy vấn. Tiền tố rỗng dùng điểm 0 và không có cha.
+- **Lý do** — Các bước và điều kiện đứng trước theo Thuật toán 2–3. Tính tuần tự từng ma trận vẫn giữ nguyên tập cạnh và giảm số ma trận lớn đồng thời. Với `E` cạnh Seed, Chain dùng thời gian `O(E log E)` và bộ nhớ `O(E)`. Seed có chi phí so sánh bậc hai theo số câu ở cấu hình độ dài tối đa cố định nếu tính toàn bộ cosine.
+- **Phương án đã cân nhắc** — DP `O(E²)` làm đối chứng cho tập cạnh nhỏ. Dải chuẩn hóa theo độ dài toàn tài liệu và top-K hai chiều là các cách đọc có thể có từ phần diễn giải, còn kế hoạch bám Thuật toán 2. So sánh điểm khi kiểm thử với dung sai tuyệt đối `1e-9` cho fixture tính trên float64. Khi chạy, chỉ dùng phá hòa nếu điểm thực sự bằng nhau. [Thuật toán 2](https://aclanthology.org/2026.wmt-main.11.pdf#page=14) · [Thuật toán 3](https://aclanthology.org/2026.wmt-main.11.pdf#page=15)
+
+## Extend và multi-chain
+
+- **Quyết định** — Tính margin riêng cho từng ma trận hợp lệ của mỗi gap. DTW chỉ đọc các ô tiền nhiệm nằm trong lưới. Nếu bằng điểm, ưu tiên bước ghép theo thứ tự tăng dần `(k,l)`, tiếp theo là bỏ câu nguồn rồi bỏ câu đích. Chuỗi rỗng để tất cả câu chưa ghép theo đặc tả. Với multi-chain, xét tối đa `h` cạnh liền trước theo thứ tự cạnh rồi kiểm tra điều kiện khoảng cách trên cả hai phía, tính DP một lượt, truy vết theo điểm giảm dần và thứ tự cạnh khi hòa. Dừng trước cạnh đã chồng vị trí của chuỗi đã nhận, chỉ nhận phần truy được nếu đủ số neo. Đặt trước toàn bộ vị trí neo của mọi chuỗi. Duyệt Extend theo thứ tự thu chuỗi và thứ tự nguồn trong từng chuỗi, loại ứng viên đụng neo hoặc cặp Extend đã nhận.
+- **Lý do** — Quy tắc tie và xử lý trùng làm đầu ra có thể chạy lại ở những điểm bài báo mô tả chưa đủ chi tiết. Dùng `δ=-0.1` cho cấu hình đảo thứ tự theo mặc định không song song trong đặc tả. Với cấu hình mặc định, DTW một chuỗi vẫn xét gap đầu, giữa và cuối có hai phía. Multi-chain chỉ xét gap giữa neo của từng chuỗi.
+- **Phương án đã cân nhắc** — Chạy DTW trên cả tài liệu khi không có neo sẽ thêm hành vi mới. Tính lại DP sau mỗi lần thu chuỗi thay đổi trình tự multi-backtrack của bài báo. Ca kiểm thử multi-chain dùng các cạnh biết trước thay cho đối chứng toàn cục vì biến thể này là heuristic. [Mục 4.6](https://aclanthology.org/2026.wmt-main.11.pdf#page=9) · [Thuật toán 4](https://aclanthology.org/2026.wmt-main.11.pdf#page=16)
