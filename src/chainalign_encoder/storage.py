@@ -89,6 +89,10 @@ def _read_artifact(path: Path, *, verify_location: bool) -> Artifact:
         key = digest(expected)
         if identity != expected or key != metadata["cache_key"]:
             raise ValueError("Artifact identity mismatch")
+        for field in ("schema_version", "dataset_id", "document_id", "source_language", "target_language"):
+            value = SCHEMA_VERSION if field == "schema_version" else getattr(document, field)
+            if metadata[field] != value:
+                raise ValueError(f"Artifact {field} mismatch")
         if verify_location and (path.parent.parent.name, path.parent.name, path.name) != (
             document.dataset_id, document.document_id, key
         ):

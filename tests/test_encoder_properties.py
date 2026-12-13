@@ -1,3 +1,4 @@
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import numpy as np
 import pytest
@@ -88,3 +89,13 @@ def test_publish_resume_and_recover(tmp_path):
         load_artifact(first.path)
     assert not encode_document(document, backend, tmp_path).cache_hit
     assert load_artifact(first.path).document == document
+
+
+def test_concurrent_publication(tmp_path):
+    document = make_document()
+    backend = FixtureEncoder()
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        results = list(pool.map(lambda _: encode_document(document, backend, tmp_path), range(2)))
+    assert sorted(result.cache_hit for result in results) == [False, True]
+    assert results[0].path == results[1].path
+    assert load_artifact(results[0].path).document == document

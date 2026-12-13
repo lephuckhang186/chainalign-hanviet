@@ -1,0 +1,206 @@
+# made by 100x verify mutate
+# command: python -m pytest -q -o pythonpath=src tests/test_encoder_properties.py tests/test_encoder_datasets.py
+# defect: src/chainalign_encoder/pipeline.py:76 edit: Ignore the existing validated cache generation.
+# exit: 1
+# digest: 6b3c77375e44cb8a
+FAIL  document-workflow. a planted defect made the check fail at src/chainalign_encoder/pipeline.py:76: edit: Ignore the existing validated cache generation. (exit 1)
+            "max_observed_tokens": 0,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          }
+        },
+        "target": {
+          "k1": {
+            "span_count": 2,
+            "max_observed_tokens": 3,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          },
+          "k2": {
+            "span_count": 1,
+            "max_observed_tokens": 4,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          },
+          "k3": {
+            "span_count": 0,
+            "max_observed_tokens": 0,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          },
+          "k4": {
+            "span_count": 0,
+            "max_observed_tokens": 0,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          }
+        }
+      },
+      "document_id": "001"
+    }
+  ],
+  "failures": []
+}
+{
+  "status": "complete",
+  "scope": "dataset",
+  "mode": "cold",
+  "command": "benchmark",
+  "dataset": {
+    "dataset_id": "textberg",
+    "provenance": {
+      "revision": "unverified",
+      "source": "https://github.com/bfsujason/bertalign/tree/main/text%2Bberg",
+      "input_files": {
+        "de/001": "65030e01cdaa836fd73e36997deb0056d154b7d0b5dfc1593bdc5939ce9e35eb",
+        "fr/001": "d789de35cf491c96b1fb67987d62bc9ae054d58e2855ba80d518a873606edc1d"
+      },
+      "dataset_sha256": "623804b2d9019be1a6ea213001d148b8e21a83d1589c9082a358af14dfaeb250"
+    },
+    "observed": {
+      "documents": 1,
+      "source_sentences": 3,
+      "target_sentences": 2,
+      "scored_gold": null,
+      "null_gold": null
+    },
+    "expected": {
+      "documents": 7,
+      "source_sentences": 991,
+      "target_sentences": 1011,
+      "scored_gold": 916,
+      "null_gold": 58
+    },
+    "difference": {
+      "documents": -6,
+      "source_sentences": -988,
+      "target_sentences": -1009,
+      "scored_gold": null,
+      "null_gold": null
+    },
+    "status": "count_discrepancy",
+    "explanation": "Input differs from paper totals. Check release, split and sentence boundaries.",
+    "gold_mapped_two_sided": null,
+    "gold_unmapped": [],
+    "documents": [
+      {
+        "id": "001",
+        "source_language": "de",
+        "target_language": "fr",
+        "source_sentences": 3,
+        "target_sentences": 2
+      }
+    ]
+  },
+  "encoder": {
+    "model_id": "fixture",
+    "model_revision": "fixture-1",
+    "device": "cpu",
+    "batch_size": 2,
+    "max_sequence_length": 100,
+    "normalized": true,
+    "embedding_dimension": 4
+  },
+  "execution_context": {
+    "code_commit": "unavailable",
+    "encoder_checkout_dirty": null,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel"
+  },
+  "overlength_policy": "error",
+  "timings_seconds": {
+    "dataset_loading": 0.0032611000060569495,
+    "model_loading": 5.799985956400633e-06,
+    "span_generation": 5.0899951020255685e-05,
+    "token_inspection": 9.599985787644982e-06,
+    "encoding": 0.00035669998032972217,
+    "artifact_writing": 0.0283800000033807,
+    "cache_validation": 0.0,
+    "end_to_end": 0.08499070000834763
+  },
+  "source_sentences": 3,
+  "target_sentences": 2,
+  "spans": 9,
+  "embeddings_computed": 9,
+  "embeddings_per_second": 25231.288187009948,
+  "artifact_bytes": 5326,
+  "peak_gpu_allocated_bytes": null,
+  "peak_ram_bytes": null,
+  "truncated_spans": 0,
+  "overlength_spans": 0,
+  "max_observed_tokens": 5,
+  "documents": [
+    {
+      "path": "C:\\Users\\nguye\\AppData\\Local\\Temp\\pytest-of-nguye\\pytest-44\\test_cli_prepare_and_artifact_0\\embeddings\\textberg\\001\\65e4b7840c1f307bd8639427a65f3a6bbf4788abe2237d2f3af446164b5b2ea5",
+      "cache_hit": false,
+      "timings": {
+        "span_generation": 5.0899951020255685e-05,
+        "token_inspection": 9.599985787644982e-06,
+        "encoding": 0.00035669998032972217,
+        "artifact_writing": 0.0283800000033807,
+        "cache_validation": 0.0
+      },
+      "token_stats": {
+        "source": {
+          "k1": {
+            "span_count": 3,
+            "max_observed_tokens": 3,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          },
+          "k2": {
+            "span_count": 2,
+            "max_observed_tokens": 4,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          },
+          "k3": {
+            "span_count": 1,
+            "max_observed_tokens": 5,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          },
+          "k4": {
+            "span_count": 0,
+            "max_observed_tokens": 0,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          }
+        },
+        "target": {
+          "k1": {
+            "span_count": 2,
+            "max_observed_tokens": 3,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          },
+          "k2": {
+            "span_count": 1,
+            "max_observed_tokens": 4,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          },
+          "k3": {
+            "span_count": 0,
+            "max_observed_tokens": 0,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          },
+          "k4": {
+            "span_count": 0,
+            "max_observed_tokens": 0,
+            "overlength_spans": 0,
+            "truncated_spans": 0
+          }
+        }
+      },
+      "document_id": "001"
+    }
+  ],
+  "failures": []
+}
+=========================== short test summary info ===========================
+FAILED tests/test_encoder_properties.py::test_publish_resume_and_recover - As...
+FAILED tests/test_encoder_datasets.py::test_cli_prepare_and_artifact_validation
+2 failed, 15 passed in 1.91s

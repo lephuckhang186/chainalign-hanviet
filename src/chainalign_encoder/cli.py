@@ -4,14 +4,15 @@ import argparse
 from dataclasses import asdict
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from time import perf_counter
 import sys
 import xml.etree.ElementTree as ET
 from zipfile import BadZipFile
 
 from .backend import LaBSEEncoder, MODEL_ID, MODEL_REVISION
-from .datasets import DATASET_REGISTRY, load_han_viet
-from .model import RESOLUTIONS
+from .datasets import DATASET_REGISTRY, Dataset, load_han_viet
+from .model import Document, RESOLUTIONS, SCHEMA_VERSION, digest, validate_identifier
 from .pipeline import OverlengthError, encode_document, execution_context
 from .storage import load_artifact, write_json
 
@@ -30,9 +31,12 @@ def _encoding_options(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT, help="Root for embedding artifacts.")
 
 
-def _dataset_options(parser: argparse.ArgumentParser) -> None:
+def _dataset_options(parser: argparse.ArgumentParser, *, allow_prepared: bool) -> None:
     parser.add_argument("--dataset", choices=DATASET_REGISTRY, required=True)
-    parser.add_argument("--root", type=Path, help="Dataset directory. Defaults to data/raw/<dataset>.")
+    roots = parser.add_mutually_exclusive_group()
+    roots.add_argument("--root", type=Path, help="Dataset directory. Defaults to data/raw/<dataset>.")
+    if allow_prepared:
+        roots.add_argument("--prepared", type=Path, help="Read document JSON output by prepare.")
     parser.add_argument("--dataset-revision", help="Record the input release if no Git checkout is available.")
 
 
@@ -50,7 +54,7 @@ def make_parser() -> argparse.ArgumentParser:
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("inspect", "prepare", "validate-dataset", "encode", "benchmark"):
         sub = commands.add_parser(name)
-        _dataset_options(sub)
+        _dataset_options(sub, allow_prepared=name in ("encode", "benchmark"))
         sub.add_argument("--report", type=Path, help="Write the JSON report to this file.")
         if name == "prepare":
             sub.add_argument("--output", type=Path, default=Path("artifacts/prepared"))
@@ -80,13 +84,40 @@ def _emit(report: dict, path: Path | None) -> None:
     print(json.dumps(report, indent=2))
 
 
-def _prepare(dataset, output: Path) -> None:
+def _prepare(dataset: Dataset, output: Path) -> None:
+    documents = {}
+    directory = output / dataset.dataset_id
     for document in dataset.documents:
-        path = output / document.dataset_id / document.document_id
+        path = directory / document.document_id
         path.mkdir(parents=True, exist_ok=True)
-        write_json(path / "document.json", document.to_dict())
+        payload = document.to_dict()
+        write_json(path / "document.json", payload)
+        documents[document.document_id] = digest(payload)
         if document.document_id in dataset.gold:
             write_json(path / "gold.json", {"index_base": 0, **asdict(dataset.gold[document.document_id])})
+    with TemporaryDirectory(dir=directory) as staging:
+        manifest = Path(staging) / "dataset.json"
+        write_json(manifest, {"schema_version": SCHEMA_VERSION, "documents": documents,
+                              "provenance": dataset.provenance})
+        manifest.replace(directory / "dataset.json")
+
+
+def _load_prepared(root: Path, dataset_id: str) -> Dataset:
+    path = root / dataset_id
+    manifest = json.loads((path / "dataset.json").read_bytes())
+    if manifest["schema_version"] != SCHEMA_VERSION or not isinstance(manifest["documents"], dict):
+        raise ValueError(f"{path}: unsupported prepared dataset manifest")
+    documents = []
+    for document_id, checksum in manifest["documents"].items():
+        validate_identifier(document_id)
+        payload = json.loads((path / document_id / "document.json").read_bytes())
+        if digest(payload) != checksum:
+            raise ValueError(f"{path}: prepared document checksum mismatch: {document_id}")
+        doc = Document.from_dict(payload)
+        if doc.document_id != document_id:
+            raise ValueError(f"{path}: document ID in JSON differs from manifest: {document_id}")
+        documents.append(doc)
+    return Dataset(dataset_id, tuple(documents), {}, manifest["provenance"])
 
 
 def _validate_artifacts(args: argparse.Namespace) -> int:
@@ -111,7 +142,7 @@ def _validate_artifacts(args: argparse.Namespace) -> int:
     return 0 if found else 1
 
 
-def _encode(dataset, args: argparse.Namespace, started: float, loading: float) -> int:
+def _encode(dataset: Dataset, args: argparse.Namespace, started: float, loading: float) -> int:
     documents = [doc for doc in dataset.documents if not args.document or doc.document_id == args.document]
     if not documents:
         raise ValueError(f"Document {args.document!r} was not found in {dataset.dataset_id}")
@@ -183,6 +214,8 @@ def main(argv: list[str] | None = None) -> int:
             dataset = load_han_viet(args.source, args.target, source_language=args.source_language,
                                    target_language=args.target_language, document_id=args.document,
                                    revision=args.dataset_revision, gold_path=getattr(args, "gold", None))
+        elif getattr(args, "prepared", None) is not None:
+            dataset = _load_prepared(args.prepared, args.dataset)
         else:
             root = args.root or (Path("data/raw") / args.dataset)
             dataset = DATASET_REGISTRY[args.dataset](

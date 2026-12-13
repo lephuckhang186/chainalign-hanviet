@@ -1,0 +1,35 @@
+# made by 100x verify mutate
+# command: python -m pytest -q -o pythonpath=src tests/test_encoder_datasets.py
+# defect: src/chainalign_encoder/datasets.py:234 edit: Interpret MAC annotation IDs in the wrong language order.
+# exit: 1
+# digest: 7f2c1798ef450ad4
+FAIL  dataset-boundaries. a planted defect made the check fail at src/chainalign_encoder/datasets.py:234: edit: Interpret MAC annotation IDs in the wrong language order. (exit 1)
+.F.........                                                              [100%]
+================================== FAILURES ===================================
+_______ test_adapter_to_downstream[mac-\u4ed6\u6572\u9580\u3002-1:1-1] ________
+
+tmp_path = WindowsPath('<tmp>/pytest-of-nguye/pytest-38/test_adapter_to_downstream_mac0')
+adapter = <function mac at 0x000002005BEB9940>, first_text = '\u4ed6\u6572\u9580\u3002'
+first_id = '1:1', count = 1
+
+    @pytest.mark.parametrize(
+        ("adapter", "first_text", "first_id", "count"),
+        [(textberg, "Gr\xfc\xdfe  ", "1", 1), (mac, "\u4ed6\u6572\u9580\u3002", "1:1", 1),
+         (opus, "Hi !", "s2", 7), (han_viet, "\u5929\u5730\u7384\u9ec3\u3002", "1", 1)],
+    )
+    def test_adapter_to_downstream(tmp_path, adapter, first_text, first_id, count):
+        tmp_path.mkdir(exist_ok=True)
+        dataset = adapter(tmp_path)
+        assert len(dataset.documents) == count
+        doc = dataset.documents[0]
+        assert doc.source_sentences[0].text == first_text
+        assert doc.source_sentences[0].original_id == first_id
+        if adapter is mac:
+>           assert dataset.gold[doc.document_id].alignments[0].source == (0,)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           IndexError: tuple index out of range
+
+tests\test_encoder_datasets.py:78: IndexError
+=========================== short test summary info ===========================
+FAILED tests/test_encoder_datasets.py::test_adapter_to_downstream[mac-\u4ed6\u6572\u9580\u3002-1:1-1]
+1 failed, 10 passed in 2.11s

@@ -1,0 +1,19 @@
+ts	id	event	commit	hash	note	result
+2026-12-13T14:58:42Z	span-boundaries	add	4993fd4	435c91ffbc04beef	Each width yields every contiguous half-open window in original order	unchecked
+2026-12-13T14:58:42Z	dataset-boundaries	add	4993fd4	e7cca2cd7cd95181	Adapter preserves sentence order and maps known gold without changing embeddings	unchecked
+2026-12-13T14:58:43Z	strict-inference	add	4993fd4	7879f8495a7fe4b8	Strict inference rejects overlength input before publishing its document	unchecked
+2026-12-13T14:58:43Z	artifact-integrity	add	4993fd4	4f714ac1ca1e2b97	Corrupt embedding files are rejected before reuse	unchecked
+2026-12-13T14:58:43Z	document-workflow	add	4993fd4	2d57c64bdb0259df	A document can be published after interruption and read again without recomputing embeddings	unchecked
+2026-12-13T14:58:43Z	span-boundaries	run	4993fd4	435c91ffbc04beef	exit 0, 3 s	holds
+2026-12-13T14:58:47Z	dataset-boundaries	run	4993fd4	e7cca2cd7cd95181	exit 0, 4.6 s	holds
+2026-12-13T14:58:51Z	strict-inference	run	4993fd4	7879f8495a7fe4b8	exit 0, 2.9 s	holds
+2026-12-13T14:58:54Z	artifact-integrity	run	4993fd4	4f714ac1ca1e2b97	exit 0, 3.3 s	holds
+2026-12-13T14:58:57Z	document-workflow	run	4993fd4	2d57c64bdb0259df	exit 0, 5.6 s	holds
+2026-12-13T14:59:30Z	span-boundaries	mutate	4993fd4	435c91ffbc04beef	killed 1, survived 0, invalid 0. 1 planted. Report in verify/mutation/span-boundaries.txt	killed 1 of 1
+2026-12-13T14:59:39Z	dataset-boundaries	mutate	4993fd4	e7cca2cd7cd95181	killed 1, survived 0, invalid 0. 1 planted. Report in verify/mutation/dataset-boundaries.txt	killed 1 of 1
+2026-12-13T14:59:44Z	strict-inference	mutate	4993fd4	7879f8495a7fe4b8	killed 1, survived 0, invalid 0. 1 planted. Report in verify/mutation/strict-inference.txt	killed 1 of 1
+2026-12-13T14:59:50Z	artifact-integrity	mutate	4993fd4	4f714ac1ca1e2b97	killed 1, survived 0, invalid 0. 1 planted. Report in verify/mutation/artifact-integrity.txt	killed 1 of 1
+2026-12-13T14:59:58Z	document-workflow	mutate	4993fd4	2d57c64bdb0259df	killed 1, survived 0, invalid 0. 1 planted. Report in verify/mutation/document-workflow.txt	killed 1 of 1
+2026-12-13T15:03:01Z	waived-src-chainalign-encoder-init-py	waive	4993fd4		Module docstring only.	waived
+2026-12-13T15:03:01Z	document-workflow	run	4993fd4	ad751d35809b4015	exit 0, 7.5 s	holds
+2026-12-13T15:03:09Z	document-workflow	sync	4993fd4	ad751d35809b4015	Prepared JSON now validates document digests; concurrency and partial completion exercised.	holds
