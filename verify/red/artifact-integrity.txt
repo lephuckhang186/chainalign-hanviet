@@ -1,0 +1,43 @@
+# made by 100x verify mutate
+# command: python -m pytest -q -o pythonpath=src tests/test_encoder_properties.py -k recover
+# defect: src/chainalign_encoder/storage.py:83 edit: Accept a damaged file past checksum validation.
+# exit: 1
+# digest: f2115e86b29ff5e4
+FAIL  artifact-integrity. a planted defect made the check fail at src/chainalign_encoder/storage.py:83: edit: Accept a damaged file past checksum validation. (exit 1)
+F                                                                        [100%]
+================================== FAILURES ===================================
+_______________________ test_publish_resume_and_recover _______________________
+
+tmp_path = WindowsPath('<tmp>/pytest-of-nguye/pytest-42/test_publish_resume_and_recove0')
+
+    def test_publish_resume_and_recover(tmp_path):
+        backend = FixtureEncoder()
+        document = make_document()
+        abandoned = tmp_path / "han_viet" / "sample" / ".stage-abandoned"
+        abandoned.mkdir(parents=True)
+        (abandoned / "source_embeddings.npz").touch()
+        first = encode_document(document, backend, tmp_path)
+        artifact = load_artifact(first.path)
+        assert artifact.document == document
+        for k in range(1, 5):
+            expected = spans(document.source_sentences, k)
+            np.testing.assert_allclose(artifact.source[k], [backend.vector(span.text) for span in expected])
+            assert artifact.target[k].shape == (max(0, 2 - k + 1), backend.dimension)
+            assert artifact.target[k].dtype == np.float32
+        calls = backend.calls
+        assert encode_document(document, backend, tmp_path).cache_hit
+        assert backend.calls == calls
+        assert not encode_document(document, FixtureEncoder("updated"), tmp_path).cache_hit
+        assert not encode_document(make_document(("\u65b0",)), backend, tmp_path).cache_hit
+        assert not encode_document(document, backend, tmp_path, policy="truncate").cache_hit
+        (first.path / "source_embeddings.npz").write_bytes(b"broken")
+>       with pytest.raises(ValueError, match="checksum"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'checksum'
+E         Actual message: 'Invalid embedding artifact C:\\Users\\nguye\\AppData\\Local\\Temp\\pytest-of-nguye\\pytest-42\\test_publish_resume_and_recove0\\han_viet\\sample\\75149b650fc7762b363e0434b591bd86415e35c906d92b88da740eb28d359e60: This file contains pickled (object) data. If you trust the file you can load it unsafely using the `allow_pickle=` keyword argument or `pickle.load()`.'
+
+tests\test_encoder_properties.py:87: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_encoder_properties.py::test_publish_resume_and_recover - As...
+1 failed, 5 deselected in 0.99s

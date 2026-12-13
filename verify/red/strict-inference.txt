@@ -1,0 +1,24 @@
+# made by 100x verify mutate
+# command: python -m pytest -q -o pythonpath=src tests/test_encoder_datasets.py -k long_spans
+# defect: src/chainalign_encoder/pipeline.py:108 edit: Allow overlength data despite strict policy.
+# exit: 1
+# digest: bdeff11b336be9d1
+FAIL  strict-inference. a planted defect made the check fail at src/chainalign_encoder/pipeline.py:108: edit: Allow overlength data despite strict policy. (exit 1)
+F                                                                        [100%]
+================================== FAILURES ===================================
+_______________________________ test_long_spans _______________________________
+
+tmp_path = WindowsPath('<tmp>/pytest-of-nguye/pytest-40/test_long_spans0')
+
+    def test_long_spans(tmp_path):
+        encoder = FixtureEncoder()
+        encoder.max_length = 5
+        document = make_document(("four words here now", "next"), ("m\u1ed9t",))
+>       with pytest.raises(ValueError, match="sample source k1.*maximum 6"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_encoder_datasets.py:117: Failed
+=========================== short test summary info ===========================
+FAILED tests/test_encoder_datasets.py::test_long_spans - Failed: DID NOT RAIS...
+1 failed, 10 deselected in 0.89s
