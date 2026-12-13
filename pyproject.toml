@@ -19,6 +19,13 @@ labse = [
 
 [project.scripts]
 chainalign = "chainalign.__main__:main"
+chainalign-encoder = "chainalign_encoder.cli:main"
+
+[tool.uv.build-backend]
+module-name = ["chainalign", "chainalign_encoder", "data"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
 
 [build-system]
 requires = ["uv_build>=0.13.0,<0.14.0"]
