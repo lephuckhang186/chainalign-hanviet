@@ -112,7 +112,7 @@ For CUDA, use a CUDA-enabled PyTorch environment and `python -m pip install -e "
 | CLI dataset | Input root |
 |---|---|
 | `textberg` | Bertalign's `text+berg/` at `681c84f27bb5de0708bb33035abfc0bcac6f5d66`, containing `de/`, `fr/` and `gold/` |
-| `mac` | MAC checkout at `64858bb9b679e0954326a959931b30860599c6a0`, containing adjudicated `test/Intertext/` |
+| `mac` | MAC checkout at `64858bb9b679e0954326a959931b30860599c6a0`, containing adjudicated `test/intertext/` |
 | `opus_books` | OPUS Books v1 XML archives `de.zip`, `en.zip`, `es.zip` and XCES files `de-en.xml.gz`, `en-es.xml.gz` in one directory |
 | Custom Hán–Việt | Two independent UTF-8 text files, one presegmented sentence per line |
 

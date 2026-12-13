@@ -28,7 +28,7 @@ def textberg(root):
 
 
 def mac(root):
-    path = root / "test/Intertext"
+    path = root / "test/intertext"
     put(path / "test-anno.001_zh.xml", '<text><p id="1"><s id="1:1">他敲門。</s></p></text>')
     put(path / "test-anno.001_en.xml", '<text><p id="2"><s id="2:1">He knocked.</s>'
         '<s id="2:2">Then he waited.</s></p></text>')

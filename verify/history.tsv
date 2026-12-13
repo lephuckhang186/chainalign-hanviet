@@ -17,3 +17,7 @@ ts	id	event	commit	hash	note	result
 2026-12-13T15:03:01Z	waived-src-chainalign-encoder-init-py	waive	4993fd4		Module docstring only.	waived
 2026-12-13T15:03:01Z	document-workflow	run	4993fd4	ad751d35809b4015	exit 0, 7.5 s	holds
 2026-12-13T15:03:09Z	document-workflow	sync	4993fd4	ad751d35809b4015	Prepared JSON now validates document digests; concurrency and partial completion exercised.	holds
+2026-12-13T15:08:12Z	dataset-boundaries	run	c044a22	004c1265030294ff	exit 0, 4.5 s	holds
+2026-12-13T15:08:17Z	dataset-boundaries	sync	c044a22	004c1265030294ff	Verified upstream lowercase MAC directory and reran adapter tests.	holds
+2026-12-13T15:08:17Z	document-workflow	run	c044a22	2147cc5d7020b0c9	exit 0, 5.2 s	holds
+2026-12-13T15:08:22Z	document-workflow	sync	c044a22	2147cc5d7020b0c9	Prepared data workflow passed with the portable MAC path.	holds

@@ -206,9 +206,9 @@ def load_textberg(root: Path, *, include_gold: bool = True, revision: str | None
 
 
 def load_mac(root: Path, *, include_gold: bool = True, revision: str | None = None) -> Dataset:
-    directory = root / "test" / "Intertext"
+    directory = root / "test" / "intertext"
     if not directory.is_dir():
-        raise ValueError(f"Point --root at the MAC checkout containing test/Intertext: {root}")
+        raise ValueError(f"Point --root at the MAC checkout containing test/intertext: {root}")
     src_ids = {p.name.removeprefix("test-anno.").removesuffix("_zh.xml")
                for p in directory.glob("test-anno.*_zh.xml")}
     tgt_ids = {p.name.removeprefix("test-anno.").removesuffix("_en.xml")
