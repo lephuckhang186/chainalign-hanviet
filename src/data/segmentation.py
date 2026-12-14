@@ -9,7 +9,7 @@ from typing import Dict, List
 
 # Tách câu tiếng Việt sau dấu kết thúc câu (. ! ? …) khi theo sau là chữ hoa hoặc mở ngoặc
 VI_SENT_SPLIT_RE = re.compile(
-    r'(?<=[.!?…])\s+(?=[A-ZĐÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬÈÉẺẼẸÊỀẾỂỄỆÌÍỈĨỊÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢÙÚỦŨỤƯỪỨỬỮỰỲÝỶỸỴ"“‘(])'
+    r'(?<=[.!?…])\s+(?=[A-ZĐÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬÈÉẺẼẸÊỀẾỂỄỆÌÍỈĨỊÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢÙÚỦŨỤƯỪỨỬỮỰỲÝỶỸỴ"“‘(\[\-–—])'
 )
 # Tách câu Hán văn nếu có dấu chấm câu cổ điển; nếu chưa chấm câu thì giữ nguyên đơn vị <span> mộc bản
 LZH_SENT_SPLIT_RE = re.compile(r"(?<=[。！？；])")
