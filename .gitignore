@@ -17,6 +17,7 @@ build/
 
 # --- Data & Large Artifacts (chỉ giữ manifest/sample nhỏ) ---
 data/raw/*
+/artifacts/
 !data/raw/.gitkeep
 !data/manifest.json
 

@@ -1,0 +1,74 @@
+# made by 100x verify mutate
+# command: python -m pytest -q -o pythonpath=src tests/test_encoder_properties.py -k span_properties
+# defect: src/chainalign_encoder/model.py:130 edit: Omit the last valid span.
+# exit: 1
+# digest: a322a5ddc1d7d258
+FAIL  span-boundaries. a planted defect made the check fail at src/chainalign_encoder/model.py:130: edit: Omit the last valid span. (exit 1)
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+___________________________ test_span_properties[1] ___________________________
+
+size = 1
+
+    @pytest.mark.parametrize("size", range(1, 5))
+    def test_span_properties(size):
+        document = make_document(tuple("\u7532\u4e59\u4e19\u4e01"[:size]), ("Ti\u1ebfng Vi\u1ec7t",))
+        for k in range(1, 5):
+            rows = spans(document.source_sentences, k)
+>           assert len(rows) == max(0, size - k + 1)
+E           assert 0 == 1
+E            +  where 0 = len([])
+E            +  and   1 = max(0, ((1 - 1) + 1))
+
+tests\test_encoder_properties.py:48: AssertionError
+___________________________ test_span_properties[2] ___________________________
+
+size = 2
+
+    @pytest.mark.parametrize("size", range(1, 5))
+    def test_span_properties(size):
+        document = make_document(tuple("\u7532\u4e59\u4e19\u4e01"[:size]), ("Ti\u1ebfng Vi\u1ec7t",))
+        for k in range(1, 5):
+            rows = spans(document.source_sentences, k)
+>           assert len(rows) == max(0, size - k + 1)
+E           AssertionError: assert 1 == 2
+E            +  where 1 = len([Span(start=0, end=1, original_ids=('id1',), text='\u7532')])
+E            +  and   2 = max(0, ((2 - 1) + 1))
+
+tests\test_encoder_properties.py:48: AssertionError
+___________________________ test_span_properties[3] ___________________________
+
+size = 3
+
+    @pytest.mark.parametrize("size", range(1, 5))
+    def test_span_properties(size):
+        document = make_document(tuple("\u7532\u4e59\u4e19\u4e01"[:size]), ("Ti\u1ebfng Vi\u1ec7t",))
+        for k in range(1, 5):
+            rows = spans(document.source_sentences, k)
+>           assert len(rows) == max(0, size - k + 1)
+E           AssertionError: assert 2 == 3
+E            +  where 2 = len([Span(start=0, end=1, original_ids=('id1',), text='\u7532'), Span(start=1, end=2, original_ids=('id2',), text='\u4e59')])
+E            +  and   3 = max(0, ((3 - 1) + 1))
+
+tests\test_encoder_properties.py:48: AssertionError
+___________________________ test_span_properties[4] ___________________________
+
+size = 4
+
+    @pytest.mark.parametrize("size", range(1, 5))
+    def test_span_properties(size):
+        document = make_document(tuple("\u7532\u4e59\u4e19\u4e01"[:size]), ("Ti\u1ebfng Vi\u1ec7t",))
+        for k in range(1, 5):
+            rows = spans(document.source_sentences, k)
+>           assert len(rows) == max(0, size - k + 1)
+E           AssertionError: assert 3 == 4
+E            +  where 3 = len([Span(start=0, end=1, original_ids=('id1',), text='\u7532'), Span(start=1, end=2, original_ids=('id2',), text='\u4e59'), Span(start=2, end=3, original_ids=('id3',), text='\u4e19')])
+E            +  and   4 = max(0, ((4 - 1) + 1))
+
+tests\test_encoder_properties.py:48: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_encoder_properties.py::test_span_properties[1] - assert 0 == 1
+FAILED tests/test_encoder_properties.py::test_span_properties[2] - AssertionE...
+FAILED tests/test_encoder_properties.py::test_span_properties[3] - AssertionE...
+FAILED tests/test_encoder_properties.py::test_span_properties[4] - AssertionE...
+4 failed, 2 deselected in 0.42s
