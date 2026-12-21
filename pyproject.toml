@@ -9,5 +9,11 @@ authors = [
 requires-python = ">=3.12"
 dependencies = []
 
+[project.optional-dependencies]
+crawl = [
+    "requests>=2.34.2",
+    "beautifulsoup4>=4.15.0",
+]
+
 # Mã nguồn nằm trong src/<module>/ (extension, chaining, ...) và chạy với PYTHONPATH=src.
 # Chưa đóng gói thành thư viện nên không khai báo build-system hay script.

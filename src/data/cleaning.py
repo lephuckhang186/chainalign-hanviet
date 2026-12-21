@@ -1,6 +1,6 @@
 import re
 import unicodedata
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import List, Set
 
 
@@ -28,10 +28,11 @@ class CleanResult:
     clean_text: str
     footnotes: List[str]
     rare_chars: List[str]
+    pua_chars: List[str] = field(default_factory=list)
 
 
 def detect_rare_cjk(text: str) -> List[str]:
-    """Phát hiện ký tự Hán/Nôm hiếm (CJK Ext A–H, Compatibility) để audit tỷ lệ [UNK] trên LaBSE."""
+    """Phát hiện ký tự Hán/Nôm hiếm (CJK Ext A–J, Compatibility) để audit tỷ lệ [UNK] trên LaBSE."""
     rare: List[str] = []
     seen: Set[str] = set()
     for ch in text:
@@ -39,12 +40,17 @@ def detect_rare_cjk(text: str) -> List[str]:
         is_ext = (
             (0x3400 <= cp <= 0x4DBF)
             or (0xF900 <= cp <= 0xFAFF)
-            or (0x20000 <= cp <= 0x323AF)
+            or (0x20000 <= cp <= 0x3347F)
         )
         if is_ext and ch not in seen:
             seen.add(ch)
             rare.append(ch)
     return rare
+
+
+def detect_pua_chars(text: str) -> List[str]:
+    """Phát hiện toàn bộ lượt xuất hiện ký tự vùng sử dụng riêng Unicode (category == 'Co')."""
+    return [ch for ch in text if unicodedata.category(ch) == "Co"]
 
 
 def normalize_punctuation(text: str, lang: str) -> str:
@@ -81,10 +87,11 @@ def clean_text(raw: str, lang: str = "vi", strip_footnotes: bool = True) -> Clea
     if lang == "vi":
         text = SPACE_BEFORE_VI_PUNCT_RE.sub(r"\1", text)
 
-    # 5. Audit ký tự hiếm (giữ nguyên, không xóa)
+    # 5. Audit ký tự hiếm & PUA (giữ nguyên, không xóa)
     rare_chars = detect_rare_cjk(text)
+    pua_chars = detect_pua_chars(text)
 
-    return CleanResult(clean_text=text, footnotes=footnotes, rare_chars=rare_chars)
+    return CleanResult(clean_text=text, footnotes=footnotes, rare_chars=rare_chars, pua_chars=pua_chars)
 
 
 def mark_duplicates(texts: List[str], mode: str = "adjacent") -> List[bool]:

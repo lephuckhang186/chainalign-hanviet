@@ -5,12 +5,18 @@ Chạy từ thư mục gốc repo:
 """
 
 import csv
+import json
+import os
+import subprocess
+import sys
 import tempfile
 import unicodedata
 import unittest
 from pathlib import Path
+from unittest.mock import MagicMock
 
 from data import clean_text, mark_duplicates, split_into_sentences
+from data.crawler import crawl_chapter_all_pages, merge_parsed_pages
 from data.pipeline import run_pipeline
 
 class TestDataCleaning(unittest.TestCase):
@@ -59,13 +65,205 @@ class TestDataCleaning(unittest.TestCase):
         self.assertEqual(mark_duplicates(lines, mode="global"), [False, True, False, True])
 
     def test_sentence_segmentation_vi_and_lzh(self) -> None:
-            vi_para = "Nước có sử đã từ lâu. Nước Việt ta, sử ký các đời do các tiên hiền làm ra trước."
-            vi_sents = split_into_sentences(vi_para, lang="vi")
-            self.assertEqual(len(vi_sents), 2)
-            self.assertEqual(vi_sents[0], "Nước có sử đã từ lâu.")
-    
-            lzh_clause = "國之有史尙矣"
-            self.assertEqual(split_into_sentences(lzh_clause, lang="lzh"), ["國之有史尙矣"])
+        vi_para = "Nước có sử đã từ lâu. Nước Việt ta, sử ký các đời do các tiên hiền làm ra trước."
+        vi_sents = split_into_sentences(vi_para, lang="vi")
+        self.assertEqual(len(vi_sents), 2)
+        self.assertEqual(vi_sents[0], "Nước có sử đã từ lâu.")
+
+        lzh_clause = "國之有史尙矣"
+        self.assertEqual(split_into_sentences(lzh_clause, lang="lzh"), ["國之有史尙矣"])
+
+    def test_vi_segmentation_dash_list_and_hyphenated_words(self) -> None:
+        text = (
+            'Không thể không có chỗ đáng ngờ "đào-âm, đế-hổ". '
+            "-Quang tiến Thuận lộc đại phu Nguyễn Quý Đức. "
+            "-Hoằng tín đại phu Nguyễn Công Đổ."
+        )
+        sents = split_into_sentences(text, lang="vi")
+        self.assertEqual(len(sents), 3)
+        self.assertIn("đào-âm, đế-hổ", sents[0])
+        self.assertTrue(sents[1].startswith("-Quang tiến"))
+        self.assertTrue(sents[2].startswith("-Hoằng tín"))
+
+    def test_vi_segmentation_closing_quote_no_space_and_protections(self) -> None:
+        text = (
+            'Lấy gì mà chống giữ?" Rùa vàng bèn trút chiếc móng. '
+            "Cũng không hơn được.Có người hỏi về 2.622 năm và các châu v.v... "
+            "Định lệnh: 1- Chớ thờ ơ. 2- Chớ lừa dối."
+        )
+        sents = split_into_sentences(text, lang="vi")
+        self.assertEqual(
+            sents,
+            [
+                'Lấy gì mà chống giữ?"',
+                "Rùa vàng bèn trút chiếc móng.",
+                "Cũng không hơn được.",
+                "Có người hỏi về 2.622 năm và các châu v.v...",
+                "Định lệnh: 1- Chớ thờ ơ.",
+                "2- Chớ lừa dối.",
+            ],
+        )
+
+    def test_rare_cjk_ext_j_and_pua_detection(self) -> None:
+        raw = "帝命召汝\U000327cf勾\U000f09c7将"
+        res = clean_text(raw, lang="lzh")
+        self.assertIn("\U000327cf", res.rare_chars)
+        self.assertEqual(res.pua_chars, ["\U000f09c7"])
+
+    def test_tsv_escapes_embedded_newlines_in_raw_text(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_path = Path(tmpdir)
+            raw_json = tmp_path / "doc.json"
+            raw_json.write_text(
+                json.dumps(
+                    {
+                        "doc_id": "dvsktt_test_nl",
+                        "section": "Test",
+                        "segments": [
+                            {
+                                "lzh_raw": "使行人通報\n又以言詞往復\r\n得全等回京",
+                                "folio_ref": "[1a*1*1]",
+                                "phien_am_raw": "Sứ hành nhân...",
+                            }
+                        ],
+                        "dich_nghia_paragraphs": [],
+                    },
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+            out_tsv = tmp_path / "lzh.tsv"
+            rep_json = tmp_path / "lzh_report.json"
+            run_pipeline(
+                input_path=raw_json,
+                output_tsv=out_tsv,
+                report_json=rep_json,
+                doc_id="dvsktt_test_nl",
+                lang="lzh",
+                variant="original",
+                fmt="dvsktt_json",
+            )
+            raw_bytes = out_tsv.read_bytes()
+            with out_tsv.open("r", encoding="utf-8", newline="") as f:
+                rows = list(csv.DictReader(f, delimiter="\t"))
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(raw_bytes.count(b"\n"), len(rows) + 1)
+            self.assertIn("\\n", rows[0]["raw_text"])
+            self.assertEqual(rows[0]["clean_text"], "使行人通報 又以言詞往復 得全等回京")
+
+    def test_empty_source_document_writes_zero_report_without_tsv(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_path = Path(tmpdir)
+            raw_json = tmp_path / "empty.json"
+            raw_json.write_text(
+                json.dumps(
+                    {
+                        "doc_id": "dvsktt_empty",
+                        "section": "Test",
+                        "segments": [],
+                        "dich_nghia_paragraphs": [],
+                    },
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+            out_tsv = tmp_path / "empty_lzh.tsv"
+            rep_json = tmp_path / "empty_lzh_report.json"
+            stats = run_pipeline(
+                input_path=raw_json,
+                output_tsv=out_tsv,
+                report_json=rep_json,
+                doc_id="dvsktt_empty",
+                lang="lzh",
+                variant="original",
+                fmt="dvsktt_json",
+            )
+            self.assertEqual(stats["total_loaded"], 0)
+            self.assertEqual(stats["total_exported"], 0)
+            self.assertEqual(stats["pua_char_count"], 0)
+            self.assertFalse(out_tsv.exists())
+            self.assertTrue(rep_json.exists())
+
+    def test_crawler_does_not_stop_early_on_duplicate_page_label_with_distinct_hash(self) -> None:
+        page0 = (
+            '<html><body><p class="title_hd" align="center">Kỷ Test [ 2 trang ]</p>'
+            '<table><tr><td><span class="hnTextSpaced">句一</span>'
+            '<a>[26a*1*1]</a><br>Câu một.</td>'
+            '<td>Trang: <font color="red">26a</font></td></tr>'
+            '<tr><td><u>Dịch Quốc Ngữ</u><br>Dịch một.</td></tr></table>'
+            '<a href="javascript:GotoPage(0)">1</a><a href="javascript:GotoPage(1)">2</a>'
+            "</body></html>"
+        )
+        page1 = (
+            '<html><body><p class="title_hd" align="center">Kỷ Test [ 2 trang ]</p>'
+            '<table><tr><td><span class="hnTextSpaced">句二</span>'
+            '<a>[26a*2*1]</a><br>Câu hai.</td>'
+            '<td>Trang: <font color="red">26a</font></td></tr>'
+            '<tr><td><u>Dịch Quốc Ngữ</u><br>Dịch hai.</td></tr></table>'
+            '<a href="javascript:GotoPage(0)">1</a><a href="javascript:GotoPage(1)">2</a>'
+            "</body></html>"
+        )
+        resp0 = MagicMock(text=page0)
+        resp1 = MagicMock(text=page1)
+        session = MagicMock()
+        session.get.return_value = resp0
+        session.post.return_value = resp1
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            parsed, prov = crawl_chapter_all_pages(
+                session=session,
+                url="https://example.test/doc",
+                pages_dir=Path(tmpdir) / "pages",
+                page_delay=0.0,
+            )
+            self.assertEqual(len(parsed), 2)
+            self.assertEqual([p["page_label"] for p in prov], ["26a", "26a"])
+            self.assertNotEqual(prov[0]["raw_html_sha256"], prov[1]["raw_html_sha256"])
+
+    def test_merge_parsed_pages_cross_page_guards(self) -> None:
+        # 1. '..' hợp lệ ở [*1*1] -> nối
+        segs_ok, _ = merge_parsed_pages([
+            {"segments": [{"lzh_raw": "小而躍馬", "folio_ref": "[3b*9*16]", "phien_am_raw": "Tiểu nhi dược mã.."}], "dich_nghia_paragraphs": []},
+            {"segments": [{"lzh_raw": "騰空而去", "folio_ref": "[4a*1*1]", "phien_am_raw": "đằng không nhi khứ."}], "dich_nghia_paragraphs": []},
+        ])
+        self.assertEqual(len(segs_ok), 1)
+        self.assertEqual(segs_ok[0]["lzh_raw"], "小而躍馬騰空而去")
+        self.assertEqual(segs_ok[0]["phien_am_raw"], "Tiểu nhi dược mã đằng không nhi khứ.")
+
+        # 2. Dấu '?' hoặc '.]' ngay trước '..' -> KHÔNG nối
+        segs_q, _ = merge_parsed_pages([
+            {"segments": [{"lzh_raw": "𡸈爲利乎", "folio_ref": "[21b*5*9]", "phien_am_raw": "khởi vi lợi hồ?.."}], "dich_nghia_paragraphs": []},
+            {"segments": [{"lzh_raw": "壬戌三十二年", "folio_ref": "[22a*1*1]", "phien_am_raw": "Nhâm Tuất, tam thập nhị niên."}], "dich_nghia_paragraphs": []},
+        ])
+        self.assertEqual(len(segs_q), 2)
+
+        segs_dot_bracket, _ = merge_parsed_pages([
+            {"segments": [{"lzh_raw": "恐氣力餒也", "folio_ref": "[41a*9*7]", "phien_am_raw": "khủng khí lực nỗi dã.].."}], "dich_nghia_paragraphs": []},
+            {"segments": [{"lzh_raw": "壬午四年", "folio_ref": "[41b*1*1]", "phien_am_raw": "Nhâm Ngọ tứ niên."}], "dich_nghia_paragraphs": []},
+        ])
+        self.assertEqual(len(segs_dot_bracket), 2)
+
+        # 3. '..' nhưng trang sau nhảy tọa độ không phải *1*1 -> KHÔNG nối
+        segs_jump, _ = merge_parsed_pages([
+            {"segments": [{"lzh_raw": "取交州䧺", "folio_ref": "[18a*8*1]", "phien_am_raw": "thủ Giao Châu, hùng.."}], "dich_nghia_paragraphs": []},
+            {"segments": [{"lzh_raw": "李進知之", "folio_ref": "[18b*5*5]", "phien_am_raw": "Lí Tiến tri chi."}], "dich_nghia_paragraphs": []},
+        ])
+        self.assertEqual(len(segs_jump), 2)
+
+        # 4. '...' (3 chấm) hoặc '…' trên Hán văn vẫn nối (không bị chặn nhầm)
+        segs_ell, _ = merge_parsed_pages([
+            {"segments": [{"lzh_raw": "𠱾", "folio_ref": "[3b*7*1]", "phien_am_raw": "Thời ..."}], "dich_nghia_paragraphs": []},
+            {"segments": [{"lzh_raw": "正和十八年", "folio_ref": "[4a*4*1]", "phien_am_raw": "Chính Hoà thập bát niên."}], "dich_nghia_paragraphs": []},
+        ])
+        self.assertEqual(len(segs_ell), 1)
+        self.assertEqual(segs_ell[0]["lzh_raw"], "𠱾正和十八年")
+
+        segs_70, _ = merge_parsed_pages([
+            {"segments": [{"lzh_raw": "帝即位于哀…", "folio_ref": "[1a*9*13]", "phien_am_raw": "Đế tức vị vu Ai.."}], "dich_nghia_paragraphs": []},
+            {"segments": [{"lzh_raw": "牢建元元和", "folio_ref": "[1b*1*1]", "phien_am_raw": "Lao, kiến nguyên Nguyên Hoà."}], "dich_nghia_paragraphs": []},
+        ])
+        self.assertEqual(len(segs_70), 1)
+        self.assertEqual(segs_70[0]["lzh_raw"], "帝即位于哀牢建元元和")
 
 
 class TestDataPipelineEndToEnd(unittest.TestCase):
@@ -136,6 +334,18 @@ class TestDataPipelineEndToEnd(unittest.TestCase):
             self.assertEqual(rows[0]["variant"], "dich_nghia")
             self.assertEqual(rows[0]["prov_raw_locator"], "tag:p[p1]")
             self.assertEqual(len(rows[0]["prov_source_sha256"]), 64)
+
+    def test_build_dataset_cli_runs_without_pythonpath(self) -> None:
+        env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
+        res = subprocess.run(
+            [sys.executable, "src/build_dataset.py", "--help"],
+            env=env,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(res.returncode, 0, msg=res.stderr)
+        self.assertIn("--offline", res.stdout)
 
 
 if __name__ == "__main__":
