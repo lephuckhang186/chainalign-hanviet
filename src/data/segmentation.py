@@ -7,9 +7,18 @@ from pathlib import Path
 from typing import Dict, List
 
 
-# Tách câu tiếng Việt sau dấu kết thúc câu (. ! ? …) khi theo sau là chữ hoa hoặc mở ngoặc
+# Tách câu tiếng Việt:
+# 1. Sau dấu kết thúc (. ! ? …) + khoảng trắng + chữ hoa / dấu mở / dấu gạch liệt kê
+# 2. Sau dấu kết thúc kèm dấu đóng ngoặc/nháy (?" !" ." )) + khoảng trắng + chữ hoa / dấu mở / dấu gạch
+# 3. Sau dấu kết thúc (. ! ?) + khoảng trắng + mục đánh số dạng '2-', '3- '
+# 4. Thiếu khoảng trắng sau dấu kết thúc (không phải '...') trước chữ hoa (VD: 'được.Có', '1).Mùa')
+_VI_UPPER = "A-ZĐÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬÈÉẺẼẸÊỀẾỂỄỆÌÍỈĨỊÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢÙÚỦŨỤƯỪỨỬỮỰỲÝỶỸỴ"
+_VI_OPEN_OR_DASH = r'"“‘(\[\-–—'
 VI_SENT_SPLIT_RE = re.compile(
-    r'(?<=[.!?…])\s+(?=[A-ZĐÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬÈÉẺẼẸÊỀẾỂỄỆÌÍỈĨỊÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢÙÚỦŨỤƯỪỨỬỮỰỲÝỶỸỴ"“‘(\[\-–—])'
+    rf"(?:(?<=[.!?…])\s+(?=[{_VI_UPPER}{_VI_OPEN_OR_DASH}])"
+    rf'|(?<=[.!?…]["”’)\]])\s+(?=[{_VI_UPPER}{_VI_OPEN_OR_DASH}])'
+    rf"|(?<=[.!?])\s+(?=\d+\s*[-–—])"
+    rf"|(?<=[.!?…])(?<!\.\.)(?=[{_VI_UPPER}]))"
 )
 # Tách câu Hán văn nếu có dấu chấm câu cổ điển; nếu chưa chấm câu thì giữ nguyên đơn vị <span> mộc bản
 LZH_SENT_SPLIT_RE = re.compile(r"(?<=[。！？；])")

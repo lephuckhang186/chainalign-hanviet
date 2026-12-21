@@ -20,6 +20,9 @@ HEADERS = {
 LMPOPUP_RE = re.compile(r"LMPopUp\(\s*'([^']+)'\s*,\s*(true\vert{}false)\s*\)")
 GOTO_PAGE_RE = re.compile(r"GotoPage\((\d+)\)")
 PAGE_LABEL_RE = re.compile(r"Trang:\s*<font[^>]*>([^<]+)</font>", flags=re.I)
+DECLARED_PAGES_RE = re.compile(r"\[\s*(\d+)\s*trang\s*\]", flags=re.I)
+FOLIO_COORD_RE = re.compile(r"^\[\s*([^*\]]+?)\s*\*\s*(\d+)\s*\*\s*(\d+)\s*\]$")
+TERM_BEFORE_CONT_RE = re.compile(r'(?:[?!。！？]|[.?!。！？]["”’)\]]+)\s*$')
 TERMINAL_PUNCT_RE = re.compile(r'[.!?…:]["”’)\]]*$')
 C1_CTRL_RE = re.compile(r"[\x80-\x9f]+")
 
@@ -142,6 +145,9 @@ def parse_detail_page(html: str) -> Dict[str, object]:
     if title_p:
         page_title = title_p.get_text(" ", strip=True)
 
+    m_declared = DECLARED_PAGES_RE.search(page_title)
+    declared_pages = int(m_declared.group(1)) if m_declared else None
+
     m_lbl = PAGE_LABEL_RE.search(html)
     page_label = m_lbl.group(1).strip() if m_lbl else ""
     goto_indices = [int(x) for x in GOTO_PAGE_RE.findall(html)]
@@ -207,11 +213,42 @@ def parse_detail_page(html: str) -> Dict[str, object]:
 
     return {
         "page_title": page_title,
+        "declared_pages": declared_pages,
         "page_label": page_label,
         "max_goto_page": max_goto_page,
         "segments": aligned_han_phienam,
         "dich_nghia_paragraphs": dich_nghia_paragraphs,
     }
+
+
+def _should_merge_cross_page_segment(prev: Dict[str, str], nxt: Dict[str, str]) -> bool:
+    """
+    Kiểm tra điều kiện nối an toàn đoạn cuối trang trước với đoạn đầu trang sau:
+    - Chấp nhận nối khi Hán/phiên âm kết thúc bằng '...'/'…' hoặc phiên âm kết thúc bằng '..'.
+    - Chặn nối nếu ngay trước ký hiệu nối đã có dấu kết thúc câu thật ([?!。！？] hoặc [.?!。！？] trước ngoặc đóng).
+    - Riêng với dấu 2 chấm '..', yêu cầu tọa độ đầu trang sau ở cột 1 dòng 1 (*1*1) khi có folio_ref hợp lệ
+      để tránh nối qua đoạn bị khuyết hoặc mục sự kiện mới (VD: [18b*5*5], [6b*1*2]).
+    """
+    prev_lzh_raw = prev["lzh_raw"].rstrip()
+    prev_pa_raw = prev["phien_am_raw"].rstrip()
+
+    is_ellipsis = prev_pa_raw.endswith(("...", "…")) or prev_lzh_raw.endswith(("...", "…"))
+    is_two_dot = (not is_ellipsis) and prev_pa_raw.endswith("..")
+    if not (is_ellipsis or is_two_dot):
+        return False
+
+    pa_base = re.sub(r"(\.\.\.|…|\.\.)+\s*$", "", prev_pa_raw).rstrip()
+    lzh_base = re.sub(r"(\.\.\.|…)+\s*$", "", prev_lzh_raw).rstrip()
+    if TERM_BEFORE_CONT_RE.search(pa_base) or TERM_BEFORE_CONT_RE.search(lzh_base):
+        return False
+
+    if is_two_dot:
+        nxt_folio = nxt.get("folio_ref", "").strip()
+        mf = FOLIO_COORD_RE.match(nxt_folio)
+        if mf and (int(mf.group(2)) != 1 or int(mf.group(3)) != 1):
+            return False
+
+    return True
 
 
 def merge_parsed_pages(
@@ -230,25 +267,24 @@ def merge_parsed_pages(
         ]
         page_dn: List[str] = list(page.get("dich_nghia_paragraphs", []))  # type: ignore[arg-type]
 
-        # Nối Hán văn & Phiên âm nếu cuối trang trước kết thúc bằng '...' hoặc '…'
-        if merged_segments and page_segs:
-            prev_pa_raw = merged_segments[-1]["phien_am_raw"].rstrip()
-            if prev_pa_raw.endswith("...") or prev_pa_raw.endswith("…"):
-                prev = merged_segments[-1]
-                nxt = page_segs[0]
-                prev["lzh_raw"] = prev["lzh_raw"] + nxt["lzh_raw"]
-                prev_pa_clean = re.sub(r"(\.\.\.|…)+\s*$", "", prev_pa_raw).strip()
-                nxt_pa_clean = re.sub(r"^\s*(\.\.\.|…)+", "", nxt["phien_am_raw"]).strip()
-                prev["phien_am_raw"] = f"{prev_pa_clean} {nxt_pa_clean}".strip()
-                if nxt["folio_ref"]:
-                    prev["folio_ref"] = (
-                        f"{prev['folio_ref']}+{nxt['folio_ref']}"
-                        if prev["folio_ref"]
-                        else nxt["folio_ref"]
-                    )
-                merged_segments.extend(page_segs[1:])
-            else:
-                merged_segments.extend(page_segs)
+        # Nối Hán văn & Phiên âm nếu cuối trang trước bị cắt ngang và vượt qua các guard an toàn
+        if merged_segments and page_segs and _should_merge_cross_page_segment(merged_segments[-1], page_segs[0]):
+            prev = merged_segments[-1]
+            nxt = page_segs[0]
+            prev_lzh_raw = prev["lzh_raw"].rstrip()
+            prev_pa_raw = prev["phien_am_raw"].rstrip()
+            prev_lzh_clean = re.sub(r"(\.\.\.|…)+\s*$", "", prev_lzh_raw)
+            prev["lzh_raw"] = prev_lzh_clean + nxt["lzh_raw"]
+            prev_pa_clean = re.sub(r"(\.\.\.|…|\.\.)+\s*$", "", prev_pa_raw).strip()
+            nxt_pa_clean = re.sub(r"^\s*(\.\.\.|…|\.\.)+", "", nxt["phien_am_raw"]).strip()
+            prev["phien_am_raw"] = f"{prev_pa_clean} {nxt_pa_clean}".strip()
+            if nxt["folio_ref"]:
+                prev["folio_ref"] = (
+                    f"{prev['folio_ref']}+{nxt['folio_ref']}"
+                    if prev["folio_ref"]
+                    else nxt["folio_ref"]
+                )
+            merged_segments.extend(page_segs[1:])
         else:
             merged_segments.extend(page_segs)
 
@@ -279,11 +315,11 @@ def crawl_chapter_all_pages(
     pages_dir.mkdir(parents=True, exist_ok=True)
     parsed_pages: List[Dict[str, object]] = []
     page_provenance: List[Dict[str, str]] = []
-    seen_labels = set()
     seen_hashes = set()
 
     pg = 0
     max_pg = 0
+    declared_pages: Optional[int] = None
     while pg <= max_pg and pg < max_pages_cap:
         if pg > 0 and page_delay > 0:
             time.sleep(page_delay)
@@ -302,12 +338,12 @@ def crawl_chapter_all_pages(
 
         parsed = parse_detail_page(resp.text)
         page_label = str(parsed["page_label"])
-        if page_label and page_label in seen_labels:
-            break
+        if declared_pages is None and parsed.get("declared_pages"):
+            declared_pages = int(parsed["declared_pages"])  # type: ignore[arg-type]
 
+        # Không dừng sớm khi page_label lặp lại trên web (VD: 14-Ky-nha-ngo curPg=13 lặp '26a')
+        # miễn nội dung/hash trang vẫn khác; chống lặp vô hạn bằng seen_hashes + max_pages_cap.
         seen_hashes.add(html_sha)
-        if page_label:
-            seen_labels.add(page_label)
 
         html_path = pages_dir / f"page_{pg:03d}.html"
         html_path.write_text(resp.text, encoding="utf-8")
@@ -321,7 +357,15 @@ def crawl_chapter_all_pages(
         })
 
         max_pg = max(max_pg, int(parsed["max_goto_page"]))  # type: ignore[arg-type]
+        if declared_pages is not None:
+            max_pg = max(max_pg, declared_pages - 1)
         pg += 1
+
+    if declared_pages is not None and len(parsed_pages) != declared_pages:
+        print(
+            f"[WARN] {url}: crawled {len(parsed_pages)} pages, "
+            f"nhưng page_title khai báo {declared_pages} trang."
+        )
 
     return parsed_pages, page_provenance
 

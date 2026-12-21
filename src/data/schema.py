@@ -31,4 +31,8 @@ class SegmentRecord:
             data[f"prov_{k}"] = v
         data["footnotes"] = " || ".join(self.footnotes)
         data["rare_chars"] = "".join(self.rare_chars)
+        for field_name in ("raw_text", "clean_text", "footnotes"):
+            val = data.get(field_name)
+            if isinstance(val, str):
+                data[field_name] = val.replace("\r\n", "\\n").replace("\r", "\\n").replace("\n", "\\n")
         return data

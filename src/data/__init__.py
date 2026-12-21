@@ -1,4 +1,4 @@
-from .cleaning import CleanResult, clean_text, detect_rare_cjk, mark_duplicates
+from .cleaning import CleanResult, clean_text, detect_pua_chars, detect_rare_cjk, mark_duplicates
 from .loaders import (
     compute_sha256,
     load_dvsktt_json,
@@ -24,6 +24,7 @@ __all__ = [
     "build_sentence_dataset",
     "clean_text",
     "compute_sha256",
+    "detect_pua_chars",
     "detect_rare_cjk",
     "export_chainalign_input",
     "load_dvsktt_json",
