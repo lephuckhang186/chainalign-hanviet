@@ -10,6 +10,11 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.optional-dependencies]
+align = [
+    "numpy>=2.0,<3",
+    "sentence-transformers>=3.0,<6",
+    "torch>=2.0,<3",
+]
 crawl = [
     "requests>=2.34.2",
     "beautifulsoup4>=4.15.0",

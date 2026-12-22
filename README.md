@@ -29,3 +29,22 @@ PYTHONPATH=src .venv/bin/python -m data.crawler --slug 14-Ky-nha-Ngo --page-dela
 ```
 
 Chi tiết thống kê corpus, quy ước tiền xử lý và nhật ký kiểm toán xem tại [reports/data_preprocessing.md](reports/data_preprocessing.md).
+
+## Chạy ChainAlign với mẫu Hán–Việt
+
+Cài nhóm phụ thuộc `align` và chạy CLI từ thư mục gốc. Lượt chạy đầu tải mô hình LaBSE ở revision trong file TOML.
+
+```bash
+uv sync --no-install-project --extra align
+PYTHONPATH=src .venv/bin/python -m chainalign \
+  --source data/test/dvsktt_source.jsonl \
+  --target data/test/dvsktt_target.jsonl \
+  --config configs/chainalign/parallel.toml \
+  --output-dir experiments/outputs/chainalign-demo
+```
+
+Thư mục đầu ra phải là đường dẫn mới. CLI ghi `alignment.json` và `config.effective.toml`.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -p 'test_chainalign*.py' -v
+```
