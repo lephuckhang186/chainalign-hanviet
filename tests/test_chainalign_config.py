@@ -4,7 +4,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from chainalign.config import load_config, write_effective_config
+from paper_experiments.config_io import load_config, write_effective_config
 
 
 CONFIG_DIR = Path(__file__).resolve().parents[1] / "configs" / "chainalign"

@@ -11,7 +11,7 @@ import unittest
 import numpy as np
 
 from chainalign.__main__ import run_cli
-from chainalign.config import load_config, write_effective_config
+from paper_experiments.config_io import load_config, write_effective_config
 
 
 class ReplayEncoder:

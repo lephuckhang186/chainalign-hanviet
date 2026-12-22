@@ -1,0 +1,12 @@
+[fixture]
+[[fixture.documents_inline]]
+id = "block_a"
+source = ["A black cat is asleep on the sofa."]
+target = ["A black cat is asleep on the sofa."]
+gold = [[[0], [0]]]
+
+[[fixture.documents_inline]]
+id = "block_b"
+source = ["The spacecraft entered orbit around Mars."]
+target = ["The spacecraft entered orbit around Mars."]
+gold = [[[0], [0]]]

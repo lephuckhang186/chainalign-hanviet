@@ -6,9 +6,9 @@ import unittest
 
 import numpy as np
 
-from chainalign.config import load_config
-from chainalign.extension import extend_gap
-from chainalign.models import Gap, Span
+from paper_experiments.config_io import load_config
+from aligners.chainalign.extension import extend_gap
+from aligners.chainalign.models import Gap, Span
 
 
 class SkipCostExperimentTests(unittest.TestCase):

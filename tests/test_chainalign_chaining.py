@@ -3,8 +3,8 @@
 import random
 import unittest
 
-from chainalign.chaining import maximum_weight_chain
-from chainalign.models import Edge, Span
+from aligners.chainalign.chaining import maximum_weight_chain
+from aligners.chainalign.models import Edge, Span
 
 
 from chaining_reference import exhaustive_chain, validate_chain

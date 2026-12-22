@@ -4,10 +4,10 @@ import unittest
 
 import numpy as np
 
-from chainalign.config import SeedConfig
-from chainalign.embedding import build_span_embeddings
-from chainalign.models import Sentence, Span
-from chainalign.seeding import generate_seed_edges, supported_resolutions
+from aligners.chainalign.config import SeedConfig
+from encoders.sentence import build_span_embeddings
+from aligners.chainalign.models import Sentence, Span
+from aligners.chainalign.seeding import generate_seed_edges, supported_resolutions
 
 
 class FakeEncoder:

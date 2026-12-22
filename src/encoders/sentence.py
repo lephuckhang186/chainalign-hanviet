@@ -8,8 +8,8 @@ from typing import Protocol, Sequence
 import numpy as np
 from numpy.typing import NDArray
 
-from .config import AlignmentConfig
-from .models import Sentence
+from aligners.chainalign.config import AlignmentConfig
+from aligners.chainalign.models import Sentence
 
 
 class SentenceEncoder(Protocol):

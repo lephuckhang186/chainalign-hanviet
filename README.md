@@ -30,12 +30,16 @@ PYTHONPATH=src .venv/bin/python -m data.crawler --slug 14-Ky-nha-Ngo --page-dela
 
 Chi tiết thống kê corpus, quy ước tiền xử lý và nhật ký kiểm toán xem tại [reports/data_preprocessing.md](reports/data_preprocessing.md).
 
+## Tái lập thí nghiệm ChainAlign
+
+Mã thuật toán nằm trong `src/aligners/`, encoder trong `src/encoders/` và runner trong `src/paper_experiments/`. Các cấu hình EXP-01–06 nằm trong `configs/experiments/`. Xem [hướng dẫn chạy thí nghiệm](docs/specs/003-reproduce-paper-experiments/quickstart.md).
+
 ## Chạy ChainAlign với mẫu Hán–Việt
 
-Cài nhóm phụ thuộc `align` và chạy CLI từ thư mục gốc. Lượt chạy đầu tải mô hình LaBSE ở revision trong file TOML.
+Cài nhóm phụ thuộc `labse` và chạy CLI từ thư mục gốc. Lượt chạy đầu tải mô hình LaBSE ở revision trong file TOML.
 
 ```bash
-uv sync --no-install-project --extra align
+uv sync --no-install-project --extra labse
 PYTHONPATH=src .venv/bin/python -m chainalign \
   --source data/test/dvsktt_source.jsonl \
   --target data/test/dvsktt_target.jsonl \

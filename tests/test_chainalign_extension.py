@@ -4,8 +4,8 @@ import unittest
 
 import numpy as np
 
-from chainalign.extension import extend_chain, extend_gap
-from chainalign.models import Edge, Gap, Sentence, Span
+from aligners.chainalign.extension import extend_chain, extend_gap
+from aligners.chainalign.models import Edge, Gap, Sentence, Span
 
 
 class ExtensionTests(unittest.TestCase):

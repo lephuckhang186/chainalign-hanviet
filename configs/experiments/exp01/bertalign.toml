@@ -1,0 +1,5 @@
+experiment = "exp01"
+system = "bertalign"
+corpus = "textberg"
+alignment_config = "../../chainalign/parallel.toml"
+bertalign_checkout = "experiments/cache/bertalign"

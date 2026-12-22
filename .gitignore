@@ -45,3 +45,9 @@ experiments/**/cache/
 .DS_Store
 Thumbs.db
 tree.txt
+
+# Local ChainAlign CLI and benchmark artifacts
+/src/chainalign_cli/
+/experiments/cache/
+/experiments/outputs/
+/configs/experiments/materialized/

@@ -2,7 +2,7 @@
 import random
 import unittest
 
-from chainalign.chaining import ChainOperationCounts, maximum_weight_chain
+from aligners.chainalign.chaining import ChainOperationCounts, maximum_weight_chain
 from chaining_reference import exhaustive_chain
 from test_chainalign_chaining import make_edge
 

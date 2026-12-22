@@ -2,8 +2,8 @@
 
 import unittest
 
-from chainalign.multichain import extract_multiple_chains
-from chainalign.models import Edge, Span
+from aligners.chainalign.multichain import extract_multiple_chains
+from aligners.chainalign.models import Edge, Span
 
 
 def edge(source_start: int, target_start: int, weight: float) -> Edge:

@@ -7,8 +7,10 @@ from pathlib import Path
 import sys
 from typing import Callable, Sequence
 
-from .config import AlignmentConfig, load_config
-from .embedding import LabseEncoder, SentenceEncoder
+from aligners.chainalign.config import AlignmentConfig
+from encoders.sentence import LabseEncoder, SentenceEncoder
+from paper_experiments.config_io import load_config
+
 from .io import read_sentences, write_run_outputs
 from .pipeline import align_sentences
 

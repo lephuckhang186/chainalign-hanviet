@@ -1,0 +1,1 @@
+"""Local sentalign baseline implementation."""

@@ -6,11 +6,12 @@ from pathlib import Path
 
 import numpy as np
 
-from chainalign.config import load_config
-from chainalign.multichain import align_multiple_chains
-from chainalign.models import Edge, Sentence, Span
-from chainalign.pipeline import align_from_embeddings, align_sentences
-from chainalign.embedding import build_span_embeddings
+from aligners.chainalign.aligner import align_from_embeddings
+from aligners.chainalign.models import Edge, Sentence, Span
+from aligners.chainalign.multichain import align_multiple_chains
+from chainalign.pipeline import align_sentences
+from encoders.sentence import build_span_embeddings
+from paper_experiments.config_io import load_config
 
 
 def edge(source_start: int, target_start: int, weight: float) -> Edge:

@@ -2,7 +2,7 @@
 
 import unittest
 
-from chainalign.models import Edge, Sentence, Span
+from aligners.chainalign.models import Edge, Sentence, Span
 
 
 class ChainAlignModelTests(unittest.TestCase):

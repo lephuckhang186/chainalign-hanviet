@@ -2,14 +2,14 @@
 
 from __future__ import annotations
 
-from dataclasses import asdict
 import hashlib
 import json
 from pathlib import Path
 from typing import Any
 
-from .config import AlignmentConfig, write_effective_config
-from .models import AlignmentResult, Sentence
+from aligners.chainalign.config import AlignmentConfig
+from aligners.chainalign.models import AlignmentResult, Sentence
+from paper_experiments.config_io import write_effective_config
 
 
 def read_sentences(path: Path) -> tuple[tuple[Sentence, ...], str]:
@@ -109,13 +109,3 @@ def _sentence_to_dict(sentence: Sentence) -> dict[str, Any]:
         "segment_id": sentence.segment_id,
         "raw_locator": sentence.raw_locator,
     }
-
-
-def effective_config_dict(config: AlignmentConfig) -> dict[str, Any]:
-    values = asdict(config)
-    values["seed"]["resolutions"] = (
-        [list(item) for item in values["seed"]["resolutions"]]
-        if values["seed"]["resolutions"] is not None
-        else None
-    )
-    return values

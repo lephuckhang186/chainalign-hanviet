@@ -3,7 +3,7 @@ from collections import Counter
 from math import isclose
 from typing import Sequence
 
-from chainalign.models import Chain, Edge
+from aligners.chainalign.models import Chain, Edge
 
 
 def exhaustive_chain(edges: Sequence[Edge], *, pair_counts: list[int] | None = None) -> Chain:
