@@ -1,0 +1,8 @@
+sentalign @ git+https://github.com/steinst/SentAlign.git@2c512a8346ad3fa69d5fd80beaa0c8b271397f39
+numpy==1.26.4
+torch==2.2.2+cpu
+transformers==4.44.2
+setuptools==80.9.0
+wheel==0.45.1
+cython==3.0.12
+packaging==25.0

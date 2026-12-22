@@ -1,0 +1,6 @@
+experiment = "exp01"
+system = "sentalign"
+sentalign_python = "experiments/cache/sentalign-reference-env/bin/python"
+corpus = "fixture"
+alignment_config = "../../../chainalign/parallel.toml"
+documents = ["short"]

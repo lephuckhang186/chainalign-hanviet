@@ -29,3 +29,7 @@ PYTHONPATH=src .venv/bin/python -m data.crawler --slug 14-Ky-nha-Ngo --page-dela
 ```
 
 Chi tiết thống kê corpus, quy ước tiền xử lý và nhật ký kiểm toán xem tại [reports/data_preprocessing.md](reports/data_preprocessing.md).
+
+## Tái lập thí nghiệm ChainAlign
+
+Mã thuật toán nằm trong `src/aligners/`, encoder trong `src/encoders/` và runner trong `src/paper_experiments/`. Các cấu hình EXP-01–06 nằm trong `configs/experiments/`. Xem [hướng dẫn chạy thí nghiệm](docs/specs/003-reproduce-paper-experiments/quickstart.md).

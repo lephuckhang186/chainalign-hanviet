@@ -1,0 +1,5 @@
+experiment = "exp05"
+system = "chainalign"
+corpus = "fixture"
+alignment_config = "../../exp05/individual.toml"
+documents = ["block_a", "block_b"]

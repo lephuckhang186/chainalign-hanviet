@@ -1,0 +1,30 @@
+[fixture]
+[[fixture.documents_inline]]
+id = "short"
+source = ["The cat is sleeping.", "On the sofa."]
+target = ["Der Kater schläft auf dem Sofa."]
+gold = [[[0, 1], [0]]]
+
+[[fixture.documents_inline]]
+id = "null"
+source = ["A bird sings.", "Unrelated line."]
+target = ["Un oiseau chante."]
+gold = [[[0], [0]], [[1], []]]
+
+[[fixture.documents_inline]]
+id = "donor"
+source = ["A different sentence.", "Another unrelated sentence."]
+target = ["Une autre phrase.", "Une phrase sans rapport."]
+gold = [[[0], [0]], [[1], [1]]]
+
+[[fixture.documents_inline]]
+id = "block_a"
+source = ["First paragraph."]
+target = ["Premier paragraphe."]
+gold = [[[0], [0]]]
+
+[[fixture.documents_inline]]
+id = "block_b"
+source = ["Second paragraph."]
+target = ["Deuxième paragraphe."]
+gold = [[[0], [0]]]

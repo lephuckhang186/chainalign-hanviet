@@ -1,0 +1,5 @@
+experiment = "exp02"
+system = "chainalign"
+corpus = "fixture"
+alignment_config = "../../exp02/a3.toml"
+documents = ["short"]

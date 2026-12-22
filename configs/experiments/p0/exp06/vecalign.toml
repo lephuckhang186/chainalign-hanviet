@@ -1,0 +1,10 @@
+experiment = "exp06"
+system = "vecalign"
+corpus = "fixture"
+alignment_config = "../../../chainalign/parallel.toml"
+documents = ["short"]
+
+[runtime]
+preparation_timeout = 1800
+sample_timeout = 600
+threads = 1

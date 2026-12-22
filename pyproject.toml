@@ -1,19 +1,35 @@
 [project]
-name = "final"
+name = "chainalign-reproduction"
 version = "0.1.0"
-description = "Tái hiện ChainAlign (Seed - Chain - Extend) cho dữ liệu Hán - Việt"
+description = "Reproduction of the ChainAlign sentence alignment algorithm"
 readme = "README.md"
 authors = [
     { name = "khangle", email = "khangle@example.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
-
-[project.optional-dependencies]
-crawl = [
-    "requests>=2.34.2",
-    "beautifulsoup4>=4.15.0",
+dependencies = [
+    "numpy>=2.0,<3",
+    "threadpoolctl>=3,<4",
 ]
 
-# Mã nguồn nằm trong src/<module>/ (extension, chaining, ...) và chạy với PYTHONPATH=src.
-# Chưa đóng gói thành thư viện nên không khai báo build-system hay script.
+[project.optional-dependencies]
+crawl = ["requests>=2.34.2", "beautifulsoup4>=4.15.0"]
+labse = [
+    "sentence-transformers>=3.0,<6",
+    "torch>=2.0,<3",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.uv.build-backend]
+module-name = ["aligners", "encoders", "paper_experiments"]
