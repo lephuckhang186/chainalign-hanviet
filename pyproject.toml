@@ -32,4 +32,4 @@ explicit = true
 torch = { index = "pytorch-cpu" }
 
 [tool.uv.build-backend]
-module-name = ["aligners", "encoders", "paper_experiments"]
+module-name = ["aligners", "chainalign", "encoders", "paper_experiments"]
