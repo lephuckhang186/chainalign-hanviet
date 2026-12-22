@@ -9,7 +9,8 @@ import numpy as np
 from chainalign.config import load_config
 from chainalign.multichain import align_multiple_chains
 from chainalign.models import Edge, Sentence, Span
-from chainalign.pipeline import align_sentences
+from chainalign.pipeline import align_from_embeddings, align_sentences
+from chainalign.embedding import build_span_embeddings
 
 
 def edge(source_start: int, target_start: int, weight: float) -> Edge:
@@ -86,6 +87,11 @@ class MultiChainPipelineTests(unittest.TestCase):
         target = tuple(Sentence(f"t{i}", i) for i in range(4))
 
         outcome = align_sentences(source, target, config, FixedEncoder(), "s", "t", "test")
+        source_vectors = build_span_embeddings(source, config.seed.max_total_sentences, FixedEncoder())
+        target_vectors = build_span_embeddings(target, config.seed.max_total_sentences, FixedEncoder())
+        replay = align_from_embeddings(source, target, config, source_vectors, target_vectors)
+        self.assertEqual(replay.result, outcome.result)
+        self.assertEqual(replay.metadata["counts"], outcome.metadata["counts"])
 
         self.assertEqual(
             {(pair.source.start, pair.target.start) for pair in outcome.result.pairs},
@@ -94,6 +100,12 @@ class MultiChainPipelineTests(unittest.TestCase):
         self.assertEqual({pair.chain_id for pair in outcome.result.pairs}, {0, 1})
         self.assertEqual(outcome.result.unaligned_source, ())
         self.assertEqual(outcome.result.unaligned_target, ())
+
+        single_config = replace(config, chain=replace(config.chain, mode="single"))
+        single = align_sentences(source, target, single_config, FixedEncoder(), "s", "t", "test")
+        single_replay = align_from_embeddings(source, target, single_config, source_vectors, target_vectors)
+        self.assertEqual(single_replay.result, single.result)
+        self.assertEqual(single_replay.metadata["counts"], single.metadata["counts"])
 
 
 if __name__ == "__main__":

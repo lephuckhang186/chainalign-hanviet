@@ -7,24 +7,7 @@ from chainalign.chaining import maximum_weight_chain
 from chainalign.models import Edge, Span
 
 
-def exhaustive_chain_score(edges: list[Edge]) -> float:
-    if not edges:
-        return 0.0
-    ordered = sorted(enumerate(edges), key=lambda item: (item[1].stable_key, item[0]))
-    scores: dict[int, float] = {}
-    best = float("-inf")
-    for index, edge in ordered:
-        predecessor_scores = [
-            scores[previous_index]
-            for previous_index, previous in ordered
-            if previous.source.end <= edge.source.start
-            and previous.target.end <= edge.target.start
-            and previous_index in scores
-        ]
-        predecessor = max(0.0, max(predecessor_scores, default=0.0))
-        scores[index] = edge.weight + predecessor
-        best = max(best, scores[index])
-    return best
+from chaining_reference import exhaustive_chain, validate_chain
 
 
 def make_edge(source_start: int, target_start: int, source_length: int, target_length: int, weight: float) -> Edge:
@@ -37,29 +20,35 @@ def make_edge(source_start: int, target_start: int, source_length: int, target_l
 
 
 class ChainingTests(unittest.TestCase):
-    def test_empty_and_negative_edges(self) -> None:
-        self.assertEqual(maximum_weight_chain([]).anchors, ())
-        edges = [make_edge(0, 0, 1, 1, -0.7), make_edge(1, 1, 1, 1, -0.2)]
-        result = maximum_weight_chain(edges)
-        self.assertEqual(len(result.anchors), 1)
-        self.assertAlmostEqual(result.score, -0.2)
-
-    def test_adjacent_edges_can_be_chained_and_overlapping_edges_cannot(self) -> None:
-        edges = [
-            make_edge(0, 0, 2, 1, 0.7),
-            make_edge(2, 1, 1, 2, 0.6),
-            make_edge(1, 1, 1, 1, 0.9),
-            make_edge(3, 0, 1, 1, 0.8),
-        ]
-        result = maximum_weight_chain(edges)
-        self.assertAlmostEqual(result.score, 1.3)
-        for previous, current in zip(result.anchors, result.anchors[1:]):
-            self.assertLessEqual(previous.source.end, current.source.start)
-            self.assertLessEqual(previous.target.end, current.target.start)
+    def test_known_optima(self) -> None:
+        a = make_edge(0, 0, 1, 1, 2)
+        b = make_edge(1, 1, 1, 1, 3)
+        negative = make_edge(0, 0, 1, 1, -7)
+        less_negative = make_edge(1, 1, 1, 1, -2)
+        cases = {
+            "empty": ([], 0),
+            "single": ([a], 2),
+            "adjacent and unsorted": ([b, a], 5),
+            "source overlap": ([a, make_edge(0, 1, 1, 1, 3)], 3),
+            "target overlap": ([a, make_edge(1, 0, 1, 1, 3)], 3),
+            "crossing": ([make_edge(0, 1, 1, 1, 2), make_edge(1, 0, 1, 1, 3)], 3),
+            "duplicate coordinates and ties": ([a, a, b], 5),
+            "all negative": ([negative, less_negative], -2),
+            "mixed": ([negative, make_edge(1, 1, 1, 1, 0), make_edge(2, 2, 1, 1, 3)], 3),
+            "zero": ([make_edge(0, 0, 1, 1, 0)], 0),
+        }
+        for name, (edges, expected) in cases.items():
+            with self.subTest(name=name, edges=edges):
+                for solve in (exhaustive_chain, maximum_weight_chain):
+                    result = solve(edges)
+                    validate_chain(edges, result)
+                    self.assertAlmostEqual(result.score, expected, delta=1e-9)
+                if name == "adjacent and unsorted":
+                    self.assertEqual(exhaustive_chain(edges).anchors, (a, b))
 
     def test_fenwick_score_matches_quadratic_oracle_on_fixed_random_graphs(self) -> None:
         randomizer = random.Random(42)
-        for _ in range(100):
+        for case in range(100):
             edges = []
             for _ in range(20):
                 source_start = randomizer.randrange(8)
@@ -75,11 +64,12 @@ class ChainingTests(unittest.TestCase):
                         randomizer.choice([0.1, 0.2, 0.5, 1.0]),
                     )
                 )
-            result = maximum_weight_chain(edges)
-            self.assertAlmostEqual(result.score, exhaustive_chain_score(edges), places=9)
-            for previous, current in zip(result.anchors, result.anchors[1:]):
-                self.assertLessEqual(previous.source.end, current.source.start)
-                self.assertLessEqual(previous.target.end, current.target.start)
+            with self.subTest(seed=42, case=case, edges=edges):
+                sparse = maximum_weight_chain(edges)
+                reference = exhaustive_chain(edges)
+                validate_chain(edges, sparse)
+                validate_chain(edges, reference)
+                self.assertAlmostEqual(sparse.score, reference.score, delta=1e-9)
 
 
 if __name__ == "__main__":

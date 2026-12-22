@@ -47,6 +47,30 @@ def align_sentences(
         target_embeddings = {}
     stage_seconds["embedding"] = time.perf_counter() - embedding_started
 
+    return align_from_embeddings(
+        source_sentences, target_sentences, config, source_embeddings, target_embeddings,
+        source_sha256=source_sha256, target_sha256=target_sha256, config_path=config_path,
+        embedding_metadata=encoder.metadata() if encoder else {"model_loaded": False},
+        embedding_seconds=stage_seconds["embedding"],
+    )
+
+
+def align_from_embeddings(
+    source_sentences: Sequence[Sentence],
+    target_sentences: Sequence[Sentence],
+    config: AlignmentConfig,
+    source_embeddings: dict,
+    target_embeddings: dict,
+    *,
+    source_sha256: str = "",
+    target_sha256: str = "",
+    config_path: str = "",
+    embedding_metadata: dict[str, Any] | None = None,
+    embedding_seconds: float = 0.0,
+) -> PipelineOutcome:
+    """Run the alignment stages with embeddings prepared by the caller."""
+    stage_seconds = {"embedding": embedding_seconds}
+
     seed_started = time.perf_counter()
     edges = generate_seed_edges(
         source_sentences,
@@ -110,6 +134,11 @@ def align_sentences(
     )
     stage_seconds["total"] = sum(stage_seconds.values())
 
+    seed_counts: dict[str, int] = {}
+    for edge in edges:
+        key = f"{edge.source.length}:{edge.target.length}"
+        seed_counts[key] = seed_counts.get(key, 0) + 1
+
     metadata: dict[str, Any] = {
         "config_file": config_path,
         "effective_config": _json_config(config),
@@ -117,7 +146,7 @@ def align_sentences(
         "algorithm_version": "0.1.0",
         "python_version": platform.python_version(),
         "libraries": _library_versions(),
-        "embedding": encoder.metadata() if encoder else {"model_loaded": False},
+        "embedding": embedding_metadata if embedding_metadata is not None else {"model_loaded": False},
         "counts": {
             "source_sentences": len(source_sentences),
             "target_sentences": len(target_sentences),
@@ -127,6 +156,9 @@ def align_sentences(
             "unaligned_source": len(result.unaligned_source),
             "unaligned_target": len(result.unaligned_target),
         },
+        "seed_counts_by_resolution": seed_counts,
+        "chain_count": sum(bool(chain.anchors) for chain in selected_chains),
+        "pair_chain_ids": [pair.chain_id for pair in pairs],
         "chain_score": sum(selected.score for selected in selected_chains),
         "stage_seconds": stage_seconds,
     }
