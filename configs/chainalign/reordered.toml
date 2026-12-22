@@ -1,0 +1,28 @@
+[embedding]
+model_id = "sentence-transformers/LaBSE"
+revision = "836121a0533e5664b21c7aacc5d22951f2b8b25b"
+device = "cpu"
+batch_size = 16
+max_sequence_length = 256
+truncation = "right"
+
+[seed]
+max_total_sentences = 5
+threshold_enabled = true
+cosine_threshold = 0.3
+band_enabled = false
+band_fraction = 0.15
+top_k_enabled = true
+top_k = 10
+cosine_exponent = 2.0
+use_length_prior = true
+length_exponent = 0.5
+
+[chain]
+mode = "multi"
+max_gap = 3
+predecessor_limit = 200
+min_anchors = 1
+
+[extend]
+skip_cost = -0.1

@@ -10,6 +10,11 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.optional-dependencies]
+align = [
+    "numpy>=2.0,<3",
+    "sentence-transformers>=3.0,<6",
+    "torch>=2.0,<3",
+]
 crawl = [
     "requests>=2.34.2",
     "beautifulsoup4>=4.15.0",
@@ -17,3 +22,11 @@ crawl = [
 
 # Mã nguồn nằm trong src/<module>/ (extension, chaining, ...) và chạy với PYTHONPATH=src.
 # Chưa đóng gói thành thư viện nên không khai báo build-system hay script.
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
