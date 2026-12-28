@@ -57,3 +57,8 @@ tree.txt
 
 # Local Kaggle benchmark bundle
 /data/chainalign-paper-benchmarks/
+
+/configs/experiments/materialized/
+/data/processed/*
+!/data/processed/.gitkeep
+/explain.md

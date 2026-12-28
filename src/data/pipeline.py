@@ -4,8 +4,8 @@ import json
 from pathlib import Path
 from typing import List, Dict, Any
 
-from .cleaning import clean_text, mark_duplicates
-from .loaders import load_nomfoundation_interleaved, load_tsv, load_txt, load_xml
+from .cleaning import clean_text, detect_pua_chars, mark_duplicates
+from .loaders import load_nomfoundation_interleaved, load_tsv, load_txt, load_xml, load_dvsktt_json
 from .schema import SegmentRecord
 
 
@@ -31,6 +31,8 @@ def run_pipeline(
         raw_iter = load_nomfoundation_interleaved(
             input_path, doc_id=doc_id, target_lang=lang, section=section
         )
+    elif fmt == "dvsktt_json":
+        raw_iter = load_dvsktt_json(input_path, variant=variant)
     else:
         raise ValueError(f"Unsupported format: {fmt}")
 
@@ -71,6 +73,8 @@ def run_pipeline(
                 writer.writerow(r.to_flat_dict())
 
     all_rare = sorted({ch for r in final_records for ch in r.rare_chars})
+    all_pua_occurrences = [ch for r in final_records for ch in detect_pua_chars(r.clean_text)]
+    all_pua_unique = sorted(set(all_pua_occurrences))
     stats = {
         "doc_id": doc_id,
         "lang": lang,
@@ -82,7 +86,10 @@ def run_pipeline(
         "total_exported": len(final_records),
         "total_footnotes_extracted": sum(len(r.footnotes) for r in final_records),
         "unique_rare_cjk_count": len(all_rare),
-        "unique_rare_cjk_sample": all_rare[:50],
+        "unique_rare_cjk_sample": all_rare,
+        "pua_char_count": len(all_pua_occurrences),
+        "pua_unique_count": len(all_pua_unique),
+        "pua_unique_sample": [f"U+{ord(ch):04X}" for ch in all_pua_unique],
     }
     report_json.parent.mkdir(parents=True, exist_ok=True)
     report_json.write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -98,7 +105,7 @@ def main() -> None:
     parser.add_argument("--lang", choices=["vi", "lzh"], required=True)
     parser.add_argument("--variant", choices=["original", "phien_am", "dich_nghia"], default="original")
     parser.add_argument("--section", type=str, default="default")
-    parser.add_argument("--format", choices=["txt", "tsv", "xml", "nom_interleaved"], required=True)
+    parser.add_argument("--format", choices=["txt", "tsv", "xml", "nom_interleaved", "dvsktt_json"], required=True)
     parser.add_argument("--dedup-mode", choices=["adjacent", "global"], default="adjacent")
     args = parser.parse_args()
 

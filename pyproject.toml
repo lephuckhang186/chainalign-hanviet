@@ -9,9 +9,11 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "numpy>=2.0,<3",
+    "threadpoolctl>=3,<4",
 ]
 
 [project.optional-dependencies]
+crawl = ["requests>=2.34.2", "beautifulsoup4>=4.15.0"]
 labse = [
     "sentence-transformers>=3.0,<6",
     "torch>=2.0,<3",
@@ -33,4 +35,4 @@ explicit = true
 torch = { index = "pytorch-cpu" }
 
 [tool.uv.build-backend]
-module-name = ["aligners", "chainalign_cli", "encoders", "paper_experiments"]
+module-name = ["aligners", "chainalign", "chainalign_cli", "encoders", "paper_experiments"]
