@@ -17,23 +17,30 @@ def extract_multiple_chains(
     predecessor_limit: int,
     min_anchors: int,
 ) -> tuple[Chain, ...]:
-    """Extract disjoint gap-bounded chains by repeated score-ordered backtracking."""
+    """Backtrack disjoint chains, limiting each edge to gap-compatible predecessors."""
     if not edges:
         return ()
     ordered = sorted(enumerate(edges), key=lambda item: (item[1].stable_key, item[0]))
+    max_source_span = max(edge.source.length for edge in edges)
     scores = [float("-inf")] * len(ordered)
     parents: list[int | None] = [None] * len(ordered)
 
     for current_index, (_, current) in enumerate(ordered):
         best_predecessor_score = 0.0
         best_predecessor_index: int | None = None
-        first_predecessor = max(0, current_index - predecessor_limit)
-        for predecessor_index in range(current_index - 1, first_predecessor - 1, -1):
+        remaining_predecessors = predecessor_limit
+        earliest_source_start = current.source.start - max_gap - max_source_span
+        for predecessor_index in range(current_index - 1, -1, -1):
             _, predecessor = ordered[predecessor_index]
+            if predecessor.source.start < earliest_source_start:
+                break
             source_gap = current.source.start - predecessor.source.end
             target_gap = current.target.start - predecessor.target.end
             if not 0 <= source_gap <= max_gap or not 0 <= target_gap <= max_gap:
                 continue
+            if remaining_predecessors <= 0:
+                break
+            remaining_predecessors -= 1
             candidate_score = scores[predecessor_index]
             if candidate_score > best_predecessor_score or (
                 candidate_score == best_predecessor_score

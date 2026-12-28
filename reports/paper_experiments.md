@@ -63,13 +63,13 @@ Mỗi ô ghi **strict F1 bài báo / tái lập** trên Text+Berg. Kết quả c
 
 ## EXP-05 — Gióng hàng khi đảo thứ tự
 
-Gióng riêng và gióng một chuỗi đều khớp bài báo. Gióng nhiều chuỗi thấp hơn **0.082 strict F1** trên Text+Berg. [Mục 4.6](https://aclanthology.org/2026.wmt-main.11.pdf#page=9) · [Kết quả EXP-05](../experiments/outputs/paper/exp05/summary.tsv)
+Sau khi đổi cách đếm tiền nhiệm, điều kiện `multi_reordered` chạy lại trên Colab T4 với `G = 3` và `h = 200`. Giới hạn 200 chỉ tính các cạnh thỏa khoảng cách ở cả hai phía. Strict/lax F1 tăng từ **0,845397 / 0,961793** lên **0,927252 / 0,986164**. Strict F1 khớp bài báo ở ba chữ số thập phân. Lượt chạy dùng cùng dữ liệu, thứ tự đảo và cấu hình gióng hàng. Hai điều kiện một chuỗi dùng kết quả đã có. Cách tác giả đếm tiền nhiệm chưa được xác minh từ mã gốc. [Mục 4.6](https://aclanthology.org/2026.wmt-main.11.pdf#page=9) · [Summary EXP-05](../experiments/outputs/paper/exp05/summary.tsv) · [Summary rerun](../experiments/outputs/paper/t4-runs/paper-exp05-multireordered-rerun-20261228/summary.tsv) · [Notebook đã chạy](../experiments/outputs/paper/t4-runs/paper-exp05-multireordered-rerun-20261228/notebooks/paper-exp05-multireordered-rerun-20261228-executed.ipynb) · [Run manifest](../experiments/outputs/paper/t4-runs/paper-exp05-multireordered-rerun-20261228/run.json)
 
-| Điều kiện | Strict F1 bài báo / tái lập | Δ tái lập − bài báo |
-| --- | ---: | ---: |
-| Gióng riêng từng tài liệu | 0.941 / 0.941 | +0.000 |
-| Đảo khối đích, một chuỗi | 0.721 / 0.721 | +0.000 |
-| Đảo khối đích, nhiều chuỗi | 0.927 / 0.845 | -0.082 |
+| Điều kiện | Paper strict F1 | Tái lập strict F1 | Tái lập lax F1 | Δ strict |
+| --- | ---: | ---: | ---: | ---: |
+| Gióng riêng từng tài liệu | 0,941 | 0,941 | 0,992 | +0,000 |
+| Đảo khối đích, một chuỗi | 0,721 | 0,721 | 0,758 | +0,000 |
+| Đảo khối đích, nhiều chuỗi | 0,927 | 0,927 | 0,986 | +0,000 |
 
 ## EXP-06 — Runtime theo kích thước đầu vào
 
