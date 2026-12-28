@@ -52,7 +52,8 @@ tree.txt
 # Local agent skill copies
 .agents/
 
-reports/
+/reports/*
+!/reports/paper_experiments.md
 
 # Local Kaggle benchmark bundle
 /data/chainalign-paper-benchmarks/

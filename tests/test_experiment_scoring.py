@@ -11,11 +11,22 @@ class ScoringTests(unittest.TestCase):
 
     def test_null_and_empty(self):
         gold = [((0,), ()), ((1,), (1,))]
-        self.assertEqual(count(gold, [((0,), ())], lax=True).metrics()["precision"], 1)
-        self.assertEqual(count(gold, [((0,), ())], lax=True).metrics()["recall"], 0)
+        for lax in (False, True):
+            scores = count(gold, [((0,), ())], lax=lax)
+            self.assertEqual(scores.predicted, 0)
+            self.assertEqual(scores.metrics(), {"precision": 0, "recall": 0, "f1": 0})
         self.assertEqual(count([], []).metrics()["f1"], 0)
         self.assertEqual(micro([]).gold, 0)
         self.assertEqual(macro_f1([]), 0)
+
+    def test_precision_excludes_matching_and_unmatched_null_predictions(self):
+        gold = [((0,), (0,)), ((1,), (1,)), ((2,), ())]
+        predictions = [((0,), (0,)), ((2,), ()), ((), (3,))]
+        for lax in (False, True):
+            scores = count(gold, predictions, lax=lax)
+            self.assertEqual((scores.precision_match, scores.predicted), (1, 1))
+            self.assertEqual((scores.recall_match, scores.gold), (1, 2))
+            self.assertAlmostEqual(scores.metrics()["f1"], 2 / 3)
 
     def test_micro_and_macro_weight_documents_differently(self):
         first_gold = [((0,), (0,))]

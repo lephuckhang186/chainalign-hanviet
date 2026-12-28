@@ -57,7 +57,6 @@ Chạy từ root của snapshot đã đồng bộ lên Colab. Kiểm tra SHA-256
 export PYTHONPATH=src
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 python -m unittest discover -s tests -p 'test_experiment_runtime.py' -v
-python experiments/check_paper_p0_results.py experiments/outputs/paper/acceptance
 python -m paper_experiments effective \
   --config configs/experiments/p0/exp01/chainalign.toml
 python -m paper_experiments compare \
@@ -102,14 +101,6 @@ Các điều kiện EXP-04/05 độc lập và có thể resume bằng worker pr
   experiments/outputs/paper/exp04-exp06-gpu-20261225 1 exp04 exp05 exp06
 ```
 
-Lệnh độc lập `run_exp06_colab.py` dưới đây vẫn là đường chạy CPU dùng cho nghiệm thu P0. Khi muốn dùng CUDA để chuẩn bị embedding EXP-06, chạy `exp06` từ notebook GPU ở trên; notebook đo alignment trên CPU:
-
-```bash
-uv sync --python 3.13 --locked --no-install-project --extra labse
-OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 \
-  .venv/bin/python experiments/run_exp06_colab.py \
-  data/chainalign-paper-benchmarks/manifest.toml \
-  experiments/outputs/paper/exp06
-```
+Để chạy riêng EXP-06, đặt `EXPERIMENTS = ['exp06']` và `MODE = 'resume'` trong notebook. Dùng `ALLOW_GPU_ENCODE = True` để chuẩn bị embedding bằng CUDA, hoặc đặt `False` để chuẩn bị trên CPU. Notebook đo alignment trên CPU ở cả hai cấu hình.
 
 Để xác nhận khả năng chạy lại một điều kiện, dùng cùng cell notebook nhưng đặt `EXPERIMENTS = ['exp03']`, `CORPORA = ['textberg']`, `SYSTEMS = ['dtw']`, `MODE = 'resume'` và một `RUN_ID` mới. So `results.json`, dự đoán, strict/lax counts và điểm với `exp03/dtw-textberg` trong lượt đầy đủ.

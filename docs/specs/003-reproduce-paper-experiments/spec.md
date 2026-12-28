@@ -170,17 +170,17 @@ Nguồn đối chiếu tệp và split. [Text+Berg trong Bertalign](https://gith
 
 ### Độ đo và cách tổng hợp
 
-Gọi một cặp là hai tập ID câu `(S,T)`. Chuẩn hóa thứ tự ID trong mỗi phía, gộp bản ghi trùng và loại cặp rỗng cả hai phía. So khớp trong cùng đơn vị chấm. Với EXP-04/05, ID sau biến đổi phải truy về đúng tài liệu và câu gốc.
+Gọi một cặp là hai tập ID câu `(S,T)`. Chuẩn hóa thứ tự ID trong mỗi phía, gộp bản ghi trùng và chỉ chấm các cặp có câu ở cả hai phía. So khớp trong cùng đơn vị chấm. Với EXP-04/05, ID sau biến đổi phải truy về đúng tài liệu và câu gốc.
 
 | Độ đo | Cách tính |
 | --- | --- |
 | Strict match | S của dự đoán bằng S của gold và T của dự đoán bằng T của gold. |
-| Lax match | S và T đều có giao khác rỗng với hai phía của **cùng một cặp gold**. Cặp strict cũng được tính là khớp lax, kể cả một cặp null khớp chính xác khi tính precision. |
-| Precision (P) | Số cặp dự đoán khớp ít nhất một cặp gold chia cho số cặp dự đoán hợp lệ. Cặp null được hệ thống xuất tường minh được tính theo quy tắc trên. Trạng thái câu chưa ghép chỉ được đổi thành dự đoán null nếu giao thức chuẩn hóa đã xác định trước cho mọi hệ thống. |
+| Lax match | S và T đều có giao khác rỗng với hai phía của **cùng một cặp gold**. Cặp strict cũng được tính là khớp lax. |
+| Precision (P) | Số cặp dự đoán **có hai phía** khớp ít nhất một cặp gold chia cho tổng số cặp dự đoán có hai phía. |
 | Recall (R) | Số cặp gold **có hai phía** được ít nhất một cặp dự đoán hai phía tìm thấy chia cho tổng số gold có hai phía. Mỗi cặp gold chỉ tính một lần. |
 | F1 | `2 × P × R / (P + R)`. Tính riêng cho strict và lax. Khi mẫu số bằng 0, trả 0 và lưu mẫu số để phân biệt ca mẫu số trống với kết quả có thể chấm. |
 
-Ví dụ nếu gold có một cặp 2:2 và một cặp 1:1 khác, còn hệ thống chỉ trả hai cặp 1:1 nằm bên trong cặp 2:2, strict F1 bằng 0. Lax precision bằng 1, lax recall bằng 1/2 và lax F1 bằng 2/3. Áp dụng chính sách null và mẫu số 0 theo cách chấm công khai của Bertalign cho bản tái lập. Chỉ thay bằng giao thức của ChainAlign khi xác nhận được mã gốc và lưu chênh lệch. [Mục 4.2 của bài](https://aclanthology.org/2026.wmt-main.11.pdf#page=7) · [Bộ chấm công khai của Bertalign](https://github.com/bfsujason/bertalign/blob/main/bertalign/eval.py)
+Ví dụ nếu gold có một cặp 2:2 và một cặp 1:1 khác, còn hệ thống chỉ trả hai cặp 1:1 nằm bên trong cặp 2:2, strict F1 bằng 0. Lax precision bằng 1, lax recall bằng 1/2 và lax F1 bằng 2/3. Dự án áp dụng cùng quy ước loại cặp một phía rỗng khỏi precision và recall cho mọi hệ thống. Bài báo mô tả rõ quy tắc loại các cặp này khỏi recall. Cách xử lý chúng trước khi tính precision trong lượt gốc của tác giả chưa được xác minh. [Mục 4.2 của bài](https://aclanthology.org/2026.wmt-main.11.pdf#page=7)
 
 | Thí nghiệm | Độ đo chính | Đơn vị tổng hợp và đầu ra |
 | --- | --- | --- |
