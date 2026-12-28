@@ -1,0 +1,11 @@
+experiment = "exp06"
+system = "sentalign"
+corpus = "textberg"
+alignment_config = "../../chainalign/parallel.toml"
+sentalign_python = "experiments/cache/sentalign-reference-env/bin/python"
+documents = ["001"]
+
+[runtime]
+preparation_timeout = 1800
+sample_timeout = 600
+threads = 1

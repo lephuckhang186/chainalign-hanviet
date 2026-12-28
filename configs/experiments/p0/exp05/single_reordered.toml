@@ -1,0 +1,6 @@
+experiment = "exp05"
+system = "chainalign"
+corpus = "fixture"
+alignment_config = "../../exp05/single_reordered.toml"
+documents = ["block_a", "block_b"]
+target_order = ["block_b", "block_a"]

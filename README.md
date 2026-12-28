@@ -34,7 +34,7 @@ The older translation sample is retained in files with the `dichnghia` suffix.
 Use a new output directory for every run:
 
 ```bash
-PYTHONPATH=src .venv/bin/python -m chainalign \
+PYTHONPATH=src .venv/bin/python -m chainalign_cli \
   --source data/test/dvsktt_source.jsonl \
   --target data/test/dvsktt_target.jsonl \
   --config configs/chainalign/parallel.toml \
@@ -49,13 +49,13 @@ samples are ignored by Git.
 To run each starting configuration, use a separate output directory:
 
 ```bash
-PYTHONPATH=src .venv/bin/python -m chainalign --source SOURCE.jsonl --target TARGET.jsonl \
+PYTHONPATH=src .venv/bin/python -m chainalign_cli --source SOURCE.jsonl --target TARGET.jsonl \
   --config configs/chainalign/parallel.toml --output-dir experiments/outputs/parallel
 
-PYTHONPATH=src .venv/bin/python -m chainalign --source SOURCE.jsonl --target TARGET.jsonl \
+PYTHONPATH=src .venv/bin/python -m chainalign_cli --source SOURCE.jsonl --target TARGET.jsonl \
   --config configs/chainalign/insertion.toml --output-dir experiments/outputs/insertion
 
-PYTHONPATH=src .venv/bin/python -m chainalign --source SOURCE.jsonl --target TARGET.jsonl \
+PYTHONPATH=src .venv/bin/python -m chainalign_cli --source SOURCE.jsonl --target TARGET.jsonl \
   --config configs/chainalign/reordered.toml --output-dir experiments/outputs/reordered
 ```
 

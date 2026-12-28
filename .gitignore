@@ -18,6 +18,9 @@ build/
 # --- Data & Large Artifacts (chỉ giữ manifest/sample nhỏ) ---
 data/raw/*
 !data/raw/.gitkeep
+data/Text-Berg/
+data/MAC-Test/
+data/OPUS/
 !data/manifest.json
 
 # Cache model / embedding nặng (LaBSE, numpy arrays, checkpoints)
@@ -48,3 +51,8 @@ tree.txt
 
 # Local agent skill copies
 .agents/
+
+reports/
+
+# Local Kaggle benchmark bundle
+/data/chainalign-paper-benchmarks/

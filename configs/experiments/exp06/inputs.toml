@@ -1,0 +1,18 @@
+# Substitute inputs. Concatenate the pinned OPUS books in manifest order,
+# then take equal-length prefixes on both sides.
+kind = "substitute"
+corpus = "opus_books"
+source_language_order = ["de", "de", "de", "en", "en", "en", "en"]
+target_language_order = ["en", "en", "en", "es", "es", "es", "es"]
+documents = [
+  "de-en/Alice_in_wonderland",
+  "de-en/Kafka_Franz-Prozess",
+  "de-en/Kafka_Franz-Verwandlung",
+  "en-es/Alice_in_wonderland",
+  "en-es/Sense_and_Sensibility",
+  "en-es/Robinson_Crusoe",
+  "en-es/Kafka_Franz-Verwandlung",
+]
+source_counts = [1167, 3449, 686, 1439, 4668, 2285, 779]
+target_counts = [1439, 3712, 779, 1786, 5099, 3747, 686]
+prefixes = [[200, 200], [1000, 1000], [5000, 5000], [10000, 10000], [14000, 14000]]

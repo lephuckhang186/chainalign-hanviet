@@ -1,0 +1,6 @@
+[fixture]
+[[fixture.documents_inline]]
+id = "invalid"
+source = ["Sentence."]
+target = ["Phrase."]
+gold = [[[1], [0]]]

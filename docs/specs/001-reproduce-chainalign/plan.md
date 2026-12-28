@@ -16,7 +16,7 @@ Triển khai ChainAlign từ hai dãy câu đã tách đến kết quả dóng h
 | Lưu trữ | Hai tệp câu JSONL, cấu hình TOML trong `configs/chainalign/`, kết quả JSON tự chứa bản ghi lần chạy, và `config.effective.toml` để dùng lại. |
 | Kiểm thử | `unittest` theo repo. Ca cố định dùng vector hoặc cạnh có sẵn. Lần chạy LaBSE được nghiệm thu riêng. |
 | Nền tảng | Linux CPU làm mốc nghiệm thu. Lần đầu cần tải checkpoint hoặc dùng cache đã có. |
-| Dạng dự án | Package `chainalign` theo cấu trúc `src/` và CLI `python -m chainalign`. |
+| Dạng dự án | Package `chainalign` theo cấu trúc `src/` và CLI `python -m chainalign_cli`. |
 | Hiệu năng | Chain một chuỗi dùng `O(E log E)` với `E` cạnh sau Seed. Tính cosine theo từng kiểu ghép để giới hạn bộ nhớ. Báo thời gian riêng cho các bước và tổng pipeline khi chạy mẫu. |
 | Phạm vi | Một cặp tài liệu mỗi lần chạy, ba cấu hình khởi đầu, tính lặp lại trong cùng môi trường. Đầu vào là câu, còn chuẩn bị mẫu Hán–Việt dùng dữ liệu đoạn từ pipeline hiện tại. |
 

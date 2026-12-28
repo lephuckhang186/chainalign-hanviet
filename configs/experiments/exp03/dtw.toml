@@ -1,0 +1,6 @@
+[dtw]
+max_total_sentences = 5
+skip_cost = -0.5
+cosine_exponent = 2.0
+use_length_prior = true
+length_exponent = 0.5

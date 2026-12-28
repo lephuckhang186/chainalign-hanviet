@@ -29,12 +29,12 @@ Mẫu demo sáu dòng Hán và phiên âm Quốc ngữ đã có trong `data/test
 
 ```bash
 uv sync --locked --no-install-project --extra labse
-PYTHONPATH=src .venv/bin/python -m chainalign \
+PYTHONPATH=src .venv/bin/python -m chainalign_cli \
   --source data/test/dvsktt_source.jsonl \
   --target data/test/dvsktt_target.jsonl \
   --config configs/chainalign/parallel.toml --output-dir experiments/smoke/outputs/parallel
 
-PYTHONPATH=src .venv/bin/python -m chainalign \
+PYTHONPATH=src .venv/bin/python -m chainalign_cli \
   --source data/test/dvsktt_source.jsonl \
   --target data/test/dvsktt_target.jsonl \
   --config experiments/smoke/outputs/parallel/config.effective.toml \

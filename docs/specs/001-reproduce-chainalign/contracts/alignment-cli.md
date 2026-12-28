@@ -3,7 +3,7 @@
 ## Chạy một cặp tài liệu
 
 ```text
-python -m chainalign --source SOURCE.jsonl --target TARGET.jsonl \
+python -m chainalign_cli --source SOURCE.jsonl --target TARGET.jsonl \
   --config CONFIG.toml \
   --output-dir DIRECTORY
 ```

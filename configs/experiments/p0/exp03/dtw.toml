@@ -1,0 +1,5 @@
+experiment = "exp03"
+system = "dtw"
+corpus = "fixture"
+alignment_config = "../../../chainalign/parallel.toml"
+documents = ["short"]

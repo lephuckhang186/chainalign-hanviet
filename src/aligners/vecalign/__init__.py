@@ -1,0 +1,1 @@
+"""Local vecalign baseline implementation."""
