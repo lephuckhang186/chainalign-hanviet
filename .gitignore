@@ -43,6 +43,7 @@ experiments/**/cache/
 
 # --- Agent / Tooling & IDE / OS ---
 .omx/
+/.specify/
 .vscode/
 .idea/
 .DS_Store
