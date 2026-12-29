@@ -8,6 +8,7 @@ from aligners.chainalign.config import SeedConfig
 from encoders.sentence import build_span_embeddings
 from aligners.chainalign.models import Sentence, Span
 from aligners.chainalign.seeding import generate_seed_edges, supported_resolutions
+from aligners.chainalign.seeding import _candidate_cosines, _cosine_matrix
 
 
 class FakeEncoder:
@@ -23,6 +24,26 @@ class FakeEncoder:
 
 
 class EmbeddingAndSeedTests(unittest.TestCase):
+    def test_blockwise_cosine_preserves_band_across_block_boundaries(self) -> None:
+        rng = np.random.default_rng(42)
+        source = rng.normal(size=(65, 16))
+        target = rng.normal(size=(51, 16))
+        full = _cosine_matrix(source, target)
+        for fraction in (0.001, 0.15):
+            config = SeedConfig(band_enabled=True, band_fraction=fraction)
+            rows = dict((i, (indexes, scores)) for i, indexes, scores in
+                        _candidate_cosines(source, target, config))
+            for i in range(len(source)):
+                expected = np.flatnonzero(
+                    np.abs(i / len(source) - np.arange(len(target)) / len(target)) < fraction
+                )
+                if not len(expected):
+                    self.assertNotIn(i, rows)
+                    continue
+                indexes, scores = rows[i]
+                np.testing.assert_array_equal(indexes, expected)
+                np.testing.assert_allclose(scores, full[i, expected], atol=1e-14, rtol=0)
+
     def test_all_ten_default_resolutions_are_supported(self) -> None:
         resolutions = supported_resolutions(5)
         self.assertEqual(len(resolutions), 10)
@@ -85,6 +106,16 @@ class EmbeddingAndSeedTests(unittest.TestCase):
         self.assertIn((0, 0), positions)
         self.assertNotIn((0, 1), positions)
         self.assertIn((1, 1), positions)
+
+    def test_top_k_keeps_earlier_target_at_partition_cutoff(self) -> None:
+        edges = generate_seed_edges(
+            [Sentence("source", 0)],
+            [Sentence("target", i) for i in range(4)],
+            {1: np.array([[1.0, 0.0]])},
+            {1: np.array([[0.6, 0.8], [0.6, -0.8], [1.0, 0.0], [0.6, 0.8]])},
+            SeedConfig(max_total_sentences=2, band_enabled=False, top_k=2),
+        )
+        self.assertEqual([edge.target.start for edge in edges], [0, 2])
 
     def test_seed_rejects_negative_cosine_with_non_integer_exponent(self) -> None:
         config = SeedConfig(

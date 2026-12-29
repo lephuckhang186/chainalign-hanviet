@@ -81,6 +81,8 @@ Kiểm tra `effective_differences.json` cùng ánh xạ bằng chứng T035 trư
 
 ## Chạy ma trận benchmark đầy đủ và tiếp tục
 
+Bertalign dùng Numba khi cài nhóm phụ thuộc `fast-bertalign` (`uv sync --locked --extra labse --extra fast-bertalign`). Trên Colab, cài `numba>=0.68,<0.69` và `scipy>=1.15,<2` trong môi trường benchmark. Tính lần biên dịch đầu vào phần khởi động khi đo runtime.
+
 Notebook `notebooks/paper_benchmarks_colab.ipynb` chạy EXP-04 đến EXP-06 ở chế độ resume trên runtime Colab GPU. Đặt `RUN_ID` cố định cho cùng một lượt, để `CORPORA`, `SYSTEMS` và `ENCODERS` rỗng, và giữ `ALLOW_ENCODE = True`, `ALLOW_GPU_ENCODE = True`. EXP-04/05 dùng cache khớp; mục thiếu cache hoặc có văn bản sau biến đổi sẽ encode lại bằng LaBSE CUDA. EXP-06 encode bằng CUDA trong bước chuẩn bị, còn các lượt alignment được đo trên CPU. `WORKERS = 1` tránh nạp nhiều model đồng thời lên GPU. Ba profile LaBSE/LASER phải trỏ đúng ID trong `CACHE_PROFILES`. Kết quả, plan, trạng thái, TOML CUDA hiệu lực và log sự kiện nằm dưới `RUNS_ROOT / RUN_ID`; chạy lại cùng ID sẽ bỏ qua điều kiện đã có kết quả hợp lệ.
 
 `EXPERIMENTS` chọn nhóm cần chạy riêng khi tiếp tục một phần ma trận:
