@@ -2,7 +2,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 import numpy as np
-from paper_experiments.config_io import load_config
+from chainalign_cli.config_io import load_config
 from paper_experiments.systems import align_prepared
 
 

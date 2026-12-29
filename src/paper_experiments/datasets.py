@@ -143,3 +143,86 @@ def audit_corpus(name: str, table: dict) -> dict:
         if actual != table[key]:
             raise ValueError(f'{name}: {key} mismatch: {actual} != {table[key]}')
     return counts
+
+
+def load_kaggle_documents(root: Path, corpus: str, *, document_ids: list[str] | None = None):
+    """Verify a complete corpus, or an explicitly selected set of complete documents."""
+    import json
+    import tomllib
+    from hashlib import sha256
+
+    root = root.resolve()
+    corpus_root = (root / corpus).resolve()
+
+    def records(document, name):
+        relative = Path(document[f"{name}_path"])
+        if relative.is_absolute() or ".." in relative.parts:
+            raise ValueError(f"invalid {name} path in manifest: {relative}")
+        path = (root / relative).resolve()
+        if not path.is_relative_to(corpus_root):
+            raise ValueError(f"invalid {name} path outside {corpus}: {path}")
+        raw = path.read_bytes()
+        if sha256(raw).hexdigest() != document[f"{name}_sha256"]:
+            raise ValueError(f"checksum mismatch: {path}")
+        rows = [json.loads(line) for line in raw.decode("utf-8").splitlines()]
+        if len(rows) != document[f"{name}_rows"]:
+            raise ValueError(f"row count mismatch: {path}")
+        return rows
+
+    raw_manifest = (root / "manifest.toml").read_bytes()
+    manifest = tomllib.loads(raw_manifest.decode("utf-8"))
+    if manifest["schema_version"] != 1 or corpus not in BENCHMARK_CORPORA:
+        raise ValueError("unsupported benchmark schema or corpus")
+    table = manifest[corpus]
+    manifest_ids = [row["id"] for row in table["document"]]
+    if len(set(manifest_ids)) != len(manifest_ids):
+        raise ValueError(f"{corpus}: duplicate document ID in manifest")
+    if document_ids is not None:
+        if len(set(document_ids)) != len(document_ids):
+            raise ValueError("selected document IDs must be unique")
+        unknown = set(document_ids) - set(manifest_ids)
+        if unknown:
+            raise ValueError(f"unknown {corpus} document IDs: {sorted(unknown)}")
+        wanted = set(document_ids)
+    else:
+        wanted = set(manifest_ids)
+    documents = []
+    for row in table["document"]:
+        if row["id"] not in wanted:
+            continue
+        source, target = records(row, "source"), records(row, "target")
+        ids = [tuple(item["id"] for item in side) for side in (source, target)]
+        for side in ids:
+            if any(not isinstance(value, str) or not value for value in side) or len(set(side)) != len(side):
+                raise ValueError(f"{row['id']}: invalid or duplicate sentence ID")
+        left, right = [{value: index for index, value in enumerate(side)} for side in ids]
+        gold = []
+        for item in records(row, "gold"):
+            a, b = item["source_ids"], item["target_ids"]
+            if not isinstance(a, list) or not isinstance(b, list) or not (a or b):
+                raise ValueError(f"{row['id']}: invalid gold group")
+            try:
+                gold.append((tuple(left[value] for value in a), tuple(right[value] for value in b)))
+            except (KeyError, TypeError) as error:
+                raise ValueError(f"{row['id']}: gold references an unknown sentence") from error
+        texts = [tuple(item["text"] for item in side) for side in (source, target)]
+        if any(not isinstance(value, str) for side in texts for value in side):
+            raise ValueError(f"{row['id']}: invalid sentence text")
+        documents.append(Document(row["id"], *texts, tuple(gold), *ids))
+    expected_order = [document_id for document_id in manifest_ids if document_id in wanted]
+    if [doc.id for doc in documents] != expected_order:
+        raise ValueError(f"{corpus}: selected documents do not preserve manifest order")
+    counts = dict(documents=len(documents), source_sentences=sum(len(d.source) for d in documents),
+                  target_sentences=sum(len(d.target) for d in documents),
+                  gold_pairs=sum(bool(a and b) for d in documents for a, b in d.gold),
+                  gold_null=sum(not (a and b) for d in documents for a, b in d.gold))
+    if document_ids is None and any(table[key] != total for key, total in counts.items()):
+        raise ValueError(f"{corpus}: corpus totals differ from manifest")
+    return documents, {"snapshot_sha256": manifest["input_manifest_sha256"],
+                       "distribution_sha256": sha256(raw_manifest).hexdigest(),
+                       "document_ids": manifest_ids,
+                       "manifest_totals": {key: table[key] for key in (
+                           "documents", "source_sentences", "target_sentences", "gold_pairs", "gold_null",
+                       )},
+                       "validated_scope_totals": counts,
+                       **counts}

@@ -6,7 +6,7 @@ import unittest
 
 import numpy as np
 
-from paper_experiments.config_io import load_config
+from chainalign_cli.config_io import load_config
 from aligners.chainalign.models import Sentence
 from aligners.chainalign.seeding import generate_seed_edges, supported_resolutions
 

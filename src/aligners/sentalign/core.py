@@ -1,8 +1,4 @@
-"""SentAlign paper-2023 anchor selection, path-search DP, and postprocessing.
-
-Pinned-reference quirks are preserved for parity before the runner applies
-its documented duplicate-null normalization.
-"""
+"""SentAlign paper-2023 anchor selection, path-search DP, and postprocessing."""
 from dataclasses import dataclass
 from itertools import combinations
 from pathlib import Path
@@ -304,7 +300,15 @@ def _check_for_nulls(path, source_nulls, target_nulls):
 
 def _add_nulls(source_nulls, target_nulls, path, source_embeddings, target_embeddings,
                source_text, target_text):
-    rows = path.strip().split('\n')
+    rows = path.splitlines()
+    # Re-evaluation represents positions as strings and can report an
+    # already linked position as null. Only unclaimed positions may be added.
+    source_nulls = set(map(int, source_nulls))
+    target_nulls = set(map(int, target_nulls))
+    for row in rows:
+        source, target = row.strip('[]').split(':')
+        source_nulls.difference_update(map(int, source.split(',')))
+        target_nulls.difference_update(map(int, target.split(',')))
     scores, output = {}, []
     for row in rows:
         best = row
@@ -330,6 +334,10 @@ def _add_nulls(source_nulls, target_nulls, path, source_embeddings, target_embed
                         best_score = candidate_score
                     best = '[' + ','.join(candidate_source) + ':' + ','.join(candidate_target) + ']'
                     scores[best] = candidate_score if update_best_score else best_score
+            # The next row must not absorb the same null sentence.
+            chosen_source, chosen_target = best.strip('[]').split(':')
+            source_nulls.difference_update(map(int, chosen_source.split(',')))
+            target_nulls.difference_update(map(int, chosen_target.split(',')))
         except Exception:
             pass
         output.append(best)
@@ -359,7 +367,7 @@ def _fill_nulls(path, end_source, end_target):
 
 def postprocess_path(path, labse_dict, end_source, end_target, source_text, target_text,
                      source_embeddings, target_embeddings, score_cutoff):
-    """Port the pinned 2023 post-processing order, including its chunk-null behavior."""
+    """Apply 2023 postprocessing with exclusive assignment of absorbed nulls."""
     source_nulls, target_nulls, path, scores = _reevaluate_path(
         path, source_embeddings, target_embeddings, source_text, target_text, score_cutoff)
     for row in path.split('\n'):

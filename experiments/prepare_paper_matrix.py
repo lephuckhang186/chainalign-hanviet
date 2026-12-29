@@ -27,22 +27,40 @@ def write_condition(base, target, changes, allowed):
     return {"condition": str(target), "base": str(base), "differences": changes}
 
 
+def materialize(output, manifest=Path("data/benchmarks/manifest.toml"), experiments=None):
+    output.mkdir(parents=True, exist_ok=False)
+    root = Path("configs/experiments")
+    audit = []
+    modules = {
+        "exp01": exp01,
+        "exp02": exp02,
+        "exp03": exp03,
+        "exp04": exp04,
+        "exp05": exp05,
+    }
+    selected = set(experiments) if experiments is not None else set(modules) | {"exp06"}
+    unknown = selected - (set(modules) | {"exp06"})
+    if unknown:
+        raise ValueError(f"unknown experiments: {sorted(unknown)}")
+
+    def add(exp, name, base, changes, allowed):
+        audit.append(write_condition(base, output / exp / f"{name}.toml", changes, allowed))
+
+    for name, experiment in modules.items():
+        if name in selected:
+            experiment.materialize(root, add)
+    if "exp06" in selected:
+        exp06.materialize(root, add, lambda _, corpus: load_documents(manifest, corpus))
+    (output / "effective_differences.json").write_text(json.dumps(audit, indent=2) + "\n")
+    return audit
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--manifest", type=Path, default=Path("data/benchmarks/manifest.toml"))
     args = parser.parse_args()
-    args.output.mkdir(parents=True, exist_ok=False)
-    root = Path("configs/experiments")
-    audit = []
-
-    def add(exp, name, base, changes, allowed):
-        audit.append(write_condition(base, args.output / exp / f"{name}.toml", changes, allowed))
-
-    for experiment in (exp01, exp02, exp03, exp04, exp05):
-        experiment.materialize(root, add)
-    exp06.materialize(root, add, load_documents)
-    (args.output / "effective_differences.json").write_text(json.dumps(audit, indent=2) + "\n")
-    print(f"Prepared {len(audit)} conditions")
+    print(f"Prepared {len(materialize(args.output, args.manifest))} conditions")
 
 
 if __name__ == "__main__":

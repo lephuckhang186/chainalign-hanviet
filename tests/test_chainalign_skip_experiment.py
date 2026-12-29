@@ -6,7 +6,7 @@ import unittest
 
 import numpy as np
 
-from paper_experiments.config_io import load_config
+from chainalign_cli.config_io import load_config
 from aligners.chainalign.extension import extend_gap
 from aligners.chainalign.models import Gap, Span
 

@@ -13,9 +13,7 @@ from ..transforms import reorder_documents
 
 def materialize(root, add, load_documents):
     inputs = tomllib.loads((root / "exp06/inputs.toml").read_text())
-    documents_by_id = {
-        doc.id: doc for doc in load_documents(Path("data/benchmarks/manifest.toml"), inputs["corpus"])
-    }
+    documents_by_id = {doc.id: doc for doc in load_documents(None, inputs["corpus"])}
     selected = [documents_by_id[doc_id] for doc_id in inputs["documents"]]
     for field in ("source", "target"):
         if [len(getattr(doc, field)) for doc in selected] != inputs[f"{field}_counts"]:

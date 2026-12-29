@@ -90,6 +90,9 @@ def align_from_embeddings(source, target, source_embeddings, target_embeddings, 
     if not source or not target:
         pairs = [((i,), ()) for i in range(len(source))] + [((), (j,)) for j in range(len(target))]
         return (pairs, {'anchors': [], 'anchoring': None}) if diagnostics else pairs
+    # Match the text used by prepare_spans without changing sentence positions.
+    source = tuple(text.strip() for text in source)
+    target = tuple(text.strip() for text in target)
     config = AlignConfig(compat='paper-2023', proc_device='cpu', **options)
     if independent_path and config.path_backend == 'legacy':
         raise ValueError('independent_path cannot use legacy backend')

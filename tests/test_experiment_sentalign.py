@@ -9,6 +9,14 @@ from aligners.sentalign.aligner import align_from_embeddings
 
 @unittest.skipUnless(importlib.util.find_spec('sentalign'), 'SentAlign reference environment not installed')
 class SentAlignPrecomputedTests(unittest.TestCase):
+    def test_whitespace_in_input_matches_prepared_vectors(self):
+        spans = {1: np.eye(2, dtype=np.float32)}
+        result = align_from_embeddings(
+            [' first ', '\tsecond'], [' premier', 'deuxième '], spans, spans,
+            max_concatenations=1, path_backend='python', num_proc=1,
+        )
+        self.assertEqual(result, [((0,), (0,)), ((1,), (1,))])
+
     def test_no_model_load_and_valid_shape(self):
         source = ['First sentence.', 'Second sentence.']
         target = ['Première phrase.', 'Deuxième phrase.']
@@ -108,6 +116,20 @@ class SentAlignPrecomputedTests(unittest.TestCase):
 
 
 class SentAlignNullNormalizationTests(unittest.TestCase):
+    def test_adjacent_links_absorb_a_null_sentence_only_once(self):
+        from aligners.sentalign.core import postprocess_path
+
+        preferred = np.array([1., 0.], dtype=np.float32)
+        single = np.array([.5, .5], dtype=np.float32)
+        path, _ = postprocess_path(
+            '[0:0]\n[:1]\n[1:2]\n', {}, 2, 3,
+            {0: 'left', 1: 'right'}, {0: 'one', 1: 'extra', 2: 'two'},
+            {'left': preferred, 'right': preferred},
+            {'one': single, 'two': single, 'one extra': preferred, 'extra two': preferred},
+            .4,
+        )
+        self.assertEqual(path, '[0:0,1]\n[1:2]\n')
+
     def test_repeated_chunk_nulls_are_removed_without_changing_links(self):
         from aligners.sentalign.aligner import normalize_chunk_nulls
         raw = [((0,), (0,)), ((0,), ()), ((), (0,)), ((1,), ()),

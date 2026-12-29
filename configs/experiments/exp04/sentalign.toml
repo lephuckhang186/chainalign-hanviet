@@ -2,6 +2,7 @@ experiment = "exp04"
 system = "sentalign"
 corpus = "textberg"
 alignment_config = "../../chainalign/parallel.toml"
+sentalign_python = "experiments/cache/sentalign-reference-env/bin/python"
 documents = ["001", "002", "003", "004", "005", "006"]
 
 [insertion]

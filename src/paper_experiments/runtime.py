@@ -27,8 +27,9 @@ def _worker(connection, prepare):
 
 def measure(prepare, output, *, preparation_timeout, sample_timeout):
     """Persist each sample before giving the worker its next instruction."""
-    if preparation_timeout <= 0 or sample_timeout <= 0:
-        raise ValueError("timeouts must be positive")
+    if any(timeout is not None and timeout < 0
+           for timeout in (preparation_timeout, sample_timeout)):
+        raise ValueError("timeouts must be non-negative or None")
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
     context = multiprocessing.get_context("spawn")
@@ -40,12 +41,14 @@ def measure(prepare, output, *, preparation_timeout, sample_timeout):
         "stage": "preparation",
         "preparation_timeout": preparation_timeout,
         "sample_timeout": sample_timeout,
+        "timeout_policy": "wait_until_response_or_eof"
+        if preparation_timeout is None and sample_timeout is None else "configured_deadlines",
     }
 
     def receive(timeout):
-        if not parent.poll(timeout):
-            return "timeout", f"no worker response within {timeout} seconds"
         try:
+            if timeout is not None and timeout > 0 and not parent.poll(timeout):
+                return "timeout", f"no worker response within {timeout} seconds"
             return parent.recv()
         except EOFError:
             return "worker_exit", "worker closed the pipe"

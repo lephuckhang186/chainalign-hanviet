@@ -19,6 +19,9 @@ labse = [
     "torch>=2.0,<3",
 ]
 
+[project.scripts]
+chainalign = "chainalign_cli.__main__:main"
+
 [build-system]
 requires = ["uv_build>=0.13.0,<0.14.0"]
 build-backend = "uv_build"
@@ -32,4 +35,4 @@ explicit = true
 torch = { index = "pytorch-cpu" }
 
 [tool.uv.build-backend]
-module-name = ["aligners", "chainalign", "encoders", "paper_experiments"]
+module-name = ["aligners", "chainalign", "chainalign_cli", "encoders", "paper_experiments"]

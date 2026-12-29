@@ -9,7 +9,7 @@ import unittest
 
 import numpy as np
 
-from chainalign.__main__ import run_cli
+from chainalign_cli.__main__ import run_cli
 
 
 class DeterministicEncoder:

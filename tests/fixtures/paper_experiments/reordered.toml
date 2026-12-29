@@ -10,3 +10,4 @@ id = "block_b"
 source = ["The spacecraft entered orbit around Mars."]
 target = ["The spacecraft entered orbit around Mars."]
 gold = [[[0], [0]]]
+

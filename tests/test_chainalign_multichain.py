@@ -28,7 +28,7 @@ class MultiChainTests(unittest.TestCase):
                 self.assertLessEqual(previous.source.end, current.source.start)
                 self.assertLessEqual(previous.target.end, current.target.start)
 
-    def test_gap_limit_and_predecessor_limit_bound_links(self) -> None:
+    def test_gap_limit_bounds_links(self) -> None:
         edges = [
             edge(0, 0, 0.8),
             edge(1, 5, 0.1),
@@ -36,6 +36,24 @@ class MultiChainTests(unittest.TestCase):
         ]
         chains = extract_multiple_chains(edges, max_gap=0, predecessor_limit=1, min_anchors=2)
         self.assertEqual(chains, ())
+
+    def test_predecessor_limit_counts_only_eligible_edges(self) -> None:
+        valid = edge(0, 0, 0.8)
+        wrong_target = edge(1, 5, 0.9)
+        current = edge(2, 2, 0.8)
+        chains = extract_multiple_chains(
+            [valid, wrong_target, current], max_gap=1, predecessor_limit=1, min_anchors=2
+        )
+        self.assertEqual([chain.anchors for chain in chains], [(valid, current)])
+
+    def test_predecessor_limit_still_caps_eligible_edges(self) -> None:
+        earlier = edge(0, 1, 0.9)
+        nearer = edge(1, 0, 0.6)
+        current = edge(2, 2, 0.8)
+        chains = extract_multiple_chains(
+            [earlier, nearer, current], max_gap=1, predecessor_limit=1, min_anchors=2
+        )
+        self.assertEqual([chain.anchors for chain in chains], [(nearer, current)])
 
     def test_minimum_anchor_count_discards_short_chains(self) -> None:
         edges = [

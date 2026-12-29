@@ -3,7 +3,7 @@ from pathlib import Path
 
 import numpy as np
 
-from paper_experiments.config_io import load_config
+from chainalign_cli.config_io import load_config
 from encoders.labse import prepare_spans
 
 

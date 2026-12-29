@@ -18,8 +18,8 @@ class Counts:
         return {"precision": p, "recall": r, "f1": 2 * p * r / (p + r) if p + r else 0.0}
 
 
-def _normalize(items):
-    return {(tuple(sorted(set(x))), tuple(sorted(set(y)))) for x, y in items if x or y}
+def _normalize_bilingual_pairs(items):
+    return {(tuple(sorted(set(x))), tuple(sorted(set(y)))) for x, y in items if x and y}
 
 
 def _matches(queries, reference, lax):
@@ -44,15 +44,14 @@ def _matches(queries, reference, lax):
 
 
 def count(gold, predicted, *, lax: bool = False) -> Counts:
-    gold = _normalize(gold)
-    predicted = _normalize(predicted)
-    nonnull_gold = {g for g in gold if g[0] and g[1]}
-    nonnull_pred = {p for p in predicted if p[0] and p[1]}
+    """Count precision and recall over pairs with sentences on both sides."""
+    gold = _normalize_bilingual_pairs(gold)
+    predicted = _normalize_bilingual_pairs(predicted)
     return Counts(
         _matches(predicted, gold, lax),
         len(predicted),
-        _matches(nonnull_gold, nonnull_pred, lax),
-        len(nonnull_gold),
+        _matches(gold, predicted, lax),
+        len(gold),
     )
 
 

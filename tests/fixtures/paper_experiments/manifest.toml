@@ -28,3 +28,4 @@ id = "block_b"
 source = ["Second paragraph."]
 target = ["Deuxième paragraphe."]
 gold = [[[0], [0]]]
+

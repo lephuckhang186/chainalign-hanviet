@@ -94,7 +94,7 @@ Hai cột cuối là mốc strict F1 của bài báo. [Mục 4.4, Bảng 2](http
 
 - **Câu hỏi** Multi-chain phục hồi được bao nhiêu cặp chuẩn khi thứ tự tài liệu thay đổi ở đích?
 - **Đầu vào** Nối cả bảy tài liệu Text+Berg. Nguồn theo thứ tự 001–007, đích theo thứ tự **003, 001, 005, 002, 007, 004, 006**. Sau khi nối vẫn có 991 câu nguồn, 1.011 câu đích. Cập nhật gold theo vị trí mới ở cả hai phía và giữ ID tài liệu gốc.
-- **Điều kiện chạy** Chạy single-chain và multi-chain trên cùng đầu vào đảo khối. Dùng cùng encoder, band tắt và δ = −0,1 theo cấu hình văn bản không song song. Multi-chain dùng G = 3, tối đa h = 200 tiền nhiệm và tối thiểu 1 neo mỗi chuỗi. Hai lượt chia sẻ các tham số Seed và dữ liệu đầu vào. Mốc thứ ba chạy ChainAlign song song trên từng tài liệu gốc rồi tổng hợp theo giao thức Text+Berg.
+- **Điều kiện chạy** Chạy single-chain và multi-chain trên cùng đầu vào đảo khối. Dùng cùng encoder, band tắt và δ = −0,1 theo cấu hình văn bản không song song. Multi-chain dùng G = 3, tối đa h = 200 tiền nhiệm hợp lệ theo G ở cả hai phía và tối thiểu 1 neo mỗi chuỗi. Hai lượt chia sẻ các tham số Seed và dữ liệu đầu vào. Mốc thứ ba chạy ChainAlign song song trên từng tài liệu gốc rồi tổng hợp theo giao thức Text+Berg.
 - **Đầu ra** Ba điểm strict F1, số chuỗi, cặp theo ID tài liệu và số câu bị dùng lại. Có thể vẽ các cặp lên lưới nguồn–đích để thấy khối nào được phục hồi.
 - **Mốc bài báo** 0,721 với single-chain, 0,927 với multi-chain và 0,941 khi chạy từng tài liệu. [Mục 4.6 và chú thích 9](https://aclanthology.org/2026.wmt-main.11.pdf#page=9)
 - **Nghiệm thu độc lập** Hoán vị đúng thứ tự, bảo toàn tập ID gold và số câu. Các cặp trong từng chuỗi giữ thứ tự ở hai phía, cả kết quả không lặp câu, và bảng chứa ba điều kiện để so độ tăng strict F1.
@@ -170,17 +170,17 @@ Nguồn đối chiếu tệp và split. [Text+Berg trong Bertalign](https://gith
 
 ### Độ đo và cách tổng hợp
 
-Gọi một cặp là hai tập ID câu `(S,T)`. Chuẩn hóa thứ tự ID trong mỗi phía, gộp bản ghi trùng và loại cặp rỗng cả hai phía. So khớp trong cùng đơn vị chấm. Với EXP-04/05, ID sau biến đổi phải truy về đúng tài liệu và câu gốc.
+Gọi một cặp là hai tập ID câu `(S,T)`. Chuẩn hóa thứ tự ID trong mỗi phía, gộp bản ghi trùng và chỉ chấm các cặp có câu ở cả hai phía. So khớp trong cùng đơn vị chấm. Với EXP-04/05, ID sau biến đổi phải truy về đúng tài liệu và câu gốc.
 
 | Độ đo | Cách tính |
 | --- | --- |
 | Strict match | S của dự đoán bằng S của gold và T của dự đoán bằng T của gold. |
-| Lax match | S và T đều có giao khác rỗng với hai phía của **cùng một cặp gold**. Cặp strict cũng được tính là khớp lax, kể cả một cặp null khớp chính xác khi tính precision. |
-| Precision (P) | Số cặp dự đoán khớp ít nhất một cặp gold chia cho số cặp dự đoán hợp lệ. Cặp null được hệ thống xuất tường minh được tính theo quy tắc trên. Trạng thái câu chưa ghép chỉ được đổi thành dự đoán null nếu giao thức chuẩn hóa đã xác định trước cho mọi hệ thống. |
+| Lax match | S và T đều có giao khác rỗng với hai phía của **cùng một cặp gold**. Cặp strict cũng được tính là khớp lax. |
+| Precision (P) | Số cặp dự đoán **có hai phía** khớp ít nhất một cặp gold chia cho tổng số cặp dự đoán có hai phía. |
 | Recall (R) | Số cặp gold **có hai phía** được ít nhất một cặp dự đoán hai phía tìm thấy chia cho tổng số gold có hai phía. Mỗi cặp gold chỉ tính một lần. |
 | F1 | `2 × P × R / (P + R)`. Tính riêng cho strict và lax. Khi mẫu số bằng 0, trả 0 và lưu mẫu số để phân biệt ca mẫu số trống với kết quả có thể chấm. |
 
-Ví dụ nếu gold có một cặp 2:2 và một cặp 1:1 khác, còn hệ thống chỉ trả hai cặp 1:1 nằm bên trong cặp 2:2, strict F1 bằng 0. Lax precision bằng 1, lax recall bằng 1/2 và lax F1 bằng 2/3. Áp dụng chính sách null và mẫu số 0 theo cách chấm công khai của Bertalign cho bản tái lập. Chỉ thay bằng giao thức của ChainAlign khi xác nhận được mã gốc và lưu chênh lệch. [Mục 4.2 của bài](https://aclanthology.org/2026.wmt-main.11.pdf#page=7) · [Bộ chấm công khai của Bertalign](https://github.com/bfsujason/bertalign/blob/main/bertalign/eval.py)
+Ví dụ nếu gold có một cặp 2:2 và một cặp 1:1 khác, còn hệ thống chỉ trả hai cặp 1:1 nằm bên trong cặp 2:2, strict F1 bằng 0. Lax precision bằng 1, lax recall bằng 1/2 và lax F1 bằng 2/3. Dự án áp dụng cùng quy ước loại cặp một phía rỗng khỏi precision và recall cho mọi hệ thống. Bài báo mô tả rõ quy tắc loại các cặp này khỏi recall. Cách xử lý chúng trước khi tính precision trong lượt gốc của tác giả chưa được xác minh. [Mục 4.2 của bài](https://aclanthology.org/2026.wmt-main.11.pdf#page=7)
 
 | Thí nghiệm | Độ đo chính | Đơn vị tổng hợp và đầu ra |
 | --- | --- | --- |
@@ -205,7 +205,7 @@ Cách gộp micro cho Text+Berg và MAC dựa trên bộ chấm tham chiếu, c�
 | Seed | Top-K | Bật, K = 10 trên mỗi hàng nguồn và từng kiểu ghép, sau lọc band/ngưỡng. |
 | Seed/Extend | Giới hạn span | k,l ≥ 1 và k + l ≤ 5, cho 10 kiểu ghép. Encoder tạo span liên tiếp dài 1–4 câu mỗi phía. |
 | Trọng số | Số mũ cosine và hệ số độ dài | α = 2, hệ số độ dài bật với β = 0,5. Khi tắt hệ số độ dài, nhân với 1. |
-| Chain | Chế độ | Single-chain mặc định. Multi-chain ở EXP-05 dùng G = 3 câu ở mỗi phía, h = 200 cạnh tiền nhiệm và tối thiểu 1 neo mỗi chuỗi. Ba tham số multi-chain chỉ có hiệu lực khi chạy chế độ multi. |
+| Chain | Chế độ | Single-chain mặc định. Multi-chain ở EXP-05 dùng G = 3 câu ở mỗi phía, h = 200 cạnh tiền nhiệm hợp lệ theo G và tối thiểu 1 neo mỗi chuỗi. Ba tham số multi-chain chỉ có hiệu lực khi chạy chế độ multi. |
 | Extend | Chi phí skip | δ = −0,5 với band bật và δ = −0,1 với band tắt trong các điều kiện ChainAlign quy định. |
 
 Công thức trọng số chung là `w = cosine^α × L`. Khi bật hệ số độ dài, `L = log₂(1 + min(cs, r×ct)/max(cs, r×ct))^β`. Trong mỗi cặp đầu vào, `r` là tổng số ký tự nguồn chia cho tổng số ký tự đích, còn `cs` và `ct` là tổng số ký tự của các câu trong từng span. EXP-04 tính lại `r` sau khi chèn. [Phương trình 1 và thuật toán Seed](https://aclanthology.org/2026.wmt-main.11.pdf#page=14) · [Bảng 4](https://aclanthology.org/2026.wmt-main.11.pdf#page=13) · [Mục 4.6](https://aclanthology.org/2026.wmt-main.11.pdf#page=9)

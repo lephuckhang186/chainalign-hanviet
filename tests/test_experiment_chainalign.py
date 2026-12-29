@@ -5,7 +5,7 @@ import unittest
 import numpy as np
 
 from aligners.chainalign.chaining import maximum_weight_chain
-from paper_experiments.config_io import load_config
+from chainalign_cli.config_io import load_config
 from aligners.chainalign.models import Sentence
 from aligners.chainalign.aligner import align_from_embeddings
 from aligners.chainalign.seeding import generate_seed_edges

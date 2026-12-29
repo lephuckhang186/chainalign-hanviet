@@ -1,0 +1,36 @@
+dataset_ref = "nvtd1796/chainalign-paper-benchmarks"
+dataset_version = 6
+dataset_root = ""
+kaggle_kernel_slug = "chainalign-labse-cache-text-berg-mvp"
+private = true
+corpus = "textberg"
+selection_order = "manifest"
+mode = "inspect"
+pilot_id = "001"
+pilot_sentence_limit = 10
+time_limit_seconds = 39600
+profiles = ["generic", "sentalign"]
+max_span = 4
+output_root = "/kaggle/working/embedding-pilot"
+restore_root = ""
+checkpoint_destination = ""
+
+[embedding]
+model_id = "sentence-transformers/LaBSE"
+revision = "836121a0533e5664b21c7aacc5d22951f2b8b25b"
+device = "cuda"
+batch_size = 16
+max_sequence_length = 256
+truncation = "right"
+
+[laser]
+backend = "laserembeddings"
+device = "cpu"
+dimension = 1024
+laser_root = ""
+checkpoint = ""
+tokenizer = ""
+checkpoint_sha256 = "4f82476d54ff92ea13ca74858a741b9ef17d52f0905615ce45ea9621ea7f7cc2"
+tokenizer_sha256 = "1f7ef5da4408b94a096ff72d31d90f8ba438b4ab772764eb50c3db5e201fb384"
+python_executable = ""
+tokenizer_python = ""

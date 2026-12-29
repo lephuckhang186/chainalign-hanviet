@@ -6,7 +6,7 @@ from types import ModuleType, SimpleNamespace
 import unittest
 from unittest.mock import Mock, patch
 
-from paper_experiments.config_io import load_config
+from chainalign_cli.config_io import load_config
 from encoders.sentence import LabseEncoder
 
 

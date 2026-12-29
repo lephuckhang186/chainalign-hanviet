@@ -14,10 +14,10 @@ import platform
 import sys
 import tomllib
 
-from paper_experiments.config_io import load_config
+from chainalign_cli.config_io import load_config
 from encoders.labse import LabseEncoder, prepare_spans
 
-from .datasets import Document, load_mac, load_opus, load_textberg
+from .datasets import Document, load_kaggle_documents, load_mac, load_opus, load_textberg
 from aligners.full_grid_dtw.aligner import full_grid_dtw, span_weight
 from .scoring import count
 from .systems import PreparedResult, align_prepared
@@ -73,7 +73,8 @@ def read_effective(config_path):
         if not isinstance(runtime, dict) or set(runtime) - set(defaults):
             raise ValueError('invalid runtime settings')
         for key, value in runtime.items():
-            if type(value) is not int or value <= 0:
+            if (type(value) is not int or
+                    (value < 0 if key in {'preparation_timeout', 'sample_timeout'} else value <= 0)):
                 raise ValueError(f'invalid runtime setting {key}: {value!r}')
         condition['runtime'] = defaults | runtime
         prefix = condition.get('input_prefix')
@@ -133,7 +134,7 @@ def compare_effective(left, right):
 
 def effective_toml(config):
     """Serialize the expanded configuration as TOML for inspection and audit."""
-    from paper_experiments.config_io import _toml_value
+    from chainalign_cli.config_io import _toml_value
     lines = []
     def write_table(table, path=()):
         if path:
@@ -166,7 +167,10 @@ def validate_predictions(predictions, source_count, target_count):
 
 
 def load_documents(manifest, corpus):
-    table = tomllib.loads(manifest.read_text())[corpus]
+    tables = tomllib.loads(manifest.read_text())
+    if tables.get("schema_version") == 1 and "input_manifest_sha256" in tables:
+        return load_kaggle_documents(manifest.parent, corpus)[0]
+    table = tables[corpus]
     if "documents_inline" in table:
         return [
             Document(item["id"], tuple(item["source"]), tuple(item["target"]),
@@ -276,9 +280,8 @@ def package_versions():
     return packages
 
 
-def run_condition(config_path, manifest, output):
-    condition = read_effective(config_path)
-    (output / 'effective.toml').write_text(effective_toml(condition), encoding='utf-8')
+def condition_inputs(condition, manifest):
+    condition = condition.copy()
     from aligners.chainalign.config import AlignmentConfig, EmbeddingConfig, SeedConfig, ChainConfig, ExtendConfig
     sections = condition.pop('alignment')
     if sections['seed']['resolutions'] is not None:
@@ -293,12 +296,39 @@ def run_condition(config_path, manifest, output):
         docs, transformations = apply_insertion(docs, by_id, condition)
     if "target_order" in condition:
         docs = apply_target_order(docs, condition["target_order"])
+    return condition, config, docs, transformations
+
+
+def run_condition(config_path, manifest, output, embedding_cache=None, *, prepared=None,
+                  progress=None, disable_runtime_timeouts=False):
+    effective = read_effective(config_path)
+    if disable_runtime_timeouts:
+        if effective['experiment'] != 'exp06':
+            raise ValueError('--disable-runtime-timeouts applies only to EXP-06')
+        effective['runtime'] = {
+            **effective['runtime'], 'preparation_timeout': 0, 'sample_timeout': 0,
+        }
+    (output / 'effective.toml').write_text(effective_toml(effective), encoding='utf-8')
+    condition, config, docs, transformations = condition_inputs(effective, manifest)
     if condition['experiment'] == 'exp06':
+        if embedding_cache is not None or prepared is not None:
+            raise ValueError('embedding cache is not supported by the EXP-06 timing protocol')
         return run_timing(docs, condition, config, manifest, output, prepare_runtime, runtime_resources)
-    encoder = None if condition.get("encoder") == "laser" else LabseEncoder(config)
+    encoder = None if prepared is not None or condition.get("encoder") == "laser" else LabseEncoder(config)
+    cache = None
+    if embedding_cache is not None:
+        if encoder is None:
+            raise ValueError('embedding cache is supported only for LaBSE conditions')
+        from encoders.cache import CachedSentenceEncoder
+        cache = CachedSentenceEncoder(encoder, embedding_cache)
+        encoder = cache
     records = []
-    for doc in docs:
-        result = prepare_document(doc, condition, config, encoder)()
+    for index, doc in enumerate(docs, 1):
+        if progress is not None:
+            progress(index, len(docs), doc.id)
+        align = (prepared(doc, condition, config) if prepared is not None
+                 else prepare_document(doc, condition, config, encoder))
+        result = align()
         predictions = result.pairs
         diagnostics = {key: value for key, value in result.metadata.items()
                        if key != "stage_seconds"}
@@ -319,12 +349,16 @@ def run_condition(config_path, manifest, output):
             "lax": asdict(lax), "lax_metrics": lax.metrics(),
         })
     (output / "results.json").write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n")
-    return {
+    status = {
         "status": "ok", "configuration": condition, "alignment": asdict(config),
         "manifest_sha256": sha256(manifest.read_bytes()).hexdigest(),
         "python": platform.python_version(),
         "packages": package_versions(),
     }
+    if cache is not None:
+        status['embedding_cache'] = cache.report()
+        cache.close()
+    return status
 
 
 def main(argv=None):
@@ -333,6 +367,10 @@ def main(argv=None):
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--manifest", type=Path)
     parser.add_argument("--output-dir", type=Path)
+    parser.add_argument("--embedding-cache", type=Path,
+                        help="reuse deterministic LaBSE vectors from a SQLite cache")
+    parser.add_argument("--disable-runtime-timeouts", action="store_true",
+                        help="wait for EXP-06 worker responses or EOF without deadlines")
     parser.add_argument("--against", type=Path)
     parser.add_argument("--allow", action="append", default=[])
     args = parser.parse_args(argv)
@@ -359,7 +397,9 @@ def main(argv=None):
         print(err, file=sys.stderr)
         return 2
     try:
-        status = run_condition(args.config, args.manifest, args.output_dir)
+        status = run_condition(args.config, args.manifest, args.output_dir,
+                               embedding_cache=args.embedding_cache,
+                               disable_runtime_timeouts=args.disable_runtime_timeouts)
     except Exception as err:
         status = {"status": "error", "type": type(err).__name__, "message": str(err)}
         print(err, file=sys.stderr)

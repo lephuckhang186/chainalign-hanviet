@@ -3,9 +3,9 @@ import json
 from pathlib import Path
 
 from aligners.chainalign.chaining import maximum_weight_chain
-from paper_experiments.config_io import load_config
+from chainalign_cli.config_io import load_config
 from encoders.sentence import LabseEncoder, build_span_embeddings
-from chainalign.io import read_sentences
+from chainalign_cli.io import read_sentences
 from aligners.chainalign.seeding import generate_seed_edges
 from chaining_reference import exhaustive_chain, validate_chain
 
