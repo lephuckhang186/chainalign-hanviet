@@ -20,6 +20,8 @@ Mỗi ô ghi **strict F1 / lax F1**. ChainAlign lệch tối đa **0.001** so v�
 
 Trên Text+Berg, sửa lỗi tra embedding và ghép câu bổ sung nâng SentAlign từ **0.000 / 0.000** lên **0.896 / 0.950** theo cách chấm cũ. Lọc 129 cặp dự đoán một phía rỗng trên cùng đầu ra nâng điểm lên **0.931 / 0.989**. SentAlign v2 tham chiếu cho cùng tập dự đoán trên cả bảy tài liệu khi dùng chung embedding. [Dự đoán Text+Berg](../experiments/outputs/paper/exp01/sentalign-textberg/results.json) · [Kết quả EXP-01](../experiments/outputs/paper/exp01/summary.tsv)
 
+Lượt đối chứng sau tối ưu trên Colab T4 cho thấy ChainAlign và Bertalign giữ nguyên từng cặp gióng hàng trên cả ba corpus. Strict/lax F1 cũng giữ nguyên ở cả sáu điều kiện. [Kết quả đối chứng Colab](../experiments/outputs/paper/optimization-preservation-colab-20261229/results/comparisons/)
+
 ## EXP-02 — Ablation bước Seed
 
 Cả **8 điểm strict F1** khớp bài báo. Mở rộng kiểu ghép ở A1 đem lại mức tăng lớn nhất trên cả hai corpus. Mỗi ô ghi **bài báo / tái lập**. [Bảng 2](https://aclanthology.org/2026.wmt-main.11.pdf#page=8) · [Kết quả EXP-02](../experiments/outputs/paper/exp02/summary.tsv)
@@ -71,19 +73,21 @@ Sau khi đổi cách đếm tiền nhiệm, điều kiện `multi_reordered` ch�
 | Đảo khối đích, một chuỗi | 0,721 | 0,721 | 0,758 | +0,000 |
 | Đảo khối đích, nhiều chuỗi | 0,927 | 0,927 | 0,986 | +0,000 |
 
+Lượt đối chứng sau tối ưu ChainAlign cho cùng các cặp gióng hàng và cùng strict/lax F1 ở cả ba điều kiện EXP-05. Điều kiện nhiều chuỗi khớp lượt đã sửa cách đếm tiền nhiệm với 874 cặp dự đoán. [Kết quả đối chứng Colab](../experiments/outputs/paper/optimization-preservation-colab-20261229/results/comparisons/)
+
 ## EXP-06 — Runtime theo kích thước đầu vào
 
-Đo trung vị **5 lượt gióng hàng** sau 4 lượt khởi động. Tái lập dùng Intel Xeon một luồng và tiền tố OPUS thay thế. T4 chỉ chuẩn bị embedding ngoài phần tính giờ. Bài báo dùng AMD EPYC 7R13, 8 vCPU và 16 GB RAM, nên thời gian chỉ đối chiếu tham khảo. [Mục 4.7 và Hình 4](https://aclanthology.org/2026.wmt-main.11.pdf#page=9)
+Mỗi số là trung vị **5 lượt gióng hàng** sau **4 lượt khởi động**. ChainAlign và Bertalign đã được đo lại ở cả 5 mốc trên cùng một Colab T4, dùng CPU một luồng và tiền tố OPUS thay thế. GPU tạo embedding LaBSE dùng chung ngoài thời gian đo. ChainAlign dùng top-K, độ dài span tích lũy và cosine theo dải chéo. Bertalign dùng Numba, với thời gian biên dịch nằm trong lượt khởi động. Bài báo dùng AMD EPYC 7R13, 8 vCPU và 16 GB RAM. [Mục 4.7 và Hình 4](https://aclanthology.org/2026.wmt-main.11.pdf#page=9) · [Mẫu đo lượt mới](../experiments/outputs/paper/exp06/optimized-full-colab/results/)
 
-| Câu mỗi phía | ChainAlign (s) | Bertalign (s) | SentAlign (s) | Vecalign (s) |
+| Câu mỗi phía | ChainAlign cũ → mới (s) | Bertalign cũ → mới (s) | SentAlign (s) | Vecalign (s) |
 | ---: | ---: | ---: | ---: | ---: |
-| 200 | 0.331 | 0.527 | 1.048 | 0.440 |
-| 1.000 | 3.299 | 4.805 | 32.663 | 1.203 |
-| 5.000 | 39.300 | 42.125 | 752.111 | 5.797 |
-| 10.000 | 121.063 | 150.374 | — | 11.998 |
-| 14.000 | 261.463 | 253.299 | — | 16.975 |
+| 200 | 0.331 → **0.347** | 0.527 → **0.033** | 1.048 | 0.440 |
+| 1.000 | 3.299 → **2.874** | 4.805 → **0.317** | 32.663 | 1.203 |
+| 5.000 | 39.300 → **19.937** | 42.125 → **3.978** | 752.111 | 5.797 |
+| 10.000 | 121.063 → **50.593** | 150.374 → **14.264** | — | 11.998 |
+| 14.000 | 261.463 → **82.312** | 253.299 → **26.024** | — | 16.975 |
 
-Vecalign tái lập mất **16.975 s** ở 14.000 câu mỗi phía, so với **14.7 s** trong bài. SentAlign dùng lượt chạy lại đã tắt timeout và lấy dữ liệu theo bản Kaggle latest. Dấu **—** biểu thị chưa có trung vị: mốc 10.000 dừng trước mẫu đầu tiên và mốc 14.000 chưa bắt đầu. Ba hệ còn lại lấy số đo từ lượt v2. [Mẫu đo EXP-06](../experiments/outputs/paper/exp06/) · [Manifest lượt SentAlign](../experiments/outputs/paper/provenance/paper-exp06-sentalign-postfix-20261228.json) · [Bảng thời gian tổng hợp](../experiments/outputs/paper/exp06/timings.tsv)
+Vecalign dùng số đo từ lượt v2. SentAlign dùng lượt chạy lại đã tắt timeout. Mốc 10.000 của SentAlign dừng trước mẫu đầu tiên và mốc 14.000 chưa bắt đầu. Các cột cũ và mới đến từ các phiên Colab khác nhau. [Bảng thời gian mới](../experiments/outputs/paper/exp06/timings.tsv)
 
 ## Giới hạn dữ liệu
 

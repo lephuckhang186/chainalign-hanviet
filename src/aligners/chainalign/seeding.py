@@ -3,7 +3,8 @@
 from __future__ import annotations
 
 import math
-from typing import Sequence
+from itertools import accumulate
+from typing import Iterator, Sequence
 
 import numpy as np
 from numpy.typing import NDArray
@@ -35,8 +36,10 @@ def generate_seed_edges(
     """Build filtered candidate edges for each supported span-length pair."""
     if not source_sentences or not target_sentences:
         return []
-    source_characters = sum(len(sentence.text) for sentence in source_sentences)
-    target_characters = sum(len(sentence.text) for sentence in target_sentences)
+    source_chars = tuple(accumulate((len(sentence.text) for sentence in source_sentences), initial=0))
+    target_chars = tuple(accumulate((len(sentence.text) for sentence in target_sentences), initial=0))
+    source_characters = source_chars[-1]
+    target_characters = target_chars[-1]
     if source_characters == 0 or target_characters == 0:
         raise ValueError("source and target must each contain non-empty text")
     corpus_ratio = source_characters / target_characters
@@ -53,54 +56,44 @@ def generate_seed_edges(
             continue
         if len(source_vectors) != source_count or len(target_vectors) != target_count:
             raise ValueError("embedding counts must match the sentence spans for each resolution")
-        cosine = _cosine_matrix(source_vectors, target_vectors)
-        for source_start in range(source_count):
-            candidate_targets = np.arange(target_count)
-            if config.band_enabled:
-                in_band = (
-                    np.abs(source_start / source_count - candidate_targets / target_count)
-                    < config.band_fraction
-                )
-                candidate_targets = candidate_targets[in_band]
-            row_cosines = cosine[source_start, candidate_targets]
+        rows = _candidate_cosines(source_vectors, target_vectors, config)
+        for source_start, candidate_targets, row_cosines in rows:
+            source_end = source_start + resolution.source_length
+            source_length = source_chars[source_end] - source_chars[source_start]
             if config.threshold_enabled:
                 above_threshold = row_cosines >= config.cosine_threshold
                 candidate_targets = candidate_targets[above_threshold]
                 row_cosines = row_cosines[above_threshold]
+            if config.top_k_enabled and len(row_cosines) > config.top_k:
+                cutoff = np.partition(row_cosines, -config.top_k)[-config.top_k]
+                higher = np.flatnonzero(row_cosines > cutoff)
+                # Candidates are in ascending target order, including ties at cutoff.
+                tied = np.flatnonzero(row_cosines == cutoff)[:config.top_k - len(higher)]
+                selected = np.concatenate((higher, tied))
+                candidate_targets = candidate_targets[selected]
+                row_cosines = row_cosines[selected]
             ranked = sorted(
                 zip(candidate_targets.tolist(), row_cosines.tolist()),
                 key=lambda item: (-item[1], item[0]),
             )
-            if config.top_k_enabled:
-                ranked = ranked[: config.top_k]
 
             for target_start, score in ranked:
                 if score < 0 and not float(config.cosine_exponent).is_integer():
                     raise ValueError(
                         "negative cosine cannot be scored with a non-integer cosine exponent"
                     )
-                source_length = sum(
-                    len(sentence.text)
-                    for sentence in source_sentences[
-                        source_start : source_start + resolution.source_length
-                    ]
-                )
-                target_length = sum(
-                    len(sentence.text)
-                    for sentence in target_sentences[
-                        target_start : target_start + resolution.target_length
-                    ]
-                )
+                target_end = target_start + resolution.target_length
                 length_factor = 1.0
                 if config.use_length_prior:
+                    target_length = target_chars[target_end] - target_chars[target_start]
                     scaled_target = target_length * corpus_ratio
                     ratio = min(source_length, scaled_target) / max(source_length, scaled_target)
                     length_factor = math.log2(1.0 + ratio) ** config.length_exponent
                 weight = score**config.cosine_exponent * length_factor
                 edges.append(
                     Edge(
-                        source=Span(source_start, source_start + resolution.source_length),
-                        target=Span(target_start, target_start + resolution.target_length),
+                        source=Span(source_start, source_end),
+                        target=Span(target_start, target_end),
                         cosine=float(score),
                         weight=float(weight),
                     )
@@ -108,10 +101,52 @@ def generate_seed_edges(
     return sorted(edges, key=lambda edge: edge.stable_key)
 
 
+def _candidate_cosines(
+    source_vectors: NDArray[np.floating],
+    target_vectors: NDArray[np.floating],
+    config: SeedConfig,
+) -> Iterator[tuple[int, NDArray[np.intp], NDArray[np.float64]]]:
+    source_count, target_count = len(source_vectors), len(target_vectors)
+    targets = np.arange(target_count)
+    if not config.band_enabled:
+        for source_start, row in enumerate(_cosine_matrix(source_vectors, target_vectors)):
+            yield source_start, targets, row
+        return
+
+    source_unit, target_unit = _unit_embeddings(source_vectors, target_vectors)
+    target_positions = targets / target_count
+    block_size = 32
+    for first in range(0, source_count, block_size):
+        last = min(first + block_size, source_count)
+        targets_by_row = [
+            targets[np.abs(start / source_count - target_positions) < config.band_fraction]
+            for start in range(first, last)
+        ]
+        nonempty = [row for row in targets_by_row if row.size]
+        if not nonempty:
+            continue
+        left = min(int(row[0]) for row in nonempty)
+        right = max(int(row[-1]) for row in nonempty) + 1
+        block = source_unit[first:last] @ target_unit[left:right].T
+        np.clip(block, -1.0, 1.0, out=block)
+        for offset, row in enumerate(targets_by_row):
+            if row.size:
+                yield first + offset, row, block[offset, row - left]
+
+
 def _cosine_matrix(
     source_vectors: NDArray[np.floating],
     target_vectors: NDArray[np.floating],
 ) -> NDArray[np.float64]:
+    source, target = _unit_embeddings(source_vectors, target_vectors)
+    similarity = source @ target.T
+    return np.clip(similarity, -1.0, 1.0, out=similarity)
+
+
+def _unit_embeddings(
+    source_vectors: NDArray[np.floating],
+    target_vectors: NDArray[np.floating],
+) -> tuple[NDArray[np.float64], NDArray[np.float64]]:
     source = np.asarray(source_vectors, dtype=np.float64)
     target = np.asarray(target_vectors, dtype=np.float64)
     if source.ndim != 2 or target.ndim != 2 or source.shape[1] != target.shape[1]:
@@ -122,5 +157,4 @@ def _cosine_matrix(
     target_norms = np.linalg.norm(target, axis=1)
     if np.any(source_norms == 0) or np.any(target_norms == 0):
         raise ValueError("embedding matrices cannot contain zero vectors")
-    similarity = (source / source_norms[:, None]) @ (target / target_norms[:, None]).T
-    return np.clip(similarity, -1.0, 1.0)
+    return source / source_norms[:, None], target / target_norms[:, None]
