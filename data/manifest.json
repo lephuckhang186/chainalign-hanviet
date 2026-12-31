@@ -24,11 +24,116 @@
     "rare_cjk_and_pua_policy": "Giữ nguyên văn bản; audit CJK Ext A-J (U+3400-U+4DBF, U+F900-U+FAFF, U+20000-U+3347F) và Unicode PUA (category Co)"
   },
   "splits": {
-    "status": "unassigned",
-    "dev": null,
-    "test": null,
-    "random_seed": null,
-    "note": "Corpus chỉ là cặp tài liệu chưa gán nhãn căn chỉnh câu; split và random_seed sẽ được cố định khi xây tập gold."
+    "status": "assigned",
+    "dev": [
+      "dvsktt_100_tuc_bien_tu",
+      "dvsktt_70_trang_tong_du_hoang_de"
+    ],
+    "test": [
+      "dvsktt_1_ky_hong_bang_thi",
+      "dvsktt_14_ky_nha_ngo",
+      "dvsktt_31_thanh_tong_hoang_de",
+      "dvsktt_43_hien_tong_hoang_de",
+      "dvsktt_64_uy_muc_de",
+      "dvsktt_86_gia_tong_my_hoang_de"
+    ],
+    "random_seed": 42,
+    "note": "Split dev (2 tài liệu) và test (6 tài liệu) đã được cố định cho tập gold chính thức (random_seed=42)."
+  },
+  "gold_dataset": {
+    "method": "llm_assisted_silver_to_gold_human_verified",
+    "annotation_audit_path": "data/gold/annotation_audit.json",
+    "annotation_audit_sha256": "002b35dcf29cc9806294b1bb709b402827dd5c7143229d166e6615d22655b4d0",
+    "documents": [
+      {
+        "doc_id": "dvsktt_100_tuc_bien_tu",
+        "split": "dev",
+        "path": "data/gold/dvsktt_100_tuc_bien_tu_gold.json",
+        "sha256": "48b09965279cdaef051ae6540554f7dd5feed6ca0525089daf8f5798721af876",
+        "N_lzh": 42,
+        "M_vi": 39,
+        "scored_pairs": 39,
+        "unaligned_source": 3,
+        "unaligned_target": 0
+      },
+      {
+        "doc_id": "dvsktt_70_trang_tong_du_hoang_de",
+        "split": "dev",
+        "path": "data/gold/dvsktt_70_trang_tong_du_hoang_de_gold.json",
+        "sha256": "c22d21d076f1d43e94a12b47290ab253d0550db900f07bc5e356e93d8380e302",
+        "N_lzh": 109,
+        "M_vi": 110,
+        "scored_pairs": 74,
+        "unaligned_source": 0,
+        "unaligned_target": 0
+      },
+      {
+        "doc_id": "dvsktt_1_ky_hong_bang_thi",
+        "split": "test",
+        "path": "data/gold/dvsktt_1_ky_hong_bang_thi_gold.json",
+        "sha256": "9edee649e5d1a5b123f77bf0977dac7eacb5b0e536c05c5c9b133a7d8f7965d9",
+        "N_lzh": 76,
+        "M_vi": 82,
+        "scored_pairs": 75,
+        "unaligned_source": 0,
+        "unaligned_target": 0
+      },
+      {
+        "doc_id": "dvsktt_14_ky_nha_ngo",
+        "split": "test",
+        "path": "data/gold/dvsktt_14_ky_nha_ngo_gold.json",
+        "sha256": "2d10b2a1ed4884925bd0eb777dacad540058737d0ccc586cac2fb11c449dd78d",
+        "N_lzh": 100,
+        "M_vi": 116,
+        "scored_pairs": 94,
+        "unaligned_source": 1,
+        "unaligned_target": 0
+      },
+      {
+        "doc_id": "dvsktt_31_thanh_tong_hoang_de",
+        "split": "test",
+        "path": "data/gold/dvsktt_31_thanh_tong_hoang_de_gold.json",
+        "sha256": "a1973f2f8b2a1ccca58568e42569686ebe896213e939a26f13a0d5ef96c51ded",
+        "N_lzh": 103,
+        "M_vi": 109,
+        "scored_pairs": 95,
+        "unaligned_source": 4,
+        "unaligned_target": 0
+      },
+      {
+        "doc_id": "dvsktt_43_hien_tong_hoang_de",
+        "split": "test",
+        "path": "data/gold/dvsktt_43_hien_tong_hoang_de_gold.json",
+        "sha256": "7fee8f6b6bc59fa749d5de536c851579287265dc1fe781d9e10b77ecb9e90a2f",
+        "N_lzh": 178,
+        "M_vi": 215,
+        "scored_pairs": 149,
+        "unaligned_source": 1,
+        "unaligned_target": 0
+      },
+      {
+        "doc_id": "dvsktt_64_uy_muc_de",
+        "split": "test",
+        "path": "data/gold/dvsktt_64_uy_muc_de_gold.json",
+        "sha256": "060cd98463f51f3d3df66b69bee8e62e9a69d9f37240899ef6b54602bc81f621",
+        "N_lzh": 224,
+        "M_vi": 221,
+        "scored_pairs": 211,
+        "unaligned_source": 5,
+        "unaligned_target": 0
+      },
+      {
+        "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+        "split": "test",
+        "path": "data/gold/dvsktt_86_gia_tong_my_hoang_de_gold.json",
+        "sha256": "b3eb27f6b2fd474d84b8d05fc655b5d38bcbcf74975f0329956f9d1b0c747d0b",
+        "N_lzh": 190,
+        "M_vi": 216,
+        "scored_pairs": 163,
+        "unaligned_source": 2,
+        "unaligned_target": 2
+      }
+    ]
   },
   "total_expected": 73,
   "total_processed": 68,

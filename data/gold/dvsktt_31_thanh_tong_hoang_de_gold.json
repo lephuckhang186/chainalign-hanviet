@@ -1,0 +1,790 @@
+{
+  "document_id": "dvsktt_31_thanh_tong_hoang_de",
+  "alignments": [
+    {
+      "source_ids": [
+        2
+      ],
+      "target_ids": [
+        0
+      ]
+    },
+    {
+      "source_ids": [
+        3
+      ],
+      "target_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "source_ids": [
+        4
+      ],
+      "target_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "source_ids": [
+        5
+      ],
+      "target_ids": [
+        7
+      ]
+    },
+    {
+      "source_ids": [
+        6
+      ],
+      "target_ids": [
+        8,
+        9
+      ]
+    },
+    {
+      "source_ids": [
+        7
+      ],
+      "target_ids": [
+        10
+      ]
+    },
+    {
+      "source_ids": [
+        8,
+        9
+      ],
+      "target_ids": [
+        11
+      ]
+    },
+    {
+      "source_ids": [
+        10
+      ],
+      "target_ids": [
+        12
+      ]
+    },
+    {
+      "source_ids": [
+        11
+      ],
+      "target_ids": [
+        13
+      ]
+    },
+    {
+      "source_ids": [
+        12
+      ],
+      "target_ids": [
+        14
+      ]
+    },
+    {
+      "source_ids": [
+        13
+      ],
+      "target_ids": [
+        15
+      ]
+    },
+    {
+      "source_ids": [
+        14
+      ],
+      "target_ids": [
+        16
+      ]
+    },
+    {
+      "source_ids": [
+        15
+      ],
+      "target_ids": [
+        17
+      ]
+    },
+    {
+      "source_ids": [
+        16
+      ],
+      "target_ids": [
+        18
+      ]
+    },
+    {
+      "source_ids": [
+        17
+      ],
+      "target_ids": [
+        19
+      ]
+    },
+    {
+      "source_ids": [
+        18
+      ],
+      "target_ids": [
+        20
+      ]
+    },
+    {
+      "source_ids": [
+        19
+      ],
+      "target_ids": [
+        21
+      ]
+    },
+    {
+      "source_ids": [
+        20
+      ],
+      "target_ids": [
+        22
+      ]
+    },
+    {
+      "source_ids": [
+        21
+      ],
+      "target_ids": [
+        23
+      ]
+    },
+    {
+      "source_ids": [
+        22
+      ],
+      "target_ids": [
+        24
+      ]
+    },
+    {
+      "source_ids": [
+        23
+      ],
+      "target_ids": [
+        25
+      ]
+    },
+    {
+      "source_ids": [
+        24
+      ],
+      "target_ids": [
+        26
+      ]
+    },
+    {
+      "source_ids": [
+        25
+      ],
+      "target_ids": [
+        27
+      ]
+    },
+    {
+      "source_ids": [
+        26
+      ],
+      "target_ids": [
+        28
+      ]
+    },
+    {
+      "source_ids": [
+        27
+      ],
+      "target_ids": [
+        29
+      ]
+    },
+    {
+      "source_ids": [
+        28
+      ],
+      "target_ids": [
+        30
+      ]
+    },
+    {
+      "source_ids": [
+        29
+      ],
+      "target_ids": [
+        31
+      ]
+    },
+    {
+      "source_ids": [
+        30
+      ],
+      "target_ids": [
+        32
+      ]
+    },
+    {
+      "source_ids": [
+        31
+      ],
+      "target_ids": [
+        33
+      ]
+    },
+    {
+      "source_ids": [
+        32
+      ],
+      "target_ids": [
+        34
+      ]
+    },
+    {
+      "source_ids": [
+        33
+      ],
+      "target_ids": [
+        35
+      ]
+    },
+    {
+      "source_ids": [
+        34
+      ],
+      "target_ids": [
+        36
+      ]
+    },
+    {
+      "source_ids": [
+        35
+      ],
+      "target_ids": [
+        37
+      ]
+    },
+    {
+      "source_ids": [
+        36
+      ],
+      "target_ids": [
+        38
+      ]
+    },
+    {
+      "source_ids": [
+        37
+      ],
+      "target_ids": [
+        39
+      ]
+    },
+    {
+      "source_ids": [
+        38
+      ],
+      "target_ids": [
+        40
+      ]
+    },
+    {
+      "source_ids": [
+        39
+      ],
+      "target_ids": [
+        41
+      ]
+    },
+    {
+      "source_ids": [
+        40
+      ],
+      "target_ids": [
+        42
+      ]
+    },
+    {
+      "source_ids": [
+        41
+      ],
+      "target_ids": [
+        43
+      ]
+    },
+    {
+      "source_ids": [
+        42
+      ],
+      "target_ids": [
+        44
+      ]
+    },
+    {
+      "source_ids": [
+        43
+      ],
+      "target_ids": [
+        45
+      ]
+    },
+    {
+      "source_ids": [
+        44
+      ],
+      "target_ids": [
+        46
+      ]
+    },
+    {
+      "source_ids": [
+        45
+      ],
+      "target_ids": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "source_ids": [
+        48
+      ],
+      "target_ids": [
+        54
+      ]
+    },
+    {
+      "source_ids": [
+        49
+      ],
+      "target_ids": [
+        55
+      ]
+    },
+    {
+      "source_ids": [
+        50
+      ],
+      "target_ids": [
+        56
+      ]
+    },
+    {
+      "source_ids": [
+        51
+      ],
+      "target_ids": [
+        57
+      ]
+    },
+    {
+      "source_ids": [
+        52
+      ],
+      "target_ids": [
+        58
+      ]
+    },
+    {
+      "source_ids": [
+        53
+      ],
+      "target_ids": [
+        59
+      ]
+    },
+    {
+      "source_ids": [
+        54
+      ],
+      "target_ids": [
+        60
+      ]
+    },
+    {
+      "source_ids": [
+        55
+      ],
+      "target_ids": [
+        61
+      ]
+    },
+    {
+      "source_ids": [
+        56
+      ],
+      "target_ids": [
+        62
+      ]
+    },
+    {
+      "source_ids": [
+        57
+      ],
+      "target_ids": [
+        63
+      ]
+    },
+    {
+      "source_ids": [
+        58
+      ],
+      "target_ids": [
+        64
+      ]
+    },
+    {
+      "source_ids": [
+        59
+      ],
+      "target_ids": [
+        65
+      ]
+    },
+    {
+      "source_ids": [
+        60
+      ],
+      "target_ids": [
+        66
+      ]
+    },
+    {
+      "source_ids": [
+        61
+      ],
+      "target_ids": [
+        67
+      ]
+    },
+    {
+      "source_ids": [
+        62
+      ],
+      "target_ids": [
+        68
+      ]
+    },
+    {
+      "source_ids": [
+        63
+      ],
+      "target_ids": [
+        69,
+        70
+      ]
+    },
+    {
+      "source_ids": [
+        64
+      ],
+      "target_ids": [
+        71
+      ]
+    },
+    {
+      "source_ids": [
+        65,
+        66
+      ],
+      "target_ids": [
+        72
+      ]
+    },
+    {
+      "source_ids": [
+        67
+      ],
+      "target_ids": [
+        73
+      ]
+    },
+    {
+      "source_ids": [
+        68
+      ],
+      "target_ids": [
+        74
+      ]
+    },
+    {
+      "source_ids": [
+        69
+      ],
+      "target_ids": [
+        75
+      ]
+    },
+    {
+      "source_ids": [
+        70
+      ],
+      "target_ids": [
+        76
+      ]
+    },
+    {
+      "source_ids": [
+        71
+      ],
+      "target_ids": [
+        77
+      ]
+    },
+    {
+      "source_ids": [
+        72,
+        73
+      ],
+      "target_ids": [
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "source_ids": [
+        74
+      ],
+      "target_ids": [
+        81
+      ]
+    },
+    {
+      "source_ids": [
+        75
+      ],
+      "target_ids": [
+        82
+      ]
+    },
+    {
+      "source_ids": [
+        76
+      ],
+      "target_ids": [
+        83
+      ]
+    },
+    {
+      "source_ids": [
+        77
+      ],
+      "target_ids": [
+        84
+      ]
+    },
+    {
+      "source_ids": [
+        78
+      ],
+      "target_ids": [
+        85
+      ]
+    },
+    {
+      "source_ids": [
+        79
+      ],
+      "target_ids": [
+        86
+      ]
+    },
+    {
+      "source_ids": [
+        80
+      ],
+      "target_ids": [
+        87
+      ]
+    },
+    {
+      "source_ids": [
+        81
+      ],
+      "target_ids": [
+        88
+      ]
+    },
+    {
+      "source_ids": [
+        82
+      ],
+      "target_ids": [
+        89
+      ]
+    },
+    {
+      "source_ids": [
+        83
+      ],
+      "target_ids": [
+        90
+      ]
+    },
+    {
+      "source_ids": [
+        84
+      ],
+      "target_ids": [
+        91
+      ]
+    },
+    {
+      "source_ids": [
+        85
+      ],
+      "target_ids": [
+        92
+      ]
+    },
+    {
+      "source_ids": [
+        86
+      ],
+      "target_ids": [
+        93
+      ]
+    },
+    {
+      "source_ids": [
+        87
+      ],
+      "target_ids": [
+        94
+      ]
+    },
+    {
+      "source_ids": [
+        88
+      ],
+      "target_ids": [
+        95
+      ]
+    },
+    {
+      "source_ids": [
+        89
+      ],
+      "target_ids": [
+        96
+      ]
+    },
+    {
+      "source_ids": [
+        90
+      ],
+      "target_ids": [
+        97
+      ]
+    },
+    {
+      "source_ids": [
+        91,
+        92
+      ],
+      "target_ids": [
+        98
+      ]
+    },
+    {
+      "source_ids": [
+        93
+      ],
+      "target_ids": [
+        99
+      ]
+    },
+    {
+      "source_ids": [
+        94
+      ],
+      "target_ids": [
+        100
+      ]
+    },
+    {
+      "source_ids": [
+        95
+      ],
+      "target_ids": [
+        101
+      ]
+    },
+    {
+      "source_ids": [
+        96
+      ],
+      "target_ids": [
+        102
+      ]
+    },
+    {
+      "source_ids": [
+        97
+      ],
+      "target_ids": [
+        103
+      ]
+    },
+    {
+      "source_ids": [
+        98
+      ],
+      "target_ids": [
+        104
+      ]
+    },
+    {
+      "source_ids": [
+        99
+      ],
+      "target_ids": [
+        105
+      ]
+    },
+    {
+      "source_ids": [
+        100
+      ],
+      "target_ids": [
+        106
+      ]
+    },
+    {
+      "source_ids": [
+        101
+      ],
+      "target_ids": [
+        107
+      ]
+    },
+    {
+      "source_ids": [
+        102
+      ],
+      "target_ids": [
+        108
+      ]
+    }
+  ],
+  "unaligned_source_ids": [
+    0,
+    1,
+    46,
+    47
+  ],
+  "unaligned_target_ids": []
+}
