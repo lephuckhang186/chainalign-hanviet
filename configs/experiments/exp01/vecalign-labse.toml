@@ -1,0 +1,4 @@
+experiment = "exp01"
+system = "vecalign"
+corpus = "textberg"
+alignment_config = "../../chainalign/parallel.toml"

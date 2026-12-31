@@ -1,0 +1,10 @@
+experiment = "exp04"
+system = "chainalign"
+corpus = "fixture"
+alignment_config = "../../../chainalign/insertion.toml"
+documents = ["short"]
+
+[insertion]
+donor = "donor"
+fraction = 0
+position = 0.25

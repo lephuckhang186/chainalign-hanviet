@@ -1,0 +1,2 @@
+vecalign @ git+https://github.com/thompsonb/vecalign.git@f37262758955133d0c9ef1fdff45eba25842a62c
+numpy==1.26.4

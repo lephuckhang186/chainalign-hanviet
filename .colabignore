@@ -1,0 +1,8 @@
+./experiments/cache
+./experiments/cache/**
+./experiments/outputs
+./experiments/outputs/**
+./data/chainalign-paper-benchmarks
+./data/chainalign-paper-benchmarks/**
+./.venv
+./.venv/**

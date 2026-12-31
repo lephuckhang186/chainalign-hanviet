@@ -1,0 +1,10 @@
+experiment = "exp04"
+system = "chainalign"
+corpus = "textberg"
+alignment_config = "../../chainalign/insertion.toml"
+documents = ["001", "002", "003", "004", "005", "006"]
+
+[insertion]
+donor = "007"
+fraction = 0.0
+position = 0.25
