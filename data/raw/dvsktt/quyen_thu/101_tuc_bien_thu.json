@@ -1,0 +1,240 @@
+{
+  "doc_id": "dvsktt_101_tuc_bien_thu",
+  "slug": "101-Tuc-bien-thu",
+  "title": "Tục biên thư",
+  "page_title": "Tục biên thư [ 10 trang ]",
+  "hierarchy": [
+    "Quyển Thủ"
+  ],
+  "section": "Quyển Thủ",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/101-Tuc-bien-thu?uiLang=vn",
+  "total_pages_crawled": 10,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "1a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/101_tuc_bien_thu_pages/page_000.html",
+      "raw_html_sha256": "66719435e50781aa4e19a2c7dc3808f3209b5daf941898284750e7fcb7fea83c"
+    },
+    {
+      "curPg": "1",
+      "page_label": "1b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/101_tuc_bien_thu_pages/page_001.html",
+      "raw_html_sha256": "ef3b9581b48a720a3485b5d75ce8a9bc4d1821a3deaea0b51c8728424df4c190"
+    },
+    {
+      "curPg": "2",
+      "page_label": "2a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/101_tuc_bien_thu_pages/page_002.html",
+      "raw_html_sha256": "08a35145179e17e77869c8b7475b799d306bc65e6a721421c9a345cedfca922d"
+    },
+    {
+      "curPg": "3",
+      "page_label": "2b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/101_tuc_bien_thu_pages/page_003.html",
+      "raw_html_sha256": "2f9ddd53bf33535ce2ed67b80d4d6b5fa11e2ddf74ebcc82a93569fc13da39ca"
+    },
+    {
+      "curPg": "4",
+      "page_label": "3a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/101_tuc_bien_thu_pages/page_004.html",
+      "raw_html_sha256": "6c097343ddeff39b4c49b5acf97791b20d54931e9799c362f24d1026dfc4c502"
+    },
+    {
+      "curPg": "5",
+      "page_label": "3b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/101_tuc_bien_thu_pages/page_005.html",
+      "raw_html_sha256": "1c38088c3008d8880843c6ca02c8cad57008aeda1154d9529b4fa6060fb2d6ec"
+    },
+    {
+      "curPg": "6",
+      "page_label": "4a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/101_tuc_bien_thu_pages/page_006.html",
+      "raw_html_sha256": "916777d84fd623496016e81eeb6996cbe1011ba40aa44239ea6308d9476b6468"
+    },
+    {
+      "curPg": "7",
+      "page_label": "4b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/101_tuc_bien_thu_pages/page_007.html",
+      "raw_html_sha256": "84478eed44a12ca5ed946ba7c7493d8d8217c8eea9d52a409e9203f5a12b68e8"
+    },
+    {
+      "curPg": "8",
+      "page_label": "5a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/101_tuc_bien_thu_pages/page_008.html",
+      "raw_html_sha256": "3d8454985b7958eb63d5800fdf39080a3a05441ae133964298058f7cb4d03b48"
+    },
+    {
+      "curPg": "9",
+      "page_label": "5b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/101_tuc_bien_thu_pages/page_009.html",
+      "raw_html_sha256": "a1fbd5ae8408b0ec61614559d199e2fb1bb89a2f7e0d81fec0045b6af18f2408"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "大越史記續編書",
+      "folio_ref": "[1a*1*1]",
+      "phien_am_raw": "Đại Việt sử kí tục biên thư."
+    },
+    {
+      "lzh_raw": "國史何為而作也盖史以記事為主",
+      "folio_ref": "[1a*2*1]",
+      "phien_am_raw": "Quốc sử hà vi nhi tác dã? Cái sử dĩ kí sự vi chủ."
+    },
+    {
+      "lzh_raw": "有一代之治必有一代之史",
+      "folio_ref": "[1a*2*15]",
+      "phien_am_raw": "Hữu nhất đại chi trị, tất hữu nhất đại chi sử."
+    },
+    {
+      "lzh_raw": "而史之載筆持論甚嚴如黼黻至治與日月而並明铁鉞亂賊與秋霜而俱厲",
+      "folio_ref": "[1a*3*8]",
+      "phien_am_raw": "Nhi sử chi tải bút trì luận thậm nghiêm, như phủ phất chí trị dữ nhật nguyệt nhi tịnh minh, thiết việt loạn tặc dữ thu sương nhi cụ lệ."
+    },
+    {
+      "lzh_raw": "善者知可以為法惡者知可以為戒䦕係治體不為不多",
+      "folio_ref": "[1a*5*2]",
+      "phien_am_raw": "Thiện giả tri khả dĩ vi pháp, ác giả tri khả dĩ vi giới, quan hệ trị thể bất vi bất đa."
+    },
+    {
+      "lzh_raw": "故有爲而作也",
+      "folio_ref": "[1a*6*6]",
+      "phien_am_raw": "Cố hữu vi nhi tác dã."
+    },
+    {
+      "lzh_raw": "粤自我國繼天地之開闢鴻庞氏首出御世歷至國朝黎恭皇有君有臣有體統其政治之得失世道之隆汚禮樂之興󰲝人物之賢否莫不僃載於史𱏺之中",
+      "folio_ref": "[1a*6*12]+[1b*1*1]",
+      "phien_am_raw": "Việt tự ngã quốc kế thiên địa chi khai tịch, Hồng Bàng thị thủ xuất ngự thế, lịch chí quốc triều Lê Cung Hoàng, hữu quân hữu thần, hữu thể thống, kì chính trị chi đắc thất, thế đạo chi long ô, lễ nhạc chi hưng phế, nhân vật chi hiền phủ, mạc bất bị tải ư sử sách chi trung."
+    },
+    {
+      "lzh_raw": "試嘗考之昔翰林院學士兼國史院監修黎文休承陳太宗之命編大越史記自趙武帝至李昭皇及修史官潘孚先奉皇朝仁宗命續編大越史記自陳太宗至明人還國",
+      "folio_ref": "[1b*1*6]",
+      "phien_am_raw": "Thí thường khảo chi: Tích Hàn lâm viện học sĩ kiêm Quốc sử viện giám tu Lê Văn Hưu, thừa Trần Thái Tông chi mệnh, biên Đại Việt sử kí, tự Triệu Vũ Đế chí Lí Chiêu Hoàng, cập tu sử quan Phan Phu Tiên, phụng Hoàng triều Nhân Tông mệnh, tục biên Đại Việt sử kí, tự Trần Thái Tông chí Minh nhân hoàn quốc."
+    },
+    {
+      "lzh_raw": "其抑揚大義已昭昭於史筆之公論矣",
+      "folio_ref": "[1b*5*2]",
+      "phien_am_raw": "Kì ức dương đại nghĩa, dĩ chiêu chiêu ư sử bút chi công luận hĩ."
+    },
+    {
+      "lzh_raw": "迨聖宗淳皇帝稟睿智之資厲英雄之志拓土開疆創法定制尤䏻留意史籍",
+      "folio_ref": "[1b*5*17]",
+      "phien_am_raw": "Đãi Thánh Tông Thuần Hoàng Đế, lẫm duệ trí chi tư, lệ anh hùng chi chí, thác thổ khai cương, sáng pháp định chế, vưu năng lưu ý sử tịch."
+    },
+    {
+      "lzh_raw": "乃於洪德十年間命禮部左侍郎兼國子監司業吳士連纂修大越史記全書",
+      "folio_ref": "[1b*7*11]",
+      "phien_am_raw": "Nãi ư Hồng Đức thập niên gian, mệnh Lễ bộ tả thị lang kiêm Quốc tử giám tư nghiệp Ngô Sĩ Liên, toản tu Đại Việt sử kí toàn thư."
+    },
+    {
+      "lzh_raw": "繼以襄翼帝於洪順三年命兵部尙書兼國子監司業兼史官都總裁武𲽸撰大越通鑑述自鴻庞氏至十二使君别為外紀自丁先皇至國朝太祖髙皇帝大定天下𥘉年為本紀",
+      "folio_ref": "[1b*9*5]+[2a*1*1]",
+      "phien_am_raw": "Kế dĩ Tương Dực Đế ư Hồng Thuận tam niên, mệnh Binh bộ Thượng thư kiêm Quốc tử giám tư nghiệp kiêm Sử quan đô tổng tài Vũ Quỳnh, soạn Đại Việt Thông Giám, thuật tự Hồng Bàng thị chí Thập nhị sứ quân, biệt vi ngoại kỉ, tự Đinh Tiên Hoàng chí Quốc triều Thái Tổ Cao Hoàng Đế đại định thiên hạ sơ niên vi bản kỉ."
+    },
+    {
+      "lzh_raw": "其筆削大法又炳炳於史筆之徵㫖矣",
+      "folio_ref": "[2a*4*17]",
+      "phien_am_raw": "Kì bút tước đại pháp, hựu bính bính ư sử bút chi trưng chỉ hĩ."
+    },
+    {
+      "lzh_raw": "至於洪順六年又命少保禮部尙書東閣大學士兼國子監祭酒知經筵事󰦛書伯黎嵩𢮪大越通鑑總論可謂篤志於史學而其是非亦不䏻逃於公議矣",
+      "folio_ref": "[2a*5*13]",
+      "phien_am_raw": "Chí ư Hồng Thuận lục niên, hựu mệnh Thiếu bảo Lễ bộ thượng thư Đông các đại học sĩ kiêm Quốc tử giám tế tửu tri Kinh diên sự Đôn thư bá Lê Tung, soạn Đại Việt Thông Giám Tổng Luận, khả vị đốc chí ư sử học, nhi kì thị phi diệc bất năng đào ư công nghị hĩ."
+    },
+    {
+      "lzh_raw": "暨光紹五年又命禮部尙書史官副都總裁知昭文舘秀林局鄧鳴謙作詠史詩集亦可謂䏻求諷詠於詩而考見其得失矣",
+      "folio_ref": "[2a*9*1]+[2b*1*1]",
+      "phien_am_raw": "Kị Quang Thiệu ngũ niên, hựu mệnh Lễ bộ Thượng thư Sử quan phó đô tổng tài tri Chiêu văn quán Tú lâm cục Đặng Minh Khiêm tác Vịnh Sử Thi Tập, diệc khả vị năng cầu phúng vịnh ư thi, nhi khảo kiến kì đắc thất hĩ."
+    },
+    {
+      "lzh_raw": "由是而觀編集國史者屢至再四但未刊板頒布致傳録錯繆不䏻無亥豕魚魯之失",
+      "folio_ref": "[2b*2*13]",
+      "phien_am_raw": "Do thị nhi quan biên tập quốc sử giả lũ chí tái tứ, đán vị khan bản ban bố, trí truyền lục thác mậu bất năng vô \"hợi- thỉ, ngư- lỗ\" chi thất."
+    },
+    {
+      "lzh_raw": "若不委之板正何以洗相沿之故習㢤",
+      "folio_ref": "[2b*4*10]",
+      "phien_am_raw": "Nhược bất uỷ chi bản chính, hà dĩ tẩy tương duyên chi cố tập tai."
+    },
+    {
+      "lzh_raw": "欽惟皇上陛下嗣守丕基率循大卞日與大元帥掌國政尙師西王整飭紀綱作興文教專委欽差節制各處水步諸營兼總政柄太尉宜國公鄭根典司政本講求治理深知夫史乃正當時之名分示來世之勸懲",
+      "folio_ref": "[2b*5*7]+[3a*1*1]",
+      "phien_am_raw": "Khâm duy: Hoàng thượng bệ hạ tự thủ phỉ cơ, suất tuần đại biện, nhật dữ Đại nguyên soái chưởng quốc chính thượng sư Tây Vương chỉnh sức kỉ cương, tác hưng văn giáo, chuyên uỷ Khâm sai tiết chế các xứ thuỷ bộ chư dinh kiêm Tổng chính bính Thái uý Nghi quốc công Trịnh Căn điển tư chính bản, giảng cầu trị lí, thâm tri phù, sử nãi chính đương thời chi danh phận, thị lai thế chi khuyến trừng."
+    },
+    {
+      "lzh_raw": "於是渙起宸斷紬繹書史特命臣與左侍郎臣楊㵆右侍郎臣胡士揚臣阮國櫆臣鄧公瓆寺卿臣阮公壁東各神裴廷貟侍書臣陶公正待制臣吳珪府尹臣阮廷正給事中臣阮公弼翰林臣阮曰庶臣武惟斷等訂改國史自洪庞氏至恭皇紀义命續編自荘宗裕帝至神宗淵皇帝萬慶年間述為成書鋟梓頒行",
+      "folio_ref": "[3a*2*11]+[3b*1*1]",
+      "phien_am_raw": "Ư thị hoán khởi Thần đoạn trừu dịch thư sử, đặc mệnh thần dữ Tả thị lang thần Dương Hạo, Hữu thị lang thần Hồ Sĩ Dương, thần Nguyễn Quốc Khôi, thần Đặng Công Chất, Tự khanh thần Nguyễn Công Bích, Đông các thần Bùi Đình Viên, Thị thư thần Đào Công Chính, Đãi chế thần Ngô Khuê, Phủ doãn thần Nguyễn Đình Chính, Cấp sự trung thần Nguyễn Công Bật, Hàn lâm thần Nguyễn Viết Thứ, thần Vũ Duy Đoán đẳng, đính cải quốc sử tự Hồng Bàng thị chí Cung Hoàng kỉ, nghĩa mệnh tục biên tự Trang Tông Dụ Đế chí Thần Tông Uyên Hoàng đế, Vạn Khánh niên gian, thuật vi thành thư, tẩm tử ban hành."
+    },
+    {
+      "lzh_raw": "臣等自知󰔹線其才甕天其見目不業侯萬軸骨不世南秘書其才又出於黎鄧諸君子之下安敢馳鶩於數千載之上以僃補綴者㢤",
+      "folio_ref": "[3b*1*18]",
+      "phien_am_raw": "Thần đẳng tự tri miệt tuyến kì tài, ủng thiên kì kiến, mục bất Nghiệp hầu vạn trục, cốt bất Thế Nam bí thư, kì tài hựu xuất ư Lê Đặng chư quân tử chi hạ, an cảm trì vụ ư sổ thiên tải chi thượng, dĩ bị bổ xuyết giả tai."
+    },
+    {
+      "lzh_raw": "然既叨承成命不敢以淺拙辭",
+      "folio_ref": "[3b*4*15]",
+      "phien_am_raw": "Nhiên kí thao thừa thành mệnh, bất cảm dĩ thiển chuyết từ."
+    },
+    {
+      "lzh_raw": "因共加蒐獵間見抄録遺舛字義蹇澁乃推尋意義之中補輯一二使讀者易曉非敢妄為附會臆説",
+      "folio_ref": "[3b*5*9]",
+      "phien_am_raw": "Nhân cộng gia sưu liệp, gian kiến sao lục di suyễn, tự nghĩa kiển sáp, nãi suy tầm ý nghĩa chi trung, bổ tập nhất nhị, sử độc giả dị hiểu, phi cảm vọng vi phụ hội ức thuyết."
+    },
+    {
+      "lzh_raw": "又摭取自洪庞氏至吳使君題曰大越史記外紀全書自丁先皇至我國朝太祖髙皇帝為本紀全書並依如前史臣吳士連武瓊等之所着述也",
+      "folio_ref": "[3b*7*12]+[4a*1*1]",
+      "phien_am_raw": "Hựu chích thủ tự Hồng Bàng thị chí Ngô sứ quân, đề viết Đại Việt sử kí ngoại kỉ toàn thư; tự Đinh Tiên Hoàng chí ngã quốc triều Thái Tổ Cao Hoàng Đế vi Bản kỉ toàn thư, tịnh y như tiền sử thần Ngô Sĩ Liên, Vũ Quỳnh đẳng chi sở trước thuật dã."
+    },
+    {
+      "lzh_raw": "其自國朝太宗至恭皇則因前書所載題曰本紀實録",
+      "folio_ref": "[4a*2*11]",
+      "phien_am_raw": "Kì tự Quốc triều Thái Tông chí Cung Hoàng, tắc nhân tiền thư sở tải, đề viết Bản kỉ thực lục."
+    },
+    {
+      "lzh_raw": "又參究登柄野史及畧取當時所献各遺編述自國朝庄宗裕皇帝至神宗淵皇帝增入國史命曰大𧻗史記本紀續編",
+      "folio_ref": "[4a*4*1]",
+      "phien_am_raw": "Hựu tham cứu Đăng Bính dã sử, cập lược thủ đương thời sở hiến các di biên, thuật tự Quốc triều Trang Tông Dụ Hoàng Đế chí Thần Tông Uyên Hoàng Đế, tăng nhập quốc sử, mệnh viết Đại Việt sử kí bản kỉ tục biên."
+    },
+    {
+      "lzh_raw": "總分爲二十三卷",
+      "folio_ref": "[4a*8*1]",
+      "phien_am_raw": "Tổng phân vi nhị thập tam quyển."
+    },
+    {
+      "lzh_raw": "凣所續編其繋年之下非正統者及北朝年號皆两行分註",
+      "folio_ref": "[4a*8*8]",
+      "phien_am_raw": "Phàm sở tục biên, kì hệ niên chi hạ phi chính thống giả, cập Bắc triều niên hiệu, giai lưỡng hành phân chú."
+    },
+    {
+      "lzh_raw": "與夫凣例所書一遵前史書式",
+      "folio_ref": "[4a*9*13]+[4b*1*1]",
+      "phien_am_raw": "Dữ phu phàm lệ sở thư, nhất tuân tiền sử thư thức."
+    },
+    {
+      "lzh_raw": "皆所以尊正統而黜僭偽𱑏大綱而昭監戒耳",
+      "folio_ref": "[4b*1*7]",
+      "phien_am_raw": "Giai sở dĩ tôn chính thống nhi truất tiếm nguỵ, cử đại cương nhi chiêu giám giới nhĩ."
+    },
+    {
+      "lzh_raw": "間或字義之未精句法之未當幸賴博洽諸君子補正之使人知是史之作其言正治亦古史之尙書其寓褒貶亦魯史之春秋𱝅有補於治道有裨於風教是亦考正之一助云",
+      "folio_ref": "[4b*2*7]",
+      "phien_am_raw": "Gian hoặc tự nghĩa chi vị tinh, câu pháp chi vị đáng, hạnh lại bác hiệp chư quân tử bổ chính chi, sử nhân tri thị sử chi tác, kì ngôn chính trị diệc cổ sử chi Thượng Thư, kì ngụ bao biếm diệc Lỗ sử chi Xuân Thu; thứ hữu bổ ư trị đạo, hữu bì ư phong giáo, thị diệc khảo chính chi nhất trợ vân."
+    },
+    {
+      "lzh_raw": "旹景治三年歳在乙巳仲秋節榖日",
+      "folio_ref": "[4b*6*3]+[5a*4*1]",
+      "phien_am_raw": "Thời, Cảnh Trị tam niên, tuế tại Ất Tị, trọng thu tiết, cốc nhật."
+    },
+    {
+      "lzh_raw": "賜戊辰科同進士出身參從吏部尙書兼東閣大𭓇士少保燕郡公臣范公著奉編",
+      "folio_ref": "[5a*8*1]",
+      "phien_am_raw": "Tứ Mậu Thìn khoa đồng Tiến sĩ xuất thân, Tham tụng Lại bộ Thượng thư kiêm Đông các đại học sĩ, Thiếu bảo, Yên quận công, thần Phạm Công Trứ phụng biên."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "ĐẠI VIỆT SỬ KÝ TỤC BIÊN THƯ  Vì sao mà làm quốc sử? Vì sử chủ yếu là để ghi chép sự việc. Có chính trị của một đời tất phải có sử của một đời. Mà ngòi bút chép sử giữ nghị luận rất nghiêm, ca ngợi đời thịnh thì sáng tỏ ngang với mặt trời mặt trăng, lên án kẻ loạn tặc thì gay gắt như sương thu lạnh buốt. Người thiện biết có thể bắt chước, người ác biết có thể tự răn, quan hệ đến việc chính trị không phải là không nhiều. Cho nên làm sử là cốt để cho được như thế.  Kể từ khi nước ta nối tiếp sự mở mang của trời đất, họ Hồng Bàng bắt đầu ra trị đời, trải đến Lê Cung Hoàng của quốc triều, có vua , có tôi, có thể thống, chính trị hay dở, thế đạo thịnh suy, lễ nhạc dựng bỏ, nhân vật hiền kém, không việc gì không chép đủ ở trong sử sách. Từng thử khảo xét: Xưa Hàn lâm viện học sĩ kiêm Quốc sử viện giám tu Lê Văn Hưu vâng mệnh Trần Thái Tông soạn sách Đại Việt Sử Ký từ Triệu Vũ Đế đến Lý Chiêu hoàng, và Sử quan tu sử là Phan Phu Tiên vâng mệnh Nhân Tông của bản triều chép nối Đại Việt Sử Ký từ Trần Thái Tông đến khi người Minh về nước. Thế là nghĩa lớn khen chê đã rõ rệt ở lời công luận của sử bút. Kịp đến Thánh Tông Thuần Hoàng Đế, bẩm tính trí tuệ, hăng chí anh hùng, khai thác đất đai, mở mang bờ cõi, lập phép tắc, định chế độ, lại rất lưu ý sử sách. Khoảng năm Hồng Đức thứ 10 [1479], sai Lễ bộ hữu thị lang kiêm Quốc sử giám tư nghiệp Ngô Sĩ Liên biên soạn Đại Việt Sử Ký toàn thư. Tiếp đến Tương Dực Đế năm Hồng Thuận thứ 3 [1511], sai Binh bộ thượng thư kiêm Quốc tử giám tư nghiệp kiêm Sử quan đô tổng tài Vũ Quỳnh soạn Đại Việt Thông Giám, chép từ Hồng Bàng thị đến Mười hai sứ quân tách riêng làm Ngoại Kỷ, từ Đinh Tiên Hoàng đến năm đầu Thái Tổ Cao Hoàng Đế bản triều đại định thiên hạ làm Bản Kỷ. Phép lớn về việc chép hay bỏ lại được thể hiện rõ trong ý chỉ tinh vi của sử bút. Đến năm Hồng Thuận thứ 6 [1514], lại sai thiếu bảo Lễ bộ thượng thư Đông các đại học sĩ kiêm Quốc tử giám tế tửu tri Kinh diên sự là Đôn Thư bá Lê Tung soạn bài Đại Việt Thông Giám Tổng Luận, có thể nói là dốc trí vào sử học mà sự khen chê cũng không thể nào vượt ra ngoài công nghị được. Đến năm Quang Thiệu thứ 5 [1520], lại sai Lễ bộ thượng thư Sử quan phó đô tổng tài tri Chiêu Văn quán Tú lâm cục Đăng Minh Khiêm làm Vịnh Sử Thi Tập, cũng có thể nói là biết tìm ngụ ý khen chê trong thơ mà xem xét việc hay việc dở vậy. Do đó mà xem thì việc biên tập quốc sử đã làm đến ba bốn lần rồi, nhưng vì chưa khắc in để ban bố, dẫn đến truyền chép lầm lẫn, không tránh khỏi những nghĩa sai lạc “hợi-thỉ, ngư-lỗ” [Chú giải]. Nếu không uỷ nhiệm người hiệu chính thì làm thế nào mà rửa bỏ được thói quen lâu ngày theo nhau ấy.  Kính nghĩ: Hoàng thượng bệ hạ[Chú giải] nối giữ nghiệp lớn, noi theo phép lớn, hằng ngày cùng với Đại nguyên suý chưởng quốc chính thượng sư Tây Vương [Trịnh Tạc] chỉnh đốn giường mối, chấn hưng văn giáo, chuyên uỷ cho Khâm sai tiết chế các xứ thuỷ bộ chư doanh kiêm Tổng chính bính thái uý Nghi quốc công Trịnh Căn giứu gốc chính trị, tìm lẽ trị bình, biết sâu sắc rằng, sử là để giữ đúng danh phận thời nay, mà tỏ ý khuyên răn đời sau. Do đó bệ hạ mới quyết định tìm kiếm sử sách, đặc chỉ sai thần cùng với bọn Tả thị lang Dương hạo, Hữu thị lang Hồ Sĩ Dương, Nguyễn Quốc Khôi, Đặng Công Chất, tự khanh Nguyễn Công Bích, Đông các Bùi Đình Viên, Thị thư Đào Công Chính, Đãi chế Ngô Khuê, Phủ doãn Nguyễn Đình Chính, Cấp sự trung Nguyễn Công Bật, Hàn lâm Nguyễn Viết Thứ, Vũ Duy Đoán, khảo đính quốc sử từ Hồng bàng thị cho đến kỷ Cung Hoàng; lại sai chép nối từ Trang Tông Dụ Hoàng Đế [1533] đến khoảng niên hiệu Vạn Khánh [1662] đời Thần Tông Uyên Hoàng Đế, niên thuật thành sách, cho khắc in để ban hành.  Bọn thần tự biết tài năng mỏng manh, kiến thức hẹp hòi, mắt không đọc muôn cuốn sách như Nghiệp hầu [Chú giải], bụng không chứa cả kho sách như Thế Nam[Chú giải], mà tài lại không kém ông Lê [Tung], Đặng [Minh Khiêm], đâu dám rong ruổi trên mấy nghìn năm để chắp vá cho có chuyện. Song đã vâng lời nhận mệnh, không dám lấy cớ vụng về nông cạn mà từ chối. Vì vậy cùng nhau gia công tìm kiếm, gián hoặc thấy chỗ nào sao chép sai sót, chữ nghĩa không thông, thì suy tìm ý nghĩa mà sửa một vài để người đọc rễ hiểu, chứ không dám thêm thắt đoán trừng. Lại trích lấy từ Hồng Bàng thị đến Ngô sứ quân, đề là Đại Việt sử ký ngoại kỷ toàn thư; từ Đinh Tiên Hoàng đến Thái Tổ Cao Hoàng Đế quốc triều ta, đề là Bản kỷ toàn thư, đều theo đúng như các sử thần trước là Ngô Sĩ Liên và Vũ Quỳnh đã trước thuật. Từ Thái Tông đến Cung Hoàng của quốc triều thì nhân theo sách trước đã chép, đề là Bản kỷ thực lục. Lại tham khảo sách Dã sử của Đăng Bính [Chú giải], và lược lấy trong những sách sót mà người đương thời dâng hiến để chép từ quốc triều Trang Tông Dụ Hoàng Đế đến Thần Tông Uyên Hoàng Đế, thêm vào quốc sử, gọi là Đại Việt sử ký bản kỷ tục biên. Tất cả chia làm 23 quyển. Phàm phần tục biên thì dưới chỗ chép năm, nếu là niên hiệu không phải chính thống, cùng là niên hiệu của Bắc triều, thì đều chia ra chứa làm hai dòng. Còn như những điều viết trong phàm lệ thì nhất thiết theo đúng cách thức của sách sử trước. Đó đều là để tôn chính thống mà truất tiếm nghị, nêu lên giường mối lớn mà tỏ rõ gương răn. Hoặc có chỗ nào chữ nghĩa chưa tinh, phép câu chưa đúng, mong các bậc học rộng biết nhiều sủa chữa lại cho, để mọi người biết rằng bộ sử này làm ra , nói về chính trị thì cũng như sách cổ sử Thượng thư, mà ngụ ý khen chê thì cũng như sách Xuân Thu sử nước Lỗ; ngõ hầu bổ sung cho trị đạo, giúp ích cho phong hoá, đó cũng là giúp cho sự khảo chính một phần nào vậy.",
+    "Niên hiệu Cảnh Trị thứ 3 [1665] năm Ất Tỵ, trọng thu tháng 11, ngày lành.   Tứ Mậu Thìn khoa [1628] đồng tiến sĩ xuất thân, Tham tụng Lại bộ thượng thư kiêm Đông các đại học sĩ, Thiếu bảo, Yên quận công, thần Phạm Công Trứ vâng mệnh biên soạn."
+  ]
+}

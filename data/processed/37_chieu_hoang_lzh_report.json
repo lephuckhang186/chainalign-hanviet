@@ -1,0 +1,24 @@
+{
+  "doc_id": "dvsktt_37_chieu_hoang",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_ly/37_chieu_hoang.json",
+  "total_loaded": 44,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 44,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 7,
+  "unique_rare_cjk_sample": [
+    "㨿",
+    "䦕",
+    "𠤷",
+    "𡸈",
+    "𥘉",
+    "𫢋",
+    "𱝅"
+  ],
+  "pua_char_count": 0,
+  "pua_unique_count": 0,
+  "pua_unique_sample": []
+}

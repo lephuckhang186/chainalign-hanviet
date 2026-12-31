@@ -1,0 +1,171 @@
+{
+  "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+  "slug": "102-Ngoai-ky-toan-thu",
+  "title": "Ngoại kỷ toàn thư",
+  "page_title": "Ngoại kỷ toàn thư tự [ 6 trang ]",
+  "hierarchy": [
+    "Quyển Thủ"
+  ],
+  "section": "Quyển Thủ",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/102-Ngoai-ky-toan-thu?uiLang=vn",
+  "total_pages_crawled": 6,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "1a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/102_ngoai_ky_toan_thu_pages/page_000.html",
+      "raw_html_sha256": "28e556d39e50dfc45bb804e61290105a18d768094236beef2b6fc8104e4d6bf1"
+    },
+    {
+      "curPg": "1",
+      "page_label": "1b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/102_ngoai_ky_toan_thu_pages/page_001.html",
+      "raw_html_sha256": "73d7c8ecdce0dd24d2fc9e686e2b1f74a959f651fc4b010c2187f506a613d88f"
+    },
+    {
+      "curPg": "2",
+      "page_label": "2a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/102_ngoai_ky_toan_thu_pages/page_002.html",
+      "raw_html_sha256": "7feb33339154b9feec34dbb5ab00dfab67b87b3d10aa0b9faafe6db025561609"
+    },
+    {
+      "curPg": "3",
+      "page_label": "2b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/102_ngoai_ky_toan_thu_pages/page_003.html",
+      "raw_html_sha256": "f098f14defcb4be91cc263753928b51340c11cfefc1b3395774a59c26240a6fe"
+    },
+    {
+      "curPg": "4",
+      "page_label": "3a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/102_ngoai_ky_toan_thu_pages/page_004.html",
+      "raw_html_sha256": "5a09de80a62f09f82808ffa14b4affc52f87ce76c5eab34a87e60259efa56a94"
+    },
+    {
+      "curPg": "5",
+      "page_label": "3b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/102_ngoai_ky_toan_thu_pages/page_005.html",
+      "raw_html_sha256": "91f48a1800a72b4cb86a3ada4dccb5c37fbbae9297e743afc7ad023c1da24439"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "大越史記外紀全書",
+      "folio_ref": "[1a*1*1]",
+      "phien_am_raw": "Đại Việt sử kí ngoại kỉ toàn thư."
+    },
+    {
+      "lzh_raw": "史以記事也而事之得失為将來之鑒戒",
+      "folio_ref": "[1a*2*1]",
+      "phien_am_raw": "Sử dĩ kí sự dã, nhi sự chi đắc thất vi tương lai chi giám giới."
+    },
+    {
+      "lzh_raw": "古者列國各有史如魯之春秋晉之擣杌楚之乘是已大越居五嶺之南乃天限南北也",
+      "folio_ref": "[1a*2*17]",
+      "phien_am_raw": "Cổ giả, liệt quốc các hữu sử, như Lỗ chi Xuân Thu, Tấn chi Đào Ngột, Sở chi Thặng, thị dĩ, Đại Việt cư Ngũ Lĩnh chi Nam, nãi thiên hạn Nam - Bắc dã."
+    },
+    {
+      "lzh_raw": "其始祖出於神農氏之後乃天啟真主也所以䏻與北朝各帝一方焉",
+      "folio_ref": "[1a*4*15]",
+      "phien_am_raw": "Kì thuỷ tổ xuất ư Thần Nông thị chi hậu, nãi thiên khải chân chủ dã, sở dĩ năng dữ Bắc triều các đế nhất phương yên."
+    },
+    {
+      "lzh_raw": "奈史籍闕於紀載而事實出於傳聞文涉恠誕事或遺忘以至謄寫之失真紀録之繁冗徒為嵬目将何鑒焉",
+      "folio_ref": "[1a*6*6]",
+      "phien_am_raw": "Nại sử tịch khuyết ư kỉ tải, nhi sự thực xuất ư truyền văn, văn thiệp quái đản, sự hoặc di vong, dĩ chí đằng tả chi thất chân, kỉ lục chi phồn nhũng, đồ vi ngôi mục, tương hà giám yên."
+    },
+    {
+      "lzh_raw": "至陳太宗始命學士黎文休重修自趙武帝以下至李招皇初年",
+      "folio_ref": "[1a*8*12]+[1b*1*1]",
+      "phien_am_raw": "Chí Trần Thái Tông thuỷ mệnh học sĩ Lê Văn Hưu trùng tu, tự Triệu Vũ Đế dĩ hạ chí Lý Chiêu Hoàng sơ niên."
+    },
+    {
+      "lzh_raw": "本朝仁宗又命修史潘孚先續編自陳太宗以下至明人睘國皆以大越史記名",
+      "folio_ref": "[1b*1*6]",
+      "phien_am_raw": "Bản triều Nhân Tông hựu mệnh tu sử Phan Phu Tiên, tục biên tự Trần Thái Tông dĩ hạ chí Minh nhân hoàn quốc, giai dĩ Đại Việt sử kí danh."
+    },
+    {
+      "lzh_raw": "然後歷代事蹟彰可鑒",
+      "folio_ref": "[1b*3*11]",
+      "phien_am_raw": "Nhiên hậu lịch đại sự tích chương chương khả giám."
+    },
+    {
+      "lzh_raw": "文休陳時大手筆也孚先聖朝故老人也皆奉詔編其本國之史旁蒐遺史會輯成書史後之覽者無遺憾焉可也",
+      "folio_ref": "[1b*4*3]",
+      "phien_am_raw": "Văn Hưu Trần thời đại thủ bút dã, Phu Tiên Thánh triều cố lão nhân dã, giai phụng chiếu biên kì bản quốc chi sử, bàng sưu di sử, hội tập thành thư, sử hậu chi lãm giả, vô di hám yên khả dã."
+    },
+    {
+      "lzh_raw": "而記志猶有未僃義例猶有未當文字猶有未安讀者不能無憾焉",
+      "folio_ref": "[1b*6*16]",
+      "phien_am_raw": "Nhi kí chí do hữu vị bị, nghĩa lệ do hữu vị thường, văn tự do hữu vị an, độc giả bất năng vô hám yên."
+    },
+    {
+      "lzh_raw": "獨胡宗鷟越史綱目有作書事慎重而有法評事切當而不冗殆亦庶幾",
+      "folio_ref": "[1b*8*6]",
+      "phien_am_raw": "Độc Hồ Tông Thốc Việt sử cương mục hữu tác, thư sự thận trọng nhi hữu pháp, phê sự thiết đáng nhi bất nhũng, đãi diệc thứ cơ."
+    },
+    {
+      "lzh_raw": "然而兵火之後其書不傳",
+      "folio_ref": "[1b*9*16]+[2a*1*1]",
+      "phien_am_raw": "Nhiên nhi binh hoả chi hậu, kì thư bất truyền."
+    },
+    {
+      "lzh_raw": "盖成之至難",
+      "folio_ref": "[2a*1*8]",
+      "phien_am_raw": "Cái thành chi chí nan."
+    },
+    {
+      "lzh_raw": "意若有待",
+      "folio_ref": "[2a*1*13]",
+      "phien_am_raw": "Ý nhược hữu đãi."
+    },
+    {
+      "lzh_raw": "皇上中興崇儒重道儒典考文廼於光順年間詔求也史及家人所藏古今傳記悉令奏進以僃參考",
+      "folio_ref": "[2a*2*1]",
+      "phien_am_raw": "Hoàng thượng Trung hưng, sùng nho trọng đạo, thuần điển khảo văn, nãi ư Quang Thuận niên gian, chiếu cầu dã sử, cập gia nhân sở tàng cổ kim truyền kí, tất lệnh Tấu tiến, dĩ bị tham khảo."
+    },
+    {
+      "lzh_raw": "又命儒臣討論編次臣前在史院嘗預焉及再入也而其書已上進藏之東閤莫得之見",
+      "folio_ref": "[2a*5*7]",
+      "phien_am_raw": "Hựu mệnh nho thần thảo luận biên thứ, thần tiền tại Sử viện thường dự yên, cập tái nhập dã, nhi kì thư dĩ Thượng tiến tàng chi Đông các, mạc đắc chi kiến."
+    },
+    {
+      "lzh_raw": "竊自惟念幸祭明時漸無補報輙不自揆取先正二書校正編摩增入外紀一卷凣若干卷名曰大越史記全書",
+      "folio_ref": "[2a*7*11]",
+      "phien_am_raw": "Thiết tự duy niệm: hạnh tế minh thời, tiềm vô bổ báo, triếp bất tự quỹ, thủ tiên chính nhị thư, hiệu chính biên ma, tăng nhập Ngoại Kỉ nhất quyển, phàm nhược can quyển, danh viết Đại Việt Sử Kí Toàn Thư."
+    },
+    {
+      "lzh_raw": "事有遺忘者補之例有未當者正之文有未安者改之間有𦎍惡可以勸懲者贅鄙見於其後",
+      "folio_ref": "[2a*9*17]+[2b*1*1]",
+      "phien_am_raw": "Sự hữu di vong giả bổ chi, lệ hữu vị đáng giả chính chi, văn hữu vị an giả cải chi, gian hữu thiện ác khả dĩ khuyên trừng giả, chuế bỉ kiến ư kì hậu."
+    },
+    {
+      "lzh_raw": "極知僭妄罪無所逃然職在當為不敢以才識謭陋為辭",
+      "folio_ref": "[2b*2*17]",
+      "phien_am_raw": "Cực tri tiếm vọng, tội vô sở đào, nhiên chức tại đương vi, bất cảm dĩ tài thức tiễn lậu vi từ."
+    },
+    {
+      "lzh_raw": "謹編定成書留之史舘",
+      "folio_ref": "[2b*4*3]",
+      "phien_am_raw": "Cẩn biên định thành thư, lưu chi Sử quán."
+    },
+    {
+      "lzh_raw": "雖未能公是於萬年猶足資󰏲考之一助云",
+      "folio_ref": "[2b*4*12]",
+      "phien_am_raw": "Tuy vị năng công thị ư vạn niên, do túc tư kê khảo chi nhất trợ vân."
+    },
+    {
+      "lzh_raw": "洪德十年歳在己亥冬至節",
+      "folio_ref": "[3a*3*1]",
+      "phien_am_raw": "Hồng Đức thập niên, tuế tại Kỉ Hợi, Đông chí tiết."
+    },
+    {
+      "lzh_raw": "賜大寶壬戌科同進士禮部右侍郎朝列大夫兼兼史官修𢮪吳士連序",
+      "folio_ref": "[3a*8*1]",
+      "phien_am_raw": "Tứ Đại Bảo Nhâm Tuất khoa, đồng Tiến sĩ, Lễ bộ Hữu thị lang, Triều liệt đại phu kiêm Quốc tử giám Tư nghiệp, kiêm Sử quan tu soạn, Ngô Sĩ Liên tự."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "Bài tựa Sách Đại Việt Sử Ký Ngoại Kỷ Toàn Thư  Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau. Đời xưa các nước, nước nào cũng có sử, như Xuân thu của nước Lỗ[Chú giải], Đào Ngột của nước Tấn[Chú giải], Thặng của nước Sở[Chú giải] đều là sách sử. Nước Đại Việt ở phía nam Ngũ Lĩnh, thế là trời đã phân chia giới hạn Nam – Bắc. Thuỷ tổ chủa ta là dòng dõi họ Thần Nông, thế là trời sinh chân chúa, có thể cùng với Bắc triều mỗi bên làm đế một phương. Nhưng vì thiếu sử sách biên chép mà sự thực đều nghe truyền miệng, lời ghi có phần quái đản, sự việc có khi quên sót, cho đến có khi viết chữ không đúng, ghi chép rườm rà, chỉ làm loạn mắt, còn dùng làm gương sao được. Đến đời Trần Thái Tông mới sai học sĩ Lê Văn Hưu soạn lại từ Triệu Vũ Đế trở xuống đến năm đầu Lý Chiêu Hoàng. Bản triều vua Nhân Tông lại sai quan tu sử Phan Phu Tiên chép nối từ Trần Thái Tông trở xuống đến khi người Minh về nước [1427], đều gọi là sách Đại Việt Sử Ký. Từ đó về sau sự tích các triều đại mới rõ ràng có thể xem được.  Văn Hưu là đại thủ bút thời Trần, Phu Tiên là bậc cố lão của thánh triều ta, đều vâng chiếu biên soạn lịch sử của nước ta, tìm thêm các sách sử còn sót lại, gom hợp thành sách để cho người xem đời sau không có gì phải tiếc nữa là được. Song ghi chép còn có chỗ chưa đủ, nghĩa lệ còn có chỗ chưa đáng, văn tự còn có chỗ chưa ổn; người không khỏi có chỗ còn chưa vừa ý. Riêng có bộ Đại Sử Cương Mục của Hồ Tông Thốc[Chú giải] làm là ghi chép sự việc thận trọng mà có phương pháp, bình luận sự việc thiết đáng mà không rườm rà, cũng gần hy vọng được. Nhưng sau khi binh lửa, sách ấy không truyền. Như vậy hoàn thành bộ sử thật rất khó. Ý như còn chờ [đến ngày nay]. Hoàng thượng[Chú giải] trung hưng cơ nghiệp, sùng nho trọng đạo, chăm sóc sách vở, khảo xét văn chương, khoảng năm Quang Thuận [1460 – 1469] xuống chiếu tìm kiếm dã sử và các truyện ký xưa nay, do các tư nhân cất giữ, đều ra lệnh dâng cả lên để sẵn tham khảo. Lại sai các nho thần thảo luận biên sắp, thần lúc trước ở Sử viện, đã được dự vào việc ấy. Đến khi thần lại vào Sử viện thì sách ấy đã dâng lên chứa ở Đông các, không được trông thấy nữa.  Trộm nghĩ rằng: may gặp thời trong sáng, thẹn không chút báo đền, bèn không tự lượng sức mình, lấy hai bộ sách của tiên hiền ra hiệu chính, biên soạn lại, thêm vào một quyển Ngoại Kỷ, tất cả gồm mấy quyển, lấy tên là Đại Việt Sử Ký Toàn Thư. Có việc nào quên sót thì bổ sung thêm, lệ nào chưa thoả đáng thì cải chính lại; văn có chỗ nào chưa ổn thì đổi đi, thỉnh thoảng gặp những việc thiện ác có thể khuyên răn được thì góp thêm ý kiến quê mùa ở sau. Thần rất biết như thế là càn bậy, lạm phép, tội không trốn được, nhưng chức phận phải làm, không dám lấy tài chức nông cạn, bỉ lậu mà từ chối được. Kính cẩn biên dịch thành sách, lưu ở Sử quán. Tuy chưa thể nhận định công bằng lời phải trái cho muôn năm, song cũng có thể giúp đỡ đôi chút cho việc tra cứu vậy.",
+    "Niên hiệu Hồng Đức thứ 10 [1479], năm Kỷ Hợi, tiết Đông chí.  Tứ Đại Bảo Nhâm Tuất khoa [1442] đồng Tiến sĩ, Lễ bộ Hữu thị lang, Triều liệt đại phu kiêm Quốc tử giám tư nghiệp, kiêm Sử quan tu soạn, Ngô Sĩ Liên đề tựa."
+  ]
+}

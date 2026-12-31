@@ -1,0 +1,652 @@
+{
+  "doc_id": "dvsktt_101_tuc_bien_thu",
+  "N_source_sentences": 32,
+  "M_target_sentences": 32,
+  "total_src_chars": 1135,
+  "total_tgt_chars": 5594,
+  "corpus_char_ratio_r": 0.2029,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記續編書",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000001",
+      "prov_raw_locator": "seg:1([1a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "國史何為而作也盖史以記事為主",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000002",
+      "prov_raw_locator": "seg:2([1a*2*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "有一代之治必有一代之史",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000003",
+      "prov_raw_locator": "seg:3([1a*2*15])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "而史之載筆持論甚嚴如黼黻至治與日月而並明铁鉞亂賊與秋霜而俱厲",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000004",
+      "prov_raw_locator": "seg:4([1a*3*8])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "善者知可以為法惡者知可以為戒䦕係治體不為不多",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000005",
+      "prov_raw_locator": "seg:5([1a*5*2])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "故有爲而作也",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000006",
+      "prov_raw_locator": "seg:6([1a*6*6])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "粤自我國繼天地之開闢鴻庞氏首出御世歷至國朝黎恭皇有君有臣有體統其政治之得失世道之隆汚禮樂之興󰲝人物之賢否莫不僃載於史𱏺之中",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000007",
+      "prov_raw_locator": "seg:7([1a*6*12]+[1b*1*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "試嘗考之昔翰林院學士兼國史院監修黎文休承陳太宗之命編大越史記自趙武帝至李昭皇及修史官潘孚先奉皇朝仁宗命續編大越史記自陳太宗至明人還國",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000008",
+      "prov_raw_locator": "seg:8([1b*1*6])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其抑揚大義已昭昭於史筆之公論矣",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000009",
+      "prov_raw_locator": "seg:9([1b*5*2])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "迨聖宗淳皇帝稟睿智之資厲英雄之志拓土開疆創法定制尤䏻留意史籍",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000010",
+      "prov_raw_locator": "seg:10([1b*5*17])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃於洪德十年間命禮部左侍郎兼國子監司業吳士連纂修大越史記全書",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000011",
+      "prov_raw_locator": "seg:11([1b*7*11])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "繼以襄翼帝於洪順三年命兵部尙書兼國子監司業兼史官都總裁武𲽸撰大越通鑑述自鴻庞氏至十二使君别為外紀自丁先皇至國朝太祖髙皇帝大定天下𥘉年為本紀",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000012",
+      "prov_raw_locator": "seg:12([1b*9*5]+[2a*1*1])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其筆削大法又炳炳於史筆之徵㫖矣",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000013",
+      "prov_raw_locator": "seg:13([2a*4*17])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至於洪順六年又命少保禮部尙書東閣大學士兼國子監祭酒知經筵事󰦛書伯黎嵩𢮪大越通鑑總論可謂篤志於史學而其是非亦不䏻逃於公議矣",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000014",
+      "prov_raw_locator": "seg:14([2a*5*13])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "暨光紹五年又命禮部尙書史官副都總裁知昭文舘秀林局鄧鳴謙作詠史詩集亦可謂䏻求諷詠於詩而考見其得失矣",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000015",
+      "prov_raw_locator": "seg:15([2a*9*1]+[2b*1*1])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "由是而觀編集國史者屢至再四但未刊板頒布致傳録錯繆不䏻無亥豕魚魯之失",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000016",
+      "prov_raw_locator": "seg:16([2b*2*13])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "若不委之板正何以洗相沿之故習㢤",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000017",
+      "prov_raw_locator": "seg:17([2b*4*10])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "欽惟皇上陛下嗣守丕基率循大卞日與大元帥掌國政尙師西王整飭紀綱作興文教專委欽差節制各處水步諸營兼總政柄太尉宜國公鄭根典司政本講求治理深知夫史乃正當時之名分示來世之勸懲",
+      "char_len": 82,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000018",
+      "prov_raw_locator": "seg:18([2b*5*7]+[3a*1*1])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "於是渙起宸斷紬繹書史特命臣與左侍郎臣楊㵆右侍郎臣胡士揚臣阮國櫆臣鄧公瓆寺卿臣阮公壁東各神裴廷貟侍書臣陶公正待制臣吳珪府尹臣阮廷正給事中臣阮公弼翰林臣阮曰庶臣武惟斷等訂改國史自洪庞氏至恭皇紀义命續編自荘宗裕帝至神宗淵皇帝萬慶年間述為成書鋟梓頒行",
+      "char_len": 121,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000019",
+      "prov_raw_locator": "seg:19([3a*2*11]+[3b*1*1])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "臣等自知󰔹線其才甕天其見目不業侯萬軸骨不世南秘書其才又出於黎鄧諸君子之下安敢馳鶩於數千載之上以僃補綴者㢤",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000020",
+      "prov_raw_locator": "seg:20([3b*1*18])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然既叨承成命不敢以淺拙辭",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000021",
+      "prov_raw_locator": "seg:21([3b*4*15])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "因共加蒐獵間見抄録遺舛字義蹇澁乃推尋意義之中補輯一二使讀者易曉非敢妄為附會臆説",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000022",
+      "prov_raw_locator": "seg:22([3b*5*9])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又摭取自洪庞氏至吳使君題曰大越史記外紀全書自丁先皇至我國朝太祖髙皇帝為本紀全書並依如前史臣吳士連武瓊等之所着述也",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000023",
+      "prov_raw_locator": "seg:23([3b*7*12]+[4a*1*1])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其自國朝太宗至恭皇則因前書所載題曰本紀實録",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000024",
+      "prov_raw_locator": "seg:24([4a*2*11])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又參究登柄野史及畧取當時所献各遺編述自國朝庄宗裕皇帝至神宗淵皇帝增入國史命曰大𧻗史記本紀續編",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000025",
+      "prov_raw_locator": "seg:25([4a*4*1])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "總分爲二十三卷",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000026",
+      "prov_raw_locator": "seg:26([4a*8*1])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "凣所續編其繋年之下非正統者及北朝年號皆两行分註",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000027",
+      "prov_raw_locator": "seg:27([4a*8*8])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "與夫凣例所書一遵前史書式",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000028",
+      "prov_raw_locator": "seg:28([4a*9*13]+[4b*1*1])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "皆所以尊正統而黜僭偽𱑏大綱而昭監戒耳",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000029",
+      "prov_raw_locator": "seg:29([4b*1*7])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "間或字義之未精句法之未當幸賴博洽諸君子補正之使人知是史之作其言正治亦古史之尙書其寓褒貶亦魯史之春秋𱝅有補於治道有裨於風教是亦考正之一助云",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000030",
+      "prov_raw_locator": "seg:30([4b*2*7])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "旹景治三年歳在乙巳仲秋節榖日",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000031",
+      "prov_raw_locator": "seg:31([4b*6*3]+[5a*4*1])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賜戊辰科同進士出身參從吏部尙書兼東閣大𭓇士少保燕郡公臣范公著奉編",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_lzh_original_000032",
+      "prov_raw_locator": "seg:32([5a*8*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "ĐẠI VIỆT SỬ KÝ TỤC BIÊN THƯ Vì sao mà làm quốc sử?",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vì sử chủ yếu là để ghi chép sự việc.",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có chính trị của một đời tất phải có sử của một đời.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mà ngòi bút chép sử giữ nghị luận rất nghiêm, ca ngợi đời thịnh thì sáng tỏ ngang với mặt trời mặt trăng, lên án kẻ loạn tặc thì gay gắt như sương thu lạnh buốt.",
+      "char_len": 161,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người thiện biết có thể bắt chước, người ác biết có thể tự răn, quan hệ đến việc chính trị không phải là không nhiều.",
+      "char_len": 117,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho nên làm sử là cốt để cho được như thế.",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kể từ khi nước ta nối tiếp sự mở mang của trời đất, họ Hồng Bàng bắt đầu ra trị đời, trải đến Lê Cung Hoàng của quốc triều, có vua, có tôi, có thể thống, chính trị hay dở, thế đạo thịnh suy, lễ nhạc dựng bỏ, nhân vật hiền kém, không việc gì không chép đủ ở trong sử sách.",
+      "char_len": 271,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từng thử khảo xét: Xưa Hàn lâm viện học sĩ kiêm Quốc sử viện giám tu Lê Văn Hưu vâng mệnh Trần Thái Tông soạn sách Đại Việt Sử Ký từ Triệu Vũ Đế đến Lý Chiêu hoàng, và Sử quan tu sử là Phan Phu Tiên vâng mệnh Nhân Tông của bản triều chép nối Đại Việt Sử Ký từ Trần Thái Tông đến khi người Minh về nước.",
+      "char_len": 302,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế là nghĩa lớn khen chê đã rõ rệt ở lời công luận của sử bút.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kịp đến Thánh Tông Thuần Hoàng Đế, bẩm tính trí tuệ, hăng chí anh hùng, khai thác đất đai, mở mang bờ cõi, lập phép tắc, định chế độ, lại rất lưu ý sử sách.",
+      "char_len": 156,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khoảng năm Hồng Đức thứ 10, sai Lễ bộ hữu thị lang kiêm Quốc sử giám tư nghiệp Ngô Sĩ Liên biên soạn Đại Việt Sử Ký toàn thư.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiếp đến Tương Dực Đế năm Hồng Thuận thứ 3, sai Binh bộ thượng thư kiêm Quốc tử giám tư nghiệp kiêm Sử quan đô tổng tài Vũ Quỳnh soạn Đại Việt Thông Giám, chép từ Hồng Bàng thị đến Mười hai sứ quân tách riêng làm Ngoại Kỷ, từ Đinh Tiên Hoàng đến năm đầu Thái Tổ Cao Hoàng Đế bản triều đại định thiên hạ làm Bản Kỷ.",
+      "char_len": 314,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phép lớn về việc chép hay bỏ lại được thể hiện rõ trong ý chỉ tinh vi của sử bút.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến năm Hồng Thuận thứ 6, lại sai thiếu bảo Lễ bộ thượng thư Đông các đại học sĩ kiêm Quốc tử giám tế tửu tri Kinh diên sự là Đôn Thư bá Lê Tung soạn bài Đại Việt Thông Giám Tổng Luận, có thể nói là dốc trí vào sử học mà sự khen chê cũng không thể nào vượt ra ngoài công nghị được.",
+      "char_len": 281,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến năm Quang Thiệu thứ 5, lại sai Lễ bộ thượng thư Sử quan phó đô tổng tài tri Chiêu Văn quán Tú lâm cục Đăng Minh Khiêm làm Vịnh Sử Thi Tập, cũng có thể nói là biết tìm ngụ ý khen chê trong thơ mà xem xét việc hay việc dở vậy.",
+      "char_len": 228,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Do đó mà xem thì việc biên tập quốc sử đã làm đến ba bốn lần rồi, nhưng vì chưa khắc in để ban bố, dẫn đến truyền chép lầm lẫn, không tránh khỏi những nghĩa sai lạc \"hợi-thỉ, ngư-lỗ\".",
+      "char_len": 183,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu không uỷ nhiệm người hiệu chính thì làm thế nào mà rửa bỏ được thói quen lâu ngày theo nhau ấy.",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kính nghĩ: Hoàng thượng bệ hạ nối giữ nghiệp lớn, noi theo phép lớn, hằng ngày cùng với Đại nguyên suý chưởng quốc chính thượng sư Tây Vương [Trịnh Tạc] chỉnh đốn giường mối, chấn hưng văn giáo, chuyên uỷ cho Khâm sai tiết chế các xứ thuỷ bộ chư doanh kiêm Tổng chính bính thái uý Nghi quốc công Trịnh Căn giứu gốc chính trị, tìm lẽ trị bình, biết sâu sắc rằng, sử là để giữ đúng danh phận thời nay, mà tỏ ý khuyên răn đời sau.",
+      "char_len": 427,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Do đó bệ hạ mới quyết định tìm kiếm sử sách, đặc chỉ sai thần cùng với bọn Tả thị lang Dương hạo, Hữu thị lang Hồ Sĩ Dương, Nguyễn Quốc Khôi, Đặng Công Chất, tự khanh Nguyễn Công Bích, Đông các Bùi Đình Viên, Thị thư Đào Công Chính, Đãi chế Ngô Khuê, Phủ doãn Nguyễn Đình Chính, Cấp sự trung Nguyễn Công Bật, Hàn lâm Nguyễn Viết Thứ, Vũ Duy Đoán, khảo đính quốc sử từ Hồng bàng thị cho đến kỷ Cung Hoàng; lại sai chép nối từ Trang Tông Dụ Hoàng Đế đến khoảng niên hiệu Vạn Khánh đời Thần Tông Uyên Hoàng Đế, niên thuật thành sách, cho khắc in để ban hành.",
+      "char_len": 555,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn thần tự biết tài năng mỏng manh, kiến thức hẹp hòi, mắt không đọc muôn cuốn sách như Nghiệp hầu, bụng không chứa cả kho sách như Thế Nam, mà tài lại không kém ông Lê [Tung], Đặng [Minh Khiêm], đâu dám rong ruổi trên mấy nghìn năm để chắp vá cho có chuyện.",
+      "char_len": 259,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song đã vâng lời nhận mệnh, không dám lấy cớ vụng về nông cạn mà từ chối.",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vì vậy cùng nhau gia công tìm kiếm, gián hoặc thấy chỗ nào sao chép sai sót, chữ nghĩa không thông, thì suy tìm ý nghĩa mà sửa một vài để người đọc rễ hiểu, chứ không dám thêm thắt đoán trừng.",
+      "char_len": 192,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại trích lấy từ Hồng Bàng thị đến Ngô sứ quân, đề là Đại Việt sử ký ngoại kỷ toàn thư; từ Đinh Tiên Hoàng đến Thái Tổ Cao Hoàng Đế quốc triều ta, đề là Bản kỷ toàn thư, đều theo đúng như các sử thần trước là Ngô Sĩ Liên và Vũ Quỳnh đã trước thuật.",
+      "char_len": 248,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ Thái Tông đến Cung Hoàng của quốc triều thì nhân theo sách trước đã chép, đề là Bản kỷ thực lục.",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại tham khảo sách Dã sử của Đăng Bính, và lược lấy trong những sách sót mà người đương thời dâng hiến để chép từ quốc triều Trang Tông Dụ Hoàng Đế đến Thần Tông Uyên Hoàng Đế, thêm vào quốc sử, gọi là Đại Việt sử ký bản kỷ tục biên.",
+      "char_len": 233,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tất cả chia làm 23 quyển.",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phàm phần tục biên thì dưới chỗ chép năm, nếu là niên hiệu không phải chính thống, cùng là niên hiệu của Bắc triều, thì đều chia ra chứa làm hai dòng.",
+      "char_len": 150,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn như những điều viết trong phàm lệ thì nhất thiết theo đúng cách thức của sách sử trước.",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đó đều là để tôn chính thống mà truất tiếm nghị, nêu lên giường mối lớn mà tỏ rõ gương răn.",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hoặc có chỗ nào chữ nghĩa chưa tinh, phép câu chưa đúng, mong các bậc học rộng biết nhiều sủa chữa lại cho, để mọi người biết rằng bộ sử này làm ra, nói về chính trị thì cũng như sách cổ sử Thượng thư, mà ngụ ý khen chê thì cũng như sách Xuân Thu sử nước Lỗ; ngõ hầu bổ sung cho trị đạo, giúp ích cho phong hoá, đó cũng là giúp cho sự khảo chính một phần nào vậy.",
+      "char_len": 363,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Niên hiệu Cảnh Trị thứ 3 năm Ất Tỵ, trọng thu tháng 11, ngày lành.",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_101_tuc_bien_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tứ Mậu Thìn khoa đồng tiến sĩ xuất thân, Tham tụng Lại bộ thượng thư kiêm Đông các đại học sĩ, Thiếu bảo, Yên quận công, thần Phạm Công Trứ vâng mệnh biên soạn.",
+      "char_len": 160,
+      "parent_segment_id": "dvsktt_101_tuc_bien_thu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    }
+  ]
+}

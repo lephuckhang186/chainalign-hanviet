@@ -1,0 +1,1632 @@
+{
+  "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+  "N_source_sentences": 76,
+  "M_target_sentences": 86,
+  "total_src_chars": 1464,
+  "total_tgt_chars": 7933,
+  "corpus_char_ratio_r": 0.1845,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "黎文休曰徵側徵貳以女子一呼而九真日南合浦及嶺外六十五城皆應之其立國稱王易如反掌可見我越形勢足致覇王之業也",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000001",
+      "prov_raw_locator": "seg:1([3a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "惜乎繼趙之後以至吳氏之前千餘年之間男子徒自低頭束手爲北人臣僕曾不愧二徵之女子吁可謂自棄矣",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000002",
+      "prov_raw_locator": "seg:2([3a*3*17])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "右徵女王起庚子終任寅凣三年",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000003",
+      "prov_raw_locator": "seg:3([3a*7*1])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "属東漢紀",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000004",
+      "prov_raw_locator": "seg:4([3a*8*1])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "癸卯四年漢建武春正月十九年",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000005",
+      "prov_raw_locator": "seg:5([3a*9*1])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "徵女王及其妹貳與漢兵拒戰势孤遂皆陷没",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000006",
+      "prov_raw_locator": "seg:6([3a*9*14]+[3b*1*1])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "馬援追擊其餘󰕛都陽等",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000007",
+      "prov_raw_locator": "seg:7([3b*1*10])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至居封縣降之乃立銅柱爲漢極𪽐",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000008",
+      "prov_raw_locator": "seg:8([3b*2*1])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "銅柱相傳在欽州古洞上",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000009",
+      "prov_raw_locator": "seg:9([3b*2*15])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "援有誓云銅柱折交州滅我越人過其下每以石培之遂成丘陵恐其折也唐馬總又建二銅柱於漢故處記著馬德以其爲伏波之裔今未詳所在左右二江合有其一援以西于縣有户三萬三千因請分爲封溪望海二縣漢帝從之",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000010",
+      "prov_raw_locator": "seg:10([3b*3*2])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "援又築蠒江城於封溪",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000011",
+      "prov_raw_locator": "seg:11([3b*6*3])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其城圓如蠒故以爲名",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000012",
+      "prov_raw_locator": "seg:12([3b*6*12])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "我越遂属于漢",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000013",
+      "prov_raw_locator": "seg:13([3b*7*2])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後三年援還",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000014",
+      "prov_raw_locator": "seg:14([3b*7*8])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "土人哀慕徵女王立祠奉事之祠在福祿縣喝江社番禺舊地城亦有之",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000015",
+      "prov_raw_locator": "seg:15([3b*7*13])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰徵氏憤漢守之虐奮臂一呼而我越國統幾乎復合其英雄氣槩𡸈獨於生時建國稱王没後能捍灾禦患",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000016",
+      "prov_raw_locator": "seg:16([3b*9*1]+[4a*1*1])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "凣遭灾傷水旱禱之無不應",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000017",
+      "prov_raw_locator": "seg:17([4a*2*12])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "徵妹亦然",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000018",
+      "prov_raw_locator": "seg:18([4a*3*5])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "蓋女有士行而其雄勇之氣在天地間不以身之没而有餒也",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000019",
+      "prov_raw_locator": "seg:19([4a*3*9])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大丈夫𡸈可不養其剛直正大之氣哉甲辰漢建武二十年",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000020",
+      "prov_raw_locator": "seg:20([4a*4*15])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "自此以後歷漢明帝章帝和帝殤帝安帝凣五世共八十二年惟明帝時南陽人李善守日南以惠愛爲政𢙇來異俗",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000021",
+      "prov_raw_locator": "seg:21([4a*6*9])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "遷九真太守",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000022",
+      "prov_raw_locator": "seg:22([4a*8*14])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丙子漢順帝保永和元年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000023",
+      "prov_raw_locator": "seg:23([4a*9*1])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太守周僘以交州在九圍之外百越之表上表請置方伯",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000024",
+      "prov_raw_locator": "seg:24([4a*9*11]+[4b*1*1])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢帝以僘爲刺史都監郡縣",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000025",
+      "prov_raw_locator": "seg:25([4b*1*10])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁丑漢永和二年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000026",
+      "prov_raw_locator": "seg:26([4b*3*1])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "日南象林蠻古越裳國界區憐等攻郡縣殺長吏",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000027",
+      "prov_raw_locator": "seg:27([4b*3*8])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "交州刺史樊演發州兵及九真兵萬餘人救之兵士憚遠役",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000028",
+      "prov_raw_locator": "seg:28([4b*4*4])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋七月二郡兵反攻府治其𱐬轉盛",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000029",
+      "prov_raw_locator": "seg:29([4b*5*8])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "戊寅漢永和三年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000030",
+      "prov_raw_locator": "seg:30([4b*7*1])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏五月侍御史賈昌與州郡併力討區憐等不克爲所攻圍歲餘兵毂不繼",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000031",
+      "prov_raw_locator": "seg:31([4b*7*8])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢帝召公卿百官及四府椽属問以方畧皆議遣將發荆楊兖豫四萬人赴之",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000032",
+      "prov_raw_locator": "seg:32([4b*8*16]+[5a*1*1])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "李固駁曰荆楊盗賊盤結不散長沙桂陽數被徵發如復擾動必更生患",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000033",
+      "prov_raw_locator": "seg:33([5a*1*8])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "兖豫之人遠赴萬里詔書迫促必𦤶叛亡",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000034",
+      "prov_raw_locator": "seg:34([5a*2*17])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "南州暑濕加以瘴癘致死亡者十必四五",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000035",
+      "prov_raw_locator": "seg:35([5a*3*14])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "遠涉萬李士卒疲勞此至嶺南不復堪鬪",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000036",
+      "prov_raw_locator": "seg:36([5a*4*11])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "軍行日三十里而兖豫去日南九千餘里三百日乃到",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000037",
+      "prov_raw_locator": "seg:37([5a*5*8])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "計人廪五升用米六十萬斛不計將吏驢馬之食",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000038",
+      "prov_raw_locator": "seg:38([5a*6*10])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "設軍所在死亡必󰕛既不足禦敵當復更發",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000039",
+      "prov_raw_locator": "seg:39([5a*7*10])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "此爲刻割腹心以補四肢",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000040",
+      "prov_raw_locator": "seg:40([5a*8*8])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "九真日南相去千里發其吏民猶且弗堪况乃苦四州之卒以赴萬里之難哉前中郎將尹就討益州叛羗益州諺曰虜來尙可尹來殺我",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000041",
+      "prov_raw_locator": "seg:41([5a*8*18]+[5b*1*1])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後就徵還以兵付判州張喬喬因其將吏旬日之間殄滅群道",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000042",
+      "prov_raw_locator": "seg:42([5b*2*14])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "此發將無益之效州郡可任之驗也",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000043",
+      "prov_raw_locator": "seg:43([5b*3*19])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "宜更選有勇畧仁惠可任將帥者以爲刺史太守徙日南吏民北依交趾還募蠻夷使自相攻轉輸金帛以爲其資有能反間致降許以裂土之封",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000044",
+      "prov_raw_locator": "seg:44([5b*4*14])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "前并州刺史祝良性勇决張喬前在益州有破虜之功皆可任用",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000045",
+      "prov_raw_locator": "seg:45([5b*7*13])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "四府必從固議",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000046",
+      "prov_raw_locator": "seg:46([5b*8*19])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "即拜良爲九真太守喬爲交州刺史",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000047",
+      "prov_raw_locator": "seg:47([5b*9*6])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "喬至開誠慰諭󰕛皆降服",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000048",
+      "prov_raw_locator": "seg:48([6a*1*1])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "良單車到九真示以威信降者數萬人",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000049",
+      "prov_raw_locator": "seg:49([6a*1*11])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "甲申漢建康元年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000050",
+      "prov_raw_locator": "seg:50([6a*3*1])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋八月漢帝崩",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000051",
+      "prov_raw_locator": "seg:51([6a*3*8])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月日南復攻燒郡邑",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000052",
+      "prov_raw_locator": "seg:52([6a*3*15])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "九真刺史夏方招降者而撫諭之",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000053",
+      "prov_raw_locator": "seg:53([6a*4*4])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "尋轉桂陽太守以劉藻代之",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000054",
+      "prov_raw_locator": "seg:54([6a*4*17])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "庚子漢桓帝志元嘉二年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000055",
+      "prov_raw_locator": "seg:55([6a*6*1])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十一月九真郡人復屯據日南󰕛轉強盛",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000056",
+      "prov_raw_locator": "seg:56([6a*6*11])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時夏方已徙桂陽太守因復拜爲刺史",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000057",
+      "prov_raw_locator": "seg:57([6a*7*5])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "方威惠素著及至日南眾聚萬餘人相率諸方降",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000058",
+      "prov_raw_locator": "seg:58([6a*8*1])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "戊午漢灵帝宏光和元年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000059",
+      "prov_raw_locator": "seg:59([6a*9*1])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏四月州人及烏滸蠻久爲亂牧守周喁不能禦州人梁龍等因之起兵攻破郡縣有眾數萬人",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000060",
+      "prov_raw_locator": "seg:60([6a*9*11]+[6b*1*1])"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辛酉漢光和四年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000061",
+      "prov_raw_locator": "seg:61([6b*3*1])"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢帝使蘭陵令會󰏲上󰔄人朱儁救喁",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000062",
+      "prov_raw_locator": "seg:62([6b*3*8])"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "道過本鄕募家兵及所調兵五千從两道入",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000063",
+      "prov_raw_locator": "seg:63([6b*4*2])"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先使人觀虚實宣揚威德以震動其心既而土郡兵逼進殺梁龍降者數萬人",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000064",
+      "prov_raw_locator": "seg:64([6b*4*19])"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "甲子漢中平元年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000065",
+      "prov_raw_locator": "seg:65([6b*7*1])"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "州人屯兵執刺史周喁殺之遣人請闕數喁罪狀",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000066",
+      "prov_raw_locator": "seg:66([6b*7*8])"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢帝聞之詔精選能吏",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000067",
+      "prov_raw_locator": "seg:67([6b*8*6])"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "有司進東郡聊城人賈琮以爲刺史",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000068",
+      "prov_raw_locator": "seg:68([6b*8*15])"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "琮初爲御史",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000069",
+      "prov_raw_locator": "seg:69([6b*9*10])"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先是爲刺史者以其地有明珠翠羽犀象玳瑁異香美材之物率無清行財計盈給輙求遷代故吏民皆叛之",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000070",
+      "prov_raw_locator": "seg:70([6b*9*15]+[7a*1*1])"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及琮到部訊其叛狀僉曰前政賦歛深刻百姓莫不困乏京師遙遠無所告訴民不聊生故相聚以拒之非真叛也",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000071",
+      "prov_raw_locator": "seg:71([7a*2*17])"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "琮乃遣人分行慰諭使各安其業招撫流亡蠲復賦歛",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000072",
+      "prov_raw_locator": "seg:72([7a*5*4])"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "於是誅爲苛虐之魁首者簡良吏守諸郡縣",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000073",
+      "prov_raw_locator": "seg:73([7a*6*6])"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "百姓以安街巷爲之歌曰賈父來晚使我先反",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000074",
+      "prov_raw_locator": "seg:74([7a*7*4])"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "今見清平不敢復反",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000075",
+      "prov_raw_locator": "seg:75([7a*8*3])"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "琮任事三年徵拜議郎使李進代之李進我交州人",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_lzh_original_000076",
+      "prov_raw_locator": "seg:76([7a*8*11])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lê Văn Hưu nói: Trưng Trắc, Trưng Nhị là đàn bà, hô một tiếng mà các quận Cửu Chân, Nhật Nam, Hợp Phố, cùng 65 thành ở Lĩnh Ngoại đều hưởng ứng, việc dựng nước xưng vương dễ như trở bàn tay, có thể thấy hình thế đất Việt ta đủ dựng được nghiệp bá vương.",
+      "char_len": 253,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiếc rằng nối sau họ Triệu cho đến trước họ Ngô, trong khoảng hơn nghìn năm, bọn đàn ông chỉ cúi đầu bó tay, làm tôi tớ cho người phương Bắc, há chẳng xấu hổ với hai chị em họ Trưng là đàn bà hay sao?",
+      "char_len": 200,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ôi!",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có thể gọi là tự vứt bỏ mình vậy.",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trở lên là Trưng Nữ Vương, bắt đầu từ năm Canh Tý đến năm Nhâm Dần thì hết, tất cả 3 năm [40-42].",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KỶ THUỘC ĐÔNG HÁN.",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Mão, [Trưng Vương, năm thứ 4],, (Hán Kiến Vũ năm thứ 19).",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, Trưng Nữ Vương cùng em gái là Nhị chống cự lại với quân nhà Hán, thế cô, đều thua chết.",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mã Viện đuổi theo đánh quân còn sót là bọn Đô Dương.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến huyện Cư Phong thì [bọn Đô Dương] đầu hàng, [Viện] bèn dựng cột đồng làm giới hạn cuối cùng của nhà Hán.",
+      "char_len": 108,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Cột đồng tương truyền ở trên động Cổ Lâu châu Khâm.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Viện có câu thề: \"Cột đồng gãy thì Giao Châu diệt\".",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người Việt ta đi qua dưới cột ấy, thường lấy đá chất vào, thành như gò đống, vì sợ cột ấy gãy.",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mã Tổng nhà Đường lại dựng hai cột đồng ở chỗ cũ của nhà Hán ghi công đức của Mã Viện để tỏ ra mình là dòng dõi của Phục Ba, nay chưa rõ ở chỗ nào.",
+      "char_len": 147,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hai sông Tả Giang, Hữu Giang mỗi nơi có một cột).",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Viện thấy huyện Tây Vu có 3 vạn 3 nghìn hộ, xin chia làm hai huyện Phong Kê và Vọng Hải, vua Hán nghe theo.",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Viện lại đắp thành Kiển Giang ở huyện Phong Khê.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thành đắp tròn như hình cái kén, cho nên lấy [chữ Kiển] làm tên.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nước Việt ta lại thuộc vào nhà Hán.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ba năm sau, Viện trở về.",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người địa phương thương mến Trưng Nữ Vương, làm đền thờ phụng (đền ở xã Hát Giang, huyện Phúc Lộc, ở đất cũ thành Phiên Ngung cũng có).",
+      "char_len": 135,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "quốc thống nước ta cơ hồ được khôi phục, khí khái anh hùng há chỉ lúc sống dựng nước xưng vương, mà sau khi chết còn có thể chống ngăn tai hoạ.",
+      "char_len": 143,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phàm gặp những việc tai ương hạn lụt, đến cầu đảo không việc gì là không linh ứng.",
+      "char_len": 82,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cả bà Trưng em cũng thế.",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vì là đàn bà mà có đức hạnh kẻ sĩ, cái khí hùng dũng trong khoảng trời đất không vì thân chết mà kém đi.",
+      "char_len": 104,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn đại trượng phu há chẳng nên nuôi lấy cái khí phách cương trực chính đại ấy ư?",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáp Thìn,, (Hán Kiến Vũ năm thứ 20).",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đây về sau, trải các đời Hán Minh Đế, Chương Đế, Hoà Đế, Thượng Đế, An Đế, gồm 5 đời, cộng 82 năm, duy thời Minh Đế có Lý Thiện người huyện Nam Dương làm Tháu thú Nhật Nam, làm việc chính sự có ân huệ yên dân, khiến cho người khác phong tục cũng mến chuộng tìm đến.",
+      "char_len": 268,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau Thiện đổi làm Thái thú Cửu Chân.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bính Tý,, (Hán Thuận Đế Bảo, Vĩnh Hoà năm thứ 1).",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái thú Chu Xưởng cho là Giao Châu ở ngoài chín châu, ở rìa Bách Việt, dâng biểu xin đặt phương bá.",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán để cho Xưởng làm Thứ sử, cai quản các quận huyện.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Sửu,, (Hán Vĩnh Hoà năm thứ 2).",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người man ở huyện Tượng Lâm, quận Nhật Nam (ở địa giới nước Việt Thường xưa), là bọn Khu Liên đánh phá quận huyện, giết trưởng lại.",
+      "char_len": 131,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thứ sử Giao Châu là Phàn Diễn đem quân châu và quân Cửu Chân hơn vạn người đi cứu ứng, nhưng quân lính ngại đi xa.",
+      "char_len": 114,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 7, quân hai quận làm phản đánh phủ trị, thế chuyển thành mạnh.",
+      "char_len": 77,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mậu Dần,, (Hán Vĩnh Hoà năm thứ 3).",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 5, Thị ngự sử Giả Xương cùng với các châu quận hợp sức đánh bọn Khu Liên không được, bị Khu Liên vây đánh hơn một năm, binh lương không thể tiếp tế được.",
+      "char_len": 167,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán gọi các công khanh và thuộc lại bốn phủ để hỏi phương lược, các quan đều bàn nên sai tướng phát 4 vạn quân của bốn châu Kinh, Dương, Duyện, Dự đi đánh.",
+      "char_len": 159,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lý Cổ bác đi, nói rằng: \"Các châu Kinh, Dương giặc cướp tụ họp chưa tan; Trường Sa, Quế Dương đã nhiều lần bị thu thuế bắt lính, nay lại làm rối động, ắt lại sinh hoạ nữa.",
+      "char_len": 171,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người các châu Duyện, Dự phải đi xa muôn dặm, chiếu thư thúc bách, tất phải bỏ trốn.",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nam Châu thì trời nắng nực, ẩm thấp lại thêm lam chướng dịch lệ, 10 phần phải chết đến 4, 5 phần.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đường xa muôn dặm, quân lính mỏi mệt, đến lúc tới Lĩnh Nam thì đã không kham nổi chiến đấu.",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân đi mỗI ngày 30 dặm mà Duyện, Dự cách quận Nhật Nam hơn 9 nghìn dặm, phải 3 trăm ngày mới đến.",
+      "char_len": 98,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tính lương một người ăn mỗI ngày 5 thăng, thì phải dùng đến 60 vạn hộc gạo, đó là không kể lương thực của tướng lại và lừa ngựa.",
+      "char_len": 128,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đặt quân ở đấy, chết chóc tất nhiều, đã không đủ quân chống giặc, lại phải bắt thêm.",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế là xẻo cắt lòng bụng để chắp vá cho chân tay.",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cửu Chân và Nhật Nam chỉ cách nhau 1 nghìn dặm, lại dân ở đó đi đánh còn không kham nổi, huống chi lại làm khổ quân lính ở bốn châu để cứu nạn xa muôn dặm?",
+      "char_len": 155,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước đây Trung lang tướng Doãn Tựu đánh người Khương làm phản ở Ích Châu, người Ích Châu có ngạn ngữ rằng: \"Lỗ lai thượng khả, Doãn lai sát ngã\" (Giặc đến còn khá, Doãn đến chết ta).",
+      "char_len": 183,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau Tựu bị đòi về, đem quân giao cho Phán châu là Trương Kiều, Kiều vẫn dùng tướng lại của Tựu, chỉ trong khoảng mười hôm, diệt hết giặc cướp.",
+      "char_len": 142,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế là bằng chứng tỏ rằng sai tướng đi là vô ích, mà châu quận có thể dùng được.",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay nên chọn người nào có dũng lược nhân huệ, có thể làm tướng suý được, cho làm Thứ sử, Thái thú, dời lại dân ở Nhật Nam đến nương dựa vào quận Giao Chỉ ở Bắc, trở lại chiêu mộ người Man Di, khiến họ đánh lẫn nhau, chuyển vận hàng lụa đến để cấp cho, kẻ nào có thể phản gián dụ hàng thì cắt đất phong cho.",
+      "char_len": 306,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thứ sử Tính Châu trước là Chúc Lương dũng mãnh quyết đoán, Trương Kiều trước ở Ích Châu có công phá giặc, đều có thể dùng được.",
+      "char_len": 127,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bốn phủ đều theo lời bàn của Cố.",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn cho Lương làm Thái thú Cửu Chân, Kiều làm Thứ sử Giao Châu.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kiều đến nơi, lấy lòng thành thật dỗ bảo, dân chúng đều hàng phục.",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lương đi một xe đến Cửu Chân, tỏ rõ uy tín, người ra hàng đến vài vạn.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáp Thân,, (Hán Kiến Khang năm thứ 1).",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 8, vua Hán mất.",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, người Nhật Nam lại đánh đốt quận ấp.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thứ sử Cửu Chân là Hạ Phương gọi những kẻ ra hàng dỗ bảo họ.",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau Phương đổi làm Thái thú Quế Dương, lấy Lưu Tảo thay.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Canh Tý, (Hán Hoàn Đế Chí, Nguyên Gia năm thứ 2).",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 11, người quận Cửu Chân lại đóng giữ quận Nhật Nam, quân chúng trở nên mạnh hơn.",
+      "char_len": 96,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi ấy Hạ Phương đã đổi làm Thái thú Quế Dương, lại giao cho làm Thứ sử.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phương vốn có tiếng về uy đức, khi đến Nhật Nam, dân chúng tụ họp hơn vạn người đem nhau đến đầu hàng Phương.",
+      "char_len": 109,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mậu Ngọ,, (Hán Linh Đế Hoành, Quang Hoà năm thứ 1).",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 4, người trong châu và bọn Man Ô Hử làm loạn đã lâu, mục thú là Chu Ngung không ngăn được, người châu là bọn Lương Long nhân đấy dấy binh đánh phá quận huyện, quân đến vài vạn người.",
+      "char_len": 196,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tân Dậu,, (Hán Quang Hoà năm thứ 4).",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán sai Huyện lệnh Lan Lăng là Chu Tuấn, người Thượng Ngu quận Cối Kê, sang cứu Ngung.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đường đi qua quê nhà, Tuấn mộ thêm gia binh cùng với binh đem đi theo cộng 5 nghìn người, theo hai đường tiến vào.",
+      "char_len": 114,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước hết sai xem xét hư thực, tuyên dương uy đức để lay động lòng người rồi quân bảy quận tiến bức, giết được Lương Long, kẻ đầu hàng đến vài vạn người.",
+      "char_len": 153,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáp Tý,, (Hán Trung Bình năm thứ 1).",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đồn binh người châu bắt Thứ sử Chu Ngung giết đi, sai người đến cửa khuyết kể tội trạng của Ngung.",
+      "char_len": 98,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán nghe tâu, xuống chiếu chọn kỹ quan lại có tài.",
+      "char_len": 54,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hữu ty tiến cử Giả Tông là người Liêu thành Đông Quận làm Thứ sử (Tông trước làm Ngự sử).",
+      "char_len": 89,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước đây những người làm Thứ sử thấy đất châu có các thứ ngọc trai, lông trả, tê, voi, đồi mồi, hương lạ, gỗ tốt, nhiều người không liêm khiết, vơ vét của cải cho đầy, rồi lại xin đổi đi, cho nên lại dân đều làm phản cả.",
+      "char_len": 221,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kịp khi Tông đến bộ, xét hỏi tình trạng làm phản, người ta đều nói rằng chính lệnh trước thuế má nặng quá, trăm họ không ai không khốn khổ túng thiếu, Kinh sư thì xa, không biết tố cáo vào đâu, dân không sống nổi, nên tụ họp nhau để chống, chứ không thực sự làm phản.",
+      "char_len": 267,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tông mới sai người chia đi các nơi để khuyên dỗ, khiến đều yên nghiệp làm ăn, dụ dỗ những kẻ lưu vong, tha bớt thuế khoá.",
+      "char_len": 121,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rồi giết kẻ bạo ngược đầu sỏ, chọn quan lại tốt cho giữ quận huyện.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trăm họ được yên, trên đường ngõ người ta có câu rằng: \"Giả phụ lai vãn, sử ngã tiên phản.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kim kiến thanh bình, bất cảm phục bạn\".",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Bố Giả đến muộn, khiến ta phản trước; Nay thấy thanh bình, không dám phản nữa).",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tông coi việc 3 năm, được gọi về làm chức Nghị Lan.",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lý Tiến thay.",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Lý Tiến là người Giao Châu ta).",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_6_ky_thuoc_dong_han_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    }
+  ]
+}

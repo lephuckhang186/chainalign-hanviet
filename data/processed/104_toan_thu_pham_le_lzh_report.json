@@ -1,0 +1,27 @@
+{
+  "doc_id": "dvsktt_104_toan_thu_pham_le",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/quyen_thu/104_toan_thu_pham_le.json",
+  "total_loaded": 48,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 48,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 6,
+  "unique_rare_cjk_sample": [
+    "㨿",
+    "䏻",
+    "䧺",
+    "𧩙",
+    "𭁈",
+    "𱏺"
+  ],
+  "pua_char_count": 3,
+  "pua_unique_count": 3,
+  "pua_unique_sample": [
+    "U+F022B",
+    "U+F05A0",
+    "U+F060A"
+  ]
+}

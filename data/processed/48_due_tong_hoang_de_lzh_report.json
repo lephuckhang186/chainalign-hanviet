@@ -1,0 +1,37 @@
+{
+  "doc_id": "dvsktt_48_due_tong_hoang_de",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/48_due_tong_hoang_de.json",
+  "total_loaded": 136,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 136,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 15,
+  "unique_rare_cjk_sample": [
+    "㓂",
+    "䘮",
+    "𡧸",
+    "𡸈",
+    "𤤻",
+    "𥘉",
+    "𨺻",
+    "𩖀",
+    "𬃑",
+    "𭛁",
+    "𮢶",
+    "𱏺",
+    "𱙘",
+    "𱼫",
+    "𲟏"
+  ],
+  "pua_char_count": 4,
+  "pua_unique_count": 4,
+  "pua_unique_sample": [
+    "U+F0376",
+    "U+F060C",
+    "U+F0C3D",
+    "U+F1D28"
+  ]
+}

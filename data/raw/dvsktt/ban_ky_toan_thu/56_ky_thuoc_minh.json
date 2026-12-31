@@ -1,0 +1,365 @@
+{
+  "doc_id": "dvsktt_56_ky_thuoc_minh",
+  "slug": "56-Ky-thuoc-Minh",
+  "title": "Kỷ Thuộc Minh",
+  "page_title": "Kỷ Thuộc Minh [ 9 trang ]",
+  "hierarchy": [
+    "Bản kỷ toàn thư"
+  ],
+  "section": "Bản kỷ toàn thư",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/56-Ky-thuoc-Minh?uiLang=vn",
+  "total_pages_crawled": 9,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "24b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/56_ky_thuoc_minh_pages/page_000.html",
+      "raw_html_sha256": "a6068950e5d63db9336d00f28fcf5788af4a9b9c9ce57b5eab3c52f5fb07fda5"
+    },
+    {
+      "curPg": "1",
+      "page_label": "25a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/56_ky_thuoc_minh_pages/page_001.html",
+      "raw_html_sha256": "925cbf4aba27b281e48276fe93635558883634e046af657f8a2cf1f7cd7d8f64"
+    },
+    {
+      "curPg": "2",
+      "page_label": "25b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/56_ky_thuoc_minh_pages/page_002.html",
+      "raw_html_sha256": "52ff2d144fa4ed3c0b128017fdd961f8c80ea320ab92926a504ce3d575d2a5cb"
+    },
+    {
+      "curPg": "3",
+      "page_label": "26a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/56_ky_thuoc_minh_pages/page_003.html",
+      "raw_html_sha256": "b0297ecc5642e4cef8f2454b4f9cde5880cb61f6d626a6d03c0790e8d1d4dded"
+    },
+    {
+      "curPg": "4",
+      "page_label": "26b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/56_ky_thuoc_minh_pages/page_004.html",
+      "raw_html_sha256": "32a70dc3f31f6a07c732c2488532e0645563da8ffe6cea827059944c77a2c1b1"
+    },
+    {
+      "curPg": "5",
+      "page_label": "27a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/56_ky_thuoc_minh_pages/page_005.html",
+      "raw_html_sha256": "96c197e8eea9098885ca64177fc112c85bc46f25017c4a65a88bfc46d939a541"
+    },
+    {
+      "curPg": "6",
+      "page_label": "27b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/56_ky_thuoc_minh_pages/page_006.html",
+      "raw_html_sha256": "0b08e9a96ece632251e77e67452668c2051c2fcc62027354522b452d004f3403"
+    },
+    {
+      "curPg": "7",
+      "page_label": "28a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/56_ky_thuoc_minh_pages/page_007.html",
+      "raw_html_sha256": "d3f71b5e0d87a9b27652c8f199078013010bd5e596f8b6f5dd6b06a40ea5f116"
+    },
+    {
+      "curPg": "8",
+      "page_label": "28b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/56_ky_thuoc_minh_pages/page_008.html",
+      "raw_html_sha256": "5056c0eaf912e543306a8a647de07f747c9341c6702fd4ec17e0aeb8c230b691"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "諸臣景異罵賊欲其速殺",
+      "folio_ref": "[24b*1*1]",
+      "phien_am_raw": "chư thần Cảnh Dị mạ tặc dục kì tốc sát."
+    },
+    {
+      "lzh_raw": "阮表數賊罪惡以皆表表可稱者",
+      "folio_ref": "[24b*1*11]",
+      "phien_am_raw": "Nguyễn Biểu số tặc tội ác dĩ giai biểu, biểu khả xưng giả."
+    },
+    {
+      "lzh_raw": "獨胡彦臣奉使辱命已受誅潘僚告賊以國之彊弱雖免死於一時而我太祖髙皇帝又誅之也",
+      "folio_ref": "[24b*2*7]",
+      "phien_am_raw": "Độc Hồ Ngạn Thần phụng sứ nhục mệnh dĩ thụ tru, Phan Liêu cáo tặc dĩ quốc chi cường nhược tuy miễn tử ư nhất thời nhi ngã Thái Tổ Cao Hoàng Đế hựu tru chi dã."
+    },
+    {
+      "lzh_raw": "嗚呼人臣之忠於國者雖死其義無𠧨且流芳於無窮",
+      "folio_ref": "[24b*4*10]",
+      "phien_am_raw": "Ô hô! Nhân thần chi trung ư quốc giả tuy tử kì nghĩa vô cữu thả lưu phương ư vô cùng."
+    },
+    {
+      "lzh_raw": "其不忠皆國者不免於死又遣臭於千載有如此夫属明紀甲午明永樂十二年春正月明張輔沐晟招撫新平順化󰰻分官治與土官同辨事取勘人口攅造户𱏺升華府雖有設官而占城猶有長路占管明但載空名而以〇",
+      "folio_ref": "[24b*5*12]+[25a*1*1]",
+      "phien_am_raw": "Kì bất trung giai quốc giả bất miễn ư tử hựu khiến xú ư thiên tải hữu như thử phu! Thuộc Minh Kỷ Giáp Ngọ, [Minh Vĩnh Lạc thập nhị niên,] xuân chính nguyệt, Minh Trương Phụ Mộc Thạnh chiêu phủ Tân Bình, Thuận Hoá bạt phân quan trị dữ thổ quan đồng biện sự, thủ khám nhân khẩu, toàn tạo hộ sách Thăng Hoa phủ tuy hữu thiết quan nhi Chiêm Thành do hữu trường lộ chiếm quản, Minh đản tải không danh nhi dĩ ."
+    },
+    {
+      "lzh_raw": "京路仕䆠有避賊從重光帝如化州者至是有挈家去老撾者去占城者國人自是尽為明人臣妾矣〇",
+      "folio_ref": "[25a*2*7]",
+      "phien_am_raw": "Kinh lộ sĩ quan hữu tị tặc tòng Trùng Quang Đế như Hoá Châu giả, chí thị hữu khiết gia khứ Lão Oa giả, khứ Chiêm Thành giả, quốc nhân tự thị tận vi Minh nhân thần thiếp hĩ ."
+    },
+    {
+      "lzh_raw": "夏四月明總兵張輔沐晟兵部侍郎陳洽偕重光帝阮帥鄧容還東關",
+      "folio_ref": "[25a*4*11]",
+      "phien_am_raw": "Hạ tứ nguyệt, Minh tổng binh Trương Phụ, Mộc Thạnh Binh bộ thị lang Trần Hiệp giai Trùng Quang Đế, Nguyễn Soái, Đặng Dung hoàn Đông Quan."
+    },
+    {
+      "lzh_raw": "各府州縣官僃禮物圖帳彩旗來賀",
+      "folio_ref": "[25a*6*2]",
+      "phien_am_raw": "Các phủ, châu, huyện, quan bị lễ vật, đồ trướng, thái kì, lai hạ."
+    },
+    {
+      "lzh_raw": "令人送燕京重光帝至途中赴水死",
+      "folio_ref": "[25a*6*16]",
+      "phien_am_raw": "Lệnh nhân tống Yên Kinh, Trùng Quang Đế chí đồ trung phó thuỷ tử."
+    },
+    {
+      "lzh_raw": "帥見重光帝已赴水没日與監守指揮圍棊得慣以棊秤打之墮水死",
+      "folio_ref": "[25a*7*12]",
+      "phien_am_raw": "Soái kiến Trùng Quang Đế dĩ phó thuỷ, một nhật dữ giám thủ chỉ huy vi kì đắc quán dĩ kì xứng đả chi đoạ thuỷ tử."
+    },
+    {
+      "lzh_raw": "帥遂隨入水死",
+      "folio_ref": "[25a*9*3]",
+      "phien_am_raw": "Soái toại tuỳ nhập thuỷ tử."
+    },
+    {
+      "lzh_raw": "國統遂属于明〇",
+      "folio_ref": "[25a*9*9]",
+      "phien_am_raw": "Quốc thống toại thuộc vu Minh ."
+    },
+    {
+      "lzh_raw": "秋七月張輔劄各府州縣凣軍家虜󰱐小厮婦女而迯在各䖏者捉送軍門",
+      "folio_ref": "[25a*9*16]+[25b*1*1]",
+      "phien_am_raw": "Thu thất nguyệt, Trương Phụ tráp các phủ, châu, huyện, phàm quân gia lỗ hoạch tiểu tư, phụ nữ nhi đào tại các xứ giả tróc tống quân môn."
+    },
+    {
+      "lzh_raw": "各官希上司意多捕貧民流移者觧送之",
+      "folio_ref": "[25b*2*9]",
+      "phien_am_raw": "Các quan hi thượng ti ý đa bổ bần dân lưu di giả giải tống chi ."
+    },
+    {
+      "lzh_raw": "八月明張輔沐晟陳洽北還分軍鎮守〇",
+      "folio_ref": "[25b*3*8]",
+      "phien_am_raw": "Bát nguyệt, Minh Trương Phụ, Mộc Thạnh, Trần Hiệp Bắc hoàn, phân quân trấn thủ ."
+    },
+    {
+      "lzh_raw": "九月明黃福榜示各府州縣設立文廟社稷風雲山川無祀等神壇壝時行祭禮〇",
+      "folio_ref": "[25b*4*6]",
+      "phien_am_raw": "Cửu nguyệt, Minh Hoàng Phúc bảng thị các phủ châu huyện, thiết lập Văn miếu, xã tắc, phong vân, sơn xuyên vô tự đẳng thần đàn duy thời hành tế lễ ."
+    },
+    {
+      "lzh_raw": "明禁男女不許剪髮婦女穿短衣長裙化成俗〇",
+      "folio_ref": "[25b*6*2]",
+      "phien_am_raw": "Minh cấm nam nữ bất hứa tiễn phát, phụ nữ xuyên đoản y trường quần, hoá thành tục ."
+    },
+    {
+      "lzh_raw": "冬十月明開設學校及劄訪求儒醫隂陽僧道令府州縣以禮敦請從右參議彭道祥之言也〇",
+      "folio_ref": "[25b*7*3]",
+      "phien_am_raw": "Đông thập nguyệt, Minh khai thiết học hiệu cập tráp phỏng cầu nho, y, âm dương, tăng đạo, lệnh phủ, châu, huyện, dĩ lễ đôn thỉnh, tòng Hữu tham nghị Bành Đạo Tường chi ngôn dã ."
+    },
+    {
+      "lzh_raw": "明開墾田粮桑絲每户一𤱈開爲三𤱈是後勸課户口歲增田每户十𤱈謂每𤱈三髙",
+      "folio_ref": "[25b*9*4]+[26a*1*1]",
+      "phien_am_raw": "Minh khai khẩn điền lương, tang ti, mỗi hộ nhất mẫu khai vi tam mẫu, Thị hậu, khuyến khoá hộ khẩu tuế tăng điền mỗi hộ thập mẫu, [vị mỗi mẫu tam cao."
+    },
+    {
+      "lzh_raw": "十𤱈實三𤱈每𤱈徵粟五升沙洲每户一𤱈徵絲一兩每絲一斤織絹一匹",
+      "folio_ref": "[26a*1*19]",
+      "phien_am_raw": "thập mẫu thực tam mẫu,] Mỗi mẫu trưng túc ngũ thăng, sa châu mỗi hộ nhất mẫu trưng ti nhất lượng, mỗi ti nhất cân chức quyên nhất thất."
+    },
+    {
+      "lzh_raw": "乙未明永樂十三年秋八月明取勘金銀塲起夫淘採及捕白象氽珍珠",
+      "folio_ref": "[26a*4*1]",
+      "phien_am_raw": "Ất Mùi [Minh Vĩnh Lạc thập tam niên,] thu bát nguyệt, Minh thủ khám kim ngân trường khởi phu đào thải, cập bổ bạch tượng, thộn trân châu."
+    },
+    {
+      "lzh_raw": "重税後斂民不聊生",
+      "folio_ref": "[26a*5*7]",
+      "phien_am_raw": "Trọng thuế hậu liễm dân bất liêu sinh."
+    },
+    {
+      "lzh_raw": "海濱盐塲禁民私賣並令内官管閙又設立本塲局使副以分管之",
+      "folio_ref": "[26a*5*15]",
+      "phien_am_raw": "Hải tân diêm trường cấm dân tư mại, tịnh lệnh nội quan quản náo hựu thiết lập bản trường cục sử phó dĩ phân quản chi."
+    },
+    {
+      "lzh_raw": "府州縣置税課司河泊所副使〇",
+      "folio_ref": "[26a*7*5]",
+      "phien_am_raw": "Phủ châu huyện trí thuế khoá ti hà bạc sở phó sứ ."
+    },
+    {
+      "lzh_raw": "明開盐法先令本塲使副督人煎煮每月若干送提舉卑收貯",
+      "folio_ref": "[26a*7*18]",
+      "phien_am_raw": "Minh khai diêm pháp, tiên lệnh bản trường sử phó đốc nhân tiên chử mỗi nguyệt nhược can tống đề cử ti thu trữ."
+    },
+    {
+      "lzh_raw": "内官募商出金領布政勘給大勘合開盐十斤小勘盐合開一斤方得𤼵賣",
+      "folio_ref": "[26a*9*6]+[26b*1*1]",
+      "phien_am_raw": "Nội quan mộ thương xuất kim lĩnh Bố chính khám cấp Đại khám hợp khai diêm thập cân, tiểu khám diêm hợp khai nhất cân, phương đắc phát mại."
+    },
+    {
+      "lzh_raw": "如無同私盐法又禁行人例得盐三碗鹹一堈而已",
+      "folio_ref": "[26b*1*17]",
+      "phien_am_raw": "Như vô đồng tư diêm pháp hựu cấm hành nhân lệ đắc diêm tam oản hàm nhất cương nhi dĩ ."
+    },
+    {
+      "lzh_raw": "九月明黃福差官押路送府州縣儒醫隂陽僧道正身赴燕京除授官職回本衙門管事",
+      "folio_ref": "[26b*3*2]",
+      "phien_am_raw": "Cửu nguyệt, Minh Hoàng Phúc sai quan áp lộ tống phủ châu huyện nho y âm dương tăng đạo chính thân phó Yên Kinh, trừ thụ quan chức hồi bản nha môn quản sự."
+    },
+    {
+      "lzh_raw": "仍令所在官司給與盤費伴送無者懲治沿途應付口粮脚刅〇",
+      "folio_ref": "[26b*4*18]",
+      "phien_am_raw": "Những lệnh sở tại quan ti cấp dữ bàn phí bạn tống vô giả trừng trị duyên đồ ứng phó khẩu lương cước ban ."
+    },
+    {
+      "lzh_raw": "冬十月明總兵張輔復以征虜副将軍來鎮守〇",
+      "folio_ref": "[26b*6*7]",
+      "phien_am_raw": "Đông thập nguyệt, Minh Tổng binh Trương Phụ phục dĩ Chinh lỗ phó tướng quân lai trấn thủ ."
+    },
+    {
+      "lzh_raw": "明開永安萬寧水路設置迎運水驛直至欽州又設馬驛直至横州",
+      "folio_ref": "[26b*7*8]",
+      "phien_am_raw": "Minh khai Vĩnh An, Vạn Ninh thuỷ lộ thiết trí nghênh vận thuỷ dịch trực chí Khâm Châu, hựu thiết mã dịch trực chí Hoành Châu."
+    },
+    {
+      "lzh_raw": "丙申明永樂十四年春正月明起送文武上官耆老赴燕京换總兵劄用部帖黄實授官職保",
+      "folio_ref": "[26b*9*1]+[27a*1*1]",
+      "phien_am_raw": "Bính Thân [Minh Vĩnh Lạc thập tứ niên,] xuân chính nguyệt, Minh khởi tống văn võ thượng quan, kì lão, phó Yên Kinh, hoán Tổng binh tráp dụng bộ thiếp hoàng thực thụ quan chức bảo."
+    },
+    {
+      "lzh_raw": "陞參議阮勛爲左布政使知府梁汝笏杜維忠爲參政",
+      "folio_ref": "[27a*1*15]",
+      "phien_am_raw": "Thăng Tham nghị Nguyễn Huân vi Tả bố chính sứ, Tri phủ Lương Nhữ Hốt, Đỗ Duy Trung vi Tham chính."
+    },
+    {
+      "lzh_raw": "其餘陞知府同知府知州同知州知縣等官",
+      "folio_ref": "[27a*2*18]",
+      "phien_am_raw": "Kì dư thăng Tri phủ, đồng tri phủ, tri châu, đồng tri châu, tri huyện, đẳng quan."
+    },
+    {
+      "lzh_raw": "因賜勑曰昔平定交趾爾充輸誠効義歸心朝廷朕嘉爾誠授以官職",
+      "folio_ref": "[27a*3*17]",
+      "phien_am_raw": "Nhân tứ sắc viết: Tích bình định Giao Chỉ nhĩ sung thâu thành hiệu nghĩa quy tâm triều đình, trẫm gia nhĩ thành thụ dĩ quan chức."
+    },
+    {
+      "lzh_raw": "爾自受命以來能尽心竭力奪忠敵愾勦戮叛逆撫安境土勉脩厥貢職屡加陞賜以彰爾能",
+      "folio_ref": "[27a*5*8]",
+      "phien_am_raw": "Nhĩ tự thụ mệnh dĩ lai, năng tận tâm kiệt lực đoạt trung địch khái tiễu lục phản nghịch phủ an cảnh thổ miễn tu quyết cống chức lũ gia thăng tứ dĩ chương nhĩ năng."
+    },
+    {
+      "lzh_raw": "今詣闕朝貢眷兹誠悃宜用褒嘉",
+      "folio_ref": "[27a*7*8]",
+      "phien_am_raw": "Kim, nghệ khuyết triều cống quyến tư thành khuôn nghi dụng bao gia."
+    },
+    {
+      "lzh_raw": "今特陞爾爲某官",
+      "folio_ref": "[27a*8*3]",
+      "phien_am_raw": "Kim đặc thăng nhĩ vi mỗ quan."
+    },
+    {
+      "lzh_raw": "爾尙益勵忠勤恪脩臣節勞來撫綏俾其民各安生業同享太平之福則上天保之爾茂膺爵禄延及子孫而爾之令名缹諸簡𱏺永匕無窮焉二",
+      "folio_ref": "[27a*8*10]+[27b*1*1]",
+      "phien_am_raw": "Nhĩ thượng ích lệ trung cần khác tu thần tiết lao lai phủ tuy tỉ kì dân các an sinh nghiệp đồng hưởng thái bình chi phúc tắc thượng thiên bảo chi, nhĩ mậu ứng tước lộc diên cập tử tôn nhi, nhĩ chi lệnh danh dao chư giản sách vĩnh chuỷ vô cùng yên ."
+    },
+    {
+      "lzh_raw": "二月明張輔劄閲土軍名数取民户三之一分隷各衛所每户各三丁爲准",
+      "folio_ref": "[27b*2*12]",
+      "phien_am_raw": "Nhị nguyệt, Minh Trương Phụ tráp duyệt thổ quân danh số, thủ dân hộ tam chi nhất phân, lệ các vệ, sở, mỗi hộ các tam đinh vi chuẩn."
+    },
+    {
+      "lzh_raw": "清化以南人丁稀少以二丁為准",
+      "folio_ref": "[27b*4*5]",
+      "phien_am_raw": "Thanh Hoá dĩ Nam nhân đinh hi thiếu, dĩ nhị đinh vi chuẩn."
+    },
+    {
+      "lzh_raw": "非衛所而有要害所亦立堡󱴨以民兵守之〇",
+      "folio_ref": "[27b*4*18]",
+      "phien_am_raw": "Phi vệ sở nhi hữu yếu hại sở diệc lập bảo sách dĩ dân binh thủ chi ."
+    },
+    {
+      "lzh_raw": "秋九月新安縣兵起",
+      "folio_ref": "[27b*5*18]",
+      "phien_am_raw": "Thu cửu nguyệt, Tân An huyện binh khởi."
+    },
+    {
+      "lzh_raw": "張輔平之〇",
+      "folio_ref": "[27b*6*8]",
+      "phien_am_raw": "Trương Phụ bình chi ."
+    },
+    {
+      "lzh_raw": "明招誘前朝舊官假拨軍民衙門辨事轉送燕京留之",
+      "folio_ref": "[27b*6*13]",
+      "phien_am_raw": "Minh chiêu dụ tiền triều cựu quan, giả bạt quân dân nha môn biện sự, chuyển tống Yên Kinh lưu chi."
+    },
+    {
+      "lzh_raw": "奔競之徒素非舊官未得實授官職亦挺身出國内爲之空虚居數年艱苦往匕迯回〇",
+      "folio_ref": "[27b*7*16]",
+      "phien_am_raw": "Bôn cạnh chi đồ tố phi cựu quan vị đắc thực thụ quan chức diệc đĩnh thân xuất, quốc nội vi chi không hư, cư số niên gian khổ vãng chuỷ đào hồi ."
+    },
+    {
+      "lzh_raw": "明起送土吏满九年者留拨在京衙辨事除未满者放回",
+      "folio_ref": "[27b*9*14]+[28a*1*1]",
+      "phien_am_raw": "Minh khởi tống thổ lại mãn cửu niên giả lưu bạt tại kinh nha biện sự, trừ vị mãn giả phóng hồi."
+    },
+    {
+      "lzh_raw": "丁酉明永樂十五年明内官馬騏奏總兵張輔在交趾選取土人壮勇者爲圍子手",
+      "folio_ref": "[28a*2*1]",
+      "phien_am_raw": "Đinh Dậu, [Minh Vĩnh Lạc thập ngũ niên,] Minh nội quan Mã Kì tấu Tổng binh Trương Phụ tại Giao Chỉ tuyển thủ thổ nhân tráng dũng giả vi vi tử thủ."
+    },
+    {
+      "lzh_raw": "明帝疑之召輔還遣豐城侯李彬以總兵征夷将軍代守守",
+      "folio_ref": "[28a*3*11]",
+      "phien_am_raw": "Minh đế nghi chi, triệu Phụ hoàn, khiến Phong Thành hầu Lí Bân dĩ Tổng binh chinh di tướng quân đại thủ ."
+    },
+    {
+      "lzh_raw": "明遣監察御史分司廵按自此始〇",
+      "folio_ref": "[28a*4*16]",
+      "phien_am_raw": "Minh khiến Giám sát ngự sử phân ti, tuần án tự thử thuỷ ."
+    },
+    {
+      "lzh_raw": "明兵部尙書陳洽復賛總兵軍政〇",
+      "folio_ref": "[28a*5*12]",
+      "phien_am_raw": "Minh binh bộ Thượng thư Trần Hiệp phục tán Tổng binh quân chính ."
+    },
+    {
+      "lzh_raw": "明定歲貢儒學生員充國子監府學每年二名州學二年三名縣學一年一名",
+      "folio_ref": "[28a*6*8]",
+      "phien_am_raw": "Minh định tuế cống nho học sinh viên, sung Quốc tử giám, phủ học mỗi niên nhị danh, châu học nhị niên tam danh, huyện học nhất niên nhất danh."
+    },
+    {
+      "lzh_raw": "後又定府學每年一名州學三年二名縣學二年一名",
+      "folio_ref": "[28a*8*2]",
+      "phien_am_raw": "Hậu, hựu định phủ học mỗi niên nhất danh, châu học tam niên nhị danh, huyện học nhị niên nhất danh."
+    },
+    {
+      "lzh_raw": "吏部勘合仰交趾布政按察二司及府州縣官期以明年正月一日到京朝覲不問正佐但在任年深者󰅾首領官吏同去",
+      "folio_ref": "[28a*9*5]+[28b*1*1]",
+      "phien_am_raw": "Lại bộ khám hợp ngưỡng Giao Chỉ Bố chính Án Sát nhị ti, cập phủ châu huyện quan kì dĩ minh niên chính nguyệt, nhất nhật, đáo kinh triều cận, bất vấn chính tá, đản tại nhiệm niên thâm giả, đái thủ lĩnh quan lại đồng khứ."
+    },
+    {
+      "lzh_raw": "仍勘自甲午年七月至本年六月終三年内户口田粮等項造須知𱏺進呈󰏲考",
+      "folio_ref": "[28b*2*16]",
+      "phien_am_raw": "Những khám tự Giáp Ngọ niên thất nguyệt chí bản niên lục nguyệt chung, tam niên nội hộ khẩu điền lương đẳng hạng tạo tu tri sách, tiến trình kê khảo."
+    },
+    {
+      "lzh_raw": "黄福劄令豪富土官阮勛梁汝笏杜維忠杜希望梁士永楊巨覺等並以家人赴燕京報效營造宫殿",
+      "folio_ref": "[28b*4*11]",
+      "phien_am_raw": "Hoàng Phúc tráp lệnh hào phú thổ quan Nguyễn Huân, Lương Nhữ Hốt, Đỗ Duy Trung, Đỗ Hi Vọng, Lương Sĩ Vĩnh, Dương Cự Giác đẳng tịnh dĩ gia nhân phó Yên Kinh báo hiệu doanh tạo cung điện."
+    },
+    {
+      "lzh_raw": "明帝曰遠人𱽇苦優賜遣還",
+      "folio_ref": "[28b*6*15]",
+      "phien_am_raw": "Minh đế viết Viễn nhân gian khổ ưu tứ khiến hoàn."
+    },
+    {
+      "lzh_raw": "大越史記本紀全書卷之九終",
+      "folio_ref": "[28b*9*1]",
+      "phien_am_raw": "Đại Việt Sử Ký Bản Kỷ Toàn Thư quyển chi cửu Chung."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "bề tôi của ngài như Cảnh Dị chửi giặc mong cho chúng giết ngay mình, Nguyễn Biểu kể tội ác của giặc rồi chết, đều là những người đáng ca ngợi cả. Chỉ có Hồ Ngạn Thần đi sứ làm nhục mệnh vua, đã bị giết rồi, Phan Liêu đem tình hìụnh mạnh yếu trong nước đi báo cho giặc, tuy được thoát chết trong một thời, nhưng sau lại bị Thái Tổ Cao Hoàng Đế ta giết chết. Than ôi, người làm tôi trung với nước tuy chết vì nghĩa không có tội gì, mà để lại tiếng thơm mãi mãi, còn bọn bất trung phản quốc, không khỏi tránh khỏi chết, lại còn để tiếng xấu ngàn năm, thực đúng như thế.  KỶ THUỘC MINH.  Giáp Ngọ, [1414], (Minh Vĩnh Lạc năm thứ 12). Mùa xuân, tháng giêng, Trương Phụ và Mộc Thạnh nhà Minh chiêu dụ, vỗ về Tân Bình, Thuận Hoá, chia đặt quan cai trị để cùng làm việc với thổ quan, khám xét nhân khẩu, gộp làm sổ hộ.",
+    "Phủ Thăng Hoa tuy có đặt quan, nhưng Chiêm Thành vẫn có trưởng lộ chiếm giữ cai trị, nên nhà Minh chỉ ghi tên không mà thôi.  Quan lại ở kinh lộ, những ai lánh giặc đi theo Trùng Quang Đế đến Hoá Châu, đến đây người thì mang cả nhà chạy sang nước Lão Qua, người thì chạy sang Chiêm Thành, còn người trong nước từ đấy đều làm thần thiếp cho người Minh cả.  Mùa hạ, tháng 4, tổng binh Trương Phụ, Mộc Thạnh, Binh bộ thị lang Trần Hiệp của nhà Minh đem trùng Quang Đế, Nguyễn Suý và Đặng Dung về Đông Quan. Quan lại các phủ, châu, huyện sắm lễ vật cùng trướng vẽ cờ thêu đến mừng. Sai người giải về Yên Kinh.  Trùng Quang Đế đi đến nửa đường nhảy xuống nước chết. Suý thấy Trùng Quang Đế đã nhảy xuống nước chết, ngày ngày chơi cờ với viên chỉ huy coi giữ mình, thành quen, mới lấy bàn cờ đánh hắn ngã xuống nước chết, Suý cũng nhảy xuống nước chết. Quốc thống từ đấy thuộc về nhà Minh.  Mùa thu, tháng 7, Trương Phụ nhà Minh ra lệnh cho các phủ, châu, huyện, phàn quân nhân bắt được tôi tớ, cùng đàn bà con gái trốn đi xứ khác thì giải về cửa quân. Bọn quan lại chìu ý cấp trên bắt nhiều dân nghèo xiêu tán giải nộp.  Tháng 8, Trương Phụ, Mộc Thạnh và Trần Hiệp trở về bắc, chia quân trấn giữ.  Tháng 9, Hoàng Phúc nhà Minh truyền bảng cho các phủ, châu, huyện dựng Văn Miếu và các đàn thờ thần xã tắc, thần gió, thần mây, thần núi, thần sông và những thần không ai thờ cúng để tế lễ thường xuyên.  Nhà Minh cấm con trai, con gái không được cắt tóc; phụ nữ mặc áo ngắn, quần dài, đồng hoá theo phong tục phương bắc.  Mùa đông, tháng 10, nhà Minh mở học hiệu và sức tìm tòi những người nho học, thầy thuốc, thầy tướng số, nhà sư, đạo sĩ, hạ lệnh cho các phủ, châu, huyện lấy lễ mà thành tân thỉnh mời. Đó là làm theo lời của Hữu tham tri Bành Đạo Trường.  Nhà Minh bắt khai số ruộng và đất trồng dâu, trưng thu lương thực, tơ tằm. Mỗi hộ 1 mẫu thì bắt khai thành 3 mẫu.",
+    "Đến sau xét hộ khẩu tăng hàng năm, định số ruộng mỗi hộ là 10 mẫu (nghĩa là mỗi mẫu chỉ có 3 sào, 10 mẫu thực ra chỉ có 3 mẫu). Mỗi mẫu thu 5 thăng thóc, đất bãi mỗi hộ một mẫu thu 1 lạng tơ, mỗi cân tơ dệt được 1 tấm lụa.  Ất Mùi, [1415], (Minh Vĩnh Lạc năm thứ 13). Mùa thu, tháng 8, nhà Minh khám thu các mỏ vàng, bạc, mộ phụ đãi nhặt vàng bạc và bắt voi trắng, mò trân châu. Thuế khoá nặng, vơ vét nhiều, dân chúng điêu đứng. Bãi muối ven biển cấm dân mua bán riêng, sai nội quan coi giữ cả. Lại đặt chức cục sứ và phó của từng bãi muối để chia nhau trông coi. Các phủ, châu, huyện đêù đặt phó sứ ty Thuế khoá và sở Hà bạc.  Phép lấy muối của nhà Minh: Trước hết sai viên cục sứ và viên phó đốc thúc dân nấu muối, mỗi tháng được bao nhiêu đưa tới ty Đề cử thu giữ. Các viên nội quan mộ người buôn bỏ tiền ra lĩnh giấy khám hợp [Chú giải] của ty Bố chính. Giấy khám hợp lớn thì lấy 10 cân muối, giấy khám hợp nhỏ thì lấy 1 cân rồi mới được đem bán. Nếu không có giấy [giấy khám hợp] thì [xử tội] như luật nấu lậu. Lạ cấm người đi đường, lệ chỉ được đem 3 bát muối và 1 lọ nước mắm thôi.  Tháng 9, Hoàng Phúc nhà Minh sai quan áp giải đích thân những bọn nho học, thầy thuốc, thầy tướng số, nhà sư, đạo sĩ đưa về Yên Kinh trao cho quan chức rồi đưa về các nha môn làm việc. Lại ra lệnh cho các quan ty sở tại cấp cho tiền đi đường và ngưoời bạn tống, nếu không sẽ bị trừng trị; dọc đường phải cấp cơm ăn và tiền đi đường.  Mùa đông, tháng 10, Tổng binh nhà Minh là Trương Phụ giữ chức Chinh lỗ phó tướng quân, lại sang trấn thủ.  Nhà Minh mở đường thuỷ Vĩnh An, Vạn Ninh, đặt trạm đón chuyển đường thuỷ đến thẳng Khân Châu. Lại đặt trạm chạy ngựa đến thẳng Hoành Châu [Chú giải].  Bính Thân, [1416], (Minh Vĩnh Lạc năm thứ 14). Mùa xuân, tháng giêng, nhà Minh bắt đầu đưa những thượng quan văn võ và kỳ lão sang Yên Kinh, đổi trát văn của Tổng binh mà dùng giấy vàng của bộ để thực thụ quan chức. Thăng Tham nhgị Nguyễn Huân làm Tả bố chính sứ; Tri phủ Lương Nhữ Hốt, Đỗ Duy Trung làm Tham chính. Còn lại thì thăng chức Tri phủ, Đồng tri phủ, Tri châu, Đồng tri châu, Tri huyện. Nhân đó, ban sắc rằng:  \"Trước kia bình định Giao Chỉ, các ngươi đã tỏ lòng thành, làm việc nghĩa, lòng hướng về triều đình, trẫm khen ngợi lòng thành của các ngươi mà trao cho quan chức. Từ khi nhận mệnh đến nay, đã biết tận tâm hết sức, hăng hái trung thành, quét diệt phản nghịch, vỗ yên bờ cõi, cố gắng làm tròn chức phận, đã nhiều lần thăng thưởng để biểu dương công trạng của các ngươi. Nay các ngươi đến cửa khuyết triều cống, trẫm xét lòng thành, đánh nên khuyến khích. Nay đặc ân thăng cho các ngươi làm chức mỗ... Các ngươi hãy cố gắng trung thành, cần mẫn hơn nữa, kính cẩn giữ khí tiết của người bề tôi, uý lạo, vỗ về, khiến cho dân chúng đều được yên nghiệp sinh sống, cùng hưởng phúc thái bình thì sẽ được trời che chở, các ngơi sẽ được phúc lộc dồi dào nối đến đời con đời cháu, mà tiếng tốt của các ngươi sẽ lưu truyền trong sử sách, mãi mãi không cùng\".  Tháng 2, Trương Phụ nhà Minh ra lệnh xét duyệt danh số thổ quân, lấy một phần ba số hộ khẩu chia về c1c vệ, sở. Mỗi hộ định mức là 3 đinh. Từ Thanh Hoá trở vào Nam, nhân đinh thưa thớt, định mức là 2 đinh. Chỗ nào không phải là vệ, sở mà là nơi quan yếu, cũng lập đồn luỹ, lấy dân binh canh giữ.  Mùa thu, tháng 9, quân lính huyện Tân An nổi lên, Trương Phụ dẹp được.  Nhà Minh chiêu dụ các quan cũ của triều trước, giả cách bổ đi các nha môn quân, dân làm việc rồi chuyển đưa về Yên Kinh giữ lại. Bọn người bon chen, vốn không phải là quan lại cũ, chưa được thực thụ quan chức, cũng hănh hái ra nhận, trong nước vì thế trở nên trống rỗng. Ở được vài năm, thấy vất vả khổ sở, thỉnh thoảnh họ lại trốn về.  Nhà Minh bắt đầu đưa các thổ lại đi, người nào đủ 9 năm thì giữ lại nha môn ở Kinh để làm việc, người nào chưa đủ năm thì cho về.  Đinh Dậu, [1417], (Minh Vĩnh Lạc năm thứ 15). Nội quan nhà Minh là Mã Kỳ tâu rằng Tổng binh Trương Phụ ở Giao Chỉ chọn lấy những thổ nhân mạnh khỏe can đảm làm vi tử thủ [Chú giải], vua Minh nghi ngờ, gọi Phụ về, sai Phong Thành hầu Lý Bân với chức Tổng binh Chinh Di tướng quân sang thay Phụ trấn giữ.  Nhà Minh sai Giám sát ngự sử chia giữ việc tuần xét bắt đầu từ đấy.  Binh bộ thượng thư nhà Minh là Trần Hiệp, lại giúp việc quân chính cho Tổng binh.  Nhà Minh định lệ mỗi năm cống các nho học, sinh viên saung vào Quốc tử giám; Nhà phủ học mỗi năm 2 tên, nhà châu học 2 năm 5 tên, nhà huyên học mỗi năm 1 tên. Sau lại quy định nhà phủ học mỗi năm 1 tên, nhà châu học 3 năm 2 tên, nhà huyện học 2 năm 1 tên.  Bộ Lại khám hợp, lệnh cho 2 ty Bố chính và Án sát cùng các quan phủ, châu, huyện, ở Giao Chỉ, hẹn đến ngày mồng 1 tháng giêng sang năm đến kinh triều cận, không kể là chức chánh hay chức tá, chỉ cần người giữ chức lâu năm, cho dẫn đầu, đưa các quan lại cùng đi. Lại khám các hạng mục hộ khẩu, ruộng đất lương thực trong 3 năm, từ tháng 7 năm Giáp Ngọ, đến cuối tháng 6 năm này, làm thành sổ \"tu tri\" [Chú giải] dâng lên để kê xét.  Hoàng Phúc sức cho các hào phú, thổ quan là bọn Nguyễn Huân, Lương Nhữ Hốt, Đỗ Duy Trung, Đỗ Hy Vọng, Lương Sĩ Vĩnh, Dương Cự Giác đều phải đem người nhà sang Yên Kinh phục dịch, xây dựng cung điện. Vua Minh nói là làm khó nhọc người phương xa, ban cho ưu hậu rồi cho về."
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "doc_id": "dvsktt_14_ky_nha_ngo",
+  "slug": "14-Ky-nha-Ngo",
+  "title": "Kỷ Nhà Ngô",
+  "page_title": "Kỷ Nhà Ngô [ 14 trang ]",
+  "hierarchy": [
+    "Ngoại kỷ toàn thư"
+  ],
+  "section": "Ngoại kỷ toàn thư",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/14-Ky-nha-Ngo?uiLang=vn",
+  "total_pages_crawled": 14,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "20a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_000.html",
+      "raw_html_sha256": "9394af1454664991d1fe0f630992a7d2622a00a04c4b1f830896cdeeaeefc45d"
+    },
+    {
+      "curPg": "1",
+      "page_label": "20b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_001.html",
+      "raw_html_sha256": "6a9a4663a6e25a47940ad7f5beea3927579375bd6431515effd53c4f850cccb5"
+    },
+    {
+      "curPg": "2",
+      "page_label": "21a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_002.html",
+      "raw_html_sha256": "f4ea53d22972a88b6a82445054459e1743083e66602e1de63a8db41223e4bcf3"
+    },
+    {
+      "curPg": "3",
+      "page_label": "21b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_003.html",
+      "raw_html_sha256": "e53100447579961b86bff34e22c7f280f1bd269b85825dcf3c21956c21c2fed3"
+    },
+    {
+      "curPg": "4",
+      "page_label": "22a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_004.html",
+      "raw_html_sha256": "e0e089de7391048516b83652a66193312ef76fea9f6b01f1eb0f61bbf537eb5c"
+    },
+    {
+      "curPg": "5",
+      "page_label": "22b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_005.html",
+      "raw_html_sha256": "3a794da8de1c033b35334abe98329ba4e3724c79d890e7b0e21ba583554186ef"
+    },
+    {
+      "curPg": "6",
+      "page_label": "23a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_006.html",
+      "raw_html_sha256": "3799547fe2baeafc060874a4a52ae9b9a49df2d3b7cbaf55c2132ccd3e00c867"
+    },
+    {
+      "curPg": "7",
+      "page_label": "23b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_007.html",
+      "raw_html_sha256": "c986f5dace99f8216dab3fcd2aa7804020dec5056d71879a9d32e6f7db962f37"
+    },
+    {
+      "curPg": "8",
+      "page_label": "24a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_008.html",
+      "raw_html_sha256": "fef5f477a6762017cff937951c158e4e274022974f937c287eb0572a7fbc9063"
+    },
+    {
+      "curPg": "9",
+      "page_label": "24b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_009.html",
+      "raw_html_sha256": "e67d77da7bfaaa0fd3c41e2ed51b4a81d9a0b519548fac4c49d84a5fc235baca"
+    },
+    {
+      "curPg": "10",
+      "page_label": "25a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_010.html",
+      "raw_html_sha256": "ecb86ff7fcfd0dc5edbbaef3996571129b00c369a59cff91d824b996c4d3e8b1"
+    },
+    {
+      "curPg": "11",
+      "page_label": "25b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_011.html",
+      "raw_html_sha256": "e46e81851e658441f76f00550c2fb8e1256ad0e3f5afea5e1d281900a4159f56"
+    },
+    {
+      "curPg": "12",
+      "page_label": "26a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_012.html",
+      "raw_html_sha256": "25f5f30d8d3d9df04173e2ed8abed6e82603afcd0671141f563b68428ced8d0a"
+    },
+    {
+      "curPg": "13",
+      "page_label": "26a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/14_ky_nha_ngo_pages/page_013.html",
+      "raw_html_sha256": "17039bafb245274ae6d8a016d81f6932ccc444659bf4729220aa60dfd015f72c"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "杙以襨蒼黃崩潰士卒溺死太半",
+      "folio_ref": "[20a*1*1]",
+      "phien_am_raw": "dặc dĩ phúc, thương hoàng băng hội, sĩ tốt nịch tử thái bán."
+    },
+    {
+      "lzh_raw": "權乘勝追擊擒弘操殺之",
+      "folio_ref": "[20a*1*14]",
+      "phien_am_raw": "Quyền thừa thắng truy kích, cầm Hoằng Thao sát chi."
+    },
+    {
+      "lzh_raw": "漢主慟哭𠬧餘眾而退",
+      "folio_ref": "[20a*2*5]",
+      "phien_am_raw": "Hán chủ đỗng khốc, thu dư chúng nhi thoái."
+    },
+    {
+      "lzh_raw": "漢主以名龔為嫌者盖蝟此也劉龔即劉𪚔也",
+      "folio_ref": "[20a*2*14]",
+      "phien_am_raw": "Hán chủ dĩ danh Cung vi hiềm giả, cái vị thử dã [Lưu Cung tức Lưu Nghiễm dã]."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰劉龔貪人土地欲拓封疆土地未得而以毒其子及其人民即孟子所謂以其所不愛及其所愛者歟右南北分爭自丁卯至戊戌凣三十二年",
+      "folio_ref": "[20a*4*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Lưu Cung tham nhân thổ địa, dục thác phong cương, thổ địa vị đắc nhi dĩ độc kì tử cập kì nhân dân, tức Mạnh Tử sở vị: \"Dĩ kì sở bất ái cập kì sở ái\" giả dư? Hữu Nam Bắc phân tranh, tự Đinh Mão chí Mậu Tuất, phàm tam thập nhị niên."
+    },
+    {
+      "lzh_raw": "吳紀",
+      "folio_ref": "[20a*8*1]",
+      "phien_am_raw": "Ngô KỶ."
+    },
+    {
+      "lzh_raw": "前吳王",
+      "folio_ref": "[20a*9*1]",
+      "phien_am_raw": "Tiền Ngô Vương."
+    },
+    {
+      "lzh_raw": "在位六年壽四十七歲",
+      "folio_ref": "[20a*9*4]",
+      "phien_am_raw": "Tại vị lục niên, thọ tứ thập thất tuế."
+    },
+    {
+      "lzh_raw": "王善謀善戰再造之功以成為諸王之冠",
+      "folio_ref": "[20b*1*1]",
+      "phien_am_raw": "[Vương thiện mưu thiện chiến, tái tạo chi công, dĩ thành vi chư vương chi quán]."
+    },
+    {
+      "lzh_raw": "姓吳諱權唐林人世為貴族父旻為本州牧",
+      "folio_ref": "[20b*2*1]",
+      "phien_am_raw": "Tính Ngô, huý Quyền, Đường Lâm nhân, thế vi quý tộc, phụ Mân vi bản châu mục."
+    },
+    {
+      "lzh_raw": "王生有異光满室狀𩔗特殊背上有三黑子相者奇之蝟可為一方之主乃命名曰權",
+      "folio_ref": "[20b*3*2]",
+      "phien_am_raw": "Vương sinh hữu dị quang mãn thất, trạng loại đặc thù, bối thượng hữu tam hắc tử, tướng giả kì chi, vị khả vi nhất phương chi chủ, nãi mệnh danh viết Quyền."
+    },
+    {
+      "lzh_raw": "及長魁梧奇偉也目光若電綬步如虎有智勇力䏻抗鼎為楊廷藝牙将廷藝以女妻之圈𬋩愛州",
+      "folio_ref": "[20b*5*3]",
+      "phien_am_raw": "Cập trưởng, khôi ngô [kì vĩ dã], mục quang nhược điện, thụ bộ như hổ, hữu trí dũng, lực năng kháng đỉnh, vi Dương Đình Nghệ nha tướng, Đình Nghệ dĩ nữ thê chi, quyền quản Ái Châu."
+    },
+    {
+      "lzh_raw": "至是誅矯公羡自立為王都螺城",
+      "folio_ref": "[20b*7*8]",
+      "phien_am_raw": "Chí thị tru Kiều Công Tiễn, tự lập vi vương, đô Loa Thành."
+    },
+    {
+      "lzh_raw": "己亥元年晋天福四年",
+      "folio_ref": "[20b*9*1]",
+      "phien_am_raw": "Kỉ Hợi, nguyên niên, [Tấn Thiên Phúc tứ niên]."
+    },
+    {
+      "lzh_raw": "春王始稱王立楊氏為后置百官制朝儀定服色",
+      "folio_ref": "[20b*9*10]+[21a*1*1]",
+      "phien_am_raw": "Xuân, Vương thuỷ xưng Vương, lập Dương Thị vi Hậu, trí bách quan, chế triều nghi, định phục sắc."
+    },
+    {
+      "lzh_raw": "甲辰六年晋齊王重貴開運元年",
+      "folio_ref": "[21a*2*1]",
+      "phien_am_raw": "Giáp Thìn, lục niên, [Tấn Tề Vương Trọng Quý, Khai Vận nguyên niên]."
+    },
+    {
+      "lzh_raw": "王薨",
+      "folio_ref": "[21a*2*14]",
+      "phien_am_raw": "Vương hoăng."
+    },
+    {
+      "lzh_raw": "黎文休曰前吳王䏻以我越所集之兵破劉弘操百萬之眾拓土稱王使北人不敢復來者",
+      "folio_ref": "[21a*3*1]",
+      "phien_am_raw": "Lê Văn Hưu viết: Tiền Ngô Vương năng dĩ ngã Việt sở tập chi binh, phá Lưu Hoằng Thao bách vạn chi chúng, thác thổ xưng Vương, sử Bắc nhân bất cảm phục lai giả."
+    },
+    {
+      "lzh_raw": "可謂以一怒而安其民善謀而善戰者也",
+      "folio_ref": "[21a*4*18]",
+      "phien_am_raw": "Khả vị dĩ nhất nộ nhi an kì dân, thiện mưu nhi thiện chiến giả dã."
+    },
+    {
+      "lzh_raw": "雖王自居未即帝位改元而我越之正綂𱝅幾乎復續矣",
+      "folio_ref": "[21a*5*16]",
+      "phien_am_raw": "Tuy dĩ Vương tự cư, vị tức đế vị cải nguyên, nhi ngã Việt chi chính thống, thứ cơ hồ phục tục hĩ."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰前吳之興非徒有戰勝之功其置百官制朝儀定服色帝王之䂓模可見",
+      "folio_ref": "[21a*8*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Tiền Ngô chi hưng, phi đồ hữu chiến thắng chi công, kì trí bách quan, chế triều nghi, định phục sắc, đế vương chi quy mô khả kiến hĩ."
+    },
+    {
+      "lzh_raw": "國不永未見治效惜哉楊三哥",
+      "folio_ref": "[21a*9*18]+[21b*1*1]",
+      "phien_am_raw": "Hưởng quốc bất vĩnh, vị kiến trị hiệu, tích tai! Dương Tam Kha."
+    },
+    {
+      "lzh_raw": "篡位六年",
+      "folio_ref": "[21b*2*4]",
+      "phien_am_raw": "Thoán vị lục niên."
+    },
+    {
+      "lzh_raw": "三哥楊后之兄一作弟前吳王家臣僣稱平王",
+      "folio_ref": "[21b*3*1]",
+      "phien_am_raw": "Tam Kha Dương Hậu chi huynh, [nhất tác đệ] tiền Ngô Vương gia thần, tiếm xưng Bình Vương."
+    },
+    {
+      "lzh_raw": "乙巳楊三哥元年晋開運二年",
+      "folio_ref": "[21b*5*1]",
+      "phien_am_raw": "Ất Tị, [Dương Tam Kha nguyên niên; Tấn Khai Vận nhị niên]."
+    },
+    {
+      "lzh_raw": "初前吳王病革遣命三哥輔其子",
+      "folio_ref": "[21b*5*13]",
+      "phien_am_raw": "Sơ, Tiền Ngô Vương bệnh cách, khiển mệnh Tam Kha phụ kì tử."
+    },
+    {
+      "lzh_raw": "王薨三哥篡位",
+      "folio_ref": "[21b*6*2]",
+      "phien_am_raw": "Vương hoăng, Tam Kha thoán vị."
+    },
+    {
+      "lzh_raw": "吳王長子昌岌惧奔南𱏺江住茶鄕范令公家",
+      "folio_ref": "[21b*6*8]",
+      "phien_am_raw": "Ngô Vương trưởng tử Xương Ngập cụ, bôn Nam Sách Giang, trú Trà Hương Phạm Lệnh Công gia."
+    },
+    {
+      "lzh_raw": "三哥以吳王弟二子昌文為己子",
+      "folio_ref": "[21b*7*7]",
+      "phien_am_raw": "Tam Kha dĩ Ngô Vương đệ nhị tử Xương Văn vi kỷ tử."
+    },
+    {
+      "lzh_raw": "次子南興乾興尚幼皆附於楊國母",
+      "folio_ref": "[21b*8*1]",
+      "phien_am_raw": "Thứ tử Nam Hưng, Càn Hưng thượng ấu, giai phò ư Dương Quốc mẫu."
+    },
+    {
+      "lzh_raw": "久之三哥遣指揮使楊古利杜景碩将兵至令公家索取昌岌凣三反命",
+      "folio_ref": "[21b*8*15]+[22a*1*1]",
+      "phien_am_raw": "Cửu chi, Tam Kha khiển chỉ huy sứ Dương Cát Lợi, Đỗ Cảnh Thạc tương binh chí Lệnh Công gia sách thủ Xương Ngập, phàm tam phản mệnh."
+    },
+    {
+      "lzh_raw": "令公惧遂匿昌岌山洞間",
+      "folio_ref": "[22a*1*5]",
+      "phien_am_raw": "Lệnh Công cụ, toại nặc Xương Ngập sơn động gian."
+    },
+    {
+      "lzh_raw": "三哥知之復索如初竟不䏻得",
+      "folio_ref": "[22a*1*15]",
+      "phien_am_raw": "Tam Kha tri chi, phục sách như sơ, cánh bất năng đắc."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰范令公之用心忠矣哉三哥以家臣逐君之鏑而篡其位以昌文為己子假飾之辝爾󰰽得而知幾且當時國人皆已君三可而令公敢匿昌岌欲不絶吳氏之祀也",
+      "folio_ref": "[22a*3*1]",
+      "phien_am_raw": "Sử thần Ngô sĩ Liên viết: Phạm Lệnh Công chi dụng tâm trung hĩ tai! Tam Kha dĩ gia thần trục quân chi đích nhi thoán kì vị, dĩ Xương văn vi kỷ tử giả, sức chi từ nhĩ, thục đắc nhi tri cơ? Thả, đương thời quốc nhân giai dĩ quân Tam Kha, nhi Lệnh công cảm nặc Xương Ngập, dục bất tuyệt Ngô thị chi tự dã."
+    },
+    {
+      "lzh_raw": "程嬰杵臼之事再見於此",
+      "folio_ref": "[22a*6*16]",
+      "phien_am_raw": "Trình Anh, Chữ Cữu chi sự tái kiến ư thử."
+    },
+    {
+      "lzh_raw": "󰰽謂一國之大而無忠臣義士哉",
+      "folio_ref": "[22a*7*8]",
+      "phien_am_raw": "Thục vị nhất quốc chi đại nhi vô trung thần nghĩa sĩ tai."
+    },
+    {
+      "lzh_raw": "丁未楊三哥三年後漢髙祖劉遠仍稱晋天福十二年",
+      "folio_ref": "[22a*9*1]",
+      "phien_am_raw": "Đinh Mùi, [Dương Tam Kha tam niên; Hậu Hán, Cao Tổ Lưu Viễn nhưng xưng Tấn, Thiên Phúc thập nhị niên]."
+    },
+    {
+      "lzh_raw": "知是歲晋亡",
+      "folio_ref": "[22a*9*22]",
+      "phien_am_raw": "Tri Thị tuế Tấn vong."
+    },
+    {
+      "lzh_raw": "庚戌楊三哥六年漢隱帝承祐仍稱乾祐三年",
+      "folio_ref": "[22b*1*1]",
+      "phien_am_raw": "Canh Tuất, [Dương Tam Kha lục niên; Hán Ẩn Đế Thừa Hựu, nhưng xưng Càn Hựu tam niên]."
+    },
+    {
+      "lzh_raw": "三哥遣昌文及楊杜二使将兵攻太平唐阮二村",
+      "folio_ref": "[22b*1*19]",
+      "phien_am_raw": "Tam Kha khiển Xương Văn cập Dương Đỗ nhị sứ, tương binh công Thái Bình Đường, Nguyễn nhị thôn."
+    },
+    {
+      "lzh_raw": "行至慈廉昌文從容位二使曰我先王之德洽於民心凣所施令罔不悅從不幸違棄羣臣平王自行不義奪我兄弟之位罪莫大焉",
+      "folio_ref": "[22b*2*11]",
+      "phien_am_raw": "Hành chí Từ Liêm, Xương Văn thung dung vị nhị sứ viết: \"Ngã tiên vương chi đức, hiệp ư dân tâm, phàm sở thi lệnh, võng bất duyệt tòng, bất hạnh vi khí quần thần, Bình Vương tự hành bất nghĩa, đoạt ngã huynh đệ chi vị, tội mạc đại yên."
+    },
+    {
+      "lzh_raw": "今又使我等征無辜之邑幸而勝之利已彼如不服為之奈何二使曰惟君之命",
+      "folio_ref": "[22b*5*5]",
+      "phien_am_raw": "Kim hựu sử ngã đẳng chinh vô cô chi ấp, hạnh nhi thắng chi lợi dĩ, bỉ như bất phục vi chi nại hà?\" Nhị sứ viết: \"Duy quân chi mệnh\"."
+    },
+    {
+      "lzh_raw": "昌文曰我欲還師揜襲平王以復我先王之業可乎二使曰善",
+      "folio_ref": "[22b*6*17]",
+      "phien_am_raw": "Xương Văn viết: \"Ngã dục hoàn sư yểm tập Bình Vương, dĩ phục ngã tiên vương chi nghiệp, khả hồ?\" Nhị sứ viết thiện."
+    },
+    {
+      "lzh_raw": "乃還襲三哥",
+      "folio_ref": "[22b*8*3]",
+      "phien_am_raw": "Nãi hoàn tập Tam Kha."
+    },
+    {
+      "lzh_raw": "眾欲殺之昌文曰平王於我有恩𡸈忍加刑乃降為張楊公因賜為食邑",
+      "folio_ref": "[22b*8*8]",
+      "phien_am_raw": "Chúng dục sát chi, Xương Văn viết: \"Bình Vương ư ngã hữu ân, há nhẫn gia hình?\" Nãi giáng vi Chương Dương Công, nhân tứ vi thực ấp."
+    },
+    {
+      "lzh_raw": "今章陽度是也",
+      "folio_ref": "[22b*9*17]",
+      "phien_am_raw": "[Kim Chương Dương Độ thị dã]."
+    },
+    {
+      "lzh_raw": "是歲漢亡",
+      "folio_ref": "[23a*1*1]",
+      "phien_am_raw": "Thị tuế Hán vong."
+    },
+    {
+      "lzh_raw": "黎文休曰逐軍之子而自位公罪也養君之子為已子而食邑私恩也",
+      "folio_ref": "[23a*2*1]",
+      "phien_am_raw": "Lê Văn Hưu viết: Trục quân chi tử nhi tự vị, công tội dã; dưỡng quân chi tử vi dĩ tử nhi thực ấp, tư ân dã."
+    },
+    {
+      "lzh_raw": "逐昌岌而自位篡逆之臣於義固不容誅矣",
+      "folio_ref": "[23a*3*10]",
+      "phien_am_raw": "Trục Xương Ngập nhi tự vị, thoán nghịch chi thần, ư nghĩa cố bất dung tru hĩ."
+    },
+    {
+      "lzh_raw": "後吳王不正其罪乃以口私恩不忍加刑又賜之食邑𡸈不大謬乎後吳王",
+      "folio_ref": "[23a*4*9]",
+      "phien_am_raw": "Hậu Ngô Vương bất chính kì tội, nãi dĩ khẩu thể tư ân bất nhẫn gia hình, hựu tứ chi thực ấp, khởi bất đại mậu hồ? Hậu Ngô Vương."
+    },
+    {
+      "lzh_raw": "在位十五年",
+      "folio_ref": "[23a*6*4]",
+      "phien_am_raw": "Tại vị thập ngũ niên."
+    },
+    {
+      "lzh_raw": "附天策王",
+      "folio_ref": "[23a*6*9]",
+      "phien_am_raw": "Phụ Thiên Sách Vương."
+    },
+    {
+      "lzh_raw": "王克正皇綱光復舊物惜其動干戈於󰘊域之内反為所斃也",
+      "folio_ref": "[23a*7*1]",
+      "phien_am_raw": "[Vương khắc chính hoàng cương, quang phục cựu vật, tích kì động can qua ư bang vực chi nội phản vi sở tệ dã]."
+    },
+    {
+      "lzh_raw": "王諱昌文前吳王次子也",
+      "folio_ref": "[23a*8*1]",
+      "phien_am_raw": "Vương huý Xương Văn, Tiền Ngô Vương thứ tử dã."
+    },
+    {
+      "lzh_raw": "辛亥元年周太祖郭威廣順元年",
+      "folio_ref": "[23a*9*1]",
+      "phien_am_raw": "Tân Hợi, nguyên niên [Chu Thái Tổ Quách Uy, Quảng Thuận Nguyên niên]."
+    },
+    {
+      "lzh_raw": "王既黜三哥即王位稱南晉遣使往迎其兄昌岌㱕京師同理國事",
+      "folio_ref": "[23a*9*14]+[23b*1*1]",
+      "phien_am_raw": "Vương ký truất Tam Kha, tức Vương vị, xưng Nam Tấn, khiển sứ vãng nghênh kì huynh Xương Ngập qui Kinh sư, đồng lí quốc sự."
+    },
+    {
+      "lzh_raw": "昌岌稱天策王",
+      "folio_ref": "[23b*1*17]",
+      "phien_am_raw": "Xương Ngập xưng Thiên Sách Vương."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰南晉迎昌岌歸與之共政可謂克恭厥兄欲同其富貴矣",
+      "folio_ref": "[23b*3*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Nam Tấn nghênh Xương Ngập quy dữ chi cộng chính, khả vị khắc cung quyết huynh, dục đồng kì phú quý hĩ."
+    },
+    {
+      "lzh_raw": "昌岌䏻以無功讓之俱俱其禄德𡸈不光大哉乃拘於嫡長之分稱王視政又擅作威福至使南晉王不得預政甚失友于之義志趣甚卑陋矣",
+      "folio_ref": "[23b*4*11]",
+      "phien_am_raw": "Xương Ngập năng dĩ vô công nhượng chi, câu hưởng kì lộc, đức khởi bất quang đại tai? Nãi câu ư đích trưởng chi phận, xưng Vương thị chính, hựu thiện tác uy phúc, chí sử Nam Tấn vương bất đắc dự chính, thậm thất hữu vu chi nghĩa, chí thú thậm ti lậu hĩ."
+    },
+    {
+      "lzh_raw": "時華閭洞人丁部領以山谿險固不修臣職",
+      "folio_ref": "[23b*8*1]",
+      "phien_am_raw": "Thời, Hoa Lư động nhân Đinh Bộ Lĩnh, dĩ sơn khê hiểm cố, bất tu thần chức."
+    },
+    {
+      "lzh_raw": "二王欲興師討之部領惧遣其子璉入質以止其兵",
+      "folio_ref": "[23b*8*18]",
+      "phien_am_raw": "Nhị Vương dục hưng sư thảo chi; Bộ Lĩnh cụ, khiển kì tử Liễn nhập chất dĩ chỉ kì binh."
+    },
+    {
+      "lzh_raw": "璉至二王責其不庭竟執璉往征之",
+      "folio_ref": "[24a*1*1]",
+      "phien_am_raw": "Liễn chí, nhị vương trách kì bất đình, cánh chấp Liễn vãng chinh chi."
+    },
+    {
+      "lzh_raw": "踰月不克乃懸璉竿上使人謂部領曰不降則殺璉",
+      "folio_ref": "[24a*1*15]",
+      "phien_am_raw": "Du nguyệt bất khắc, nãi huyền Liễn can thượng, sử nhân vị Bộ Lĩnh viết: Bất hàng tắc sát Liễn."
+    },
+    {
+      "lzh_raw": "部領怒曰大丈夫以功名自許𡸈效兒女之愛子耶󰱩令士餘弩注璉俱𤼵",
+      "folio_ref": "[24a*2*16]",
+      "phien_am_raw": "Bộ Lĩnh nộ viết: \"Đại trượng phu dĩ công danh tự hứa, há hiệu nhi nữ chi ái tử da?\" Cự lệnh sĩ dư nỗ chú Liễn cụ phát."
+    },
+    {
+      "lzh_raw": "二王驚曰我之懸其子欲使顧惜而速降彼殘忍如此焉用懸為",
+      "folio_ref": "[24a*4*7]",
+      "phien_am_raw": "Nhị vương kinh viết: \"Ngã chi huyền kì tử, dục sử cố tích nhi tốc hàng, bỉ tàn nhẫn như thử, yên dụng huyền vi?\"."
+    },
+    {
+      "lzh_raw": "即不殺璉而班師焉",
+      "folio_ref": "[24a*5*13]",
+      "phien_am_raw": "Tức bất sát Liễn nhi ban sư yên."
+    },
+    {
+      "lzh_raw": "時天策擅作威柄王不復預政",
+      "folio_ref": "[24a*6*2]",
+      "phien_am_raw": "Thời, Thiên Sách thiện tác uy bính, Vương bất phục dự chính."
+    },
+    {
+      "lzh_raw": "二王由是有隙",
+      "folio_ref": "[24a*6*14]",
+      "phien_am_raw": "Nhị Vương do thị hữu khích."
+    },
+    {
+      "lzh_raw": "甲寅四年周世宗柴榮顯德元年",
+      "folio_ref": "[24a*8*1]",
+      "phien_am_raw": "Giáp Dần, tứ niên, [Chu Thế Tông Sài Vinh, Hiển Đức nguyên niên]."
+    },
+    {
+      "lzh_raw": "天策王薨",
+      "folio_ref": "[24a*8*14]",
+      "phien_am_raw": "Thiên Sách Vương hoăng."
+    },
+    {
+      "lzh_raw": "王復位遣使請命於南漢主劉鋹",
+      "folio_ref": "[24a*8*19]",
+      "phien_am_raw": "Vương phục vị, khiển sứ thỉnh mệnh ư Nam hán chủ Lưu Xưởng."
+    },
+    {
+      "lzh_raw": "鋹以王為靜海軍節度使兼都護",
+      "folio_ref": "[24a*9*8]+[24b*1*1]",
+      "phien_am_raw": "Xưởng dĩ Vương vi Tĩnh Hải quân Tiết độ sứ kiêm Đô hộ."
+    },
+    {
+      "lzh_raw": "庚申十年周恭帝宗訓元年宋太祖趙匡胤建龍元年",
+      "folio_ref": "[24b*2*1]",
+      "phien_am_raw": "Canh Thân, thập niên, [Chu Cung Đế Tông Huấn nguyên niên, Tống Thái Tổ Triệu Khuông Dận, Kiến Long nguyên niên]."
+    },
+    {
+      "lzh_raw": "是歲周亡",
+      "folio_ref": "[24b*2*22]",
+      "phien_am_raw": "Thị tuế Chu vong."
+    },
+    {
+      "lzh_raw": "乙丑十五年宋乾德三年",
+      "folio_ref": "[24b*3*1]",
+      "phien_am_raw": "Ất Sửu, thập ngũ niên, [Tống Càn Đức tam niên]."
+    },
+    {
+      "lzh_raw": "王帥師攻太平唐阮二村",
+      "folio_ref": "[24b*3*11]",
+      "phien_am_raw": "Vương soái sư công Thái Bình Đường, Nguyễn nhị thôn."
+    },
+    {
+      "lzh_raw": "纔入境止船上戰為伏弩所中薨",
+      "folio_ref": "[24b*3*22]",
+      "phien_am_raw": "Tài nhập cảnh, chỉ thuyền thượng chiến, vi phục nỗ sở trúng hoăng."
+    },
+    {
+      "lzh_raw": "丁璉歸華閭",
+      "folio_ref": "[24b*4*13]",
+      "phien_am_raw": "Đinh Liễn quy Hoa Lư."
+    },
+    {
+      "lzh_raw": "黎文休曰吳南晋前為家臣三哥之拘囚後為其兄昌岌之掩抑一旦得志不䏻自慎而享國日淺政績無聞惜哉然觀其免平王之罪過𡸈非仁乎容昌岌之驕倨𡸈非恭乎既仁且恭亦可見其為人矣",
+      "folio_ref": "[24b*5*1]",
+      "phien_am_raw": "Lê Văn Hưu viết: Ngô Nam Tấn, tiền vi gia thần Tam Kha chi câu tù, hậu vi kì huynh Xương Ngập chi yểm ức, nhất đán đắc chí bất năng tự thận, nhi hưởng quốc nhật tiên, chính tích vô văn, tích tai! Nhiên quan kì miễn Bình Vương chi tội quá, há phi nhân hồ? Dung Xương Ngập chi kiêu cự, há phi cung hồ? Ký nhân thả cung, diệc khả kiến kì vi nhân hĩ."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰吳南晋以義除殘克復舊物足以慰祖宗之靈紓神人之憤",
+      "folio_ref": "[25a*1*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Ngô Nam Tấn dĩ nghĩa trừ tàn, khắc phục cựu vật, túc dĩ uý tổ tông chi linh, thư thần nhân chi phẫn."
+    },
+    {
+      "lzh_raw": "其於政治方覩惟新而乃以仁姑息不正三哥篡奪之刑武黜干戈反為唐阮妄動之舉終以自斃惜哉吳使軍凣二年",
+      "folio_ref": "[25a*2*12]",
+      "phien_am_raw": "Kì ư chính trị, phương đổ duy tân, nhi nãi dĩ nhân cô tức, bất chính Tam Kha thoán đoạt chi hình; vũ truất can qua, phản vi Đường Nguyễn vọng động chi cử, chung dĩ tự tệ, tích tai! Ngô Sứ Quân Phàm nhị niên."
+    },
+    {
+      "lzh_raw": "附各使軍",
+      "folio_ref": "[25a*5*7]",
+      "phien_am_raw": "Phụ các Sứ quân."
+    },
+    {
+      "lzh_raw": "姓吳諱昌熾天策王避難時取南𱏺江女之所生南晋王之姪也",
+      "folio_ref": "[25a*6*1]",
+      "phien_am_raw": "Tính Ngô, huý Xương Xí, Thiên Sách Vương tị nạn thời, thủ Nam Sách Giang nữ chi sở sinh, Nam Tấn Vương chi điệt dã."
+    },
+    {
+      "lzh_raw": "丙寅十六年宋乾德四年",
+      "folio_ref": "[25a*8*1]",
+      "phien_am_raw": "Bính Dần, thập lục niên, [Tống Càn Đức tứ niên]."
+    },
+    {
+      "lzh_raw": "南晉亡羣䧺𧡟起各據郡邑自守吳昌熾據平橋矯公罕稱矯三制據峯州今白鶴縣阮寬稱阮太平據三帶吳日慶稱吳覧公據唐林一云據膠水杜景碩稱杜景公據杜洞江李圭稱李朗公據超類阮守捷稱阮令公據僊遊吕唐稱吕佐公據細江阮超稱阮右公據西扶烈矯順稱矯令公據回湖今華溪縣陳舍社猶有城故址在范白虎稱防遏范據據藤州陳覽稱陳明公據布海口號十二使君",
+      "folio_ref": "[25a*8*11]+[25b*1*1]",
+      "phien_am_raw": "Nam Tấn vong, Quần hùng quan khởi các cứ quận ấp tự thủ: Ngô Xương Xí cứ Bình Kiều, Kiểu Công Hãn, [xưng Kiểu Tam Chế] cứ Phong Châu, [kim Bạch, hạc huyện] Nguyễn Khoan [xưng Nguyễn Thái Bình] cứ Tam Đái, Ngô Nhật Khánh [xưng Ngô Lãm Công] cứ Đường Lâm, [nhất vân cứ Giao Thuỷ] Đỗ Cảnh Thạc [xưng Đỗ Cảnh Công] cứ Đỗ Động Giang, Lí Khuê [xưng Lí Lãng Công] cứ Siêu Loại, Nguyễn Thủ Tiệp [xưng Nguyễn Lệnh Công] cứ Tiên Du, Lữ Đường [xưng Lữ Tá Công] cứ Tế Giang, Nguyễn Siêu [xưng Nguyễn Hữu Công] cứ Tây Phù Liệt, Kiểu Thuận [xưng Kiểu Lệnh Công] cứ Hồi Hồ [kim Hoa Khê huyện, Trần xá xã Do hữu thành cố chỉ tại], Phạm Bạch Hổ [xưng Phòng Át] Phạm cứ cứ Đằng Châu, Trần Lãm [xưng Trần Minh Công] cứ Bố Hải Khẩu, hiệu Thập nhị sứ quân."
+    },
+    {
+      "lzh_raw": "丁卯十七年宋乾德五年",
+      "folio_ref": "[25b*6*1]",
+      "phien_am_raw": "Đinh Mão, thập thất niên [Tống Càn Đức ngũ niên]."
+    },
+    {
+      "lzh_raw": "時海内無主十二使君爭長莫䏻相統",
+      "folio_ref": "[25b*6*11]",
+      "phien_am_raw": "Thời hải nội vô chủ, Thập nhị sứ quân tranh trưởng, mạc năng tương thống."
+    },
+    {
+      "lzh_raw": "丁部領聞陳明公有德而無嗣乃與其子璉往依之",
+      "folio_ref": "[25b*7*5]",
+      "phien_am_raw": "Đinh Bộ Lĩnh văn Trần Minh Công hữu đức nhi vô tự, nãi dữ kì tử Liễn vãng ỷ chi."
+    },
+    {
+      "lzh_raw": "明公見其形貌魁奇又有噐量因養為己子愛遇之恩日益隆厚因授領兵使攻羣䧺皆拨之",
+      "folio_ref": "[25b*8*6]+[26a*1*1]",
+      "phien_am_raw": "Minh Công kiến kì hình mạo khôi kì, hựu hữu khí lượng, nhân dưỡng vi kỷ tử, ái ngộ chi ân nhật ích long hậu, nhân thụ lĩnh binh, sử công quần hùng giai bạt chi."
+    },
+    {
+      "lzh_raw": "范防遏以兵降丁朝為親衛将軍",
+      "folio_ref": "[26a*1*4]",
+      "phien_am_raw": "Phạm Phòng Át dĩ binh hàng [Đinh triều vi Thân Vệ tướng quân]."
+    },
+    {
+      "lzh_raw": "及明公卒會杜洞江吳先主子弟五百人餘率眾來攻纔入烏蠻終為鄕人吳副使所敗而還",
+      "folio_ref": "[26a*1*17]",
+      "phien_am_raw": "Cập Minh Công tốt, hội Đỗ Động Giang, Ngô Tiên Chủ tử đệ ngũ bách nhân dư suất chúng lai công, tài nhập Ô Man chung vi hương nhân Ngô Phó sứ sở bại nhi hoàn."
+    },
+    {
+      "lzh_raw": "部領聞之舉兵攻其江及洞部落無不服者",
+      "folio_ref": "[26a*3*12]",
+      "phien_am_raw": "Bộ Lĩnh văn chi, cử binh công kì giang cập động, bộ lạc vô bất phục giả."
+    },
+    {
+      "lzh_raw": "自此京府史民皆心㱕之",
+      "folio_ref": "[26a*4*10]",
+      "phien_am_raw": "Tự thử, kinh phủ sử dân giai tâm quy chi."
+    },
+    {
+      "lzh_raw": "吳氏亡",
+      "folio_ref": "[26a*5*1]",
+      "phien_am_raw": "Ngô thị vong."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰天地之運否必有泰北南同一理也",
+      "folio_ref": "[26a*6*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Thiên địa chi vận, phủ tất hữu thái, Bắc Nam đồng nhất lí dã."
+    },
+    {
+      "lzh_raw": "北朝五代壞亂而宋太祖起",
+      "folio_ref": "[26a*7*3]",
+      "phien_am_raw": "Bắc triều Ngũ đại hoại loạn, nhi Tống Thái Tổ khởi."
+    },
+    {
+      "lzh_raw": "南朝十二使軍分擾而丁先皇興",
+      "folio_ref": "[26a*7*14]",
+      "phien_am_raw": "Nam triều Thập nhị sứ quân phân nhiễu, nhi Đinh Tiên Hoàng hưng."
+    },
+    {
+      "lzh_raw": "非偶然也天也",
+      "folio_ref": "[26a*8*9]",
+      "phien_am_raw": "Phi ngẫu nhiên dã, thiên dã."
+    },
+    {
+      "lzh_raw": "右吳氏三王并楊三哥僣位起己亥終丁卯共二十九年",
+      "folio_ref": "[26a*9*1]+[26b*1*1]",
+      "phien_am_raw": "Hữu Ngô thị tam vương tịnh Dương Tam Kha tiếm vị, khởi Kỷ Hợi, chung Đinh Mão, cộng nhị thập cửu niên."
+    },
+    {
+      "lzh_raw": "大越史記外紀全書卷之五終",
+      "folio_ref": "[26b*9*1]",
+      "phien_am_raw": "Đại Việt Sử Ký Ngoại Kỷ Toàn Thư quyển chi ngũ chung."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "vào cọc mà lật úp, rối loạn tan vỡ, quân lính chết đuối quá nữa. Quyền thừa thắng đuổi đánh, bắt được Hoằng Tháo giết đi. Vua Hán thương khóc, thu nhặt quân lính còn sót rút về. Vua Hán cho tên Cung đáng ghét là vì vậy (Lưu Cung tức là Lưu Nghiễm).  Sử thần Ngô Sĩ Liên nói: Lưu Cung tham đất đai của người, muốn mở rộng bờ cõi, đất đai chưa lấy được mà đã hại mất đứa con của mình và hại cả nhân dân, tức như Mạnh Tử nói: \"Đem cái mình không yêu mà hại cái mình yêu\" vậy chăng?  Trở lên là [kỷ] Nam Bắc phân tranh, từ năm Đinh Mão đến năm Mậu Tuất [907-938], tất cả 32 năm.  KỶ NHÀ NGÔ.  TIỀN NGÔ VƯƠNG.  Ở ngôi 6 năm, thọ 47 tuổi [898-944].",
+    "Vua mưu tài đánh giỏi, làm nên công tái tạo, đứng đầu các vua.  Họ Ngô, tên huý là Quyền, người Đường Lâm [Chú giải], đời đời là nhà quý tộc. Cha là Mân làm chức châu mục ở bản châu. Khi vua mới sinh có ánh sáng lạ đầy nhà, trạng mạo khác thường, có 3 nốt ruồi ở lưng, thầy tướng cho là lạ, bảo có thể làm chủ một phương, nên mới đặt tên là Quyền. Đến khi lớn lên, khôi ngô, mắt sáng như chớp, dáng đi thong thả như hổ, có trí dũng, sức có thể nâng được vạc; làm nha tướng của Dương Đình Nghệ, được Đình Nghệ gả con gái và cho quyền quản Ái Châu. Đến đây giết Kiều Công Tiễn, tự lập làm vương, đóng đô ở Loa Thành.  Kỷ Hợi, năm thứ 1 [939], (Tấn Thiên Phúc năm thứ 4). Mùa xuân, vua bắt đầu xưng vương, lập Dương thị làm hoàng hậu, đặt trăm quan, chế định triều nghi phẩm phục.  Giáp Thìn, năm thứ 6 [944], (Tấn Tề Vương Trọng Quý, Khai Vận năm thứ 1). Vua mất.  Lê Văn Hưu nói: Tiền Ngô Vương có thể lấy quân mới họp của nước Việt ta mà đánh tan được trăm vạn quân của Lưu Hoằng Tháo, mở nước xưng vương, làm cho người phương Bắc không dám lại sang nữa. Có thể nói là một lần nổi giận mà yên được dân, mưu giỏi mà đánh cũng giỏi vậy. Tuy chỉ xưng vương, chưa lên ngôi đến, đổi niên hiệu, nhưng chính thống của nước Việt ta, ngõ hầu đã nối lại được.  Sử thần Ngô Sĩ Liên nói: Tiền Ngô [Vương] nổi lên không chỉ có công chiến thắng mà thôi, việc đặt trăm quan, chế định triều nghi phẩm phục, có thể thấy được quy mô của bậc đế vương. Nhưng hưởng nước không được lâu, chưa thấy hiệu quả trị bình, đáng tiếc thay!  DƯƠNG TAM KHA.  Cướp ngôi 6 năm.  Tam Kha là anh (có sách chép là em) của Dương hậu, là gia thần của Tiền Ngô Vương, tiếm xưng là Bình Vương [Chú giải].  Ất Tỵ [945], (Dương Tam Kha năm thứ 1, Tấn Khai Vận năm thứ 2). Lúc trước, Tiền Ngô Vương bệnh nặng, có di chúc giao cho Tam Kha giúp rập cho con. Khi Vương mất, Tam Kha cướp ngôi. Con trưởng của Ngô Vương là Xương Ngập sợ, chạy về Nam Sách Giang [Chú giải], trú ngụ ở nhà Phạm Lệnh Công ở Trà Hương [Chú giải]. Tam Kha lấy con thứ hai của Ngô Vương là Xương Văn làm con mình. Các con thứ của Ngô Vương là Nam Hưng, Càn Hưng còn bé, đều theo Dương quốc mẫu. Được ít lâu, Tam Kha sai chỉ huy sứ là Dương Cát Lợi, Đỗ Cảnh Thạc đem quân đến nhà Lệnh Công đòi bắt Xương Ngập tất cả ba lần đều không thực hiện được mệnh lệnh. Lệnh Công sợ, bèn giấu Xương Ngập trong động núi. Tam Kha biết, lại đòi bắt như trước, rốt cuộc vẫn không bắt được.  Sử thần Ngô Sĩ Liên nói: Dụng tâm của Phạm Lệnh Công thật là trung. Tam Kha là kẻ gian thần mà đuổi con đích của vua để cướp ngôi, lấy Xương Văn làm con mình, chẳng qua là lời lẽ che đậy giả dối, ai mà biết được? Vả lại, lúc ấy người trong nước ai cũng xem Tam Kha là vua, mà Lệnh Công dám che giấu cho Xương Ngập, muốn cho dòng dõi họ Ngô không tuyệt tự, việc của Trình Anh, Chữ Cửu [Chú giải] lại thấy ở đây. Ai bảo một nước rộng lớn mà không có trung thần nghĩa sĩ.  Đinh Mùi [947], (Dương Tam Kha năm thứ 3; Hậu Hán, Cao Tổ Lưu Tri Viễn lên ngôi vẫn dùng niên hiệu nhà Tấn, Thiên Phúc năm thứ 12). Năm ấy nhà Tấn mất.",
+    "Canh Tuất [950], (Dương Tam Kha năm thứ 6; Hán Ẩn Đế Thừa Hựu, vẫn dùng niên hiệu Càn Hựu năm thứ 3). Tam Kha sai Xương Văn và hai [chỉ huy] sứ họ Dương, họ Đỗ [Chú giải] đem quân đi đánh hai thôn Đường, Nguyễn ở Thái Bình [Chú giải]. Đến Từ Liêm, Xương Văn ung dung bảo hai sứ rằng: \"Đức của Tiên vương ta thấm khắp lòng dân, phàm chính lệnh ban ra không ai không vui lòng nghe theo, không may lìa bỏ quần thần, Bình Vương tự làm việc bất nghĩa, cướp ngôi của anh em ta, tội không gì to bằng. Nay lại sai bọn chúng ta đi đánh ấp không có tội, may mà đánh được thì thôi, nếu họ không phục thì làm thế nào?\" Hai sứ đều nói: \"Xin theo lệnh của ông\". Xương Văn nói: \"Ta muốn đem quân quay lại đánh úp Bình Vương để khôi phục cơ nghiệp của Tiên Vương ta, có nên chăng?\" Hai sứ đều trả lời là nên lắm. Bèn quay về đánh úp Tam Kha. Mọi người muốn giết đi, Xương Văn nói: \"Bình Vương đối với ta có ơn, sao nỡ giết\". Bèn giáng làm Chương Dương Công, nhân đó ban cho thực ấp (nay là Chương Dương độ) [Chú giải].",
+    "Năm ấy nhà Hán mất.  Lê Văn Hưu nói: Đuổi con vua mà tự lên làm vua, là tội công; nuôi con vua làm con mình mà cho thực ấp, là ơn riêng. Đuổi Xương Ngập mà tự lên làm vua, là bề tôi phản nghịch, đối với nghĩa thì hẳn là không dung được tội phải chết. Hậu Ngô Vương không trị tội, lại vì ơn riêng nuôi dưỡng mà không nỡ gia hình, lại ban cho thực ấp, há chẳng lầm to hay sao?  HẬU NGÔ VƯƠNG.  (Phụ: Thiên Sách Vương).  Ở ngôi 15 năm [951-965].  Vua nối được kỷ cương hoàng gia, khôi phục cơ nghiệp cũ. Tiếc rằng gây việc can qua ở trong nước đến nỗi bị chết.  Vua tên huý là Xương Văn, con thứ của Tiền Ngô Vương.  Tân Hợi, năm thứ 1 [951], (Chu Thái Tổ Quách Uy, Quảng Thuận năm thứ 1). Vua đã truất bỏ Tam Kha, lên ngôi vua, xưng là Nam Tấn [Vương], sai sứ đi đón anh là Xương Ngập về Kinh sư, cùng trông coi việc nước. Xương Ngập xưng là Thiên Sách Vương.  Sử thần Ngô Sĩ Liên nói: Nam Tấn đón Xương Ngập về để cùng trông coi chính sự, có thể gọi là người biết kính anh, muốn cho cùng hưởng phú quý. Xương Ngập nên lấy sự mình không có công lao mà nhường ngôi cho em, để cùng hưởng lập, thì đức ấy há chẳng rạng rỡ lớn lao ư? Lại câu nệ về phận đích trưởng, cũng xưng vương, trông coi chính sự, lại chuyên quyền làm oai làm phúc, đến nỗi Nam Tấn Vương không được dự chính sự nữa, thật là mất đạo nghĩa anh em, chí thú rất là ti tiện.  Bấy giờ người động Hoa Lư là Đinh Bộ Lĩnh cậy núi khe hiểm cố, không chịu giữ chức phận làm tôi. Hai vương muốn cất quân đi đánh; Bộ Lĩnh sợ, sai con là Liễn vào triều làm con tin để ngăn chặn việc xuất quân.",
+    "Liễn đến, hai vương trách tội [Bộ Lĩnh] không đến chầu, rồi bắt giữ Liễn đem theo đi đánh. Hơn một tháng, không đánh nổi, bèn treo Liễn lên ngọn sào, sai người bảo Bộ Lĩnh, nếu không chịu hàng thì giết Liễn. Bộ Lĩnh tức giận nói: \"Đại trượng phu chỉ mong lập được công danh, há lại bắt chước thói đàn bà xót con hay sao?\". Liền sai hơn mười tay nỏ nhắm Liễn mà bắn. Hai vương kinh sợ: \"Ta treo con nó lên là muốn để nó đoái tiếc con mà ra hàng cho chóng. Nó tàn nhẫn như thế, còn treo con nó làm gì\". Bèn không giết Liễn mà đem quân về.  Bấy giờ Thiên Sách Vương chuyên quyền làm uy [Nam Tấn] Vương không được dự chính sự nữa. Hai vương do đó hiềm khích với nhau.  Giáp Dần, năm thứ 4 [954], (Chu Thế Tông Sài Vinh, Hiển Đức năm thứ 1) Thiên Sách Vương mất. Vua [Nam Tấn Vương] lại giữ ngôi. Sai sứ sang thỉnh mệnh vua Nam Hán là Lưu Xưởng [Chú giải]. Xưởng cho vua làm Tỉnh Hải quân tiết độ sứ kiêm Đô hộ.  Canh Thân, năm thứ 10 [960], (Chu Cung Đế Tông Huấn {233, năm thứ nhất; Tống Thái Tổ Triệu Khuông Dận, Kiến Long năm thứ 1). Năm ấy nhà Chu mất.  Ất Sửu, năm thứ 15 [965], (Tống Càn Đức năm thứ 3). Vua đem quân đi đánh hai thôn Đường và Nguyễn ở Thái Bình, mới vào đến cõi, đỗ thuyền lên bộ đánh, bị phục binh tay nỏ bắn trúng chết. Đinh Liễn trở về Hoa Lư.  Lê Văn Hưu nói: Nam Tấn Vương nhà Ngô trước bị gia thần là Tam Kha giam giữ, sau bị anh là Xương Ngập áp chế, một sớm đắc chí, không biết cẩn thận giữ mình, cho nên hưởng nước ngắn ngủi, không có chính tích gì, đáng tiếc thay! Nhưng, cứ xem việc tha tội cho Bình Vương, há không phải là nhân ư? Chịu nhịn cho Xương Ngập kiêu xấc, há không phải là cung ư? Đã nhân lại cung, cũng có thể thấy vương là người ra sao rồi.",
+    "Sử thần Ngô Sĩ Liên nói: Nam Tấn Vương nhà Ngô lấy nghĩa trừ kẻ bạo tàn, khôi phục cơ nghiệp cũ, đủ thoả được vong linh của tổ tông, hả lòng căm giận của thần và người. Về chính trị, đang có đổi mới. Thế mà vì lòng nhân, thương người kiểu đàn bà trẻ con mà không trị tội Tam Kha cướp ngôi; tham việc can qua, vì hành động đánh dẹp càn rỡ ở hai thôn Đường, Nguyễn, rốt cuộc lại tự giết mình. Đáng tiếc thay!  NGÔ SỨ QUÂN.  (Phụ: Các Sứ Quân).  Tất cả 2 năm [966-967].  Họ Ngô, tên huý là Xương Xí, khi Thiên Sách Vương lánh nạn, lấy vợ ở Nam Sách Giang {234 sinh ra, là cháu gọi Nam Tấn Vương bằng chú.  Bính Dần, năm thứ 16 [966], (Tống Càn Đức năm thứ 4). Nam Tấn [Vương] mất, các hùng trưởng đua nhau nổi dậy chiếm cứ quận ấp để tự giữ: Ngô Xương Xí chiếm Binh Kiều {235}; Kiểu Công Hãn (xưng là Kiểu Tam Chế) chiếm Phong Châu (nay là huyện Bạch Hạc) {236}; Nguyễn Khoan (xưng là Nguyễn Thái Bình) chiếm Tam Đái [Chú giải]; Ngô Nhật Khánh (xưng là Ngô Lãm Công) chiếm Đường Lâm [Chú giải] (có sách chép là chiếm Giao Thuỷ [Chú giải]; Đỗ Cảnh Thạc (xưng là Đỗ Cảnh Công) chiếm Đỗ Động Giang [Chú giải]; Lý Khuê (xưng là Lý Lãng Công) chiếm Siêu Loại [Chú giải]; Nguyễn Thủ Tiệp (xưng là Nguyễn Lệnh Công) chiếm Tiên Du, Lữ Đường (xưng là Lữ Tá Công) chiếm Tế Giang [Chú giải]; Nguyễn Siêu (xưng là Nguyễn Hữu Công) chiếm Tây Phù Liệt [Chú giải]; Kiểu Thuận (xưng là Kiểu Lệnh Công) chiếm Hồi Hồ (nay ở xã Trần Xá huyện Hoa Khê vẫn còn nền thành cũ) [Chú giải]; Phạm Bạch Hổ (xưng là Phạm Phòng Át) chiếm Đằng Châu [Chú giải]; Trần Lãm (xưng là Trần Minh Công) chiếm Bố Hải Khẩu [Chú giải]; gọi là 12 sứ quân.  Đinh Mão, năm thứ 17 [967], (Tống Càn Đức năm thứ 5). Bấy giờ trong nước không có chủ, 12 sứ quân tranh nhau làm trưởng, không ai chịu thống thuộc vào ai. Đinh Bộ Lĩnh nghe tiếng Trần Minh Công là người có đức mà không có con nối, bèn cùng với con là Liễn đến nương tựa. Minh Công thấy Bộ Lĩnh dáng mạo khôi ngô lạ thường, đều thắng được cả. Phạm Phòng Át đem quân về hàng (dưới triều nhà Đinh, Phòng Át làm Thân vệ tướng quân). Khi Minh Công mất, gặp lúc bọn con em của Ngô Tiên chúa ở Đỗ Động Giang hơn 500 người đem quân đến đánh, mới vào đến đất Ô Man thì bị người làng ấy là Ngô Phó sứ đánh bại phải trở về. Bộ Lĩnh nghe tin, liền cất quân đi đánh vùng sông và động ấy, không bộ lạc nào không hàng phục. Từ đó lại dân ở kinh phủ đều khâm phục theo về. Nhà Ngô mất.  Sử thần Ngô Sĩ Liên nói: Vận trời đất, bĩ rồi ắt thái, Bắc Nam đều cùng một lẽ ấy. Thời Ngũ đại bên Bắc triều [Trung Quốc] suy loạn rồi Tống Thái Tổ nổi lên. Ở Nam triều [nước ta], 12 sứ quân phân chia quấy nhiễu, rồi Đinh Tiên Hoàng nổi lên. Không phải là ngẫu nhiên mà do vận trời vậy.  Trở lên là kỷ nhà Ngô gồm 3 vua và Dương Tam Kha cướp ngôi, từ năm Kỷ Hợi đến năm Đinh Mão [939-967] cộng 29 năm."
+  ]
+}

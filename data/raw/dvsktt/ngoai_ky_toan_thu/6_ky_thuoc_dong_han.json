@@ -1,0 +1,455 @@
+{
+  "doc_id": "dvsktt_6_ky_thuoc_dong_han",
+  "slug": "6-Ky-thuoc-Dong-Han",
+  "title": "Kỷ Thuộc Đông Hán",
+  "page_title": "Kỷ Thuộc Đông Hán [ 9 trang ]",
+  "hierarchy": [
+    "Ngoại kỷ toàn thư"
+  ],
+  "section": "Ngoại kỷ toàn thư",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/6-Ky-thuoc-Dong-Han?uiLang=vn",
+  "total_pages_crawled": 9,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "3a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/6_ky_thuoc_dong_han_pages/page_000.html",
+      "raw_html_sha256": "458e7f6e5bf917e94690ff69698d70dd1b935d6ec1e7af0231640b93cc293690"
+    },
+    {
+      "curPg": "1",
+      "page_label": "3b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/6_ky_thuoc_dong_han_pages/page_001.html",
+      "raw_html_sha256": "5160e00782f15dd015c7010fb54334a37bdd6f4071205cbe9ceda169c3734442"
+    },
+    {
+      "curPg": "2",
+      "page_label": "4a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/6_ky_thuoc_dong_han_pages/page_002.html",
+      "raw_html_sha256": "4353d830440ab3b9f41b481d3440c98d6b59ebe33e658e8972b979a9e83a2182"
+    },
+    {
+      "curPg": "3",
+      "page_label": "4b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/6_ky_thuoc_dong_han_pages/page_003.html",
+      "raw_html_sha256": "1c9fd4edb7c58860204393112be261d500029ef10d872fe0fd6b570150626c50"
+    },
+    {
+      "curPg": "4",
+      "page_label": "5a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/6_ky_thuoc_dong_han_pages/page_004.html",
+      "raw_html_sha256": "ab07bee50d05b4f0a1b9696e2d054897090d402be6a50f729ab7cfed1e626550"
+    },
+    {
+      "curPg": "5",
+      "page_label": "5b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/6_ky_thuoc_dong_han_pages/page_005.html",
+      "raw_html_sha256": "89f1e028b7b300aed07ad917d99be51bdebb4c81a96726ba316693d45e6b799e"
+    },
+    {
+      "curPg": "6",
+      "page_label": "6a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/6_ky_thuoc_dong_han_pages/page_006.html",
+      "raw_html_sha256": "964294973fce614ff70f421661dede2d0f242f142b2965fa5cc3e52d6fad9320"
+    },
+    {
+      "curPg": "7",
+      "page_label": "6b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/6_ky_thuoc_dong_han_pages/page_007.html",
+      "raw_html_sha256": "90506e6c8d2807ca0925cb2bb57487a862d7efc24551d745a46df8843f3fb5c9"
+    },
+    {
+      "curPg": "8",
+      "page_label": "7a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/6_ky_thuoc_dong_han_pages/page_008.html",
+      "raw_html_sha256": "9fb408cfce5cd8cd7a4ba384ab4f2548b5c3fd86104dd390186adbbb1f90625d"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "黎文休曰徵側徵貳以女子一呼而九真日南合浦及嶺外六十五城皆應之其立國稱王易如反掌可見我越形勢足致覇王之業也",
+      "folio_ref": "[3a*1*1]",
+      "phien_am_raw": "Lê Văn Hưu viết: Trưng Trắc, Trưng Nhị dĩ nữ tử, nhất hô nhi Cửu Chân, Nhật Nam, Hợp Phố cập Lĩnh Ngoại lục thập ngũ thành giai ứng chi, kì lập quốc xưng vương dị như phản chưởng, khả kiến ngã Việt hình thế túc trí bá vương chi nghiệp dã."
+    },
+    {
+      "lzh_raw": "惜乎繼趙之後以至吳氏之前千餘年之間男子徒自低頭束手爲北人臣僕曾不愧二徵之女子吁可謂自棄矣",
+      "folio_ref": "[3a*3*17]",
+      "phien_am_raw": "Tích hồ kế Triệu chi hậu dĩ chí Ngô thị chi tiền, thiên dư niên chi gian, nam tử đồ tự đê đầu thúc thủ vi Bắc nhân thần bộc, tằng bất quý nhị Trưng chi nữ tử? Hu! Khả vị tự khí hĩ."
+    },
+    {
+      "lzh_raw": "右徵女王起庚子終任寅凣三年",
+      "folio_ref": "[3a*7*1]",
+      "phien_am_raw": "Hữu Trưng Nữ Vương, khởi Canh Tí, chung Nhâm dần, phàm tam niên."
+    },
+    {
+      "lzh_raw": "属東漢紀",
+      "folio_ref": "[3a*8*1]",
+      "phien_am_raw": "Thuộc Đông Hán KỶ."
+    },
+    {
+      "lzh_raw": "癸卯四年漢建武春正月十九年",
+      "folio_ref": "[3a*9*1]",
+      "phien_am_raw": "Quý Mão, tứ niên [Hán Kiến Vũ Xuân, chính nguyệt, thập cửu niên]."
+    },
+    {
+      "lzh_raw": "徵女王及其妹貳與漢兵拒戰势孤遂皆陷没",
+      "folio_ref": "[3a*9*14]+[3b*1*1]",
+      "phien_am_raw": "Trưng nữ vương cập kì muội Nhị dữ Hán binh cự chiến, thế cô toại giai hãm một."
+    },
+    {
+      "lzh_raw": "馬援追擊其餘󰕛都陽等",
+      "folio_ref": "[3b*1*10]",
+      "phien_am_raw": "Mã Viện truy kích kì dư chúng Đô Dương đẳng."
+    },
+    {
+      "lzh_raw": "至居封縣降之乃立銅柱爲漢極𪽐",
+      "folio_ref": "[3b*2*1]",
+      "phien_am_raw": "Chí Cư Phong huyện hàng chi, nãi lập đồng trụ vi Hán cực giới."
+    },
+    {
+      "lzh_raw": "銅柱相傳在欽州古洞上",
+      "folio_ref": "[3b*2*15]",
+      "phien_am_raw": "[Đồng trụ tương truyền tại Khâm châu Cổ Lâu động thượng."
+    },
+    {
+      "lzh_raw": "援有誓云銅柱折交州滅我越人過其下每以石培之遂成丘陵恐其折也唐馬總又建二銅柱於漢故處記著馬德以其爲伏波之裔今未詳所在左右二江合有其一援以西于縣有户三萬三千因請分爲封溪望海二縣漢帝從之",
+      "folio_ref": "[3b*3*2]",
+      "phien_am_raw": "Viện hữu thệ vân: \"Đồng trụ triết, Giao Châu diệt\". Ngã Việt nhân quá kì hạ, mỗi dĩ thạch bồi chi, toại thành khâu lăng, khủng kì triết dã. Đường Mã tổng hựu kiến nhị đồng trụ ư Hán cố xứ ký trứ Mã đức dĩ minh kì vi Phục Ba chi duệ, kim vị tường sở tại. Tả hữu nhị giang hợp hữu kì nhất] Viện dĩ Tây Vu huyện hữu hộ tam vạn tam thiên, Nhân thỉnh phân vi Phong Khê Vọng Hải nhị huyện, Hán đế tòng chi."
+    },
+    {
+      "lzh_raw": "援又築蠒江城於封溪",
+      "folio_ref": "[3b*6*3]",
+      "phien_am_raw": "Viện hựu trúc trùng Giang thành ư Phong Khê."
+    },
+    {
+      "lzh_raw": "其城圓如蠒故以爲名",
+      "folio_ref": "[3b*6*12]",
+      "phien_am_raw": "Kì thành viên như trùng, cố dĩ vi danh."
+    },
+    {
+      "lzh_raw": "我越遂属于漢",
+      "folio_ref": "[3b*7*2]",
+      "phien_am_raw": "Ngã Việt toại thuộc vu Hán."
+    },
+    {
+      "lzh_raw": "後三年援還",
+      "folio_ref": "[3b*7*8]",
+      "phien_am_raw": "Hậu tam niên, Viện hoàn."
+    },
+    {
+      "lzh_raw": "土人哀慕徵女王立祠奉事之祠在福祿縣喝江社番禺舊地城亦有之",
+      "folio_ref": "[3b*7*13]",
+      "phien_am_raw": "Thổ nhân ai mộ Trưng Nữ Vương lập từ phụng sự chi [Từ tại Phúc Lộc huyện, Hát Giang xã, Phiên Ngung cựu địa thành diệc hữu chi]."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰徵氏憤漢守之虐奮臂一呼而我越國統幾乎復合其英雄氣槩𡸈獨於生時建國稱王没後能捍灾禦患",
+      "folio_ref": "[3b*9*1]+[4a*1*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Trưng thị phẫn Hán thú chi ngược, phấn tí nhất hô nhi ngã Việt quốc thống cơ hồ phục hợp, kì anh hùng khí khái khởi độc ư sinh thời kiến quốc xưng vương, một hậu năng hãn tai ngự hoạn."
+    },
+    {
+      "lzh_raw": "凣遭灾傷水旱禱之無不應",
+      "folio_ref": "[4a*2*12]",
+      "phien_am_raw": "Phàm tao tai thương thuỷ hạn, đảo chi vô bất ứng."
+    },
+    {
+      "lzh_raw": "徵妹亦然",
+      "folio_ref": "[4a*3*5]",
+      "phien_am_raw": "Trưng muội diệc nhiên."
+    },
+    {
+      "lzh_raw": "蓋女有士行而其雄勇之氣在天地間不以身之没而有餒也",
+      "folio_ref": "[4a*3*9]",
+      "phien_am_raw": "Cái nữ hữu sĩ hạnh, nhi kì hùng dũng chi khí, tại thiên địa gian, bất dĩ thân chi một nhi hữu nỗi dã."
+    },
+    {
+      "lzh_raw": "大丈夫𡸈可不養其剛直正大之氣哉甲辰漢建武二十年",
+      "folio_ref": "[4a*4*15]",
+      "phien_am_raw": "Đại trượng phu khởi khả bất dưỡng kì cương trực chính đại chi khí tai? Giáp Thìn, [Hán Kiến Vũ nhị thập niên]."
+    },
+    {
+      "lzh_raw": "自此以後歷漢明帝章帝和帝殤帝安帝凣五世共八十二年惟明帝時南陽人李善守日南以惠愛爲政𢙇來異俗",
+      "folio_ref": "[4a*6*9]",
+      "phien_am_raw": "Tự thử dĩ hậu, lịch Hán Minh Đế, Chương Đế, Hoà Đế, Thương đế, An Đế, phàm ngũ thế, cộng bát thập nhị niên, duy Minh Đế thời, Nam Dương nhân Lí Thiện thú Nhật Nam dĩ huệ ái vi chính, hoài lai dị tục."
+    },
+    {
+      "lzh_raw": "遷九真太守",
+      "folio_ref": "[4a*8*14]",
+      "phien_am_raw": "Thiên Cửu Chân Thái thú."
+    },
+    {
+      "lzh_raw": "丙子漢順帝保永和元年",
+      "folio_ref": "[4a*9*1]",
+      "phien_am_raw": "Bính Tí, [Hán Thuận Đế bảo Vĩnh Hoà nguyên niên]."
+    },
+    {
+      "lzh_raw": "太守周僘以交州在九圍之外百越之表上表請置方伯",
+      "folio_ref": "[4a*9*11]+[4b*1*1]",
+      "phien_am_raw": "Thái thú Chu Xưởng dĩ Giao Châu tại cửu vi chi ngoại, bách Việt chi biểu, thượng biểu thỉnh trí phương bá."
+    },
+    {
+      "lzh_raw": "漢帝以僘爲刺史都監郡縣",
+      "folio_ref": "[4b*1*10]",
+      "phien_am_raw": "Hán đế dĩ Xưởng vi Thứ sử, đô giám quận huyện."
+    },
+    {
+      "lzh_raw": "丁丑漢永和二年",
+      "folio_ref": "[4b*3*1]",
+      "phien_am_raw": "Đinh Sửu, [Hán Vĩnh Hoà nhị niên]."
+    },
+    {
+      "lzh_raw": "日南象林蠻古越裳國界區憐等攻郡縣殺長吏",
+      "folio_ref": "[4b*3*8]",
+      "phien_am_raw": "Nhật Nam Tượng Lâm Man [Cổ Việt Thường quốc giới] Khu Liên đẳng công quận huyện, sát trưởng lại."
+    },
+    {
+      "lzh_raw": "交州刺史樊演發州兵及九真兵萬餘人救之兵士憚遠役",
+      "folio_ref": "[4b*4*4]",
+      "phien_am_raw": "Giao Châu Thứ sử Phàn Diễn phát châu binh cập Cửu Chân binh vạn dư nhân cứu chi, binh sĩ đạn viễn dịch."
+    },
+    {
+      "lzh_raw": "秋七月二郡兵反攻府治其𱐬轉盛",
+      "folio_ref": "[4b*5*8]",
+      "phien_am_raw": "Thu, thất nguyệt, nhị quận binh phản công phủ trị, kì thế chuyển thịnh."
+    },
+    {
+      "lzh_raw": "戊寅漢永和三年",
+      "folio_ref": "[4b*7*1]",
+      "phien_am_raw": "Mậu Dần, [Hán Vĩnh Hoà tam niên]."
+    },
+    {
+      "lzh_raw": "夏五月侍御史賈昌與州郡併力討區憐等不克爲所攻圍歲餘兵毂不繼",
+      "folio_ref": "[4b*7*8]",
+      "phien_am_raw": "Hạ, ngũ nguyệt, Thị ngự sử Giả Xương dữ châu quận tịnh lực thảo Khu Liên đẳng bất khắc, vị sở công vi tuế dư, binh cốc bất kế."
+    },
+    {
+      "lzh_raw": "漢帝召公卿百官及四府椽属問以方畧皆議遣將發荆楊兖豫四萬人赴之",
+      "folio_ref": "[4b*8*16]+[5a*1*1]",
+      "phien_am_raw": "Hán Đế triệu công khanh bách quan cập tứ phủ chuyên thuộc vấn dĩ phương lược, giai nghị khiển tướng phát Kinh Dương Duyện Dự tứ vạn nhân phó chi."
+    },
+    {
+      "lzh_raw": "李固駁曰荆楊盗賊盤結不散長沙桂陽數被徵發如復擾動必更生患",
+      "folio_ref": "[5a*1*8]",
+      "phien_am_raw": "Lí Cố bác viết: Kinh, Dương đạo tặc bàn kết bất tán; Trường Sa, Quế Dương sổ bị trưng phát, như phục nhiễu động, tất cánh sinh hoạn."
+    },
+    {
+      "lzh_raw": "兖豫之人遠赴萬里詔書迫促必𦤶叛亡",
+      "folio_ref": "[5a*2*17]",
+      "phien_am_raw": "Duyện Dự chi nhân viễn phó vạn lí, chiếu thư bách xúc, tất trí phản vong."
+    },
+    {
+      "lzh_raw": "南州暑濕加以瘴癘致死亡者十必四五",
+      "folio_ref": "[5a*3*14]",
+      "phien_am_raw": "Nam Châu thử thấp gia dĩ chướng lệ, trí tử vong giả, thập tất tứ ngũ."
+    },
+    {
+      "lzh_raw": "遠涉萬李士卒疲勞此至嶺南不復堪鬪",
+      "folio_ref": "[5a*4*11]",
+      "phien_am_raw": "Viễn thiệp vạn lí, sĩ tốt bì lao, thử chí Lĩnh Nam bất phục kham đấu."
+    },
+    {
+      "lzh_raw": "軍行日三十里而兖豫去日南九千餘里三百日乃到",
+      "folio_ref": "[5a*5*8]",
+      "phien_am_raw": "Quân hành nhật tam thập lí, nhi Duyện Dự khứ Nhật Nam cửu thiên dư lí, tam bách nhật nãi đáo."
+    },
+    {
+      "lzh_raw": "計人廪五升用米六十萬斛不計將吏驢馬之食",
+      "folio_ref": "[5a*6*10]",
+      "phien_am_raw": "Kê nhân lẫm ngũ thăng, dụng mễ lục thập vạn hộc, bất kê tướng lại lư mã chi thực."
+    },
+    {
+      "lzh_raw": "設軍所在死亡必󰕛既不足禦敵當復更發",
+      "folio_ref": "[5a*7*10]",
+      "phien_am_raw": "Thiết quân sở tại, tử vong tất chúng, ký bất túc ngự địch, đương phục cánh phát."
+    },
+    {
+      "lzh_raw": "此爲刻割腹心以補四肢",
+      "folio_ref": "[5a*8*8]",
+      "phien_am_raw": "Thử vi khắc cát phúc tâm dĩ bổ tứ chi."
+    },
+    {
+      "lzh_raw": "九真日南相去千里發其吏民猶且弗堪况乃苦四州之卒以赴萬里之難哉前中郎將尹就討益州叛羗益州諺曰虜來尙可尹來殺我",
+      "folio_ref": "[5a*8*18]+[5b*1*1]",
+      "phien_am_raw": "Cửu Chân, Nhật Nam tương khứ thiên lí, phát kì lại dân do thả phất kham, huống nãi khổ tứ châu chi tốt, dĩ phó vạn lí chi nạn tai? Tiền Trung lang tướng Doãn Tựu thảo Ích Châu phản khương, Ích Châu ngạn viết: \"Lỗ lai thượng khả, Doãn lai sát ngã\"."
+    },
+    {
+      "lzh_raw": "後就徵還以兵付判州張喬喬因其將吏旬日之間殄滅群道",
+      "folio_ref": "[5b*2*14]",
+      "phien_am_raw": "Hậu Tựu trưng hoàn, dĩ binh phó Phán châu Trương Kiều, Kiều nhân kì tướng lại, tuần nhật chi gian điễn diệt quần đạo."
+    },
+    {
+      "lzh_raw": "此發將無益之效州郡可任之驗也",
+      "folio_ref": "[5b*3*19]",
+      "phien_am_raw": "Thử phát tướng vô ích chi hiệu, châu quận khả nhiệm chi nghiệm dã."
+    },
+    {
+      "lzh_raw": "宜更選有勇畧仁惠可任將帥者以爲刺史太守徙日南吏民北依交趾還募蠻夷使自相攻轉輸金帛以爲其資有能反間致降許以裂土之封",
+      "folio_ref": "[5b*4*14]",
+      "phien_am_raw": "Nghi cánh tuyển hữu dũng lược nhân huệ, khả nhiệm tướng suý giả, dĩ vi Thứ sử, Thái thú, tỉ Nhật Nam lại dân Bắc y Giao Chỉ, hoàn mộ Man Di sử tự tương công, chuyển thâu kim bạch dĩ vi kì tư, hữu năng phản gián trí hàng hứa dĩ liệt thổ chi phong."
+    },
+    {
+      "lzh_raw": "前并州刺史祝良性勇决張喬前在益州有破虜之功皆可任用",
+      "folio_ref": "[5b*7*13]",
+      "phien_am_raw": "Tiền Tính Châu Thứ sử chúc Lương tính dũng quyết, Trương Kiều tiền tại Ích Châu hữu phá lỗ chi công, giai khả nhiệm dụng."
+    },
+    {
+      "lzh_raw": "四府必從固議",
+      "folio_ref": "[5b*8*19]",
+      "phien_am_raw": "Tứ phủ tất tòng Cố Nghị."
+    },
+    {
+      "lzh_raw": "即拜良爲九真太守喬爲交州刺史",
+      "folio_ref": "[5b*9*6]",
+      "phien_am_raw": "Tức bái Lương vi Cửu Chân Thái thú, Kiều vi Giao Châu thứ sử."
+    },
+    {
+      "lzh_raw": "喬至開誠慰諭󰕛皆降服",
+      "folio_ref": "[6a*1*1]",
+      "phien_am_raw": "Kiều chí khai thành uý dụ, chúng giai hàng phục."
+    },
+    {
+      "lzh_raw": "良單車到九真示以威信降者數萬人",
+      "folio_ref": "[6a*1*11]",
+      "phien_am_raw": "Lương đơn xa đáo Cửu Chân thị dĩ uy tín, hàng giả sổ vạn nhân."
+    },
+    {
+      "lzh_raw": "甲申漢建康元年",
+      "folio_ref": "[6a*3*1]",
+      "phien_am_raw": "Giáp Thân, [Hán Kiến Khang nguyên niên]."
+    },
+    {
+      "lzh_raw": "秋八月漢帝崩",
+      "folio_ref": "[6a*3*8]",
+      "phien_am_raw": "Thu, bát nguyệt, Hán Đế băng."
+    },
+    {
+      "lzh_raw": "冬十月日南復攻燒郡邑",
+      "folio_ref": "[6a*3*15]",
+      "phien_am_raw": "Đông, thập nguyệt, Nhật Nam phục công thiêu quận ấp."
+    },
+    {
+      "lzh_raw": "九真刺史夏方招降者而撫諭之",
+      "folio_ref": "[6a*4*4]",
+      "phien_am_raw": "Cửu Chân Thứ sử Hạ Phương chiêu hàng giả nhi phủ dụ chi."
+    },
+    {
+      "lzh_raw": "尋轉桂陽太守以劉藻代之",
+      "folio_ref": "[6a*4*17]",
+      "phien_am_raw": "Tầm chuyển Quế Dương Thái thú dĩ Lưu Tảo đại chi."
+    },
+    {
+      "lzh_raw": "庚子漢桓帝志元嘉二年",
+      "folio_ref": "[6a*6*1]",
+      "phien_am_raw": "Canh Tí, [Hán Hoàn Đế Chí Nguyên Gia nhị niên]."
+    },
+    {
+      "lzh_raw": "冬十一月九真郡人復屯據日南󰕛轉強盛",
+      "folio_ref": "[6a*6*11]",
+      "phien_am_raw": "Đông, thập nhất nguyệt, Cửu Chân quận nhân phục đồn cứ Nhật Nam, chúng chuyển cường thịnh."
+    },
+    {
+      "lzh_raw": "時夏方已徙桂陽太守因復拜爲刺史",
+      "folio_ref": "[6a*7*5]",
+      "phien_am_raw": "Thời Hạ Phương dĩ tỉ Quế Dương Thái thú, nhân phục bái vi thứ sử."
+    },
+    {
+      "lzh_raw": "方威惠素著及至日南眾聚萬餘人相率諸方降",
+      "folio_ref": "[6a*8*1]",
+      "phien_am_raw": "Phương uy huệ tố trứ, cập chí Nhật Nam, chúng tụ vạn dư nhân tương suất chư Phương hàng."
+    },
+    {
+      "lzh_raw": "戊午漢灵帝宏光和元年",
+      "folio_ref": "[6a*9*1]",
+      "phien_am_raw": "Mậu Ngọ, [Hán Linh Đế Hoành Quang Hoà nguyên niên]."
+    },
+    {
+      "lzh_raw": "夏四月州人及烏滸蠻久爲亂牧守周喁不能禦州人梁龍等因之起兵攻破郡縣有眾數萬人",
+      "folio_ref": "[6a*9*11]+[6b*1*1]",
+      "phien_am_raw": "Hạ, tứ nguyệt, châu nhân cập Ô Hử Man cửu vi loạn, mục thú Chu Ngung bất năng ngự, châu nhân Lương Long đẳng nhân chi khởi binh công phá quận huyện, hữu chúng sổ vạn nhân."
+    },
+    {
+      "lzh_raw": "辛酉漢光和四年",
+      "folio_ref": "[6b*3*1]",
+      "phien_am_raw": "Tân Dậu, [Hán Quang Hoà tứ niên]."
+    },
+    {
+      "lzh_raw": "漢帝使蘭陵令會󰏲上󰔄人朱儁救喁",
+      "folio_ref": "[6b*3*8]",
+      "phien_am_raw": "Hán đế sử Lan Lăng lệnh Cối Kê, Thượng Ngu nhân Chu Tuấn cứu Ngung."
+    },
+    {
+      "lzh_raw": "道過本鄕募家兵及所調兵五千從两道入",
+      "folio_ref": "[6b*4*2]",
+      "phien_am_raw": "Đạo quá bản hương, mộ gia binh cập sở điều binh ngũ thiên, tòng lưỡng đạo nhập."
+    },
+    {
+      "lzh_raw": "先使人觀虚實宣揚威德以震動其心既而土郡兵逼進殺梁龍降者數萬人",
+      "folio_ref": "[6b*4*19]",
+      "phien_am_raw": "Tiên sử nhân quan hư thực, tuyên dương uy đức dĩ chấn động kì tâm, ký nhi thổ quận binh bức tiến, sát Lương Long, hàng giả sổ vạn nhân."
+    },
+    {
+      "lzh_raw": "甲子漢中平元年",
+      "folio_ref": "[6b*7*1]",
+      "phien_am_raw": "Giáp Tí, [Hán Trung Bình nguyên niên]."
+    },
+    {
+      "lzh_raw": "州人屯兵執刺史周喁殺之遣人請闕數喁罪狀",
+      "folio_ref": "[6b*7*8]",
+      "phien_am_raw": "Châu nhân đồn binh chấp Thứ sử Chu Ngung sát chi, khiển nhân thỉnh khuyết sổ Ngung tội trạng."
+    },
+    {
+      "lzh_raw": "漢帝聞之詔精選能吏",
+      "folio_ref": "[6b*8*6]",
+      "phien_am_raw": "Hán đế văn chi, chiếu tinh tuyển năng lại."
+    },
+    {
+      "lzh_raw": "有司進東郡聊城人賈琮以爲刺史",
+      "folio_ref": "[6b*8*15]",
+      "phien_am_raw": "Hữu ti tiến Đông quận Liêu Thành nhân Giả Tông dĩ vi Thứ sử."
+    },
+    {
+      "lzh_raw": "琮初爲御史",
+      "folio_ref": "[6b*9*10]",
+      "phien_am_raw": "[Tông sơ vi Ngự sử]."
+    },
+    {
+      "lzh_raw": "先是爲刺史者以其地有明珠翠羽犀象玳瑁異香美材之物率無清行財計盈給輙求遷代故吏民皆叛之",
+      "folio_ref": "[6b*9*15]+[7a*1*1]",
+      "phien_am_raw": "Tiên thị vi Thứ sử giả dĩ kì địa hữu minh châu, thuý vũ, tê, tượng, đồi mồi, dị hương, mĩ tài chi vật, suất vô thanh, hành tài kể doanh, cấp triếp cầu thiên đại, cố lại dân giai phản chi."
+    },
+    {
+      "lzh_raw": "及琮到部訊其叛狀僉曰前政賦歛深刻百姓莫不困乏京師遙遠無所告訴民不聊生故相聚以拒之非真叛也",
+      "folio_ref": "[7a*2*17]",
+      "phien_am_raw": "Cập Tông đáo bộ, tấn kì phản trạng, thiêm viết tiền chính phú liễm thâm khắc, bách tính mạc bất khốn phạp, Kinh sư dao viễn, vô sở cáo tố, dân bất liêu sinh, cố tương tụ dĩ cự chi, phi chân phản dã."
+    },
+    {
+      "lzh_raw": "琮乃遣人分行慰諭使各安其業招撫流亡蠲復賦歛",
+      "folio_ref": "[7a*5*4]",
+      "phien_am_raw": "Tông nãi khiển nhân phân hành uý dụ, sử các an kì nghiệp, chiêu phủ lưu vong, quyên phục phú liễm."
+    },
+    {
+      "lzh_raw": "於是誅爲苛虐之魁首者簡良吏守諸郡縣",
+      "folio_ref": "[7a*6*6]",
+      "phien_am_raw": "Ư thị tru vi hà ngược chi khôi thủ giả, giản lương lại thú chư quận huyện."
+    },
+    {
+      "lzh_raw": "百姓以安街巷爲之歌曰賈父來晚使我先反",
+      "folio_ref": "[7a*7*4]",
+      "phien_am_raw": "Bách tính dĩ an, nhai hạng vi chi ca viết: \"Giả phụ lai vãn, sử ngã tiên phản."
+    },
+    {
+      "lzh_raw": "今見清平不敢復反",
+      "folio_ref": "[7a*8*3]",
+      "phien_am_raw": "Kim kiến thanh bình, bất cảm phục phản\"."
+    },
+    {
+      "lzh_raw": "琮任事三年徵拜議郎使李進代之李進我交州人",
+      "folio_ref": "[7a*8*11]",
+      "phien_am_raw": "Tông nhiệm sự tam niên, trưng bái Nghị Lang Sử Lí Tiến đại chi [Lí Tiến ngã Giao Châu nhân]."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "Lê Văn Hưu nói: Trưng Trắc, Trưng Nhị là đàn bà, hô một tiếng mà các quận Cửu Chân, Nhật Nam, Hợp Phố, cùng 65 thành ở Lĩnh Ngoại đều hưởng ứng, việc dựng nước xưng vương dễ như trở bàn tay, có thể thấy hình thế đất Việt ta đủ dựng được nghiệp bá vương. Tiếc rằng nối sau họ Triệu cho đến trước họ Ngô, trong khoảng hơn nghìn năm, bọn đàn ông chỉ cúi đầu bó tay, làm tôi tớ cho người phương Bắc, há chẳng xấu hổ với hai chị em họ Trưng là đàn bà hay sao? Ôi ! Có thể gọi là tự vứt bỏ mình vậy.  Trở lên là Trưng Nữ Vương, bắt đầu từ năm Canh Tý đến năm Nhâm Dần thì hết, tất cả 3 năm [40-42].  KỶ THUỘC ĐÔNG HÁN.  Quý Mão, [Trưng Vương, năm thứ 4], [43], (Hán Kiến Vũ năm thứ 19). Mùa xuân, tháng giêng, Trưng Nữ Vương cùng em gái là Nhị chống cự lại với quân nhà Hán, thế cô, đều thua chết. Mã Viện đuổi theo đánh quân còn sót là bọn Đô Dương. Đến huyện Cư Phong thì [bọn Đô Dương] đầu hàng, [Viện] bèn dựng cột đồng làm giới hạn cuối cùng của nhà Hán. (Cột đồng tương truyền ở trên động Cổ Lâu [Chú giải] châu Khâm. Viện có câu thề: \"Cột đồng gãy thì Giao Châu diệt\". Người Việt ta đi qua dưới cột ấy, thường lấy đá chất vào, thành như gò đống, vì sợ cột ấy gãy. Mã Tổng nhà Đường lại dựng hai cột đồng ở chỗ cũ của nhà Hán ghi công đức của Mã Viện để tỏ ra mình là dòng dõi của Phục Ba, nay chưa rõ ở chỗ nào. Hai sông Tả Giang, Hữu Giang mỗi nơi có một cột). Viện thấy huyện Tây Vu có 3 vạn 3 nghìn hộ, xin chia làm hai huyện Phong Kê và Vọng Hải, vua Hán nghe theo. Viện lại đắp thành Kiển Giang ở huyện Phong Khê. Thành đắp tròn như hình cái kén, cho nên lấy [chữ Kiển] [Chú giải] làm tên. Nước Việt ta lại thuộc vào nhà Hán. Ba năm sau, Viện trở về. Người địa phương thương mến Trưng Nữ Vương, làm đền thờ phụng (đền ở xã Hát Giang, huyện Phúc Lộc [Chú giải], ở đất cũ thành Phiên Ngung cũng có).",
+    "quốc thống nước ta cơ hồ được khôi phục, khí khái anh hùng há chỉ lúc sống dựng nước xưng vương, mà sau khi chết còn có thể chống ngăn tai hoạ. Phàm gặp những việc tai ương hạn lụt, đến cầu đảo không việc gì là không linh ứng. Cả bà Trưng em cũng thế. Vì là đàn bà mà có đức hạnh kẻ sĩ, cái khí hùng dũng trong khoảng trời đất không vì thân chết mà kém đi. Bọn đại trượng phu há chẳng nên nuôi lấy cái khí phách cương trực chính đại ấy ư?  Giáp Thìn, [44], (Hán Kiến Vũ năm thứ 20). Từ đây về sau, trải các đời Hán Minh Đế, Chương Đế, Hoà Đế, Thượng Đế, An Đế, gồm 5 đời, cộng 82 năm, duy thời Minh Đế có Lý Thiện người huyện Nam Dương làm Tháu thú Nhật Nam, làm việc chính sự có ân huệ yên dân, khiến cho người khác phong tục cũng mến chuộng tìm đến. Sau Thiện đổi làm Thái thú Cửu Chân.  Bính Tý, [136], (Hán Thuận Đế Bảo, Vĩnh Hoà năm thứ 1). Thái thú Chu Xưởng cho là Giao Châu ở ngoài chín châu, ở rìa Bách Việt, dâng biểu xin đặt phương bá [Chú giải]. Vua Hán để cho Xưởng làm Thứ sử [Chú giải], cai quản các quận huyện.  Đinh Sửu, [137], (Hán Vĩnh Hoà năm thứ 2). Người man ở huyện Tượng Lâm, quận Nhật Nam (ở địa giới nước Việt Thường xưa), là bọn Khu Liên đánh phá quận huyện, giết trưởng lại. Thứ sử Giao Châu là Phàn Diễn đem quân châu và quân Cửu Chân hơn vạn người đi cứu ứng, nhưng quân lính ngại đi xa. Mùa thu, tháng 7, quân hai quận làm phản đánh phủ trị, thế chuyển thành mạnh.  Mậu Dần, [138], (Hán Vĩnh Hoà năm thứ 3). Mùa hạ, tháng 5, Thị ngự sử Giả Xương cùng với các châu quận hợp sức đánh bọn Khu Liên không được, bị Khu Liên vây đánh hơn một năm, binh lương không thể tiếp tế được. Vua Hán gọi các công khanh và thuộc lại bốn phủ để hỏi phương lược, các quan đều bàn nên sai tướng phát 4 vạn quân của bốn châu Kinh, Dương, Duyện, Dự đi đánh. Lý Cổ bác đi, nói rằng: \"Các châu Kinh, Dương giặc cướp tụ họp chưa tan; Trường Sa, Quế Dương đã nhiều lần bị thu thuế bắt lính, nay lại làm rối động, ắt lại sinh hoạ nữa. Người các châu Duyện, Dự phải đi xa muôn dặm, chiếu thư thúc bách, tất phải bỏ trốn. Nam Châu [Chú giải] thì trời nắng nực, ẩm thấp lại thêm lam chướng dịch lệ, 10 phần phải chết đến 4, 5 phần. Đường xa muôn dặm, quân lính mỏi mệt, đến lúc tới Lĩnh Nam thì đã không kham nổi chiến đấu. Quân đi mỗI ngày 30 dặm mà Duyện, Dự cách quận Nhật Nam hơn 9 nghìn dặm, phải 3 trăm ngày mới đến. Tính lương một người ăn mỗI ngày 5 thăng, thì phải dùng đến 60 vạn hộc gạo, đó là không kể lương thực của tướng lại và lừa ngựa. Đặt quân ở đấy, chết chóc tất nhiều, đã không đủ quân chống giặc, lại phải bắt thêm. Thế là xẻo cắt lòng bụng để chắp vá cho chân tay. Cửu Chân và Nhật Nam chỉ cách nhau 1 nghìn dặm, lại dân ở đó đi đánh còn không kham nổi, huống chi lại làm khổ quân lính ở bốn châu để cứu nạn xa muôn dặm? Trước đây Trung lang tướng Doãn Tựu đánh người Khương làm phản ở Ích Châu, người Ích Châu có ngạn ngữ rằng: \"Lỗ lai thượng khả, Doãn lai sát ngã\" (Giặc đến còn khá, Doãn đến chết ta). Sau Tựu bị đòi về, đem quân giao cho Phán châu là Trương Kiều, Kiều vẫn dùng tướng lại của Tựu, chỉ trong khoảng mười hôm, diệt hết giặc cướp. Thế là bằng chứng tỏ rằng sai tướng đi là vô ích, mà châu quận có thể dùng được. Nay nên chọn người nào có dũng lược nhân huệ, có thể làm tướng suý được, cho làm Thứ sử, Thái thú, dời lại dân ở Nhật Nam đến nương dựa vào quận Giao Chỉ ở Bắc, trở lại chiêu mộ người Man Di, khiến họ đánh lẫn nhau, chuyển vận hàng lụa đến để cấp cho, kẻ nào có thể phản gián dụ hàng thì cắt đất phong cho. Thứ sử Tính Châu trước là Chúc Lương dũng mãnh quyết đoán, Trương Kiều trước ở Ích Châu có công phá giặc, đều có thể dùng được. Bốn phủ đều theo lời bàn của Cố. Bèn cho Lương làm Thái thú Cửu Chân, Kiều làm Thứ sử Giao Châu.",
+    "Kiều đến nơi, lấy lòng thành thật dỗ bảo, dân chúng đều hàng phục. Lương đi một xe đến Cửu Chân, tỏ rõ uy tín, người ra hàng đến vài vạn.  Giáp Thân, [144], (Hán Kiến Khang năm thứ 1). Mùa thu, tháng 8, vua Hán mất. Mùa đông, tháng 10, người Nhật Nam lại đánh đốt quận ấp. Thứ sử Cửu Chân là Hạ Phương gọi những kẻ ra hàng dỗ bảo họ. Sau Phương đổi làm Thái thú Quế Dương, lấy Lưu Tảo thay.  Canh Tý, [160] (Hán Hoàn Đế Chí, Nguyên Gia năm thứ 2). Mùa đông, tháng 11, người quận Cửu Chân lại đóng giữ quận Nhật Nam, quân chúng trở nên mạnh hơn. Khi ấy Hạ Phương đã đổi làm Thái thú Quế Dương, lại giao cho làm Thứ sử. Phương vốn có tiếng về uy đức, khi đến Nhật Nam, dân chúng tụ họp hơn vạn người đem nhau đến đầu hàng Phương.  Mậu Ngọ, [178], (Hán Linh Đế Hoành, Quang Hoà năm thứ 1). Mùa hạ, tháng 4, người trong châu và bọn Man Ô Hử [Chú giải] làm loạn đã lâu, mục thú là Chu Ngung không ngăn được, người châu là bọn Lương Long nhân đấy dấy binh đánh phá quận huyện, quân đến vài vạn người.  Tân Dậu, [181], (Hán Quang Hoà năm thứ 4). Vua Hán sai Huyện lệnh Lan Lăng là Chu Tuấn, người Thượng Ngu quận Cối Kê, sang cứu Ngung. Đường đi qua quê nhà, Tuấn mộ thêm gia binh cùng với binh đem đi theo cộng 5 nghìn người, theo hai đường tiến vào. Trước hết sai xem xét hư thực, tuyên dương uy đức để lay động lòng người rồi quân bảy quận [Chú giải] tiến bức, giết được Lương Long, kẻ đầu hàng đến vài vạn người.  Giáp Tý, [183], (Hán Trung Bình năm thứ 1). Đồn binh người châu bắt Thứ sử Chu Ngung giết đi, sai người đến cửa khuyết kể tội trạng của Ngung. Vua Hán nghe tâu, xuống chiếu chọn kỹ quan lại có tài. Hữu ty tiến cử Giả Tông là người Liêu thành Đông Quận làm Thứ sử (Tông trước làm Ngự sử). Trước đây những người làm Thứ sử thấy đất châu có các thứ ngọc trai, lông trả, tê, voi, đồi mồi, hương lạ, gỗ tốt, nhiều người không liêm khiết, vơ vét của cải cho đầy, rồi lại xin đổi đi, cho nên lại dân đều làm phản cả. Kịp khi Tông đến bộ [Chú giải], xét hỏi tình trạng làm phản, người ta đều nói rằng chính lệnh trước thuế má nặng quá, trăm họ không ai không khốn khổ túng thiếu, Kinh sư thì xa, không biết tố cáo vào đâu, dân không sống nổi, nên tụ họp nhau để chống, chứ không thực sự làm phản. Tông mới sai người chia đi các nơi để khuyên dỗ, khiến đều yên nghiệp làm ăn, dụ dỗ những kẻ lưu vong, tha bớt thuế khoá. Rồi giết kẻ bạo ngược đầu sỏ, chọn quan lại tốt cho giữ quận huyện. Trăm họ được yên, trên đường ngõ người ta có câu rằng: \"Giả phụ lai vãn, sử ngã tiên phản. Kim kiến thanh bình, bất cảm phục bạn\". (Bố Giả đến muộn, khiến ta phản trước; Nay thấy thanh bình, không dám phản nữa). Tông coi việc 3 năm, được gọi về làm chức Nghị Lan. Lý Tiến thay. (Lý Tiến là người Giao Châu ta)."
+  ]
+}

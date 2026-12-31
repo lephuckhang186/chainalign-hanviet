@@ -1,0 +1,23 @@
+{
+  "doc_id": "dvsktt_51_thieu_de",
+  "slug": "51-Thieu-De",
+  "title": "Thiếu Đế",
+  "page_title": "",
+  "hierarchy": [
+    "Bản kỷ toàn thư",
+    "Kỷ nhà Trần"
+  ],
+  "section": "Bản kỷ toàn thư / Kỷ nhà Trần",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/51-Thieu-De?uiLang=vn",
+  "total_pages_crawled": 1,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/51_thieu_de_pages/page_000.html",
+      "raw_html_sha256": "33f6c1c05b0c26556879e64de827a514f6a8d3a253cf104252efa6fc10b0c0fd"
+    }
+  ],
+  "segments": [],
+  "dich_nghia_paragraphs": []
+}

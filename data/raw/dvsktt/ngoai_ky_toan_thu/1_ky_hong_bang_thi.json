@@ -1,0 +1,457 @@
+{
+  "doc_id": "dvsktt_1_ky_hong_bang_thi",
+  "slug": "1-Ky-Hong-Bang-thi",
+  "title": "Kỷ Hồng Bàng thị",
+  "page_title": "Kỷ Hồng Bàng thị [ 9 trang ]",
+  "hierarchy": [
+    "Ngoại kỷ toàn thư"
+  ],
+  "section": "Ngoại kỷ toàn thư",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/1-Ky-Hong-Bang-thi?uiLang=vn",
+  "total_pages_crawled": 9,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "1a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/1_ky_hong_bang_thi_pages/page_000.html",
+      "raw_html_sha256": "0e1a35795b7db1810a8a349d8f3c9c7a3bc4be3baa6dc6a233b748f4ed83dcc1"
+    },
+    {
+      "curPg": "1",
+      "page_label": "1b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/1_ky_hong_bang_thi_pages/page_001.html",
+      "raw_html_sha256": "2763d4c4ba821bd99a264dcce07cc2e898d34fe58d23659c7174af8b6f5576af"
+    },
+    {
+      "curPg": "2",
+      "page_label": "2a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/1_ky_hong_bang_thi_pages/page_002.html",
+      "raw_html_sha256": "b02d7cd1c96465842d73c51b93bf3f29822f58fcf4bbaff223bb734013fb87f1"
+    },
+    {
+      "curPg": "3",
+      "page_label": "2b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/1_ky_hong_bang_thi_pages/page_003.html",
+      "raw_html_sha256": "245af98b7c63116c812ca2684d29e10ce01203ed7f163ce066384a0ece31faa9"
+    },
+    {
+      "curPg": "4",
+      "page_label": "3a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/1_ky_hong_bang_thi_pages/page_004.html",
+      "raw_html_sha256": "8b2852572c0e41ce5f12002c1771fc7a108e10724284be69839673947b0b8ce4"
+    },
+    {
+      "curPg": "5",
+      "page_label": "3b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/1_ky_hong_bang_thi_pages/page_005.html",
+      "raw_html_sha256": "bca57932561ac3db0ca577ab32189d8b2d42f33190e16e1cc6bb6a6e2c44a40d"
+    },
+    {
+      "curPg": "6",
+      "page_label": "4a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/1_ky_hong_bang_thi_pages/page_006.html",
+      "raw_html_sha256": "c16bef6e93de64f68e501977cd28e396973fdd32901ddfb27f0510013945bc52"
+    },
+    {
+      "curPg": "7",
+      "page_label": "4b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/1_ky_hong_bang_thi_pages/page_007.html",
+      "raw_html_sha256": "3cdd4872823090aea0f1c23992f375059f44de4c575c8762e7d527dc82784e90"
+    },
+    {
+      "curPg": "8",
+      "page_label": "5a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/1_ky_hong_bang_thi_pages/page_008.html",
+      "raw_html_sha256": "150b62aa58024f493eadbef8e75a6bf0670c5af0e1f3f3c04ed102929ee25b65"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "大越史記外紀全書卷之一",
+      "folio_ref": "[1a*1*1]",
+      "phien_am_raw": "Đại Việt Sử Ký Ngoại Kỷ Toàn Thư Quyển Chi Nhất."
+    },
+    {
+      "lzh_raw": "朝列大夫國子監司業兼史官修撰臣吳士連編",
+      "folio_ref": "[1a*2*1]",
+      "phien_am_raw": "Triều liệt đại phu, Quốc Tử Giám Tư nghiệp, kiêm Sử quan tu soạn, thần Ngô Sĩ Liên biên."
+    },
+    {
+      "lzh_raw": "按黄帝時建萬國以交趾界於西南遠在百粤之表",
+      "folio_ref": "[1a*4*1]",
+      "phien_am_raw": "Án: Hoàng đế thời, kiến vạn quốc, dĩ Giao Chỉ giới ư Tây Nam, viễn tại Bách Việt chi biểu."
+    },
+    {
+      "lzh_raw": "堯命𦏁氏宅南交定南方交趾之地",
+      "folio_ref": "[1a*5*4]",
+      "phien_am_raw": "Nghiêu mệnh Hi thị trạch Nam Giao, định Nam phương Giao Chỉ chi địa."
+    },
+    {
+      "lzh_raw": "禹别九州百粤爲楊州域交趾属焉",
+      "folio_ref": "[1a*6*1]",
+      "phien_am_raw": "Vũ biệt cửu châu, Bách Việt vi Dương châu vực, Giao Chỉ thuộc yên."
+    },
+    {
+      "lzh_raw": "成周時始稱越裳氏越之名肇於此云",
+      "folio_ref": "[1a*6*15]",
+      "phien_am_raw": "Thành Chu thời thuỷ xưng Việt Thường thị, Việt chi danh triệu ư thử vân."
+    },
+    {
+      "lzh_raw": "鴻龐氏紀",
+      "folio_ref": "[1a*8*1]",
+      "phien_am_raw": "Hồng Bàng thị KỶ."
+    },
+    {
+      "lzh_raw": "涇陽王",
+      "folio_ref": "[1a*9*1]",
+      "phien_am_raw": "Kinh Dương Vương."
+    },
+    {
+      "lzh_raw": "諱祿續神農氏之後也",
+      "folio_ref": "[1b*1*1]",
+      "phien_am_raw": "Huý Lộc Tục, Thần Nông thị chi hậu dã."
+    },
+    {
+      "lzh_raw": "壬戌元年",
+      "folio_ref": "[1b*2*1]",
+      "phien_am_raw": "Nhâm Tuất nguyên niên."
+    },
+    {
+      "lzh_raw": "初炎帝神農氏三世孫帝明生帝宜既而南廵至五嶺接得鶩僊女生王",
+      "folio_ref": "[1b*2*5]",
+      "phien_am_raw": "Sơ Viêm Đế Thần Nông thị tam thế tôn Đế Minh sinh Đế Nghi, ký nhi Nam tuần, chí Ngũ Lĩnh tiếp đắc Vụ Tiên nữ, sinh vương."
+    },
+    {
+      "lzh_raw": "王聖智聰明帝明奇之欲使嗣位",
+      "folio_ref": "[1b*3*14]",
+      "phien_am_raw": "Vương thánh trí thông minh, Đế Minh kì chi, dục sử tự vị."
+    },
+    {
+      "lzh_raw": "王固讓其兄不敢奉命",
+      "folio_ref": "[1b*4*8]",
+      "phien_am_raw": "Vương cố nhượng kì huynh, bất cảm phụng mệnh."
+    },
+    {
+      "lzh_raw": "帝明於是立帝宜爲嗣治北方封王爲涇陽王治南方號赤鬼國",
+      "folio_ref": "[1b*4*17]",
+      "phien_am_raw": "Đế Minh ư thị lập Đế Nghi vi tự, trị Bắc phương, phong vương vi Kinh Dương Vương, trị Nam phương, hiệu Xích Quỷ quốc."
+    },
+    {
+      "lzh_raw": "王娶洞庭君女曰神龍生貉龍君按唐紀涇陽時有牧羊父自謂洞庭君少女嫁涇川次子被黜寄書與柳毅奏洞庭君則涇川洞庭世爲婚姻有自",
+      "folio_ref": "[1b*6*4]",
+      "phien_am_raw": "Vương thú Động Đình quân nữ viết Thần Long, sinh Lạc Long Quân [án Đường kỷ Kinh Dương thời hữu mục dương phụ, tự vị Động Đình quân thiếu nữ, giá Kinh Xuyên thứ tử, bị truất, ký thư dữ Liễu Nghị tấu Động Đình quân. Tắc Kinh Xuyên Động Đình thế vi hôn nhân hữu tự."
+    },
+    {
+      "lzh_raw": "來矣",
+      "folio_ref": "[1b*8*3]",
+      "phien_am_raw": "lai hĩ]."
+    },
+    {
+      "lzh_raw": "貉龍君",
+      "folio_ref": "[1b*9*1]",
+      "phien_am_raw": "Lạc Long Quân."
+    },
+    {
+      "lzh_raw": "諱崇䌫涇陽王之子也",
+      "folio_ref": "[2a*1*1]",
+      "phien_am_raw": "Huý Sùng Lãm, Kinh Dương Vương chi tử dã."
+    },
+    {
+      "lzh_raw": "君娶帝來女曰嫗姬生百男俗傳生百卵是爲百粤之祖",
+      "folio_ref": "[2a*2*1]",
+      "phien_am_raw": "Quân thú Đế Lai nữ viết Âu Cơ, sinh bách nam, [tục truyền sinh bách noãn] thị vi Bách Việt chi tổ."
+    },
+    {
+      "lzh_raw": "一日謂姬曰我是龍種爾是僊種水火相尅合併實難",
+      "folio_ref": "[2a*3*2]",
+      "phien_am_raw": "Nhất nhật, vị Cơ viết: \"Ngã thị long chủng, nhĩ thị tiên chủng, thuỷ hoả tương khắc hợp, tính thực nan."
+    },
+    {
+      "lzh_raw": "乃與之相别分五十子從母歸山五十子從父居南居南作歸南海封其長爲䧺王嗣君位",
+      "folio_ref": "[2a*4*4]",
+      "phien_am_raw": "Nãi dữ chi tương biệt, phân ngũ thập tử tòng mẫu quy sơn, ngũ thập tử tòng phụ cư nam, [cư Nam tác quy Nam Hải], phong kì trưởng vi Hùng Vương, tự quân vị."
+    },
+    {
+      "lzh_raw": "史臣吴士連曰天地開肈之時有以氣化者盤古氏是也",
+      "folio_ref": "[2a*6*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: \"Thiên địa khai triệu chi thời, hữu dĩ khí hoá giả, Bàn Cổ thị thị dã."
+    },
+    {
+      "lzh_raw": "有氣化然後有形化莫非陰陽二氣也",
+      "folio_ref": "[2a*7*5]",
+      "phien_am_raw": "Hữu khí hoá nhiên hậu hữu hình hoá, mạc phi âm dương nhị khí dã\"."
+    },
+    {
+      "lzh_raw": "易曰天地絪緼萬物化醇男女媾精萬物化生",
+      "folio_ref": "[2a*8*2]",
+      "phien_am_raw": "Dịch viết: \"Thiên địa nhân uẩn, vạn vật hoá thuần, nam nữ cấu tinh, vạn vật hoá sinh\"."
+    },
+    {
+      "lzh_raw": "故有夫婦然後有父子有父子然後有君臣",
+      "folio_ref": "[2a*9*2]",
+      "phien_am_raw": "Cố hữu phu phụ nhiên hậu hữu phụ tử, hữu phụ tử nhiên hậu hữu quân thần."
+    },
+    {
+      "lzh_raw": "然而聖賢之生必異乎常乃天所命",
+      "folio_ref": "[2b*1*1]",
+      "phien_am_raw": "Nhiên nhi thánh hiền chi sinh, tất dị hồ, thường nãi thiên sở mệnh."
+    },
+    {
+      "lzh_raw": "吞玄鳥卵而生商履巨人跡而興周皆紀其實然也",
+      "folio_ref": "[2b*1*15]",
+      "phien_am_raw": "Thốn huyền điểu noãn nhi sinh Thương, lí cự nhân tích nhi hưng Chu, giai kỷ kì thực nhiên dã."
+    },
+    {
+      "lzh_raw": "神農氏之後帝明得鶩僊女而生涇陽王是爲百粤始祖",
+      "folio_ref": "[2b*2*17]",
+      "phien_am_raw": "Thần Nông thị chi hậu Đế Minh đắc Vụ Tiên nữ nhi sinh Kinh Dương Vương, thị vi Bách Việt thuỷ tổ."
+    },
+    {
+      "lzh_raw": "王娶神龍女生貉龍君君娶帝來女而生育有百男之祥",
+      "folio_ref": "[2b*4*3]",
+      "phien_am_raw": "Vương thú Thần Long nữ sinh Lạc Long Quân, Quân thú Đế Lai nữ nhi sinh dục hữu bách nam chi tường."
+    },
+    {
+      "lzh_raw": "此其所以能肇我越之基也歟考之通鑑外紀帝來帝宜之子㨿此所載涇陽王帝宜之弟乃相爲婚姻蓋世尙鴻荒禮樂未著而然者歟䧺王",
+      "folio_ref": "[2b*5*7]",
+      "phien_am_raw": "Thử kì sở dĩ năng triệu ngã Việt chi cơ dã dư? Khảo chi Thông Giám Ngoại Kỉ: Đế Lai, Đế Nghi chi tử; cứ thử sở tải Kinh Dương Vương Đế Nghi chi đệ, nãi tương vi hôn nhân, cái thế thượng hồng hoang, lễ nhạc vị trứ nhi nhiên giả dư? Hùng Vương."
+    },
+    {
+      "lzh_raw": "貉龍君之子也缺諱都峯州今白鶴縣是也",
+      "folio_ref": "[3a*1*1]",
+      "phien_am_raw": "Lạc Long Quân chi tử dã [khuyết huý], đô Phong Châu [Kim Bạch Hạc huyện thị dã]."
+    },
+    {
+      "lzh_raw": "雄王之立也建國號文郎國其國東夾南海西抵巴蜀北至洞庭湖南接胡孫國即占城國今廣南是也分國爲十五部曰交趾曰朱鳶曰武寧曰福祿曰越裳曰寧海曰陽泉曰陸海曰武定曰懷驩曰九真曰平文曰新興曰九德以臣属焉其曰文郎王所都也",
+      "folio_ref": "[3a*2*1]",
+      "phien_am_raw": "Hùng Vương chi lập dã, kiến quốc hiệu Văn Lang quốc [kì quốc đông giáp Nam Hải, tây để Ba Thục, bắc chí Động Đình hồ, nam tiếp Hồ Tôn quốc, tức Chiêm Thành quốc, kim Quảng Nam thị dã], phân quốc vi thập ngũ bộ viết Giao Chỉ, viết Chu Diên, viết Vũ Ninh, viết Phúc Lộc, viết Việt Thường, viết Ninh Hải, viết Dương Tuyền, viết Lục Hải, viết Vũ Định, viết Hoài Hoan, viết Cửu Chân, viết Bình Văn, viết Tân Hưng, viết Cửu Đức, dĩ thần thuộc yên; kì viết Văn Lang vương sở đô dã."
+    },
+    {
+      "lzh_raw": "置相曰貉候將曰貉將貉將後訛爲雄將王子曰官郎王女曰媚娘",
+      "folio_ref": "[3a*6*11]",
+      "phien_am_raw": "Trí tướng viết Lạc Hầu, tướng viết Lạc Tướng [Lạc tướng hậu ngoa vi Hùng Tướng]  Vương tử viết Quan Lang, vương nữ viết Mị Nương."
+    },
+    {
+      "lzh_raw": "有司曰蒲政世世以父傳子曰父道",
+      "folio_ref": "[3a*7*19]",
+      "phien_am_raw": "Hữu ti viết Bồ Chính, thế thế dĩ phụ truyền tử, viết phụ đạo."
+    },
+    {
+      "lzh_raw": "世主皆號雄王",
+      "folio_ref": "[3a*8*10]",
+      "phien_am_raw": "Thế chủ giai hiệu Hùng Vương."
+    },
+    {
+      "lzh_raw": "時山麓之民見江河濮水皆聚魚鰕率相魚食爲蛟蛇所傷白於王",
+      "folio_ref": "[3a*8*16]+[3b*1*1]",
+      "phien_am_raw": "Thời sơn lộc chi dân kiến giang hà bộc thuỷ giai tụ ngư hà suất tương ngư thực, vi giao xà sở thương, bạch ư vương."
+    },
+    {
+      "lzh_raw": "王曰山蠻之種與水族實殊彼好同惡異故有此病",
+      "folio_ref": "[3b*1*4]",
+      "phien_am_raw": "Vương viết: \"Sơn man chi chủng dữ thuỷ tộc thực thù; bỉ hiếu đồng ố dị, cố hữu thử bệnh\"."
+    },
+    {
+      "lzh_raw": "乃命人以墨跡畵水恠於身",
+      "folio_ref": "[3b*2*5]",
+      "phien_am_raw": "Nãi mệnh nhân dĩ mặc tích hoạ thuỷ quái ư thân."
+    },
+    {
+      "lzh_raw": "自是蛟龍見之無咬傷之害",
+      "folio_ref": "[3b*2*16]",
+      "phien_am_raw": "Tự thị giao long kiến chi vô giảo thương chi hại."
+    },
+    {
+      "lzh_raw": "百粤文身之俗盖始此",
+      "folio_ref": "[3b*3*8]",
+      "phien_am_raw": "Bách Việt văn thân chi tục cái thuỷ thử."
+    },
+    {
+      "lzh_raw": "雄王六世武寧部扶董鄕有富家翁生一南三歲餘飲食肥大不能言笑",
+      "folio_ref": "[3b*3*17]",
+      "phien_am_raw": "Hùng Vương lục thế, Vũ Ninh bộ, Phù Đổng hương, hữu phú gia ông, sinh nhất nam, tam tuế dư, ẩm thực phì đại bất năng ngôn tiếu."
+    },
+    {
+      "lzh_raw": "適國内有警王命人求能却敵者",
+      "folio_ref": "[3b*5*8]",
+      "phien_am_raw": "Thích quốc nội hữu cảnh, vương mệnh nhân cầu năng khước địch giả."
+    },
+    {
+      "lzh_raw": "其日小兒忽能言告其母邀天使來曰願得一劍一馬君無憂也",
+      "folio_ref": "[3b*6*2]",
+      "phien_am_raw": "Kì nhật, tiểu nhi hốt năng ngôn, cáo kì mẫu yêu thiên sứ lai viết: \"Nguyện đắc nhất kiếm, nhất mã, quân vô ưu dã\"."
+    },
+    {
+      "lzh_raw": "王賜之劍馬小兒即躍馬揮劍而前官軍從後破賊于武寧山",
+      "folio_ref": "[3b*7*8]",
+      "phien_am_raw": "Vương tứ chi kiếm mã, tiểu nhi tức dược mã huy kiếm nhi tiền, quan quân tòng hậu, phá tặc vu Vũ Ninh sơn."
+    },
+    {
+      "lzh_raw": "脚賊自倒戈相攻死者甚󰕛餘黨羅拜呼天將即皆來降",
+      "folio_ref": "[3b*8*13]",
+      "phien_am_raw": "Cước tặc tự đảo qua tương công, tử giả thậm chúng, dư đảng la bái, hô thiên tướng, tức giai lai hàng."
+    },
+    {
+      "lzh_raw": "小而躍馬騰空而去",
+      "folio_ref": "[3b*9*16]+[4a*1*1]",
+      "phien_am_raw": "Tiểu nhi dược mã đằng không nhi khứ."
+    },
+    {
+      "lzh_raw": "王命開所居園宅立廟時祀焉",
+      "folio_ref": "[4a*1*5]",
+      "phien_am_raw": "Vương mệnh khai sở cư viên trạch lập miếu, thời tự yên."
+    },
+    {
+      "lzh_raw": "後李太祖封爲冲天神王其神祠在扶董鄕建初寺測",
+      "folio_ref": "[4a*1*17]",
+      "phien_am_raw": "Hậu, Lí Thái Tổ phong vi Xung Thiên Thần Vương [Kì thần từ tại Phù Đổng hương Kiến Sơ tự trắc]."
+    },
+    {
+      "lzh_raw": "周成王時我越始聘于周未詳第幾世稱越裳氏献白雉",
+      "folio_ref": "[4a*2*19]",
+      "phien_am_raw": "Chu Thành Vương thời, ngã Việt thuỷ sính vu Chu [Vị tường đệ cơ thế  xưng Việt Thường thị, hiến bạch trĩ."
+    },
+    {
+      "lzh_raw": "周公曰政令不施君子不臣其人命作指南車送還本國",
+      "folio_ref": "[4a*3*19]",
+      "phien_am_raw": "Chu Công viết: Chính lệnh bất thi, quân tử bất thần kì nhân\", mệnh tác chỉ nam xa tống hoàn bản quốc."
+    },
+    {
+      "lzh_raw": "時屬季世王有女曰媚娘美而艷",
+      "folio_ref": "[4a*5*1]",
+      "phien_am_raw": "Thời thuộc quý thế Vương hữu nữ viết Mị Nương, mĩ nhi diễm."
+    },
+    {
+      "lzh_raw": "蜀王聞之誥王求爲婚",
+      "folio_ref": "[4a*5*14]",
+      "phien_am_raw": "Thục Vương văn chi, cáo vương cầu vi hôn."
+    },
+    {
+      "lzh_raw": "王欲從之雄侯止之曰彼欲圖我以婚姻爲由耳",
+      "folio_ref": "[4a*6*4]",
+      "phien_am_raw": "Vương dục tòng chi, Hùng hầu chỉ chi viết: \"Bỉ dục đồ ngã, dĩ hôn nhân vi do nhĩ\"."
+    },
+    {
+      "lzh_raw": "蜀王以是㗸怨",
+      "folio_ref": "[4a*7*4]",
+      "phien_am_raw": "Thục Vương dĩ thị hàm oán."
+    },
+    {
+      "lzh_raw": "王欲求可配者謂群臣曰此女是僊種才德兼備者方可爲姻",
+      "folio_ref": "[4a*7*10]",
+      "phien_am_raw": "Vương dục cầu khả phối giả, vị quần thần viết: \"Thử nữ thị tiên chủng, tài đức kiêm bị giả phương khả vi nhân\"."
+    },
+    {
+      "lzh_raw": "時見二姻自外來拜見庭下求爲婚姻",
+      "folio_ref": "[4a*8*15]",
+      "phien_am_raw": "Thời kiến nhị nhân tự ngoại lai, bái kiến đình hạ, cầu vi hôn nhân."
+    },
+    {
+      "lzh_raw": "王異而問之對曰一爲山精一爲水精皆在境内聞明王有聖女敢來請命",
+      "folio_ref": "[4a*9*11]+[4b*1*1]",
+      "phien_am_raw": "Vương dị nhi vấn chi, đối viết nhất vi Sơn Tinh, nhất vi Thuỷ Tinh, giai tại cảnh nội, văn minh vương hữu thánh nữ, cảm lai thỉnh mệnh."
+    },
+    {
+      "lzh_raw": "王曰我有一女𡸈得两賢乎",
+      "folio_ref": "[4b*2*2]",
+      "phien_am_raw": "Vương viết: \"Ngã hữu nhất nữ, khởi đắc lưỡng hiền hồ?\"."
+    },
+    {
+      "lzh_raw": "乃納來日能具聘禮先來即與",
+      "folio_ref": "[4b*2*13]",
+      "phien_am_raw": "Nãi nạp lai nhật, năng cụ sính lễ tiên lai tức dữ."
+    },
+    {
+      "lzh_raw": "兩賢應諾拜謝而歸",
+      "folio_ref": "[4b*3*6]",
+      "phien_am_raw": "Lưỡng hiền ứng nặc, bái tạ nhi quy."
+    },
+    {
+      "lzh_raw": "明日山精將珍寶金銀山禽野獸等物來献",
+      "folio_ref": "[4b*3*14]",
+      "phien_am_raw": "Minh nhật, Sơn Tinh tương trân bảo kim ngân, sơn cầm dã thú đẳng vật lai hiến."
+    },
+    {
+      "lzh_raw": "王如約嫁之",
+      "folio_ref": "[4b*4*12]",
+      "phien_am_raw": "Vương như ước giá chi."
+    },
+    {
+      "lzh_raw": "山精迎回傘圓高峯居之",
+      "folio_ref": "[4b*4*17]",
+      "phien_am_raw": "Sơn Tinh nghênh hồi Tản Viên cao phong cư chi."
+    },
+    {
+      "lzh_raw": "水精亦將聘財後至恨悔不及遂興雲作雨激水漲溢率水族追之",
+      "folio_ref": "[4b*5*8]",
+      "phien_am_raw": "Thuỷ Tinh diệc tương sính tài hậu chí, hận hối bất cập, toại hưng vân tác vũ, kích thuỷ trướng dật, suất thuỷ tộc truy chi."
+    },
+    {
+      "lzh_raw": "王與山精張鐵鋼横截慈廉上流以扞之",
+      "folio_ref": "[4b*6*15]",
+      "phien_am_raw": "Vương dữ Sơn Tinh trương thiết cương hoành tiệt Từ Liêm thượng lưu dĩ hãn chi."
+    },
+    {
+      "lzh_raw": "水精從别江自莅仁入廣威山脚緣岸上喝江口出大江入陀江擊傘圓處處𮢶爲淵爲潭積水圖襲之",
+      "folio_ref": "[4b*7*12]",
+      "phien_am_raw": "Thuỷ Tinh tòng biệt giang, tự Lị Nhân nhập Quảng Oai sơn cước duyên ngạn thượng Hát giang khẩu, xuất đại giang nhập Đà giang kích Tản Viên, xứ xứ tạc vi uyên vi đầm, tích thuỷ đồ tập chi."
+    },
+    {
+      "lzh_raw": "山精神化呼得蠻人編竹爲籬禦水以弩射之鱗介諸種中箭避走",
+      "folio_ref": "[4b*9*14]+[5a*1*1]",
+      "phien_am_raw": "Sơn Tinh thần hoá, hô đắc man nhân biên trúc vi li ngự thuỷ, dĩ nỗ xạ chi, lân giới chư chủng trúng tiễn tị tẩu."
+    },
+    {
+      "lzh_raw": "終莫能犯也俗傳山精水精是後世讐每年大水常相攻云",
+      "folio_ref": "[5a*2*2]",
+      "phien_am_raw": "Chung mạc năng phạm dã [Tục truyền Sơn Tinh Thuỷ Tinh thị hậu thế thù, mỗi niên đại thuỷ thường tương công vân]."
+    },
+    {
+      "lzh_raw": "傘圓乃我越巔山其靈應㝡爲顯驗",
+      "folio_ref": "[5a*2*25]",
+      "phien_am_raw": "Tản Viên nãi ngã Việt điên sơn, kì linh ứng tối vi hiển nghiệm."
+    },
+    {
+      "lzh_raw": "媚娘既嫁山精蜀王憤怒嘱其子孫必滅文郎而併其國",
+      "folio_ref": "[5a*3*12]",
+      "phien_am_raw": "Mị Nương ký giá Sơn Tinh, Thục vương phẫn nộ, chúc kì tử tôn tất diệt Văn Lang nhi tinh kì quốc."
+    },
+    {
+      "lzh_raw": "至孫蜀泮有勇畧乃攻取之",
+      "folio_ref": "[5a*4*15]",
+      "phien_am_raw": "Chí tôn Thục Phán hữu dũng lược, nãi công thủ chi."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰雄王之世建侯立屏分國爲十五部",
+      "folio_ref": "[5a*6*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Hùng Vương chi thế kiến hầu lập bình, phân quốc vi thập ngũ bộ."
+    },
+    {
+      "lzh_raw": "十五部之外各有長佐",
+      "folio_ref": "[5a*7*3]",
+      "phien_am_raw": "Thập ngũ bộ chi ngoại các hữu trưởng tá."
+    },
+    {
+      "lzh_raw": "而庶子以其次分治焉",
+      "folio_ref": "[5a*7*12]",
+      "phien_am_raw": "Nhi thứ tử dĩ kì thứ phân trị yên."
+    },
+    {
+      "lzh_raw": "其五十子從母歸山安知不如是耶蓋母爲君長諸子各主一方也",
+      "folio_ref": "[5a*8*3]",
+      "phien_am_raw": "Kì ngũ thập tử tòng mẫu quy sơn, an tri bất như thị gia? Cái mẫu vi quân trưởng, chư tử các chủ nhất phương dã."
+    },
+    {
+      "lzh_raw": "以今蠻酋有男父道",
+      "folio_ref": "[5a*9*11]",
+      "phien_am_raw": "Dĩ kim man tù hữu nam phụ đạo,.."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "ĐẠI VIỆT SỬ KÝ NGOẠI KỶ TOÀN THƯ.  Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp, Kiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên.  Xét: Thời Hoàng Đế dựng muôn nước, lấy địa giới Giao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt. Vua Nghiêu sai Hy thị [Chú giải] đến ở Nam Giao [Chú giải] để định đất Giao Chỉ ở phương Nam. Vua Vũ chia chín châu [Chú giải] thì Bách Việt [Chú giải] thuộc phần đất châu Dương, Giao Chỉ thuộc về đấy. Từ đời Thành Vương nhà Chu [1063-1026 TCN] mới gọi là Việt Thường thị [Chú giải], tên Việt bắt đầu có từ đấy.  KỶ HỒNG BÀNG THỊ.  KINH DƯƠNG VƯƠNG.",
+    "Tên huý là Lộc Tục, con cháu họ Thần Nông [Chú giải].  Nhâm Tuất, năm thứ 1 [Chú giải]. Xưa cháu ba đời của Viêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi, sau Đế Minh nhân đi tuần phương Nam, đến Ngũ Lĩnh [Chú giải] lấy con gái Vụ Tiên, sinh ra vua [Kinh Dương Vương]. Vua là bậc thánh trí thông minh, Đế Minh rất yêu quý, muốn cho nối ngôi. Vua cố nhường cho anh, không dám vâng mệnh. Đế Minh mới lập Đế Nghi là con nối ngôi, cai quản phương Bắc, phong cho vua làm Kinh Dương Vương, cai quản phương Nam, gọi là nước Xích Quỷ.  Vua lấy con gái Động Đình Quân tên là Thần Long [Chú giải] sinh ra Lạc Long Quân (Xét: Đường kỷ chép: thời Kinh Dương có người đàn bà chăn dê, tự xưng là con gái út của Động Đình Quân, lấy con thứ của Kinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với Động Đình Quân. Thế thì Kinh Xuyên và Động Đình đời đời làm thông gia với nhau đã từ lâu rồi).  LẠC LONG QUÂN.",
+    "Tên huý là Sùng Lãm, con của Kinh Dương Vương.  Vua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm con trai (tục truyền sinh trăm trứng), là tổ của Bách Việt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống rồng, nàng là giống tiên, thuỷ hoả khắc nhau, chung hợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ về núi, 50 con theo cha về ở miền Nam (có bản chép là về Nam Hải), phong cho con trưởng làm Hùng Vương, nối ngôi vua.  Sử thần Ngô Sĩ Liên nói: Khi trời đất mới mở mang, có thứ do khí hoá ra, đó là Bàn Cổ thị. Có khí hoá ra rồi sau có hình hoá, không thứ gì ngoài hai khí âm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn vật thuần hoá, đực cái hợp tinh, vạn vật hoá sinh\" [Chú giải]. Cho nên có vợ chồng rồi sau mới có cha con, có cha con rồi sau mới có vua tôi.",
+    "Nhưng thánh hiền sinh ra, tất có khác thường, đó là do mệnh trời. Nuốt trứng chim huyền điểu mà sinh ra nhà Thương [Chú giải], giẫm vết chân người khổng lồ mà dấy nhà Chu [Chú giải], đều là ghi sự thực như thế. Con cháu Thần Nông thị là Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương Vương, tức là thuỷ tổ của Bách Việt. Vương lấy con gái Thần Long sinh ra Lạc Long Quân, Lạc Long Quân lấy con gái Đế Lai mà có phúc lành sinh trăm con trai. Đó chẳng phải là cái đã gây nên cơ nghiệp của nước Việt ta hay sao? Xét sách Thông Giám Ngoại kỷ (4) [Chú giải] nói: Đế Lai là con Đế Nghi; cứ theo sự ghi chép ấy thì Kinh Dương Vương là em ruột Đế Nghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn hoang sơ, lễ nhạc chưa đặt mà như thế chăng?  HÙNG VƯƠNG.",
+    "Con Lạc Long Quân (không rõ tên huý) [Chú giải], đóng đô ở Phong Châu (nay là huyện Bạch Hạc) [Chú giải].  Hùng Vương lên ngôi, đặt quốc hiệu là Văn Lang (nước này đông giáp biển Nam Hải, tây đến Ba Thục, bắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức nước Chiêm Thành, nay là Quảng Nam), chia nước làm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc, Việt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ Định, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng, Cửu Đức; đều là đất thần thuộc của Hùng Vương; còn bộ gọi là Văn Lang là nơi vua đóng đô [Chú giải]. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là Lạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng Tướng [Chú giải]). Con trai vua gọi là Quan Lang, con gái vua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính, đời đời cha truyền con nối, gọi là phụ đạo. Vua các đời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi thấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau đi bắt cá để ăn, thường bị thuồng luồng làm hại, đến thưa với vua. Vua nói: \"Người man ở núi khác với các loài thuỷ tộc; các thuỷ tộc ấy ưa cùng loài mà ghét khác loài, cho nên mới bị chúng làm hại. Rồi vua bảo mọi người lấy mực vẽ hình thuỷ quái ở mình. Từ đấy thuồng luồng trông thấy không cắn hại nữa. Tục vẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.  Đời Hùng Vương thứ 6, ở hương Phù Đổng, bộ Vũ Ninh có người nhà giàu, sinh một con trai, đến năm hơn ba tuổi ăn uống béo lớn nhưng không biết nói cười. Gặp lúc trong nước có tin nguy cấp, vua sai người đi tìm người có thể đánh lui được giặc. Ngày hôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên sứ vào, nói: \"Xin cho một thanh gươm, một con ngựa, vua không phải lo gì\". Vua ban cho gươm và ngựa, đứa trẻ liền phi ngựa vung gươm tiến lên trước, quan quân theo sau, đánh tan quân giặc ở chân núi Vũ Ninh [Chú giải]. Quân giặc tự quay giáo đánh lẫn nhau, chết rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy là thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa lên trời mà đi. Vua sai sửa sang chỗ vường nhà của đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau, Lý Thái Tổ phong là Xung Thiên Thần Vương. (Đền thờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).  Thời Thành Vương nhà Chu [1063-1026 TCN], nước Việt ta lần đầu sang thăm nhà Chu (không rõ vào đời Hùng Vương thứ mấy), xưng là Việt Thường thị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh không ban đến thì người quân tử không coi người ta là bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả về nước.  Cuối thời Hùng Vương, vua có con gái gọi là Mị Nương, nhan sắc xinh đẹp. Thục Vương nghe tiếng, đến cầu hôn. Vua muốn gả, nhưng Hùng hầu can rằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân làm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng oán giận. Vua muốn tìm người xứng đáng để gả, bảo các bề tôi rằng: \"Đứa con gái này là giống tiên, người nào có đủ tài đức mới cho làm rể\". Bấy giờ có hai người từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy làm lạ, hỏi thì họ thưa rằng một người là Sơn Tinh, một người là Thuỷ Tinh, đều ở trong cõi cả, nghe nhà vua có thánh nữ, đánh bạo đến xin lĩnh mệnh. Vua nói: \"Ta có một người con gái, lẽ nào lại được cả hai rể hiền?\". Bèn hẹn đến ngày hôm sau, ai đem đủ sính lễ đến trước thì gả cho người ấy. Hai người vâng lời, lạy tạ ra về. Hôm sau, Sơn Tinh đem các đồ châu báu vàng bạc, chim núi thú rừng đến dâng. Vua y hẹn gả con cho. Sơn Tinh đón vợ về ở ngọn núi cao trên núi Tản Viên. Thuỷ Tinh cũng đem sính lễ đến sau, giận tiếc là không kịp, bèn kéo mây làm mưa, dâng nước tràn ngập, đem các loài thuỷ tộc đuổi theo. Vua cùng Sơn Tinh lấy lưới sắt chăng ngang thượng lưu sông Từ Liêm [Chú giải] để chặn lại. Thuỷ Tinh theo sông khác, từ Ly Nhân vào chân núi Quảng Oai [Chú giải] rồi theo dọc bờ lên cửa sông Hát, ra sông lớn [Chú giải] mà rẽ vào sông Đà để đánh Tản Viên, nơi nơi đào sâu thành vực thành chằm, chứa nước để mưu đánh úp. Sơn Tinh có phép thần biến hoá, gọi [Chú giải] người man đan tre làm rào chắn nước, lấy nỏ bắn xuống, các loài có vẩy và có vỏ trúng tên đều chạy trốn cả. Rốt cuộc Thuỷ Tinh không thể xâm phạm được núi Tản Viên. (Tục truyền Sơn Tinh và Thuỷ Tinh từ đấy về sau đời đời thù oán, mỗi năm mùa nước to thường vẫn đánh nhau).  Núi Tản Viên là dãy núi cao của nước Việt ta, sự linh thiêng rất ứng nghiệm. Mị Nương đã lấy Sơn Tinh, Thục Vương tức giận, dặn lại con cháu phải diệt Văn Lang mà chiếm lấy nước. Đến đời cháu là Thục Phán có dũng lược, bèn đánh lấy nước.  Sử thần Ngô Sĩ Liên nói: Thời Hùng Vương đặt chư hầu để làm phên giậu, chia nước làm 15 bộ. Ở 15 bộ ấy đều có trưởng và tá. Vua theo thứ bậc cắt đặt các con thứ để cai trị. Nói 50 con theo mẹ về núi, làm sao biết không phải là như thế? Vì mẹ làm quân trưởng, các con đều làm chúa một phương. Cứ xem như tù trưởng người man ngày nay xưng là nam phụ đạo,"
+  ]
+}

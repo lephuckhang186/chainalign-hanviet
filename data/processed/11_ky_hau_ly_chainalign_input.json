@@ -1,0 +1,872 @@
+{
+  "doc_id": "dvsktt_11_ky_hau_ly",
+  "N_source_sentences": 42,
+  "M_target_sentences": 44,
+  "total_src_chars": 806,
+  "total_tgt_chars": 4297,
+  "corpus_char_ratio_r": 0.1876,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰婦人謂嫁曰歸則夫家迺其家也",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000001",
+      "prov_raw_locator": "seg:1([20b*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王女既嫁雅郎盍歸諸夫家乎何爲循嬴秦贅壻之俗以𦤶敗亡哉右趙越王起戊辰終庚寅凣二十三年",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000002",
+      "prov_raw_locator": "seg:2([20b*2*2])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後李紀",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000003",
+      "prov_raw_locator": "seg:3([20b*5*1])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後李南帝",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000004",
+      "prov_raw_locator": "seg:4([20b*6*1])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "在位三十二年",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000005",
+      "prov_raw_locator": "seg:5([20b*6*5])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝用詐術以併國望賊風而先降終始所行皆非義也",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000006",
+      "prov_raw_locator": "seg:6([20b*7*1])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝姓李諱佛子前南帝族將也逐趙越王襲南帝位號都嗚鳶遷峯州",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000007",
+      "prov_raw_locator": "seg:7([20b*8*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辛卯元年陳大建三年",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000008",
+      "prov_raw_locator": "seg:8([21a*1*1])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝渝盟舉兵攻趙越王",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000009",
+      "prov_raw_locator": "seg:9([21a*1*10])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "越王初不覺其意倉卒督兵披兜鍪立以待",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000010",
+      "prov_raw_locator": "seg:10([21a*1*20])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝兵益進趙越王自知勢屈不能禦乃携其女子南奔欲擇險地匿跡所至帝兵皆踵後",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000011",
+      "prov_raw_locator": "seg:11([21a*2*15])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "越王引馬奔至大鴉海口阻水歎曰吾窮矣遂投于海",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000012",
+      "prov_raw_locator": "seg:12([21a*4*11])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝躡至沙然不知所之乃還",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000013",
+      "prov_raw_locator": "seg:13([21a*5*13])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "趙氏亡",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000014",
+      "prov_raw_locator": "seg:14([21a*6*5])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後人以其靈異立祠于大鴉海口奉事之",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000015",
+      "prov_raw_locator": "seg:15([21a*6*8])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大鴉今大安縣是也",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000016",
+      "prov_raw_locator": "seg:16([21a*7*5])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰以覇術觀之",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000017",
+      "prov_raw_locator": "seg:17([21a*8*1])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後南帝之攻趙越王爲計得矣以王道覌之曾犬彘之不若也",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000018",
+      "prov_raw_locator": "seg:18([21a*8*12])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "何則前南帝在屈獠時以軍事委越王",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000019",
+      "prov_raw_locator": "seg:19([21a*9*18]+[21b*1*1])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王收殘卒㨿夜澤沮洳之險當覇先一世之䧺竟獲其將楊孱北人爲之退師",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000020",
+      "prov_raw_locator": "seg:20([21b*1*15])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時帝竄居夷中圖脱虎口而已",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000021",
+      "prov_raw_locator": "seg:21([21b*3*9])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "幸而覇先北歸天寳繼沒乃舉兵攻越王譎計請和約爲婚姻",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000022",
+      "prov_raw_locator": "seg:22([21b*4*3])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王以誠待之割地居之所行皆出於正交好有道朝聘以時𡸈非久安長治之道邪顧乃用雅郎之邪謀拂人倫之正道𢚩功利滅仁義攻取其國雖曰得之而雅郎先子身不免爲俘虜𡸈爲利乎",
+      "char_len": 75,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000023",
+      "prov_raw_locator": "seg:23([21b*5*9])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "壬戌三十二年隋文帝楊堅仁壽元年",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000024",
+      "prov_raw_locator": "seg:24([22a*1*1])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝遣其兄子代權㨿龍編城別帥李普鼎㨿嗚鳶城時帝都峯州",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000025",
+      "prov_raw_locator": "seg:25([22a*1*16])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "隋楊素薦瓜州刺史長安劉方有將帥之畧",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000026",
+      "prov_raw_locator": "seg:26([22a*2*18])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "隋帝詔以爲交州道行軍縂管統二十七營來侵",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000027",
+      "prov_raw_locator": "seg:27([22a*3*15])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "方軍令嚴肅有犯必斬",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000028",
+      "prov_raw_locator": "seg:28([22a*4*15])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然性仁愛士卒有疾病者親臨撫養士卒亦以此懷其德而畏其威",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000029",
+      "prov_raw_locator": "seg:29([22a*5*5])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至都隆嶺遇草賊擊破之進軍臨帝營先諭以禍福",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000030",
+      "prov_raw_locator": "seg:30([22a*6*12])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝惧請降北歸薨",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000031",
+      "prov_raw_locator": "seg:31([22a*7*13])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "民爲立祠于小鴉海口以對趙越王祠",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000032",
+      "prov_raw_locator": "seg:32([22a*8*1])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰南北強弱各以其時",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000033",
+      "prov_raw_locator": "seg:33([22a*9*1])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "當北方之弱則我強北方強則我亦爲之渃",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000034",
+      "prov_raw_locator": "seg:34([22a*9*15]+[22b*1*1])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天下大勢然也",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000035",
+      "prov_raw_locator": "seg:35([22b*1*14])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "若夫有國家者脩爾甲兵整爾車徒預備無󰔄設險守國事大以禮字小以人",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000036",
+      "prov_raw_locator": "seg:36([22b*2*2])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及其暇日申之以孝悌忠信使國人知親上死長之義",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000037",
+      "prov_raw_locator": "seg:37([22b*3*14])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "或見侵陵修之以文吿之以辭將之以玉帛之禮",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000038",
+      "prov_raw_locator": "seg:38([22b*4*17])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "猶不免焉雖至於困背城一戰誓以死守與社稷俱存亡然後爲無愧",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000039",
+      "prov_raw_locator": "seg:39([22b*5*18])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "安有賊人臨境兵内未接乃惧而請降之理哉帝既柔懦而當時將相曾無一言及之可謂國無人矣",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000040",
+      "prov_raw_locator": "seg:40([22b*7*9])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "右後南帝起辛卯終壬戌凣三十二年通計前南帝趙越王合六十二年",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000041",
+      "prov_raw_locator": "seg:41([23a*1*1])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記外紀全書卷之四終",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_lzh_original_000042",
+      "prov_raw_locator": "seg:42([23a*9*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Đàn bà gọi việc lấy chồng là \"quy\" thì nhà chồng tức là nhà mình.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Con gái vua đã gả cho Nhã Lang thì sao không cho về nhà chồng mà lại theo tục ở gửi rể của nhà Doanh Tần để đến nỗi bại vong?",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trở lên là kỷ Triệu Vương, từ năm Mậu Thìn đến năm Canh Dần tất cả 23 năm [548-570].",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KỶ HẬU LÝ.",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "HẬU LÝ NAM ĐẾ.",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở ngôi 32 năm [571-602].",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua dùng thuật gian trá để gồm lấy nước, mới thấy bóng giặc đã hàng trước, việc làm trước sau đều phi nghĩa.",
+      "char_len": 108,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua họ Lý, tên huý là Phật Tử, là tướng người họ của Tiền [Lý] Nam Đế, đuổi Triệu Việt Vương, nối vị hiệu của Nam Đế, đóng đô ở thành Ô Diên, sau dời đến Phong Châu.",
+      "char_len": 165,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tân Mão, năm thứ 1, (Trần Đại Kiến năm thứ 3).",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua phụ lời thề, đem quân đánh Triệu Việt Vương.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lúc đầu Việt Vương chưa hiểu ý vua, thảng thốt đốc quân, đội mũ đâu mâu đứng chờ.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân của vua cùng tiến đến, Triệu Việt Vương tự biết thế yếu không thể chống được, bèn đem con gái chạy về phía nam, muốn tìm nơi đất hiểm để ẩn náu tung tích, nhưng đến đâu cũng bị quân của vua đuổi theo sau gót.",
+      "char_len": 213,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Việt Vương cưỡi ngựa chạy đến cửa biển Đại Nha, bị nước chắn, than rằng: \"Ta hết đường rồi!\", bèn nhảy xuống biển.",
+      "char_len": 114,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua đuổi theo đến nơi, thấy mênh mông không biết [Việt Vương] đi đằng nào, bèn trở lại.",
+      "char_len": 87,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Triệu mất nước.",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người sau cho là linh dị, lập đền thờ ở cửa biển Đại Nha (Đại Nha nay là huyện Đại An).",
+      "char_len": 87,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: \"Lấy bá thuật mà xét thì Hậu [Lý] Nam Đế đánh Triệu Việt Vương là đắc kế, lấy vương đạo mà xét thì việc ấy đã từng không bằng chó lợn.",
+      "char_len": 159,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sao thế?",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Là vì khi Tiền Lý Nam Đế ở động Khuất Lạo đem việc quân uỷ cho Triệu Việt Vương.",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Việt Vương thu nhặt tàn quân giữ hiểm ở Dạ Trạch bùn lầy, đương đầu với Trần Bá Tiên là người hùng một đời, cuối cùng bắt được tướng của y là Dương Sàn.",
+      "char_len": 152,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiên, người phương Bắc, phải lui quân.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ vua [Hậu Nam Đế] trốn trong đất Di [Lạo], chỉ mong thoát khỏi miệng hùm mà thôi.",
+      "char_len": 88,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "May mà Bá Tiên về Bắc [Lý] Thiên Bảo chết, mới đem quân đánh [Triệu] Việt Vương, dùng mưu gian trá xin hoà, kết làm thông gia.",
+      "char_len": 126,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Việt Vương lấy lòng thành đối đãi, cắt đất cho ở, những việc làm của Việt Vương đều là chính nghĩa, giao hảo phải đạo, thăm viếng phải thời, há chẳng phải là đạo trị yên lâu dài hay sao?",
+      "char_len": 186,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế mà [Hậu Nam Đế] lại dùng mưu gian của Nhã Lang, vứt bỏ chính đạo nhân luân, kíp tham công lợi mà diệt nhân nghĩa, đánh cướp lấy nước, tuy rằng lấy được, mà Nhã Lang thì chết trước, bản thân cũng không khỏi làm tù, có lợi gì đâu?",
+      "char_len": 232,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhâm Tuất, năm thứ 32, (Tuỳ Văn Đế Dương Kiên, Nhân Thọ năm thứ 1).",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua sai con của anh là [Lý] Đại Quyền giữ thành Long Biên, Biệt suý là Lý Phổ Đỉnh giữ thành Ô Diên (bấy giờ vua đóng đô ở Phong Châu).",
+      "char_len": 135,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dương Tố nhà Tuỳ tiến cử Thứ sử Qua Châu là Lưu Phương người Trường An, có tài lược làm tướng.",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Tuỳ xuống chiếu lấy Tố làm Giao Châu đạo hành quân tổng quản, thống lĩnh 27 doanh quân sang xâm chiếm.",
+      "char_len": 106,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân lệnh của Phương rất nghiêm, ai phạm tất chém.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng Phương tính nhân ái, binh sĩ người nào ốm đau đều thân đến thăm viếng nuôi dưỡng, quân lính ai nấy đều mến đức và sợ uy.",
+      "char_len": 126,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến núi Đô Long gặp giặc cỏ, Phương đánh tan hết, rồi tiến quân sang đến cạnh dinh của vua, trước lấy hoạ phúc mà dụ.",
+      "char_len": 117,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua sợ xin hàng, bị đưa về Bắc rồi chết.",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dân làm đền thờ ở cửa biển Tiểu Nha để đối với đền thờ Triệu Việt Vương.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Nam - Bắc mạnh yếu đều có từng lúc.",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đương khi phương Bắc yếu thì ta mạnh, phương Bắc mạnh thì ta cũng thành yếu.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế lớn trong thiên hạ là như vậy.",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phàm kẻ có nước phải sửa sang giáp binh, chỉnh đốn xe cộ quân lính, phòng bị việc bất ngờ, đặt hiểm để giữ nước, lấy lễ mà thờ nước lớn, lấy nhân mà vỗ nước nhỏ.",
+      "char_len": 161,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngày nhàn rỗi thì dạy điều hiếu, đễ, trung, tín để cho người trong nước biết rõ cái nghĩa kính thân người trên, chịu chết cho người trưởng.",
+      "char_len": 139,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi có hoạ xâm lăng thì phải dùng lời văn để sửa đổi ý định của họ, dùng lời nói mà bảo họ, lấy lễ vật ngọc lụa mà biếu cho họ.",
+      "char_len": 127,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Như thế mà vẫn không tránh được, thì dù đến khốn cùng cũng phải quay lưng vào thành mà đánh một trận, thề tử thủ cùng với xã tắc mất còn, rồi sau mới không hổ thẹn.",
+      "char_len": 164,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lẽ nào mới thấy quân giặc đến cõi, chưa xáp binh đao, đã sợ hãi xin hàng!",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua đã hèn nhát mà tướng văn, tướng võ đương thời không ai từng có một lời nào nói đến, có thể bảo là trong nước không có người vậy!",
+      "char_len": 132,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_11_ky_hau_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trở lên là kỷ Hậu Lý Nam Đế, từ năm Tân Mão đế năm Nhâm Tuất, tất cả 32 năm [571-602], tính chung cả Tiền Nam Đế, Triệu Việt Vương là 62 năm.",
+      "char_len": 141,
+      "parent_segment_id": "dvsktt_11_ky_hau_ly_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    }
+  ]
+}

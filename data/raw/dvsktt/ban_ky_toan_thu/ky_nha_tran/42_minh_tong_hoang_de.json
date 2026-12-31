@@ -1,0 +1,1888 @@
+{
+  "doc_id": "dvsktt_42_minh_tong_hoang_de",
+  "slug": "42-Minh-Tong-Hoang-De",
+  "title": "Minh Tông Hoàng Đế",
+  "page_title": "Minh Tông Hoàng Đế [ 38 trang ]",
+  "hierarchy": [
+    "Bản kỷ toàn thư",
+    "Kỷ nhà Trần"
+  ],
+  "section": "Bản kỷ toàn thư / Kỷ nhà Trần",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/42-Minh-Tong-Hoang-De?uiLang=vn",
+  "total_pages_crawled": 38,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "32a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_000.html",
+      "raw_html_sha256": "6ef9126800b9077df57398c01f691aa78f47ae0434ce16d75d4f933e3cce18df"
+    },
+    {
+      "curPg": "1",
+      "page_label": "32b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_001.html",
+      "raw_html_sha256": "74afcc7453032b639aa16db41eab75575906cd3dc231c47f0c7cbeb2a62cc9ad"
+    },
+    {
+      "curPg": "2",
+      "page_label": "33a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_002.html",
+      "raw_html_sha256": "5649c2290a77b4cedac2459f5de8cb15b7124fba657bfe9ead0f531d5fb51e38"
+    },
+    {
+      "curPg": "3",
+      "page_label": "33b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_003.html",
+      "raw_html_sha256": "3402891ec1e95c969dc6f1055cfa2737658bd88a7c4a766fc1b87153e7845105"
+    },
+    {
+      "curPg": "4",
+      "page_label": "34a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_004.html",
+      "raw_html_sha256": "51985dc97614a46db9f9e58041d32a7c6c5c1b997d4cbd7eb596fa2f344f5687"
+    },
+    {
+      "curPg": "5",
+      "page_label": "34b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_005.html",
+      "raw_html_sha256": "c18c31beebaab3614e7a4f662b07fe48fdd9b8db30e91eda34ce757d83b8cdd2"
+    },
+    {
+      "curPg": "6",
+      "page_label": "35a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_006.html",
+      "raw_html_sha256": "dc62cae4e86bb7113e14edb064b8e6244599edf208a165d775b6a297e27b99a2"
+    },
+    {
+      "curPg": "7",
+      "page_label": "35b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_007.html",
+      "raw_html_sha256": "789e43d7668d6086dcfa946daeb7f31373f28039f006253a9cc47495c36f19a7"
+    },
+    {
+      "curPg": "8",
+      "page_label": "36a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_008.html",
+      "raw_html_sha256": "c403ffed1b8bc05ed5fd84400fc98e9e9566ef520c9bf18e1f66412920bb59e7"
+    },
+    {
+      "curPg": "9",
+      "page_label": "36b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_009.html",
+      "raw_html_sha256": "8422b9525627572e582c344ded815f58e332b70c1b38d89bf19665cb9154e001"
+    },
+    {
+      "curPg": "10",
+      "page_label": "37a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_010.html",
+      "raw_html_sha256": "9220936ed1233fd7ec0bda0a28b641ab3ff00c229bb51dc095839bc3acca7c82"
+    },
+    {
+      "curPg": "11",
+      "page_label": "37b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_011.html",
+      "raw_html_sha256": "e87f8aae0f0e56752ac4c7ca225c1929963cc96962a9fda195dff47705deee93"
+    },
+    {
+      "curPg": "12",
+      "page_label": "38a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_012.html",
+      "raw_html_sha256": "09617386b5608400d0948168731e639a6225de90b1a9c44ecf8acd72a214ef8d"
+    },
+    {
+      "curPg": "13",
+      "page_label": "38b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_013.html",
+      "raw_html_sha256": "6e7b73dcf652c96475d268dcf7474821c1d0cea7f36bfc5cbc1d5fe23fcd1cb6"
+    },
+    {
+      "curPg": "14",
+      "page_label": "39a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_014.html",
+      "raw_html_sha256": "a52b591e015ea5495c4a22fdaca1c70899443fb82f2bdfbdc765f9f2cdde1191"
+    },
+    {
+      "curPg": "15",
+      "page_label": "39b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_015.html",
+      "raw_html_sha256": "603d10873db75b4af7f4cee55ce181c9421c9acd85bc05681cc46a31fa339968"
+    },
+    {
+      "curPg": "16",
+      "page_label": "40a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_016.html",
+      "raw_html_sha256": "879809d50b4775d8b9f230a42c0fc3399683a21c9538bd3f00f4cc3854cb8537"
+    },
+    {
+      "curPg": "17",
+      "page_label": "40b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_017.html",
+      "raw_html_sha256": "59d2c48f86bd51ca2f068005363cfa6c21d756505be5239547ed9eb9774136fc"
+    },
+    {
+      "curPg": "18",
+      "page_label": "41a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_018.html",
+      "raw_html_sha256": "0062e2e7be0093cfa61968a6e183e9d34ebd8b08da9c23c5f492c5aa2ef1973e"
+    },
+    {
+      "curPg": "19",
+      "page_label": "41b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_019.html",
+      "raw_html_sha256": "cfee1817d44d4463a61a86d653f096ceda96f0895aca173147a074f5fe57032e"
+    },
+    {
+      "curPg": "20",
+      "page_label": "42a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_020.html",
+      "raw_html_sha256": "265fb3ed7747d3d005b02874665fb3e1ca25d3708ee57bea6cec14aed8835787"
+    },
+    {
+      "curPg": "21",
+      "page_label": "42b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_021.html",
+      "raw_html_sha256": "5c75d6b380f8a7c81db1d12516f8af76b3bc317054961a75fc97626d70289577"
+    },
+    {
+      "curPg": "22",
+      "page_label": "43a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_022.html",
+      "raw_html_sha256": "d01468429121eb3adc8c068ea6d114b0c6cb5483f974ba6a88d1fbd42fe0f993"
+    },
+    {
+      "curPg": "23",
+      "page_label": "43b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_023.html",
+      "raw_html_sha256": "672791b85737d3a09f0d6d96b517e2e77d73ad3edf15738204d090fea51de754"
+    },
+    {
+      "curPg": "24",
+      "page_label": "44a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_024.html",
+      "raw_html_sha256": "bc208ecb874b7ae4ba115bdc9596e77b0f8bc75b3a5ea6565052a2ef784f436a"
+    },
+    {
+      "curPg": "25",
+      "page_label": "44b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_025.html",
+      "raw_html_sha256": "0d092572a1201c1a3c9e48f34417445340256460c3a3bb336eafadfbc1658c3d"
+    },
+    {
+      "curPg": "26",
+      "page_label": "45a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_026.html",
+      "raw_html_sha256": "e06037951d0f411c75e9ed7fda62a1259a62d85a04544cb4667640ff424c3cd6"
+    },
+    {
+      "curPg": "27",
+      "page_label": "45b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_027.html",
+      "raw_html_sha256": "d9cddcd39de3062012f2f140657498ffb10fdce3479370f0a07d4f6a4ffd7e59"
+    },
+    {
+      "curPg": "28",
+      "page_label": "46a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_028.html",
+      "raw_html_sha256": "5f2777c66ac19f500fb3e72c7a55803472c5e52ea1e232d721566f4f2e7bb66f"
+    },
+    {
+      "curPg": "29",
+      "page_label": "46b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_029.html",
+      "raw_html_sha256": "84f1845e399e965342367518c94c0edb970b0dbdf84cbe505dc84e4764db1232"
+    },
+    {
+      "curPg": "30",
+      "page_label": "47a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_030.html",
+      "raw_html_sha256": "2ac7ba5ee0fc11490d8ffa9c2c6f01c9066c26685ad68e784639cdfbacf5ae66"
+    },
+    {
+      "curPg": "31",
+      "page_label": "47b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_031.html",
+      "raw_html_sha256": "88230af5ec0c1d5c519870bd4f4ec5853bf977a7493ec5a68fd383db521c283e"
+    },
+    {
+      "curPg": "32",
+      "page_label": "48a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_032.html",
+      "raw_html_sha256": "4c86d837714d002fb684a87a11105018b97af8d8f8872ba64a6c1c9bef06f7cf"
+    },
+    {
+      "curPg": "33",
+      "page_label": "48b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_033.html",
+      "raw_html_sha256": "34b4102745f1b2adcbb997d74455bd50f6d914df91dfccd1b03afbef16f251a0"
+    },
+    {
+      "curPg": "34",
+      "page_label": "49a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_034.html",
+      "raw_html_sha256": "a9b6b92f67d1837bae5d2288505130347b05174b5211e7d2e7615021b567cc86"
+    },
+    {
+      "curPg": "35",
+      "page_label": "49b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_035.html",
+      "raw_html_sha256": "2a0a3e6aba35813016e745863993c7547f3a06ccc11a1f117210cbaa86a2a79b"
+    },
+    {
+      "curPg": "36",
+      "page_label": "50a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_036.html",
+      "raw_html_sha256": "815dec1e7727901388569b98c84ceaa7a6c7bedbea22eb6a4b88ca2e748ea168"
+    },
+    {
+      "curPg": "37",
+      "page_label": "50b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/42_minh_tong_hoang_de_pages/page_037.html",
+      "raw_html_sha256": "f976badbcfc9a437ad653b62380019b93e86b81743401609178f98cd2406e00e"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "之曰飄飄若神僊中人",
+      "folio_ref": "[32a*1*1]",
+      "phien_am_raw": "chi viết: Phiêu phiêu nhược thần tiên trung nhân."
+    },
+    {
+      "lzh_raw": "及回國具道帝神采清秀",
+      "folio_ref": "[32a*1*10]",
+      "phien_am_raw": "Cập hồi quốc cụ đạo, Đế thần thái thanh tú."
+    },
+    {
+      "lzh_raw": "後使至者有問之曰我聞世子神采清秀飄飄若神僊中人有諸",
+      "folio_ref": "[32a*2*1]",
+      "phien_am_raw": "Hậu sứ chí giả hữu vấn chi viết: Ngã văn Thế tử thần thái thanh tú phiêu phiêu nhược thần tiên trung nhân hữu chư."
+    },
+    {
+      "lzh_raw": "我使復之曰固如是言然亦一國之風標也",
+      "folio_ref": "[32a*3*7]",
+      "phien_am_raw": "Ngã sứ phục chi viết: Cố như thị ngôn, nhiên diệc nhất quốc chi phong tiêu dã."
+    },
+    {
+      "lzh_raw": "遣阮忠彦范邁如元報聘",
+      "folio_ref": "[32a*4*5]",
+      "phien_am_raw": "Khiến Nguyễn Trung Ngạn, Phạm Mại như Nguyên báo sính."
+    },
+    {
+      "lzh_raw": "明宗皇帝諱奣英宗弟四子嫡母順聖保慈皇太后陳氏興讓大王國顙之女也親生母昭憲皇太后陳氏保義大王平仲之女也在位十五年遜位二十八年壽五十八歲崩于葆元宫塟穆陵",
+      "folio_ref": "[32a*5*1]",
+      "phien_am_raw": "Minh Tông Hoàng Đế [Huý Mạnh, Anh Tông đệ tứ tử, đích mẫu Thuận Thánh Bảo Từ Hoàng thái hậu Trần thị, Hưng Nhượng Đại Vương Quốc Tảng chi nữ, dã. Thân sinh mẫu Chiêu Hiến Hoàng thái hậu Trần thị, Bảo Nghĩa Đại Vương Bình Trọng chi nữ dã. Tại vị thập ngũ niên, tốn vị nhị thập bát niên, thọ ngũ thập bát tuế, băng vu Bảo Nguyên cung, táng Mục Lăng ."
+    },
+    {
+      "lzh_raw": "帝文明飾治敷賁前功忠厚存心貽謀燕翼内宁外撫紀綱󰍶張惜其不辨克終之奸𦤶國瑱之死而為聰明之累也乙卯大慶二年元延祐二年夏四月七日兢舟",
+      "folio_ref": "[32a*7*14]",
+      "phien_am_raw": "Đế văn minh sức trị phu bôn tiền, công trung hậu tồn, tâm di mưu yến dực nội ninh ngoại phủ, kỷ cương tất trương. Tích kì bất biện, Khắc Chung chi gian trí Quốc Chẩn chi tử nhi vi thông minh chi luỵ dã.] Ất Mão Đại Khánh nhị niên, [Nguyên Diên Hựu nhị niên,]  hạ tứ nguyệt, thất nhật, cạnh chu ."
+    },
+    {
+      "lzh_raw": "五月詔凣父子夫妻及家奴不得相吿許",
+      "folio_ref": "[32a*9*21]+[32b*1*1]",
+      "phien_am_raw": "Ngũ nguyệt, chiếu phàm phụ tử phu thê cập gia nô bất đắc tương cáo hứa."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰帝素厚親族而於属尊且貴者尢加尊敬凣臣下有與同名者必改之如度改師孟以與尚父同名也",
+      "folio_ref": "[32b*2*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Đế tố hậu thân tộc nhi ư thuộc tôn thả quý giả vưu gia tôn kính Phàm thần hạ hữu dữ đồng danh giả tất cải chi như Độ cải Sư Mạnh dĩ dữ Thượng phụ đồng danh dã."
+    },
+    {
+      "lzh_raw": "嵩改叔髙以與興寕安寕王長子也同名也又伯叔姑舅之名每言必避有口諱小帖授諸皇子帝姬焉",
+      "folio_ref": "[32b*4*10]",
+      "phien_am_raw": "Tung cải Thúc Cao dĩ dữ Hưng Ninh [An Ninh Vương trưởng tử dã,] đồng danh dã Hựu bá thúc cô cữu chi danh mỗi ngôn tất tị hữu khẩu huý tiểu thiếp thụ chư Hoàng tử đế cơ yên."
+    },
+    {
+      "lzh_raw": "惟其有是心故事是政也",
+      "folio_ref": "[32b*6*11]",
+      "phien_am_raw": "Duy kì hữu thị tâm cố sự thị chính dã."
+    },
+    {
+      "lzh_raw": "六月旱",
+      "folio_ref": "[32b*8*2]",
+      "phien_am_raw": "Lục nguyệt, hạn."
+    },
+    {
+      "lzh_raw": "時陳克終為行遣󰱑官上疏言宰輔之職爕理陰陽為先今克終位居首相不能參賛天地召𦤶和氣以𦤶雨暘失時是居官無狀",
+      "folio_ref": "[32b*8*5]+[33a*1*1]",
+      "phien_am_raw": "Thời, Trần Khắc Chung vi Hành khiển Đài quan thượng sớ ngôn: Tể phụ chi chức nhiếp lí âm dương vi tiên Kim Khắc Chung vị cư thủ tướng bất năng tham tán thiên địa triệu trí hoà khí dĩ trí vũ dương thất thời thị cư quan vô trạng."
+    },
+    {
+      "lzh_raw": "克終曰克終黍居近輔但力行職所當為如歲旱問諸龍王",
+      "folio_ref": "[33a*1*17]",
+      "phien_am_raw": "Khắc Chung viết: Khắc Chung thử cư cận phụ đản lực hành chức sở đương, vi như tuế hạn vấn chư Long vương."
+    },
+    {
+      "lzh_raw": "克終𡸈是龍王而歸𠧨也",
+      "folio_ref": "[33a*3*3]",
+      "phien_am_raw": "Khắc Chung há thị Long vương nhi quy cữu dã."
+    },
+    {
+      "lzh_raw": "後江水漲帝親觀治堤󰱑官言陛下宜勤脩德政系事治堤細務",
+      "folio_ref": "[33a*3*13]",
+      "phien_am_raw": "Hậu giang thuỷ trướng, Đế thân quan trị đê, đài quan ngôn: Bệ hạ nghi cần tu đức chính hệ sự trị đê tế vụ."
+    },
+    {
+      "lzh_raw": "克終曰夫人遭水患為元后者當救其急德政之脩無大於此",
+      "folio_ref": "[33a*5*2]",
+      "phien_am_raw": "Khắc Chung viết: Phu nhân tao thuỷ hoạn vi nguyên hậu giả đương cứu kì cấp đức chính chi tu vô đại ư thử."
+    },
+    {
+      "lzh_raw": "何必靜坐疑神謂之脩德政哉論者云克終之諉龍王󰱑官之譏細務胥失之矣",
+      "folio_ref": "[33a*6*8]",
+      "phien_am_raw": "Hà tất tĩnh toạ nghi thần vị chi tu đức chính tai! Luận giả vân Khắc Chung chi uỷ Long vương đài quan chi cơ tế vụ tư thất chi hĩ ."
+    },
+    {
+      "lzh_raw": "秋八月以誕日為寕天節",
+      "folio_ref": "[33a*8*3]",
+      "phien_am_raw": "Thu bát nguyệt, dĩ đản nhật vi Ninh Thiên tiết ."
+    },
+    {
+      "lzh_raw": "九月蝗",
+      "folio_ref": "[33a*8*14]",
+      "phien_am_raw": "Cửu nguyệt, hoàng ."
+    },
+    {
+      "lzh_raw": "冬十月蝗",
+      "folio_ref": "[33a*8*18]",
+      "phien_am_raw": "Đông thập nguyệt, hoàng ."
+    },
+    {
+      "lzh_raw": "賜陳克終爵亞關内侯",
+      "folio_ref": "[33a*9*3]",
+      "phien_am_raw": "Tứ Trần Khắc Chung tước Á quan nội hầu."
+    },
+    {
+      "lzh_raw": "丙辰三年元延祐三年春二月閲定文官及戶口有",
+      "folio_ref": "[33b*1*1]",
+      "phien_am_raw": "Bính Thìn tam niên, [Nguyên Diên Hựu tam niên,]  xuân nhị nguyệt, duyệt định văn quan, cập hộ khẩu hữu."
+    },
+    {
+      "lzh_raw": "差元豊年間木印帖子者閲定官以為僞",
+      "folio_ref": "[33b*1*22]",
+      "phien_am_raw": "sai Nguyên Phong niên gian, mộc ấn thiếp tử giả, duyệt định quan dĩ vi nguỵ."
+    },
+    {
+      "lzh_raw": "上皇聞之曰此誠官帖子也",
+      "folio_ref": "[33b*2*16]",
+      "phien_am_raw": "Thượng hoàng văn chi viết: Thử thành quan thiếp tử dã."
+    },
+    {
+      "lzh_raw": "因以故事論之",
+      "folio_ref": "[33b*3*8]",
+      "phien_am_raw": "Nhân dĩ cố sự luận chi."
+    },
+    {
+      "lzh_raw": "凣居政府而不諳故典則誤事多矣",
+      "folio_ref": "[33b*3*14]",
+      "phien_am_raw": "Phàm cư chính phủ nhi bất am cố điển tắc ngộ sự đa hĩ ."
+    },
+    {
+      "lzh_raw": "冬十一月令宰臣宗室百官獲籍田",
+      "folio_ref": "[33b*4*10]",
+      "phien_am_raw": "Đông thập nhất nguyệt, lệnh tể thần tông thất bá quan hoạch tịch điền ."
+    },
+    {
+      "lzh_raw": "命仁惠大王𲟏餘徃演州定兵民籍以内書火正掌奉御阮柄副之",
+      "folio_ref": "[33b*5*6]",
+      "phien_am_raw": "Mệnh Nhân Huệ Đại Vương Khánh Dư vãng Diễn Châu định binh dân tịch dĩ Nội thư hoả chính chưởng phụng ngự Nguyễn Bính phó chi."
+    },
+    {
+      "lzh_raw": "事畢回闕柄以所得俸錢進納帝命有司收之或曰柄納俸錢而陛下收之臣未曉其故",
+      "folio_ref": "[33b*6*13]",
+      "phien_am_raw": "Sự tất, hồi khuyết Bính dĩ sở đắc bổng tiền tiến nạp Đế mệnh Hữu ti thu chi Hoặc viết: Bính nạp bổng tiền nhi Bệ hạ thu chi thần vị hiểu kì cố."
+    },
+    {
+      "lzh_raw": "帝曰柄納俸錢誠然朕苟不受是陷柄於僞故受以顯柄之無僞也",
+      "folio_ref": "[33b*8*9]",
+      "phien_am_raw": "Đế viết Bính nạp bổng tiền thành nhiên trẫm câu bất thụ thị hãm Bính ư nguỵ cố thụ dĩ hiển Bính chi vô nguỵ dã."
+    },
+    {
+      "lzh_raw": "柄上皇近臣爲人清介徃年為頭行人使元回不買一物上皇嘉奬特賜二資故事凣使元回賜爵各二資頭行人以下各一柄以清介故得二資",
+      "folio_ref": "[33b*9*16]+[34a*1*1]",
+      "phien_am_raw": "Bính Thượng hoàng cận thần vi nhân thanh giới vãng niên vi đầu hành nhân sứ Nguyên hồi bất mãi nhất vật Thượng hoàng gia tưởng đặc tứ nhị tư Cố sự phàm sứ Nguyên hồi tứ tước các nhị tư đầu hành nhân dĩ hạ các nhất tư Bính dĩ thanh giới cố đắc nhị tư ."
+    },
+    {
+      "lzh_raw": "以陳䧺韬為少傅",
+      "folio_ref": "[34a*3*17]",
+      "phien_am_raw": "Dĩ Trần Hùng Thao vi Thiếu phó."
+    },
+    {
+      "lzh_raw": "丁巳四年元延祐四年春三月合䯻天真懿貞徽真惠真聖真五公主",
+      "folio_ref": "[34a*5*1]",
+      "phien_am_raw": "Đinh Tị tứ niên, [Nguyên Diên Hựu tứ niên,] xuân tam nguyệt, hợp kết Thiên Chân, Ý Trinh, Huy Chân, Huệ Chân, Thánh CHân, ngũ công chúa."
+    },
+    {
+      "lzh_raw": "徽真適威簡侯缺名𥘉徽真親生母太平陳氏上皇之宫嬪性貪狼每侵奪民田",
+      "folio_ref": "[34a*6*7]",
+      "phien_am_raw": "Huy Chân thích Uy Giản Hầu [khuyết danh,] Sơ, Huy Chân thân sinh mẫu Thái Bình Trần thị Thượng hoàng chi cung tần, tính tham lang, mỗi xâm đoạt dân điền."
+    },
+    {
+      "lzh_raw": "民有愬者帝不付之有司召威簡以狀示之論曰朕不付吏治者辱先皇嬪御也",
+      "folio_ref": "[34a*7*18]",
+      "phien_am_raw": "Dân hữu tố giả, Đế bất phó chi Hữu ti triệu Uy Giản dĩ trạng thị chi luận viết: Trẫm bất phó lại trị giả nhục tiên hoàng tần ngự dã."
+    },
+    {
+      "lzh_raw": "爾宜照狀還民",
+      "folio_ref": "[34a*9*11]",
+      "phien_am_raw": "Nhĩ nghi chiếu trạng hoàn dân."
+    },
+    {
+      "lzh_raw": "威簡即奉詔還之",
+      "folio_ref": "[34a*9*17]+[34b*1*1]",
+      "phien_am_raw": "Uy Giản tức phụng chiếu hoàn chi."
+    },
+    {
+      "lzh_raw": "後太平卒威簡悉以前所奪田還本主帝以是嘉之",
+      "folio_ref": "[34b*1*5]",
+      "phien_am_raw": "Hậu Thái Bình tốt, Uy Giản tất dĩ tiền sở đoạt điền hoàn bổn chủ Đế dĩ thị gia chi ."
+    },
+    {
+      "lzh_raw": "上皇御重光宫刑部郎中費直扈從",
+      "folio_ref": "[34b*2*7]",
+      "phien_am_raw": "Thượng hoàng ngự Trùng Quang cung, Hình bộ lang trung Phí Trực hộ tòng."
+    },
+    {
+      "lzh_raw": "属天長安撫缺員命直兼行",
+      "folio_ref": "[34b*3*2]",
+      "phien_am_raw": "Thuộc Thiên Trường an phủ khuyết viên mệnh Trực kiêm hành."
+    },
+    {
+      "lzh_raw": "時强盗𥘉起名文慶者為盗𣁰有稱捕得强盗一人送官謂是文慶",
+      "folio_ref": "[34b*3*13]",
+      "phien_am_raw": "Thời, cường đạo sơ khởi danh Văn Khánh giả vi đạo đẩu Hữu xưng bổ đắc cường đạo nhất nhân tống quan vị thị Văn Khánh."
+    },
+    {
+      "lzh_raw": "及考問其人即誣服人皆以為得實直獨難之獄久不决上皇以問對曰人命至重臣心猶有所疑不敢妄意處决",
+      "folio_ref": "[34b*5*1]",
+      "phien_am_raw": "Cập khảo vấn kì nhân tức vu phục nhân giai dĩ vi đắc thực Trực độc nan chi ngục cửu bất quyết Thượng hoàng dĩ vấn Đối viết Nhân mệnh chí trọng thần tâm do hữu sở nghi bất cảm vọng ý xử quyết."
+    },
+    {
+      "lzh_raw": "未幾又問直對如𥘉",
+      "folio_ref": "[34b*7*7]",
+      "phien_am_raw": "Vị kỷ hựu vấn Trực đối như sơ."
+    },
+    {
+      "lzh_raw": "上皇怒曰承服如此何疑之",
+      "folio_ref": "[34b*7*15]",
+      "phien_am_raw": "Thượng hoàng nộ viết: Thừa phục như thử hà nghi chi."
+    },
+    {
+      "lzh_raw": "有直奏曰彼不為牖楚苦而恬然自服臣竊疑之朞月而文慶果得",
+      "folio_ref": "[34b*8*7]",
+      "phien_am_raw": "hữu Trực tấu viết: Bỉ bất vi dũ sở khổ nhi thiệt nhiên tự phục thần thiết nghi chi ki nguyệt nhi Văn Khánh quả đắc."
+    },
+    {
+      "lzh_raw": "上皇由是嘉直之能",
+      "folio_ref": "[34b*9*14]+[35a*1*1]",
+      "phien_am_raw": "Thượng hoàng do thị gia Trực chi năng ."
+    },
+    {
+      "lzh_raw": "上皇嘗賜帝食",
+      "folio_ref": "[35a*1*4]",
+      "phien_am_raw": "Thượng hoàng thường tứ Đế thực."
+    },
+    {
+      "lzh_raw": "帝細嚼上皇曰男兒須龍吞虎噬何細嚼之有",
+      "folio_ref": "[35a*1*10]",
+      "phien_am_raw": "Đế tế tước Thượng hoàng viết: Nam nhi tu long thôn hổ phệ, hà tế tước chi hữu."
+    },
+    {
+      "lzh_raw": "及賜王侯食亦論如之",
+      "folio_ref": "[35a*2*9]",
+      "phien_am_raw": "Cập tứ vương hầu thực diệc luận như chi."
+    },
+    {
+      "lzh_raw": "戊午五年元延祐五年春二月十八日以天真長公主嫁惠正王缺名封惠正為駙驥郎郎",
+      "folio_ref": "[35a*3*1]",
+      "phien_am_raw": "Mậu Ngọ ngũ niên, [Nguyên Diên Hựu ngũ niên,] xuân nhị nguyệt, thập bát nhật, dĩ Thiên Chân trưởng công chúa giá Huệ Chính Vương [khuyết danh,] Phong Huệ Chính vi Phò ký lang ."
+    },
+    {
+      "lzh_raw": "秋八月十九日宣慈太皇太后崩",
+      "folio_ref": "[35a*4*15]",
+      "phien_am_raw": "Thu bát nguyệt, thập cửu nhật, Tuyên Từ Thái hoàng thái hậu băng ."
+    },
+    {
+      "lzh_raw": "遣惠武大王國瑱征占城",
+      "folio_ref": "[35a*5*9]",
+      "phien_am_raw": "Khiến Huệ Vũ đại vương Quốc Chẩn chinh Chiêm Thành."
+    },
+    {
+      "lzh_raw": "李家族將孝肅侯李必見陣前死之",
+      "folio_ref": "[35a*5*19]",
+      "phien_am_raw": "Lí gia tộc tướng Hiếu Túc hầu Lí Tất Kiến trận tiền tử chi."
+    },
+    {
+      "lzh_raw": "𬋩天武軍范五老縱兵擊其後",
+      "folio_ref": "[35a*6*14]",
+      "phien_am_raw": "Quản Thiên võ quân Phạm Ngũ Lão tung binh kích kì hậu."
+    },
+    {
+      "lzh_raw": "賊敗走擒獲甚眾",
+      "folio_ref": "[35a*7*7]",
+      "phien_am_raw": "Tặc bại tẩu cầm hoạch thậm chúng."
+    },
+    {
+      "lzh_raw": "󰥭五老關内侯賜𢒎魚符仍官其子",
+      "folio_ref": "[35a*7*14]",
+      "phien_am_raw": "Bái Ngũ Lão Quan nội hầu tứ Phi ngư phù những quan kì tử ."
+    },
+    {
+      "lzh_raw": "時上皇有出家意因令宫人素食",
+      "folio_ref": "[35a*8*10]",
+      "phien_am_raw": "Thời Thượng hoàng hữu xuất gia ý nhân lệnh cung nhân tố thực."
+    },
+    {
+      "lzh_raw": "諸宫人皆有難色獨姉㜮阮氏延斷指以進",
+      "folio_ref": "[35a*9*4]+[35b*1*1]",
+      "phien_am_raw": "Chư cung nhân giai hữu nan sắc độc chị lợm Nguyễn thị Diên đoạn chỉ dĩ tiến."
+    },
+    {
+      "lzh_raw": "上皇嘉之賜田四十𤱈以為後日脩行之資",
+      "folio_ref": "[35b*1*2]",
+      "phien_am_raw": "Thượng hoàng gia chi, tứ điền tứ thập mẫu dĩ vi hậu nhật tu hành chi tư."
+    },
+    {
+      "lzh_raw": "延果出家而終釋號凈光尼",
+      "folio_ref": "[35b*1*19]",
+      "phien_am_raw": "Diên quả xuất gia nhi chung thích hiệu Tịnh Quang ni ."
+    },
+    {
+      "lzh_raw": "冬祔塟宣慈太后于仁宗陵傍𥘉仁宗嘗嘱英宗他日當以姨即太后塟陵傍仍畫塟圖為曲尺穴以授",
+      "folio_ref": "[35b*2*12]",
+      "phien_am_raw": "Đông, phụ táng Tuyên Từ thái hậu vu Nhân Tông lăng bàng Sơ Nhân Tông thường chúc Anh Tông tha nhật đương dĩ dì [tức Thái hậu,] táng lăng, bàng những hoạ táng đồ vi khúc xích huyệt dĩ thụ."
+    },
+    {
+      "lzh_raw": "至是上皇遵遺命開陵傍以塟",
+      "folio_ref": "[35b*4*13]",
+      "phien_am_raw": "Chí thị, Thượng hoàng tuân di mệnh khai lăng bàng dĩ táng."
+    },
+    {
+      "lzh_raw": "陵地多沮洳築土聲震園陵",
+      "folio_ref": "[35b*5*6]",
+      "phien_am_raw": "Lăng địa đa tự như trúc thổ thanh chấn viên lăng."
+    },
+    {
+      "lzh_raw": "上皇有憂色𥘉太后之将塟也百官奏陵寝不可驚動",
+      "folio_ref": "[35b*5*17]",
+      "phien_am_raw": "Thượng hoàng hữu ưu sắc, Sơ Thái hậu chi tương táng dã bá quan tấu lăng tẩm bất khả kinh động."
+    },
+    {
+      "lzh_raw": "上皇曰先帝有命不敢違如有損害于自當之",
+      "folio_ref": "[35b*6*19]",
+      "phien_am_raw": "Thượng hoàng viết: Tiên đế hữu mệnh bất cảm vi như hữu tổn hại vu tự đương chi."
+    },
+    {
+      "lzh_raw": "塟後未幾",
+      "folio_ref": "[35b*7*18]",
+      "phien_am_raw": "Táng hậu vị KỶ."
+    },
+    {
+      "lzh_raw": "上皇疾作朞年而崩",
+      "folio_ref": "[35b*8*3]",
+      "phien_am_raw": "Thượng hoàng tật tác ki niên nhi băng."
+    },
+    {
+      "lzh_raw": "己未六年元延祐六年夏四月凍林東天王津崩十丈",
+      "folio_ref": "[35b*9*1]",
+      "phien_am_raw": "Kỉ Mùi lục niên, [Nguyên Diên Hựu lục niên,]  hạ tứ nguyệt, Đống Lâm Đông Thiên Vương tân băng, thập trượng.."
+    },
+    {
+      "lzh_raw": "五月十七日皇太子旺生號天建",
+      "folio_ref": "[36a*1*2]",
+      "phien_am_raw": "."
+    },
+    {
+      "lzh_raw": "大水",
+      "folio_ref": "[36a*1*16]",
+      "phien_am_raw": "Ngũ nguyệt, thập thất nhật, Hoàng thái tử Vượng sinh, hiệu Thiên Kiến ."
+    },
+    {
+      "lzh_raw": "冬十一月皇次子元晫生",
+      "folio_ref": "[36a*1*19]",
+      "phien_am_raw": "Đại thuỷ ."
+    },
+    {
+      "lzh_raw": "庚申七年元延祐七年春三月十六日上皇崩于天長府重光宫引梓宫入祥符門奉安於聖慈宫",
+      "folio_ref": "[36a*3*1]",
+      "phien_am_raw": "Đông thập nhất nguyệt, Hoàng thứ tử Nguyên trác sinh."
+    },
+    {
+      "lzh_raw": "上皇天性謙冲友睦同姓朝廷庶政皆自裁决",
+      "folio_ref": "[36a*4*18]",
+      "phien_am_raw": "Canh Thân thất niên, [Nguyên Diên Hựu thất niên,] xuân tam nguyệt, thập lục nhật, Thượng hoàng băng vu Thiên Trường phủ, Trùng Quang cung, dẫn tử cung nhập Tường Phù môn, phụng an ư Thánh Từ cung."
+    },
+    {
+      "lzh_raw": "萬幾餘暇遊神翰墨一畵一畵悉焚之御製詩集名水雲隨筆臨崩亦焚之",
+      "folio_ref": "[36a*5*17]",
+      "phien_am_raw": "Thượng hoàng thiên tính khiêm xung hữu mục đồng tính triều đình thứ chính giai tự tài quyết."
+    },
+    {
+      "lzh_raw": "𥘉年嗜酒仁廟以為戒自是絶不復飲",
+      "folio_ref": "[36a*7*8]",
+      "phien_am_raw": "Vạn kỷ dư hạ du thần hàn mặc nhất hoạ nhất hoạ tất phàn chi ngự chế thi tập danh Thuỷ Vân tuỳ bút, lâm băng diệc phàn chi."
+    },
+    {
+      "lzh_raw": "嘗賜朝班差多",
+      "folio_ref": "[36a*8*4]",
+      "phien_am_raw": "Sơ, niên thị tửu, Nhân miếu dĩ vi giới tự thị tuyệt bất phục ẩm."
+    },
+    {
+      "lzh_raw": "仁廟知之命取其籍書于編曰安有一國如掌大而朝班如此之多",
+      "folio_ref": "[36a*8*10]",
+      "phien_am_raw": "Thường tứ triều ban sai đa."
+    },
+    {
+      "lzh_raw": "自是更",
+      "folio_ref": "[36a*9*17]",
+      "phien_am_raw": "NHân miếu tri chi, mệnh thủ kì tịch thư vu biên viết: An hữu nhất quốc như chưởng đại nhi triều ban như thử chi đa."
+    },
+    {
+      "lzh_raw": "愛惜爵級其改過不吝如此",
+      "folio_ref": "[36b*1*1]",
+      "phien_am_raw": "ái tích tước cấp Kì cải quá bất lận như thử."
+    },
+    {
+      "lzh_raw": "官奴黄鵠天健以巧計墮刑官鄕人卒坐誣罪",
+      "folio_ref": "[36b*1*12]",
+      "phien_am_raw": "Quan nô Hoàng Hộc thiên Kiện dĩ xảo kế đoạ hình quan hương nhân tốt toạ vu tội."
+    },
+    {
+      "lzh_raw": "上皇知之謂刑官曰夫鵠之奸且黠如此獄官不能推究其情理直情枉理不可以理而舍情情理並行不相然後為善讞獄也",
+      "folio_ref": "[36b*2*11]",
+      "phien_am_raw": "Thượng hoàng tri chi, vị hình quan viết: Phu Hộc chi gian thả hiệt như thử ngục quan bất năng suy cứu kì tình lí trực tình uổng lí bất khả dĩ lí nhi xá tình tình lí tịnh hành bất tương bột, nhiên hậu vi thiện nghiện ngục dã."
+    },
+    {
+      "lzh_raw": "如知其情之不偽則據理而行可也",
+      "folio_ref": "[36b*5*4]",
+      "phien_am_raw": "Như tri kì tình chi bất nguỵ tắc cứ lí nhi hành khả dã."
+    },
+    {
+      "lzh_raw": "情果僞矣則更推其理之曲直而奸狀自見尢不可岐而二之也",
+      "folio_ref": "[36b*5*18]",
+      "phien_am_raw": "Tình quả nguỵ hĩ tắc cánh suy kì lí chi khúc trực nhi gian trạng tự kiến vưu bất khả kì nhi nhị chi dã."
+    },
+    {
+      "lzh_raw": "其明慎刑罰又如此",
+      "folio_ref": "[36b*7*5]",
+      "phien_am_raw": "Kì minh thận hình phạt hựu như thử."
+    },
+    {
+      "lzh_raw": "徽姿󰥭皇妃從駕未得乘輦保慈以所乘之輦賜之則恠曰保慈怜愛徽姿則以他物與之可也",
+      "folio_ref": "[36b*7*13]",
+      "phien_am_raw": "Huy Tư bái Hoàng phi tòng giá vị đắc thừa liễn Bảo Từ dĩ sở thừa chi liễn tứ chi tắc quái viết: Bảo Từ liên ái, Huy Tư tắc dĩ tha vật dữ chi khả dã."
+    },
+    {
+      "lzh_raw": "其乘輦有舊典在不可與也",
+      "folio_ref": "[36b*9*12]+[37a*1*1]",
+      "phien_am_raw": "Kì thừa liễn hữu cựu điển tại bất khả dữ dã."
+    },
+    {
+      "lzh_raw": "阮士固朱步東宫近臣及即位固步皆以無行檢並不得擢用",
+      "folio_ref": "[37a*1*4]",
+      "phien_am_raw": "Nguyễn Sĩ Cố, Chu Bộ, Đông cung cận thần Cập tức vị, Cố Bộ giai dĩ vô hạnh kiểm tịnh bất đắc trạc dụng."
+    },
+    {
+      "lzh_raw": "固仕至天章閣學士其員實剩置而無聀掌",
+      "folio_ref": "[37a*2*9]",
+      "phien_am_raw": "Cố sĩ chí Thiên chương các học sĩ kì viên thực thặng trí nhi vô chức chưởng."
+    },
+    {
+      "lzh_raw": "步則領禁卒數部而已上皇親征占城步戰死",
+      "folio_ref": "[37a*3*7]",
+      "phien_am_raw": "Bộ tắc lĩnh cấm tốt số bộ, nhi dĩ Thượng hoàng thân chinh Chiêm Thành, Bộ chiến tử."
+    },
+    {
+      "lzh_raw": "固道死",
+      "folio_ref": "[37a*4*6]",
+      "phien_am_raw": "Cố đạo tử."
+    },
+    {
+      "lzh_raw": "二人於上皇服劳日久才不堪用置之數職或優以禄秩而不假以事權阮國輔内書正掌仁廟近臣也",
+      "folio_ref": "[37a*4*9]",
+      "phien_am_raw": "Nhị nhân ư Thượng hoàng phục lao nhật cửu tài bất kham dụng trí chi số chức hoặc ưu dĩ lộc trật nhi bất giả dĩ sự quyền Nguyễn Quốc Phụ nội thư chính chưởng Nhân Miếu cận thần dã."
+    },
+    {
+      "lzh_raw": "興隆間行遣鈌員上皇朝仁廟於崇嚴寺仁廟言國輔可也",
+      "folio_ref": "[37a*6*11]",
+      "phien_am_raw": "Hưng Long gian Hành khiển Khuyết viên Thượng hoàng triều Nhân Miếu ư Sùng Nghiêm tự, Nhân Miếu ngôn Quốc Phụ khả dã."
+    },
+    {
+      "lzh_raw": "對曰如以位序論之則可矣",
+      "folio_ref": "[37a*7*15]",
+      "phien_am_raw": "Đối viết: Như dĩ vị tự luận chi tắc khả hĩ."
+    },
+    {
+      "lzh_raw": "但差嗜酒耳仁廟默然遂不用國輔終以是職卒",
+      "folio_ref": "[37a*8*7]",
+      "phien_am_raw": "Đản sai thị tửu nhĩ Nhân Miếu mặc nhiên toại bất dụng Quốc Phụ chung dĩ thị chức tốt."
+    },
+    {
+      "lzh_raw": "其重惜名噐又如此",
+      "folio_ref": "[37a*9*7]",
+      "phien_am_raw": "Kì trọng tích danh khí hựu như thử ."
+    },
+    {
+      "lzh_raw": "時引梓宫𭛁天長保慈太后舶引䌫八艘徽姿皇妃百二艘",
+      "folio_ref": "[37a*9*16]+[37b*1*1]",
+      "phien_am_raw": "Thời dẫn tử cung phát Thiên Trường, Bảo Từ thái hậu bách dẫn lãm bát sưu Huy Tư Hoàng phi bách nhị sưu."
+    },
+    {
+      "lzh_raw": "掌禁軍有希帝指者以引䌫加繫於皇妃船",
+      "folio_ref": "[37b*2*1]",
+      "phien_am_raw": "Chưởng cấm quân hữu hi Đế chỉ, giả dĩ dẫn lãm gia hệ ư Hoàng phi thuyền."
+    },
+    {
+      "lzh_raw": "将軍陳祐曰太后舶引䌫八艘陳家制也",
+      "folio_ref": "[37b*2*18]",
+      "phien_am_raw": "Tướng quân Trần Hựu viết: Thái hậu bách dẫn lãm bát sưu Trần gia chế dã."
+    },
+    {
+      "lzh_raw": "所以明上下之分",
+      "folio_ref": "[37b*3*15]",
+      "phien_am_raw": "Sở dĩ minh thượng hạ chi phân."
+    },
+    {
+      "lzh_raw": "即拨劎斬去之",
+      "folio_ref": "[37b*4*3]",
+      "phien_am_raw": "Tức bạt kiếm trảm khứ chi."
+    },
+    {
+      "lzh_raw": "事聞帝嘉其忠",
+      "folio_ref": "[37b*4*9]",
+      "phien_am_raw": "Sự văn Đế gia kì trung."
+    },
+    {
+      "lzh_raw": "祐上皇親臣也",
+      "folio_ref": "[37b*4*15]",
+      "phien_am_raw": "Hựu Thượng hoàng thân thần dã ."
+    },
+    {
+      "lzh_raw": "夏六月大水",
+      "folio_ref": "[37b*5*4]",
+      "phien_am_raw": "Hạ lục nguyệt, đại thuỷ ."
+    },
+    {
+      "lzh_raw": "秋八月暴風",
+      "folio_ref": "[37b*5*10]",
+      "phien_am_raw": "Thu bát nguyệt, bạo phong ."
+    },
+    {
+      "lzh_raw": "冬十月詔凣爭田土勘問不是以物而強爭者反坐計田宅錢數倍還之",
+      "folio_ref": "[37b*5*16]",
+      "phien_am_raw": "Đông thập nguyệt, chiếu Phàm tranh điền thổ khám vấn bất thị dĩ vật nhi cường tranh giả phản toạ kế điền trạch tiền số bội hoàn chi."
+    },
+    {
+      "lzh_raw": "若假立文契則左手一節十",
+      "folio_ref": "[37b*7*5]",
+      "phien_am_raw": "Nhược giả lập văn khế tắc tả thủ nhất tiết ."
+    },
+    {
+      "lzh_raw": "十一月殿帥上将軍范五老卒于城内檳榔園",
+      "folio_ref": "[37b*7*16]",
+      "phien_am_raw": "Thập nhất nguyệt, điện suý thượng tướng quân Phạm Ngũ Lão tốt vu thành nội, tân lang viên."
+    },
+    {
+      "lzh_raw": "賜第年六十六",
+      "folio_ref": "[37b*8*15]",
+      "phien_am_raw": "Tứ đệ niên lục thập lục."
+    },
+    {
+      "lzh_raw": "上輟朝五日異恩也",
+      "folio_ref": "[37b*9*2]",
+      "phien_am_raw": "Thượng xuyết triều ngũ nhật dị ân dã."
+    },
+    {
+      "lzh_raw": "五老上洪唐豪扶拥人年踰弱冠興道大王見而奇之以養女妻之",
+      "folio_ref": "[37b*9*10]+[38a*1*1]",
+      "phien_am_raw": "Ngũ Lão [Thượng Hồng Đường Hào Phù Ủng nhân,]  niên du nhược quán Hưng Đạo đại vương kiến nhi kì chi, dĩ dưỡng nữ thê chi."
+    },
+    {
+      "lzh_raw": "因為王家臣得王訓導之益材噐絶倫",
+      "folio_ref": "[38a*1*14]",
+      "phien_am_raw": "nhân vi Vương gia thần đắc Vương huấn đạo chi ích tài khí tuyệt luân."
+    },
+    {
+      "lzh_raw": "王薦之",
+      "folio_ref": "[38a*2*10]",
+      "phien_am_raw": "Vương tiến chi."
+    },
+    {
+      "lzh_raw": "出身戒行頗好讀書倜儻有大志喜吟詩於武事若不經意",
+      "folio_ref": "[38a*2*13]",
+      "phien_am_raw": "Xuất thân giới hàng pha hảo độc thư thích thảng hữu đại chí hỉ ngâm thi ư vũ sự nhược bất kinh ý."
+    },
+    {
+      "lzh_raw": "然所領軍必為父子之兵每戰必勝",
+      "folio_ref": "[38a*3*17]",
+      "phien_am_raw": "Nhiên sở lĩnh quân tất vi phụ tử chi binh mỗi chiến tất thắng."
+    },
+    {
+      "lzh_raw": "嘗有詩云横槊江山恰幾秋三軍貔虎氣吞牛男兒未了功名債羞聽人間説武侯",
+      "folio_ref": "[38a*4*12]",
+      "phien_am_raw": "Thường hữu thi vân: Hoành sóc giang sơn kháp kỷ thu, Tam quân tì hổ khí thôn ngưu, Nam nhi vị liễu công danh trái, Tu thính nhân gian thuyết Vũ hầu."
+    },
+    {
+      "lzh_raw": "其治軍有紀律待将校如家人與士卒同甘苦故所至莫敢當凣征伐所得必以充軍儲視才貨泊如也",
+      "folio_ref": "[38a*6*6]",
+      "phien_am_raw": "Kì trị quân hữu kỷ luật đãi tướng hiệu như gia nhân dữ sĩ tốt đồng cam khổ cố sở chí mạc cảm đương phàm chinh phạt sở đắc tất dĩ sung quân trừ thị tài hoá bạc như dã."
+    },
+    {
+      "lzh_raw": "為一時名将云",
+      "folio_ref": "[38a*8*8]",
+      "phien_am_raw": "Vi nhất thời danh tướng vân."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰嘗觀陳家名将如興道王之學形於檄文范殿帥之學見於詩句非特專於武而用兵之精戰勝攻取古人無出其右黎輔陳之勇冠三軍單騎出入虜陣臨機制變扞主于難而其文學足以教導儲宫則陳氏之用人固隨其才而委任耳",
+      "folio_ref": "[38a*9*1]+[38b*1*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Thường quan Trần gia danh tướng như Hưng Đạo vương chi học hình ư hịch văn, Phạm điện suý chi học kiến ư thi câu phi đặc chuyên ư võ nhi dụng binh chi tinh chiến thắng công thủ Cổ nhân vô xuất kì hữu Lê Phụ Trần chi dũng quán tam quân đơn kị xuất nhập lỗ trận lâm cơ chế biến cản chủ vu nan nhi kì văn học túc dĩ giáo đạo trừ cung tắc Trần thị chi dụng nhân cố tuỳ kì tài nhi uỷ nhiệm nhĩ."
+    },
+    {
+      "lzh_raw": "至於天属天属即天武軍則禁不與入學",
+      "folio_ref": "[38b*5*8]",
+      "phien_am_raw": "Chí ư Thiên Thuộc [Thiên Thuộc tức Thiên Vũ quân,] tắc cấm bất dữ nhập học."
+    },
+    {
+      "lzh_raw": "倘文武全才生於其間不為拘滯耶",
+      "folio_ref": "[38b*6*3]",
+      "phien_am_raw": "Thảng văn vũ toàn tài sinh ư kì gian bất vi câu đái da? ."
+    },
+    {
+      "lzh_raw": "十二月十二日上皇塟安生泰陵在安生山穆阜二陵同廟號英宗謚曰顯文睿武欽明仁孝皇帝",
+      "folio_ref": "[38b*7*2]",
+      "phien_am_raw": "Thập nhị nguyệt, thập nhị nhật, Thượng hoàng táng Yên Sinh thái lăng [Tại Yên Sinh sơn Mục Phụ nhị lăng đồng.] Miếu hiệu Anh Tông, thuỵ viết Hiển Văn Duệ Vũ Khâm Minh Nhân Hiếu Hoàng Đế."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰天下之本在國國之本在家家之本在身其家可教然後可以教國人",
+      "folio_ref": "[38b*9*1]+[39a*1*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Thiên hạ chi bản tại quốc, quốc chi bản tại gia, gia chi bản tại thân, kì gia khả giáo nhiên hậu khả dĩ giáo quốc nhân."
+    },
+    {
+      "lzh_raw": "雖唐󰔄之治不過是也",
+      "folio_ref": "[39a*1*16]",
+      "phien_am_raw": "Tuy Đường Ngu chi trị bất quá thị dã."
+    },
+    {
+      "lzh_raw": "書美帝堯於變之盛必以克親九矣",
+      "folio_ref": "[39a*2*7]",
+      "phien_am_raw": "Thư mĩ Đế Nghiêu ư biến chi thịnh tất dĩ khắc thân cửu hĩ."
+    },
+    {
+      "lzh_raw": "為首化行於家之謂也",
+      "folio_ref": "[39a*3*3]",
+      "phien_am_raw": "Vi thủ hoá hành ư gia chi vị dã."
+    },
+    {
+      "lzh_raw": "愚讀英宗之編見其改過不吝事親惟謹睦族以悌尊先祖先姊為帝為后遣遠慎終皆得其道其家足法而人法之",
+      "folio_ref": "[39a*3*12]",
+      "phien_am_raw": "Ngu độc Anh Tông chi biên kiến kì cải quá bất lận sự thân duy cẩn mục tộc dĩ đễ tôn tiên tổ tiên tỉ vi Đế vi Hậu khiến viễn thận chung giai đắc kì đạo kì gia túc pháp nhi nhân pháp chi."
+    },
+    {
+      "lzh_raw": "故上而仁宗稱其孝下而明宗遵其法治底文明俗臻福庶非治效本於身脩家齊歟雖詩書所稱又何加焉",
+      "folio_ref": "[39a*6*3]",
+      "phien_am_raw": "Cố thượng nhi Nhân Tông xưng kì hiếu hạ nhi Minh Tông tuân kì pháp trị để văn minh tục trăn phúc thứ phi trị hiệu bản ư thân tu gia tề dư Tuy thi Thư sở xưng hựu hà gia yên."
+    },
+    {
+      "lzh_raw": "又曰天子七月而塟閲九月而後塟緩也意或從隂陽之説歟",
+      "folio_ref": "[39a*8*9]",
+      "phien_am_raw": "Hựu viết Thiên tử thất nguyệt nhi táng duyệt cửu nguyệt nhi hậu táng hoãn dã/ Ý hoặc tòng âm dương chi thuyết dư.."
+    },
+    {
+      "lzh_raw": "𥘉英宗弗豫",
+      "folio_ref": "[39b*1*2]",
+      "phien_am_raw": "."
+    },
+    {
+      "lzh_raw": "帝日夜於寝門外居止每入見則與",
+      "folio_ref": "[39b*1*7]",
+      "phien_am_raw": "Sơ Anh Tông phất dự."
+    },
+    {
+      "lzh_raw": "國瑱偕",
+      "folio_ref": "[39b*2*2]",
+      "phien_am_raw": "Đế nhật dạ ư tẩm môn ngoại cư chỉ mỗi nhập kiến tắc dữ."
+    },
+    {
+      "lzh_raw": "盖英宗倚托國瑱尤重将以帝為託",
+      "folio_ref": "[39b*2*5]",
+      "phien_am_raw": "Quốc Chẩn giai."
+    },
+    {
+      "lzh_raw": "故不許獨見而以國瑱為偕欲使君臣之義篤而無所嫌間",
+      "folio_ref": "[39b*2*19]",
+      "phien_am_raw": "Cái Anh Tông ỷ thác Quốc Chẩn vưu trọng tương dĩ Đế vi thác."
+    },
+    {
+      "lzh_raw": "時保慈太后召僧普惠就惠明寺設灌頂會英宗疾方彌留",
+      "folio_ref": "[39b*4*4]",
+      "phien_am_raw": "Cố bất hứa độc kiến nhi dĩ Quốc Chẩn vi giai dục sử quân thần chi nghĩa đốc nhi vô sở hiềm gian."
+    },
+    {
+      "lzh_raw": "普惠請見陳生死事",
+      "folio_ref": "[39b*5*8]",
+      "phien_am_raw": "Thời Bảo Từ Thái hậu triệu tăng Phổ Huệ tựu Huệ Minh tự thiết Quán ĐÍnh hội Anh Tông tật phương di lưu."
+    },
+    {
+      "lzh_raw": "使復之曰僧且至此予亡官家有命則僧自為之",
+      "folio_ref": "[39b*5*16]",
+      "phien_am_raw": ", Phổ Huệ thỉnh kiến trần sinh tử sự."
+    },
+    {
+      "lzh_raw": "若後事則僧亦未死安能以子告哉",
+      "folio_ref": "[39b*6*16]",
+      "phien_am_raw": "Sử phục chi viết: Tăng thả chí thử dư vong, Quan gia hữu mệnh tắc tăng tự vi chi."
+    },
+    {
+      "lzh_raw": "太學生鄧藻帝於御床奉侍寫遺詔英宗崩",
+      "folio_ref": "[39b*7*11]",
+      "phien_am_raw": "Nhược hậu sự tắc tăng diệc vị tử an năng dĩ tử cáo tai."
+    },
+    {
+      "lzh_raw": "帝親治大歛",
+      "folio_ref": "[39b*8*9]",
+      "phien_am_raw": "Thái học sinh Đặng Tảo Đế ư ngự sàng phụng thị tả di chiếu Anh Tông băng."
+    },
+    {
+      "lzh_raw": "惟國父與藻及家兒主都黎鍾預焉逮梓宫歸山陵藻鍾皆奉侍",
+      "folio_ref": "[39b*8*14]",
+      "phien_am_raw": "Đế thân trị đại liệm."
+    },
+    {
+      "lzh_raw": "陵寝",
+      "folio_ref": "[40a*1*1]",
+      "phien_am_raw": "lăng tẩm."
+    },
+    {
+      "lzh_raw": "帝歲時󰥭謁",
+      "folio_ref": "[40a*1*3]",
+      "phien_am_raw": "Đế tuế thời bái yết."
+    },
+    {
+      "lzh_raw": "藻每避之其志惟在奉陵而已更無所求",
+      "folio_ref": "[40a*1*8]",
+      "phien_am_raw": "Tảo mỗi tị chi kì chí duy tại phụng lăng nhi dĩ cánh vô sở cầu."
+    },
+    {
+      "lzh_raw": "帝怜其貧賜田二十畆命陳世興賫帖與之",
+      "folio_ref": "[40a*2*5]",
+      "phien_am_raw": "Đế liên kì bần tứ điền nhị thập mẫu mệnh Trần Thế Hưng tê thiếp dữ chi."
+    },
+    {
+      "lzh_raw": "其田先已賜帝次妃千春千春猶執故帖耕種而藻未嘗與之爭",
+      "folio_ref": "[40a*3*3]",
+      "phien_am_raw": "Kì điền tiên dĩ tứ Đế thứ phi Thiên Xuân, Thiên Xuân do chấp cố thiếp canh chủng nhi Tảo vị thường dữ chi tranh."
+    },
+    {
+      "lzh_raw": "世興知之具以實聞即罷千春帖以其田歸藻",
+      "folio_ref": "[40a*4*9]",
+      "phien_am_raw": "Thế Hưng tri chi, cụ dĩ thực văn, tức bãi Thiên Xuân thiếp, dĩ kì điền quy Tảo."
+    },
+    {
+      "lzh_raw": "藻亦不以為喜",
+      "folio_ref": "[40a*5*8]",
+      "phien_am_raw": "Tảo diệc bất dĩ vi hỉ."
+    },
+    {
+      "lzh_raw": "鍾則移先塋賣田宅挈家孥於安生窆塟室居焉",
+      "folio_ref": "[40a*5*14]",
+      "phien_am_raw": "Chung tắc di tiên doanh mại điền trạch khiết gia nô ư Yên Sinh, biếm táng thất cư yên."
+    },
+    {
+      "lzh_raw": "二人皆居安生終老",
+      "folio_ref": "[40a*6*14]",
+      "phien_am_raw": "Nhị nhân giai cư Yên Sinh chung lão."
+    },
+    {
+      "lzh_raw": "後藝皇至安生追念二臣郎命陳安重脩藻鍾舊寺且給田以供其祀賜寺名忠節",
+      "folio_ref": "[40a*7*3]",
+      "phien_am_raw": "Hậu, Nghệ Hoàng chí Yên Sinh truy niệm nhị thần, lang mệnh Trần An trùng tu Tảo Chung cựu tự thả cấp điền dĩ cúng kì tự tứ tự danh Trung Tiết ."
+    },
+    {
+      "lzh_raw": "改扶輦都為叩馬軍",
+      "folio_ref": "[40a*8*17]",
+      "phien_am_raw": "Cải Phù Liễn đô vi Khấu Mã quân ."
+    },
+    {
+      "lzh_raw": "饑",
+      "folio_ref": "[40a*9*7]",
+      "phien_am_raw": "Cơ ."
+    },
+    {
+      "lzh_raw": "以裴木鐸知審刑院事兼黄江下路轉運使",
+      "folio_ref": "[40a*9*9]+[40b*1*1]",
+      "phien_am_raw": "Dĩ Bùi Mộc Đạc tri Thẩm hình viện sự kiêm Hoàng giang hạ lộ Chuyển vận sứ."
+    },
+    {
+      "lzh_raw": "辛酉八年元英宗碩德八剌至治元年春尊順聖保慈太上皇后為順聖保慈皇太后親生母徽姿皇妃為徽姿皇太妃即昭慈皇太后",
+      "folio_ref": "[40b*2*1]",
+      "phien_am_raw": "Tân Dậu bát niên, [Nguyên Anh Tông Thạc Đức Bát Lạt Chí Trị nguyên niên,] xuân, tôn Thuận Thánh Bảo Từ Thái thượng hoàng hậu vi Thuận Thánh Bảo Từ Hoàng thái hậu, thân sinh mẫu Huy Tư Hoàng phi vi Huy Tư Hoàng Thái phi [tức Chiêu Từ Hoàng thái hậu.] ."
+    },
+    {
+      "lzh_raw": "二月米小升直錢一鏹",
+      "folio_ref": "[40b*4*11]",
+      "phien_am_raw": "Nhị nguyệt, mễ tiểu thăng trực tiền nhất cưỡng ."
+    },
+    {
+      "lzh_raw": "夏田禾大熟",
+      "folio_ref": "[40b*4*21]",
+      "phien_am_raw": "Hạ điền hoà đại thục ."
+    },
+    {
+      "lzh_raw": "冬十二月皇第三子暊暊音府生",
+      "folio_ref": "[40b*5*5]",
+      "phien_am_raw": "Đông thập nhị nguyệt, Hoàng đệ tam tử phủ [ve-chu âm phủ,]  sinh."
+    },
+    {
+      "lzh_raw": "試僧人以金剛經",
+      "folio_ref": "[40b*5*19]",
+      "phien_am_raw": "Thí tăng nhân dĩ Kim Cương Kinh ."
+    },
+    {
+      "lzh_raw": "賜陳克終爵關内侯",
+      "folio_ref": "[40b*6*6]",
+      "phien_am_raw": "Tứ Trần Khắc Chung tước Quan nội hầu ."
+    },
+    {
+      "lzh_raw": "遣使如元賀英宗即位",
+      "folio_ref": "[40b*6*15]",
+      "phien_am_raw": "Khiến sứ như Nguyên hạ Anh Tông tức vị ."
+    },
+    {
+      "lzh_raw": "以阮忠彦為御史󰱑侍御史",
+      "folio_ref": "[40b*7*6]",
+      "phien_am_raw": "Dĩ Nguyễn Trung Ngạn vi Ngự sử đài thị ngự sử."
+    },
+    {
+      "lzh_raw": "壬戌九年元至治二年春正月以惠肅大王年為駙驥郎",
+      "folio_ref": "[40b*8*1]",
+      "phien_am_raw": "Nhâm Tuất cửu niên, [Nguyên Chí Trị nhị niên,] xuân chính nguyệt, dĩ Huệ Túc đại vương Niên vi Phò Ký lang ."
+    },
+    {
+      "lzh_raw": "三月雷震報天㙮頽其東角二層",
+      "folio_ref": "[40b*9*3]",
+      "phien_am_raw": "Tam nguyệt, lôi chấn Báo Thiên tháp, đồi kì đông giác nhị tầng ."
+    },
+    {
+      "lzh_raw": "夏元人爭疆界",
+      "folio_ref": "[40b*9*17]+[41a*1*1]",
+      "phien_am_raw": "Hạ, Nguyên nhân tranh cương giới."
+    },
+    {
+      "lzh_raw": "遣行遣司刑部上書尹󰘊憲如元爭辨",
+      "folio_ref": "[41a*1*4]",
+      "phien_am_raw": "Khiến Hành khiển ti Hình bộ Thượng thư Doãn Bang Hiến như Nguyên tranh biện."
+    },
+    {
+      "lzh_raw": "憲卒于行",
+      "folio_ref": "[41a*1*19]",
+      "phien_am_raw": "Hiến tốt vu hành."
+    },
+    {
+      "lzh_raw": "帝深惜之",
+      "folio_ref": "[41a*2*4]",
+      "phien_am_raw": "Đế thâm tích chi."
+    },
+    {
+      "lzh_raw": "癸亥十年元至治三年秋八月二十二日帝幸太學",
+      "folio_ref": "[41a*3*1]",
+      "phien_am_raw": "Quý Hợi thập niên, [Nguyên Chí Trị tam niên,]  thu bát nguyệt, nhị thập nhị nhật, Đế hạnh Thái học."
+    },
+    {
+      "lzh_raw": "有黄江天属軍名名墨中太學試科",
+      "folio_ref": "[41a*3*22]",
+      "phien_am_raw": "Hữu Hoàng Giang Thiên Thuộc [quân danh] danh Mặc trúng Thái học, thí khoa."
+    },
+    {
+      "lzh_raw": "詔󰰻還軍籍為天丁軍吏及鬪杖又占髙科",
+      "folio_ref": "[41a*4*14]",
+      "phien_am_raw": "Chiếu bát hoàn quân tịch, vi Thiên Đinh quân lại cập đấu trượng hựu chiếm cao khoa ."
+    },
+    {
+      "lzh_raw": "時蒐簡諸軍以肥晢晢白也者為上故軍士不復文刺自此始",
+      "folio_ref": "[41a*5*12]",
+      "phien_am_raw": "Thời sưu giản chư quân dĩ phì triết [triết bạch dã,]  giả vi thượng cố quân sĩ bất phục văn thích tự thử thuỷ ."
+    },
+    {
+      "lzh_raw": "詔凣爭田而有榖者且分為二償耕者一分留一分",
+      "folio_ref": "[41a*6*19]",
+      "phien_am_raw": "Chiếu phàm tranh điền nhi hữu cốc giả thả phân vi nhị thường canh giả nhất phần lưu nhất phần."
+    },
+    {
+      "lzh_raw": "從京師大安撫兼撿法官阮愈之言也",
+      "folio_ref": "[41a*7*18]",
+      "phien_am_raw": "Tòng Kinh sư Đại an phủ kiêm kiểm pháp quan Nguyễn Dũ chi ngôn dã."
+    },
+    {
+      "lzh_raw": "愈與天覰齊名天覰觧乂安臨平經畧使帝命愈繼涖其職占人亦畏服",
+      "folio_ref": "[41a*8*14]+[41b*1*1]",
+      "phien_am_raw": "Dũ dữ Thiên Thứ tề danh Thiên Thứ giải Nghệ An, Lâm Bình, Kinh lược sứ, Đế mệnh dũ kế lị kì chức Chiêm nhân diệc uý phục ."
+    },
+    {
+      "lzh_raw": "時朝士如陳時見段汝諧杜天覰莫挺之阮愈范邁范遇阮忠彦黎括范師孟黎維維農貢縣古定社人也張漢超黎居仁軰相計登朝人才彬彬矣",
+      "folio_ref": "[41b*1*5]",
+      "phien_am_raw": "Thời triều sĩ như Trần Thời Kiến, Đoàn Nhữ Hài, Đỗ Thiên Thứ, Mạc Đĩnh Chi, Nguyễn Dũ, Phạm Mại, Phạm Ngộ, Nguyễn Trung Ngạn, Lê Quát, Phạm Sư Mạnh, Lê Duy, [Duy Nông Cống huyện Cổ ĐỊnh xã nhân dã,]  Trương Hán Siêu, Lê Cư Nhân, bối tương kế đăng triều nhân tài bân bân hĩ."
+    },
+    {
+      "lzh_raw": "遇邁兄弟舊姓祝仁宗出家時為隨侍内學生",
+      "folio_ref": "[41b*4*1]",
+      "phien_am_raw": "Ngộ Mại huynh đệ cựu tính Chúc, Nhân Tông xuất gia thời vi tuỳ thị nội học sinh."
+    },
+    {
+      "lzh_raw": "帝以祝非望族姓改姓范遇舊名堅邁舊名固俱受業于阮士固",
+      "folio_ref": "[41b*4*19]",
+      "phien_am_raw": "Đế dĩ Chúc phi vọng tộc tính, cải tính Phạm Ngộ cựu danh Kiên, Mại cựu danh Cố, cụ thụ nghiệp vu Nguyễn Sĩ Cố."
+    },
+    {
+      "lzh_raw": "堅避判首惠義名更名遇",
+      "folio_ref": "[41b*6*6]",
+      "phien_am_raw": "Kiên tị Phán thủ Huệ Nghĩa danh cánh danh Ngộ."
+    },
+    {
+      "lzh_raw": "固避師名更名邁邁居風憲骨鲠敢言有古爭臣風後入政府不數載而罷",
+      "folio_ref": "[41b*6*16]",
+      "phien_am_raw": "Cố tị sư danh cánh danh Mại, Mại cư phong hiến cốt nghạnh cảm ngôn hữu cổ tranh thần phong hậu nhập chính phủ bất số tải nhi bãi."
+    },
+    {
+      "lzh_raw": "忠彦舊名鶻英宗御重光宫有出家意製招隐詩賜忠彦",
+      "folio_ref": "[41b*8*7]",
+      "phien_am_raw": "Trung Ngạn cựu danh Cốt, Anh Tông ngự Trùng Quang cung hữu xuất gia ý chế Chiêu ẩn thi tứ Trung Ngạn."
+    },
+    {
+      "lzh_raw": "忠彦辝不奉命",
+      "folio_ref": "[41b*9*10]",
+      "phien_am_raw": "Trung Ngạn từ bất phụng mệnh."
+    },
+    {
+      "lzh_raw": "挺之廉挈薄於自奉",
+      "folio_ref": "[41b*9*16]+[42a*1*1]",
+      "phien_am_raw": "Đĩnh Chi liêm khế bạc ư tự phụng."
+    },
+    {
+      "lzh_raw": "帝體得其姓使人将錢十鏹暮夜置於門内",
+      "folio_ref": "[42a*1*5]",
+      "phien_am_raw": "Đế thể đắc kì tính sử nhân tương tiền thập cưỡng mộ dạ trí ư môn nội."
+    },
+    {
+      "lzh_raw": "挺之明旦入朝郎以聞",
+      "folio_ref": "[42a*2*3]",
+      "phien_am_raw": "ĐĨnh Chi minh đán nhập triều lang dĩ văn."
+    },
+    {
+      "lzh_raw": "帝曰無人來認與卿取用",
+      "folio_ref": "[42a*2*12]",
+      "phien_am_raw": "Đế viết: Vô nhân lai nhận dữ khanh thủ dụng."
+    },
+    {
+      "lzh_raw": "憲宗時為入内行遣右司郎中遷左司郎中",
+      "folio_ref": "[42a*3*3]",
+      "phien_am_raw": "Hiến Tông thời vi Nhập nội hành khiển hữu ti lang trung, thiên Tả ti lang trung ."
+    },
+    {
+      "lzh_raw": "冬十一月鑄鉛錢",
+      "folio_ref": "[42a*4*2]",
+      "phien_am_raw": "Đông thập nhất nguyệt, chú duyên tiền ."
+    },
+    {
+      "lzh_raw": "十二月𱏺惠武大王國瑱長女徽聖公主為儷聖皇后",
+      "folio_ref": "[42a*4*10]",
+      "phien_am_raw": "Thập nhị nguyệt, sách Huệ Vũ đại vương Quốc Chẩn trưởng nữ Huy Thánh công chúa vi Lệ Thánh Hoàng hậu."
+    },
+    {
+      "lzh_raw": "即憲慈太后以威簡侯缺名為參侍朝政知軍國事",
+      "folio_ref": "[42a*5*12]",
+      "phien_am_raw": "[tức Hiến Từ thái hậu] Dĩ Uy Giản hầu [khuyết danh,] vi Tham thị triều chính tri quân quốc sự."
+    },
+    {
+      "lzh_raw": "親属有嫌其職之卑者威簡曰爾軰癡甚",
+      "folio_ref": "[42a*6*10]",
+      "phien_am_raw": "Thân thuộc hữu hiềm kì chức chi ti giả Uy Giản viết: Nhĩ bối si thậm."
+    },
+    {
+      "lzh_raw": "凣人臣荷主上𮌐顧皆簡自聖心固非人力所䏻致何乃妄有他慮我幸𫎇恩寵深𢙇過望寕論其崇卑哉",
+      "folio_ref": "[42a*7*7]",
+      "phien_am_raw": "Phàm nhân thần hà chúa thượng quyến cố giai giản tự thánh tâm cố phi nhân lực sở năng trí hà nãi vọng hữu tha lự Ngã hạnh mông ân sủng thâm hoài quá vọng ninh luận kì sùng ti tai."
+    },
+    {
+      "lzh_raw": "帝聞之以為知言",
+      "folio_ref": "[42a*9*10]",
+      "phien_am_raw": "Đế văn chi dĩ vi tri ngôn."
+    },
+    {
+      "lzh_raw": "甲子開泰元年元泰定元年春正月朔改元",
+      "folio_ref": "[42b*1*1]",
+      "phien_am_raw": "Giáp Tí Khai Thái nguyên niên, [Nguyên Thái Định nguyên niên,]  xuân chính nguyệt, sóc, cải nguyên ."
+    },
+    {
+      "lzh_raw": "閲定内侍雜流各色",
+      "folio_ref": "[42b*1*20]",
+      "phien_am_raw": "Duyệt định nội thị tạp lưu các sắc ."
+    },
+    {
+      "lzh_raw": "夏四月以惠武大王國瑱為入内國父上宰檢校太尉日燏為佐聖太師威肅公文璧為入内輔國太保文惠公光朝為入内檢校司徒",
+      "folio_ref": "[42b*2*7]",
+      "phien_am_raw": "Hạ tứ nguyệt, dĩ Huệ Vũ đại vương Quốc Chẩn vi Nhập nội Quốc phụ thượng tể, Kiểm hiệu thái uý Nhật Duật vi Tá Thánh thái sư, Uy Túc công Văn Bích vi Nhập nội phụ quốc thái bảo, Văn Huệ công Quang Triều vi Nhập nội kiểm hiệu tư đồ ."
+    },
+    {
+      "lzh_raw": "元帝遣馬合謀楊宗瑞來告即位及授時曆一帙",
+      "folio_ref": "[42b*5*3]",
+      "phien_am_raw": "Nguyên đế khiến Mã Hợp Mưu, Dương Tông Thuỵ lai cáo tức vị cập thụ thời lịch nhất trật."
+    },
+    {
+      "lzh_raw": "合謀等乘馬至西透池橋槈道不下",
+      "folio_ref": "[42b*6*3]",
+      "phien_am_raw": "Hợp Mưu đẳng thừa mã chí Tây Thấu Trì kiều nậu đạo bất hạ."
+    },
+    {
+      "lzh_raw": "諸諳漢語者奉㫖接話自辰至午怒氣益厲帝令侍御史阮忠彦出迎",
+      "folio_ref": "[42b*6*17]",
+      "phien_am_raw": "Chư am Hán ngữ giả phụng chỉ tiếp thoại tự Thìn chí Ngọ nộ khí ích lệ Đế lệnh Thị ngự sử Nguyễn Trung Ngạn xuất nghênh."
+    },
+    {
+      "lzh_raw": "忠彦以理折之",
+      "folio_ref": "[42b*8*6]",
+      "phien_am_raw": "Trung Ngạn dĩ lí triết chi."
+    },
+    {
+      "lzh_raw": "合謀辭屈乃下馬捧詔步行",
+      "folio_ref": "[42b*8*12]",
+      "phien_am_raw": "Hợp Mưu từ khuất, nãi hạ mã bổng chiếu bộ hành."
+    },
+    {
+      "lzh_raw": "帝大閲已而論事忤㫖左遷炎朗州通判有政聲尋擢為僉知聖慈宫事",
+      "folio_ref": "[42b*9*4]+[43a*1*1]",
+      "phien_am_raw": "Đế đại duyệt dĩ nhi luận sự ngỗ chỉ tá thiên Viêm Lãng châu thông phán, hữu chính thanh tầm trạc vi Thiêm tri Thánh Từ cung sự ."
+    },
+    {
+      "lzh_raw": "賜陳󰘊謹畵像并詩",
+      "folio_ref": "[43a*1*14]",
+      "phien_am_raw": "Tứ Trần Bang Cẩn hoạ tượng tịnh thi."
+    },
+    {
+      "lzh_raw": "時󰘊謹為大行遣尙書左僕射𢘚恂有守簡靜無華",
+      "folio_ref": "[43a*2*3]",
+      "phien_am_raw": "Thời Bang Cẩn vi Đại hành khiển thượng thư tả bộc xạ trầm tuân hữu thủ giản tĩnh vô hoa."
+    },
+    {
+      "lzh_raw": "帝賜畵像詩云形容骨格耐冬寒相貌寕寕亦可看風流一段渾描音猫畵也盡心裡難描耿耿丹",
+      "folio_ref": "[43a*3*4]",
+      "phien_am_raw": "Đế tứ hoạ tượng thi vân: Hình dung cốt cách nại đông hàn, tương mạo ninh ninh diệc khả khan, Phong lưu nhất đoạn hồn miêu [âm miêu hoạ dã,] tận, Tâm lí nan miêu cảnh cảnh đan ."
+    },
+    {
+      "lzh_raw": "冬十二月禁鉛錢",
+      "folio_ref": "[43a*5*3]",
+      "phien_am_raw": "Đông thập nhị nguyệt, cấm duyên tiền ."
+    },
+    {
+      "lzh_raw": "是歲旱蝗牛畜多死",
+      "folio_ref": "[43a*5*11]",
+      "phien_am_raw": "Thị tuế hạn, hoàng ngưu súc đa tử."
+    },
+    {
+      "lzh_raw": "乙丑二年元泰定二年春置諸路廉訪司以鄧輅充大黄安暹兩路廉訪使",
+      "folio_ref": "[43a*6*1]",
+      "phien_am_raw": "Ất Sửu nhị niên, [Nguyên Thái Định nhị niên,] xuân, trí chư lộ Liêm phỏng ti dĩ Đặng lộ sung Đại Hoàng, An Tiêm lưỡng lộ Liêm phỏng sứ ."
+    },
+    {
+      "lzh_raw": "秋八月頒降新定諸例舊制官朝聖慈行遣司及内書火局並謂之内𡧸院",
+      "folio_ref": "[43a*7*10]",
+      "phien_am_raw": "Thu bát nguyệt, phân giáng tân định chư lệ Cựu chế Quan Triều Thánh Từ hành khiển ti cập Nội thư hoả cục tịnh vị chi Nội mật viện."
+    },
+    {
+      "lzh_raw": "至是改行遣司為門下省而内書火局仍舊内𡧸院",
+      "folio_ref": "[43a*9*1]+[43b*1*1]",
+      "phien_am_raw": "Chí thị cải Hành khiển ti vi Môn hạ tỉnh nhi, Nội thư hoả cục những cựu Nội mật viện ."
+    },
+    {
+      "lzh_raw": "司徒文惠公光朝卒",
+      "folio_ref": "[43b*1*3]",
+      "phien_am_raw": "Tư đồ Văn Huệ công Quang Triều tốt."
+    },
+    {
+      "lzh_raw": "年三十九丙寅三年元泰定三年春二月至六月不雨",
+      "folio_ref": "[43b*1*11]",
+      "phien_am_raw": "[niên tam thập cửu,] Bính Dần tam niên, [Nguyên Thái Định tam niên,]  xuân nhị nguyệt, chí lục nguyệt, bất vũ ."
+    },
+    {
+      "lzh_raw": "三月中書侍郎知審刑院事",
+      "folio_ref": "[43b*2*20]",
+      "phien_am_raw": "Tam nguyệt, Trung thư thị lang tri Thẩm hình viện sự."
+    },
+    {
+      "lzh_raw": "裴木鐸卒",
+      "folio_ref": "[43b*3*9]",
+      "phien_am_raw": "Bùi Mộc Đạc tốt."
+    },
+    {
+      "lzh_raw": "先是英宗臨崩之日謂帝曰木鐸歷事三朝謙恭恪守文質可觀善待之勿為人所沮",
+      "folio_ref": "[43b*3*13]",
+      "phien_am_raw": "Tiên thị, Anh Tông lâm băng, chi nhật vị Đế viết: Mộc Đạc lịch sự tam triều, khiêm cung khác thủ, văn chất khả quan thiện đãi chi vật vi nhân sở tự."
+    },
+    {
+      "lzh_raw": "帝因畵像藏于書府有意大用未及遷而卒年六十二",
+      "folio_ref": "[43b*5*8]",
+      "phien_am_raw": "Đế nhân hoạ tượng tàng vu thư phủ, hữu ý đại dụng vị cập thiên nhi tốt [niên lục thập nhị,] ."
+    },
+    {
+      "lzh_raw": "秋七月閲定文武以内書火正掌奉御謝不矜為入内行遣行左司郎中",
+      "folio_ref": "[43b*6*11]",
+      "phien_am_raw": "Thu thất nguyệt, duyệt định văn võ, dĩ Nội thư hoả chính chưởng phụng ngự Tạ Bất Căng vi Nhập nội hành khiển hành tả ti lang trung."
+    },
+    {
+      "lzh_raw": "陳克終為少保行聖慈宫左司事賜字文節加同中書門下平章事",
+      "folio_ref": "[43b*7*18]",
+      "phien_am_raw": "Trần Khắc Chung vi Thiếu bảo hành Thánh Từ cung tả ti sự tứ tự Văn Tiết gia Đồng trung thư môn hạ bình chương sự."
+    },
+    {
+      "lzh_raw": "國𥘉因李舊行遣衘加中書門下平章事",
+      "folio_ref": "[43b*9*6]+[44a*1*1]",
+      "phien_am_raw": "Quốc sơ, nhân Lí cựu hành khiển hàm gia Trung thư môn hạ Bình chương sự."
+    },
+    {
+      "lzh_raw": "自上相光啓居相位嫌行遣與宰将衘同因奏改為中書門下公事以甄别之",
+      "folio_ref": "[44a*1*3]",
+      "phien_am_raw": "Tự Thượng tướng Quang Khải cư tướng vị hiềm Hành khiển dữ Tể tướng hàm đồng nhân tấu cải vi Trung thư môn hạ công sự dĩ chân biệt chi."
+    },
+    {
+      "lzh_raw": "至是帝以克終陞少保猶莖行遣事優待之特加中書門下平章事徒舊制也",
+      "folio_ref": "[44a*2*14]",
+      "phien_am_raw": "Chí thị, Đế dĩ Khắc Chung thăng Thiếu bảo do hành Hành Khiển sự ưu đãi chi đặc gia Trung thư môn hạ Bình Chương sự đồ cựu chế dã ."
+    },
+    {
+      "lzh_raw": "左遷阮忠彦清化安撫使",
+      "folio_ref": "[44a*4*7]",
+      "phien_am_raw": "Tả thiên Nguyễn Trung Ngạn Thanh Hoá an phủ sứ."
+    },
+    {
+      "lzh_raw": "忠彦性疎畧",
+      "folio_ref": "[44a*4*17]",
+      "phien_am_raw": "Trung Ngạn tính sơ lược."
+    },
+    {
+      "lzh_raw": "時保武王賜皂衣上位侯忠彦主擬反在紫衣之列",
+      "folio_ref": "[44a*5*3]",
+      "phien_am_raw": "Thời Bảo Vũ Vương tứ tạo y thượng vị hầu, Trung Ngạn chủ nghĩ phản tại Tử y chi liệt."
+    },
+    {
+      "lzh_raw": "上𤕵其才且出於過誤不之罪故出之",
+      "folio_ref": "[44a*6*4]",
+      "phien_am_raw": "Thượng lệnh kì tài thả xuất ư quá ngộ bất chi tội cố xuất chi."
+    },
+    {
+      "lzh_raw": "忠彦嘗有詩自負云介軒先生廊廟噐妙齡已有吞牛志年方十二太學生纔登十六充廷試二十有四入諫官二十有六燕京使矜伐如此後再歷職宥省",
+      "folio_ref": "[44a*6*19]+[44b*1*1]",
+      "phien_am_raw": "Trung Ngạn thường hữu thi tự phụ vân: Giới Hiên tiên sinh lang miếu khí, Diệu linh dĩ hữu thôn ngưu chí, Niên phương thập nhị Thái học sinh, Tài đăng thập lục sung đình thí, Nhị thập hữu tư nhập Gián quan, Nhị thập hữu lục Yên kinh sứ, Căng phạt như thử hậu tái lịch chức Hựu sảnh."
+    },
+    {
+      "lzh_raw": "至裕宗時入政府終有令名不負儒者壽八十餘有介軒集行于世世",
+      "folio_ref": "[44b*1*3]",
+      "phien_am_raw": "Chí Dụ Tông thời, nhập Chính phủ chung hữu lệnh danh bất phụ nho giả, thọ bát thập dư, hữu Giới Hiên tập hành vu thế ."
+    },
+    {
+      "lzh_raw": "時張漢超為行遣一日於朝中言刑官范遇黎維受賄賂",
+      "folio_ref": "[44b*2*11]",
+      "phien_am_raw": "Thời, Trương Hán Siêu vi Hành khiển, nhất nhật ư triều trung ngôn: Hình quan Phạm Ngộ, Lê Duy thụ hối lộ."
+    },
+    {
+      "lzh_raw": "帝即令勘實",
+      "folio_ref": "[44b*3*14]",
+      "phien_am_raw": "Đế tức lệnh khám thực."
+    },
+    {
+      "lzh_raw": "漢超私謂人曰超待罪政府為主上見信故言",
+      "folio_ref": "[44b*3*19]",
+      "phien_am_raw": "Hán Siêu tư vị nhân viết: Siêu đãi tội chính phủ vi Chúa thượng kiến tín cố ngôn."
+    },
+    {
+      "lzh_raw": "𡸈知有勘理耶",
+      "folio_ref": "[44b*4*18]",
+      "phien_am_raw": "Há tri hữu khám lí da."
+    },
+    {
+      "lzh_raw": "帝聞之曰行遣省官也審刑院官也皆予所信任",
+      "folio_ref": "[44b*5*5]",
+      "phien_am_raw": "Đế văn chi viết: Hành khiển sảnh quan dã, Thẩm hình viện quan dã, giai dư sở tín nhiệm."
+    },
+    {
+      "lzh_raw": "安可使予信省官而疑院官哉",
+      "folio_ref": "[44b*6*5]",
+      "phien_am_raw": "An khả sử dư tín sảnh quan nhi nghi viện quan tai."
+    },
+    {
+      "lzh_raw": "及勘問漢超辭屈坐罰錢三百鏹",
+      "folio_ref": "[44b*6*17]",
+      "phien_am_raw": "Cập khám vấn Hán Siêu từ khuất, toạ phạt tiền tam bách cưỡng."
+    },
+    {
+      "lzh_raw": "未幾以范遇參知政事同知尙書左司事位與漢超並",
+      "folio_ref": "[44b*7*11]",
+      "phien_am_raw": "Vị kỷ, dĩ Phạm Ngộ Tham tri chính sự đồng tri Thượng thư tả ti sự, vị dữ Hán Siêu tịnh."
+    },
+    {
+      "lzh_raw": "遇學問雖不及漢超而居職清謹見稱於時",
+      "folio_ref": "[44b*8*13]",
+      "phien_am_raw": "Ngộ học vấn tuy bất cập Hán Siêu, nhi cư chức thanh cẩn, kiến xưng ư thời ."
+    },
+    {
+      "lzh_raw": "惠肅王伐占城無功而還",
+      "folio_ref": "[44b*9*12]+[45a*1*1]",
+      "phien_am_raw": "Huệ Túc vương phạt Chiêm Thành vô công nhi hoàn."
+    },
+    {
+      "lzh_raw": "帝曰先帝櫛風沐雨方擒其主",
+      "folio_ref": "[45a*1*3]",
+      "phien_am_raw": "Đế viết: Tiên đế trất phong mộc vũ phương cầm kì chủ."
+    },
+    {
+      "lzh_raw": "國父以重臣奉命致偽主制能出奔制能奔爪哇求援但立種酋阿難為效城亞王",
+      "folio_ref": "[45a*1*15]",
+      "phien_am_raw": "Quốc phụ dĩ trọng thần phụng mệnh trí nguỵ chủ Chế Năng xuất bôn [Chế Năng bôn Trảo Oa cầu viện,] đản lập chủng tù A Nan vi Hiệu Thành á vương."
+    },
+    {
+      "lzh_raw": "今威肅一王爾威望非國父比而予無居宫中委以專征之寄欲擒其主其能濟乎",
+      "folio_ref": "[45a*3*6]",
+      "phien_am_raw": "Kim Uy Túc nhất vương, nhĩ uy vọng phi Quốc phụ tỉ nhi dư vô cư cung trung uỷ dĩ chuyên chinh chi ký dục cầm kì chủ kì năng tế hồ."
+    },
+    {
+      "lzh_raw": "盖自𠧨之辭也",
+      "folio_ref": "[45a*4*19]",
+      "phien_am_raw": "Cái tự cữu chi từ dã."
+    },
+    {
+      "lzh_raw": "丁卯四年",
+      "folio_ref": "[45a*6*1]",
+      "phien_am_raw": "Đinh Mão tứ niên."
+    },
+    {
+      "lzh_raw": "元泰定四年夏五月",
+      "folio_ref": "[45a*6*5]",
+      "phien_am_raw": "[Nguyên Thái ĐỊnh tứ niên,]  hạ ngũ nguyệt."
+    },
+    {
+      "lzh_raw": "雷震陵寝",
+      "folio_ref": "[45a*6*14]",
+      "phien_am_raw": "lôi chấn lăng tẩm."
+    },
+    {
+      "lzh_raw": "群臣議其事",
+      "folio_ref": "[45a*6*18]",
+      "phien_am_raw": "Quần thần nghị kì sự."
+    },
+    {
+      "lzh_raw": "詔罰少保陳克終行遣段汝諧等有差",
+      "folio_ref": "[45a*7*1]",
+      "phien_am_raw": "Chiếu phạt Thiếu bảo Trần Khắc Chung Hành, khiển Đoàn Nhữ Hài đẳng hữu sai."
+    },
+    {
+      "lzh_raw": "震之明日群臣會議于内人文局王侯與陳克終段汝諧休歇",
+      "folio_ref": "[45a*7*16]",
+      "phien_am_raw": "Chấn chi minh nhật quần thần hội nghị vu Nội nhân văn cục Vương hầu dữ Trần Khắc Chung, Đoàn Nhữ Hài hưu hiết."
+    },
+    {
+      "lzh_raw": "克終言渉俳謔",
+      "folio_ref": "[45a*9*2]",
+      "phien_am_raw": "Khắc Chung ngôn thiệp bài hước."
+    },
+    {
+      "lzh_raw": "汝諧遽起去",
+      "folio_ref": "[45a*9*8]",
+      "phien_am_raw": "Nhữ Hài cự khởi khứ."
+    },
+    {
+      "lzh_raw": "克終言󰍶眾皆笑為󰱑官所劾詔罰克終汝諧",
+      "folio_ref": "[45a*9*13]+[45b*1*1]",
+      "phien_am_raw": "Khắc Chung ngôn tất, chúng giai tiếu vi Đài quan sở hặc, chiếu phạt Khắc Chung, Nhữ Hài."
+    },
+    {
+      "lzh_raw": "汝諧曰此間戲笑臣已出去",
+      "folio_ref": "[45b*1*12]",
+      "phien_am_raw": "Nhữ Hài viết: Thử gian hí tiếu thần dĩ xuất khứ."
+    },
+    {
+      "lzh_raw": "帝曰汝諧聞知笑謔不䏻止而又去之是有意陷師于罪過且為身計",
+      "folio_ref": "[45b*2*4]",
+      "phien_am_raw": "Đế viết: Nhữ Hài văn tri tiếu hước bất năng chỉ nhi hựu khứ chi thị hữu ý hãm sư vu tội quá thả vi thân kế."
+    },
+    {
+      "lzh_raw": "竟罰之",
+      "folio_ref": "[45b*3*12]",
+      "phien_am_raw": "Cánh phạt chi ."
+    },
+    {
+      "lzh_raw": "有臣名效可稱帝賢於英宗",
+      "folio_ref": "[45b*3*16]",
+      "phien_am_raw": "Hữu thần danh Hiệu Khả xưng Đế hiền ư Anh Tông."
+    },
+    {
+      "lzh_raw": "帝變色止之曰夫人之譽人謁賢於父則其人素不孝於親故出此言",
+      "folio_ref": "[45b*4*8]",
+      "phien_am_raw": "Đế biến sắc chỉ chi viết: Phu nhân chi dự nhân yết hiền ư phụ tắc kì nhân tố bất hiếu ư thân cố xuất thử ngôn."
+    },
+    {
+      "lzh_raw": "效可不能悅親故帝言此以警之也",
+      "folio_ref": "[45b*5*16]",
+      "phien_am_raw": "Hiệu Khả bất năng duyệt thân, cố Đế ngôn thử dĩ cảnh chi dã."
+    },
+    {
+      "lzh_raw": "效可為人以智巧存心帝嘗出穿衣二給令效可第其優劣謂之曰一則太上親制一内人黎計所為二者俱精妙子指其實效可反襨再三即摸棱持两端曰主上斯為主之善臣下亦為臣下之善巧帝為之笑巧",
+      "folio_ref": "[45b*6*11]",
+      "phien_am_raw": "[Hiệu Khả vi nhân dĩ trí xảo tồn tâm Đế thường xuất xuyên y nhị cấp lệnh Hiệu Khả đệ kì ưu liệt vị chi viết Nhất tắc Thái thượng thân chế, nhất tắc nội nhân Lê Kế sở vi Nhị giả cụ tinh diệu tử chỉ kì thực Hiệu Khả phản phức tái tam tức mô lăng trì lưỡng đoan viết Chúa thượng tư vi Chúa chi thiện thần hạ diệc vi thần hạ chi thiện xảo Đế vi chi tiếu xảo."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰帝之此言雖一時為效可而𭛁然其忠厚存心亦於斯見矣",
+      "folio_ref": "[45b*9*1]+[46a*1*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Đế chi thử ngôn tuy nhất thời vi Hiệu Khả nhi phát nhiên kì trung hậu tồn tâm diệc ư tư kiến hĩ."
+    },
+    {
+      "lzh_raw": "戊辰五年元致和元年九月以後文宗圖帖睦爾大曆元年春三月殺國父上宰國瑱",
+      "folio_ref": "[46a*2*1]",
+      "phien_am_raw": "Mậu Thìn ngũ niên, [Nguyên Trí Hoà nguyên niên cửu nguyệt dĩ hậu, Văn Tông Đồ Thiếp Mục Nhĩ Đại Lịch nguyên niên,] xuân tam nguyệt, sát Quốc phụ Thượng tể Quốc Chẩn."
+    },
+    {
+      "lzh_raw": "時帝在位十有五年春秋已髙而儲副未定",
+      "folio_ref": "[46a*3*6]",
+      "phien_am_raw": "Thời Đế tại vị thập hữu ngũ niên, xuân thu dĩ cao, nhi trừ phó vị định."
+    },
+    {
+      "lzh_raw": "皇后父國瑱執以為須待后嫡子立之",
+      "folio_ref": "[46a*4*4]",
+      "phien_am_raw": "Hoàng hậu phụ Quốc Chẩn chấp dĩ vi tu đãi hậu đích tử lập chi."
+    },
+    {
+      "lzh_raw": "岡東文憲侯缺名佐聖太師日燏之子一作弟欲傾皇后而立皇子旺乃賂國瑱家臣陳缶以黄金百两使誣訴國瑱以謀反事",
+      "folio_ref": "[46a*4*19]",
+      "phien_am_raw": "Cương Đông Văn Hiến hầu [khuyết danh,] Tá Thánh thái sư Nhật Duật chi tử [nhất tác đệ,] dục khuynh Hoàng hậu nhi lập Hoàng tử Vượng nãi lộ Quốc Chẩn gia thần Trần Phẫu dĩ hoàng kim bách lượng sử vu tố Quốc Chẩn dĩ mưu phản sự."
+    },
+    {
+      "lzh_raw": "帝信之囚國瑱於資福寺以問少保陳克終",
+      "folio_ref": "[46a*7*9]",
+      "phien_am_raw": "Đế tín chi, tù Quốc Chẩn ư Tư Phúc tự, dĩ vấn Thiếu bảo Trần Khắc Chung."
+    },
+    {
+      "lzh_raw": "克終黨於文憲又與旺母皆𰎟山人而嘗傳旺即以捉虎易放虎難對",
+      "folio_ref": "[46a*8*7]",
+      "phien_am_raw": "Khắc Chung đảng ư Văn Hiến hựu dữ Vượng mẫu giai Giáp Sơn nhân nhi thường truyền Vượng tức dĩ tróc hổ dị phóng hổ nan đối."
+    },
+    {
+      "lzh_raw": "乃斷國瑱飲食使之自盡",
+      "folio_ref": "[46a*9*15]+[46b*1*1]",
+      "phien_am_raw": "Nãi đoạn Quốc Chẩn ẩm thực sử chi tự tận."
+    },
+    {
+      "lzh_raw": "皇后以衣清水與飲飲󰍶而卒",
+      "folio_ref": "[46b*1*6]",
+      "phien_am_raw": "Hoàng hậu dĩ y thanh thuỷ dữ ẩm, ẩm tất nhi tốt."
+    },
+    {
+      "lzh_raw": "逮捕其黨百餘人每斷獄訟",
+      "folio_ref": "[46b*1*18]",
+      "phien_am_raw": "Đãi bổ kì đảng bách dư nhân, mỗi đoạn ngục tụng."
+    },
+    {
+      "lzh_raw": "訟人多訴其寃",
+      "folio_ref": "[46b*2*10]",
+      "phien_am_raw": "Tụng nhân đa tố kì oan."
+    },
+    {
+      "lzh_raw": "後數年會缶有妻妾相妬以文憲所授金事聞下獄官黎維為人剛直即日按問",
+      "folio_ref": "[46b*2*16]",
+      "phien_am_raw": "Hậu số niên hội Phẫu hữu thê thiếp tương đố, dĩ Văn hiến sở thụ kim sự văn hạ ngục Quan Lê Duy vi nhân cương trực tức nhật án vấn."
+    },
+    {
+      "lzh_raw": "缶當陵遲未及行刑而國瑱之子紹武缺名家奴生啖其肉盡矣文憲免死降為庶人没其籍",
+      "folio_ref": "[46b*4*9]",
+      "phien_am_raw": "Phẫu đương lăng trì vị cập hành hình nhi Quốc Chẩn chi tử Thiệu Vũ [khuyết danh,] gia nô sinh đạm kì nhục tận hĩ Văn Hiến miễn tử giáng vi thứ nhân một kì tịch."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰儲副之位國本不可不早建正嫡之分支庶不可以妾干帝在位既久庶子長矣而正嫡未生奈何從權可也",
+      "folio_ref": "[46b*7*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Trừ phó chi vị quốc bản bất khả bất tảo kiến Chính đích chi phận chi thứ bất khả dĩ thiếp can Đế tại vị ký cửu thứ tử trưởng hĩ nhi chính đích vị sinh nại hà tòng quyền khả dã."
+    },
+    {
+      "lzh_raw": "待嫡子經也立庶子權也及適子生長庶子加封王爵儲副之位還之嫡子",
+      "folio_ref": "[46b*9*13]+[47a*1*1]",
+      "phien_am_raw": "Đãi đích tử kinh dã lập thứ tử quyền dã/ Cập thích tử sinh trưởng thứ tử gia phong vương tước trừ phó chi vị hoàn chi đích tử."
+    },
+    {
+      "lzh_raw": "󰰽曰不宜",
+      "folio_ref": "[47a*2*6]",
+      "phien_am_raw": "Thục viết bất nghi."
+    },
+    {
+      "lzh_raw": "或曰脱有不諱父皇先崩危矣",
+      "folio_ref": "[47a*2*10]",
+      "phien_am_raw": "Hoặc viết Thoát hữu bất huý phụ hoàng tiên băng nguy hĩ."
+    },
+    {
+      "lzh_raw": "曰諄勤於平日之訓明辨於遺詔之言擇社稷臣委以托孤之寄無憂也",
+      "folio_ref": "[47a*3*4]",
+      "phien_am_raw": "Viết: Truân cần ư bình nhật chi huấn minh biện ư di chiếu chi ngôn trạch xã tắc thần uỷ dĩ thác cô chi ký vô ưu dã."
+    },
+    {
+      "lzh_raw": "况明宗親履其事必能處之得其當",
+      "folio_ref": "[47a*4*14]",
+      "phien_am_raw": "Huống Minh Tông thân lí kì sự tất năng xử chi đắc kì đương."
+    },
+    {
+      "lzh_raw": "國瑱執一不通使奸臣乘之以嫁禍衮哉",
+      "folio_ref": "[47a*5*10]",
+      "phien_am_raw": "Quốc Chẩn chấp nhất bất thông sử gian thần thừa chi dĩ giá hoạ cổn tai."
+    },
+    {
+      "lzh_raw": "易曰親其會通以行其典禮國瑱盖未嘗聞然而其寃不可不白",
+      "folio_ref": "[47a*6*8]",
+      "phien_am_raw": "Dịch viết Thân kì hội thông dĩ hành kì điển lễ Quốc Chẩn cái vị thường văn nhiên nhi kì oan bất khả bất bạch."
+    },
+    {
+      "lzh_raw": "至於陳克終亦一時人物帝加之師保之位而問以國政固宜盡忠納誨俾其君為堯舜可也",
+      "folio_ref": "[47a*7*15]",
+      "phien_am_raw": "Chí ư Trần Khắc Chung diệc nhất thời nhân vật Đế gia chi sư bảo chi vị nhi vấn dĩ quốc chính cố nghi tận trung nạp hối tỉ kì quân vi Nghiêu Thuấn khả dã."
+    },
+    {
+      "lzh_raw": "而乃阿附權貴害正黨邪擠子禮反排也善𩔗於非韋陷其君於過擧",
+      "folio_ref": "[47a*9*15]+[47b*1*1]",
+      "phien_am_raw": "Nhi nãi a phò quyền quý hại chính đảng tà tê [tử lễ phản bài dã,] thiện loại ư phi vi hãm kì quân ư quá cử."
+    },
+    {
+      "lzh_raw": "是可忍也󰰽不可忍也",
+      "folio_ref": "[47b*2*4]",
+      "phien_am_raw": "Thị khả nhẫn dã thục bất khả nhẫn dã."
+    },
+    {
+      "lzh_raw": "後又啓其君以邀功征占城逢迎之態又見矣",
+      "folio_ref": "[47b*2*13]",
+      "phien_am_raw": "Hậu hựu khải kì quân dĩ yêu công chinh Chiêm Thành phùng nghênh chi thái hựu kiến hĩ."
+    },
+    {
+      "lzh_raw": "故人君之任賢必察焉者惧其有小人如克終軰或在其間也",
+      "folio_ref": "[47b*3*13]",
+      "phien_am_raw": "Cố nhân quân chi nhiệm hiền tất sát yên Giả cụ kì hữu tiểu nhân như Khắc Chung bối hoặc tại kì gian dã."
+    },
+    {
+      "lzh_raw": "立皇子旺為東宫太子",
+      "folio_ref": "[47b*5*2]",
+      "phien_am_raw": "Lập Hoàng tử Vượng vi Đông cung thái tử."
+    },
+    {
+      "lzh_raw": "封次子元晫為恭靖大王",
+      "folio_ref": "[47b*5*11]",
+      "phien_am_raw": "Phong thứ tử Nguyên trác vi Cung Tịnh đại vương."
+    },
+    {
+      "lzh_raw": "己巳六年二月以後開祐元年",
+      "folio_ref": "[47b*7*1]",
+      "phien_am_raw": "Kỉ Tị lục niên, [nhị nguyệt dĩ hậu Khai Hựu nguyên niên ."
+    },
+    {
+      "lzh_raw": "元大曆二年春二月七日𱏺東宫太子旺為皇太子",
+      "folio_ref": "[47b*7*14]",
+      "phien_am_raw": "Nguyên Đại Lịch nhị niên,] xuân nhị nguyệt, thất nhật, sách Đông Cung thái tử Vượng vi Hoàng thái tử."
+    },
+    {
+      "lzh_raw": "十五日禪位",
+      "folio_ref": "[47b*8*8]",
+      "phien_am_raw": "Thập ngũ nhật, thiền vị."
+    },
+    {
+      "lzh_raw": "旺即皇帝位改元開祐元年",
+      "folio_ref": "[47b*8*13]",
+      "phien_am_raw": "Vượng tức Hoàng đế vị, cải nguyên Khai Hựu nguyên niên."
+    },
+    {
+      "lzh_raw": "大赦",
+      "folio_ref": "[47b*9*5]",
+      "phien_am_raw": "Đại xá."
+    },
+    {
+      "lzh_raw": "稱哲皇",
+      "folio_ref": "[47b*9*7]",
+      "phien_am_raw": "Xưng Triết Hoàng."
+    },
+    {
+      "lzh_raw": "尊上皇曰章堯文哲太上皇帝儷聖皇后為憲慈太上皇后",
+      "folio_ref": "[47b*9*10]+[48a*1*1]",
+      "phien_am_raw": "Tôn Thượng hoàng viết Chương Nghiêu Văn Triết Thái thượng Hoàng Đế, Lệ Thánh Hoàng hậu vi Hiến Từ Thái Thượng Hoàng Hậu."
+    },
+    {
+      "lzh_raw": "憲一作惠群臣上尊號曰體元御極睿聖至孝皇帝",
+      "folio_ref": "[48a*1*14]",
+      "phien_am_raw": "[Hiến nhất tác Huệ,] Quần thần thượng tôn hiệu viết Thể Nguyên Ngự Cực Duệ Thánh Chí Hiếu Hoàng Đế ."
+    },
+    {
+      "lzh_raw": "奉上皇居天長行宫諸皇子侍上皇",
+      "folio_ref": "[48a*2*14]",
+      "phien_am_raw": "Phụng Thượng hoàng cư Thiên Trường hành cung Chư Hoàng tử thị Thượng hoàng."
+    },
+    {
+      "lzh_raw": "每論及本潮人物太保威肅王文璧曰凣論人物教皇子須止及善人惡人且置勿論恐皇子聞之或有效者",
+      "folio_ref": "[48a*3*9]",
+      "phien_am_raw": "Mỗi luận cập bản triều nhân vật Thái bảo Uy Túc Vương Văn Bích viết Phàm luận nhân vật giáo Hoàng tử tu chỉ cập thiện nhân ác nhân thả trí vật luận khủng Hoàng tử văn chi hoặc hữu hiệu giả."
+    },
+    {
+      "lzh_raw": "上皇曰善惡當對舉不可偏廢也",
+      "folio_ref": "[48a*5*13]",
+      "phien_am_raw": "Thượng hoàng viết: Thiện ác đương đối cử bất khả thiên phế dã."
+    },
+    {
+      "lzh_raw": "吾子果賢耶聞善必從而師之闻惡耶惡而避之",
+      "folio_ref": "[48a*6*7]",
+      "phien_am_raw": "Ngô tử quả hiền da văn thiện tất tòng nhi sư chi văn ác da ác nhi tị chi."
+    },
+    {
+      "lzh_raw": "善惡皆可師也",
+      "folio_ref": "[48a*7*7]",
+      "phien_am_raw": "Thiện ác giai khả sư dã."
+    },
+    {
+      "lzh_raw": "如不賢耶何待見惡而後為如太康失德則前王逸豫而效之耶",
+      "folio_ref": "[48a*7*13]",
+      "phien_am_raw": "Như bất hiền da hà đãi kiến ác nhi hậu vi như Thái Khang thất đức tắc tiền vương dật dự nhi hiệu chi da."
+    },
+    {
+      "lzh_raw": "隋煬帝口道堯舜而其所行反為桀紂其見善而效之耶",
+      "folio_ref": "[48a*8*19]+[48b*1*1]",
+      "phien_am_raw": "Tuỳ Dương Đế khẩu đạo Nghiêu Thuấn nhi kì sở hành phản vi Kiệt Trụ kì kiến thiện nhi hiệu chi da."
+    },
+    {
+      "lzh_raw": "威肅頓首稱善",
+      "folio_ref": "[48b*1*3]",
+      "phien_am_raw": "Uy Túc đốn thủ xưng thiện."
+    },
+    {
+      "lzh_raw": "又一日延惠肅王入寝殿命之坐",
+      "folio_ref": "[48b*1*9]",
+      "phien_am_raw": "Hựu nhất nhật diên Huệ Túc vương nhập tẩm điện mệnh chi toạ."
+    },
+    {
+      "lzh_raw": "上皇素食",
+      "folio_ref": "[48b*2*3]",
+      "phien_am_raw": "Thượng hoàng tố thực."
+    },
+    {
+      "lzh_raw": "惠肅素斥佛老因言曰臣不知素食更有何利益",
+      "folio_ref": "[48b*2*7]",
+      "phien_am_raw": "Huệ Túc tố xích Phật Lão nhân ngôn viết: Thần bất tri tố thực cánh hữu hà lợi ích."
+    },
+    {
+      "lzh_raw": "上皇揣知其意即論曰祖考時御素𩚏故效之耳所謂利益則朕不知",
+      "folio_ref": "[48b*3*7]",
+      "phien_am_raw": "Thượng hoàng suỷ tri kì ý, tức luận viết: Tổ khảo thời ngự tố xan, cố hiệu chi, nhĩ sở vị lợi ích tắc trẫm bất tri."
+    },
+    {
+      "lzh_raw": "惠肅默然而出",
+      "folio_ref": "[48b*4*15]",
+      "phien_am_raw": "Huệ Túc mặc nhiên nhi xuất ."
+    },
+    {
+      "lzh_raw": "封佐聖太師日燏為大王",
+      "folio_ref": "[48b*5*3]",
+      "phien_am_raw": "Phong Tá Thánh Thái sư Nhật Duật vi Đại Vương ."
+    },
+    {
+      "lzh_raw": "冬上皇廵狩沱江道親征牛吼蠻",
+      "folio_ref": "[48b*5*14]",
+      "phien_am_raw": "Đông, Thượng hoàng tuần thú Đà Giang đạo, thân chinh Ngưu Hống man."
+    },
+    {
+      "lzh_raw": "命僉知阮忠彦從編脩實錄",
+      "folio_ref": "[48b*6*8]",
+      "phien_am_raw": "Mệnh Thiêm tri Nguyễn Trung Ngạn tòng biên, tu thực lục."
+    },
+    {
+      "lzh_raw": "先是仁廟時牛吼與道密入朝遣回",
+      "folio_ref": "[48b*6*19]",
+      "phien_am_raw": "Tiên thị Nhân Miếu thời Ngưu Hống dữ Đạo Mật nhập triều khiến hồi."
+    },
+    {
+      "lzh_raw": "至是叛肆掠本江之地盡有之又謀刧懷忠家",
+      "folio_ref": "[48b*7*14]",
+      "phien_am_raw": "Chí thị, phản tứ lược bản giang chi địa tận hữu chi hựu mưu kiếp Hoài Trung gia."
+    },
+    {
+      "lzh_raw": "上皇定親征之議",
+      "folio_ref": "[48b*8*13]",
+      "phien_am_raw": "Thượng hoàng định thân chinh chi nghị."
+    },
+    {
+      "lzh_raw": "陳克終諫曰沱江號瘴地又湍瀨奔駃駃音�跳躍也不利行師占城無瘴毒且前世帝王親征多擒其主不若釋彼而征占之為愈",
+      "folio_ref": "[48b*9*1]+[49a*1*1]",
+      "phien_am_raw": "Trần Khắc Chung gián viết: Đà Giang hiệu chướng địa hựu đoan lại bôn khoái [ve-chu âm mat-chu khiêu dược dã,] bất lợi hành sư Chiêm Thành vô chướng độc thả tiền thế Đế vương thân chinh đa cầm kì chủ bất nhược thích bỉ nhi chinh Chiêm chi vi dũ."
+    },
+    {
+      "lzh_raw": "上皇曰朕為民父母苟生民陷於塗炭當急救之𡸈較險易利鈍哉",
+      "folio_ref": "[49a*2*11]",
+      "phien_am_raw": "Thượng hoàng viết: Trẫm vi dân phụ mẫu câu sinh dân hãm ư đồ than đương cấp cứu chi há giảo hiểm dịch lợi độn tai."
+    },
+    {
+      "lzh_raw": "克終󰥭謝曰聖度包荒非臣愚所能及",
+      "folio_ref": "[49a*3*18]",
+      "phien_am_raw": "Khắc Chung bái tạ viết: Thánh độ bao hoang phi thần ngu sở năng cập ."
+    },
+    {
+      "lzh_raw": "𥘉上皇将征牛吼占昭人詣闕上書丁寕以舉寨降則刻符為信",
+      "folio_ref": "[49a*4*15]",
+      "phien_am_raw": "Sơ Thượng hoàng tương chinh Ngưu Hống, Chiêm Chiếu nhân nghệ khuyết thượng thư đinh ninh dĩ cử trại hàng tắc khắc phù vi tín."
+    },
+    {
+      "lzh_raw": "上皇方圖登其寨城倣漢武登单于𱼫故事及親征分命昭義侯負螟領軍由清化道以應官軍仍論之曰占昭寨已有降約必待官軍",
+      "folio_ref": "[49a*6*2]",
+      "phien_am_raw": "Thượng hoàng phương đồ đăng kì trại thành phỏng Hán Vũ đăng đơn vu đài cố sự cập thân chinh phân mệnh Chiêu Nghĩa hầu phụ Minh lĩnh quân do Thanh Hoá đạo dĩ ứng quan quân những luận chi viết: Chiêm Chiếu trại dĩ hữu hàng ước tất đãi quan quân."
+    },
+    {
+      "lzh_raw": "至無妄動上皇至忙越駐驛賜名太平府有博子泉賜名清水泉昭義侯至占昭欲邀功擊之遂敗宣威將軍武斯宏陣前力戰死之",
+      "folio_ref": "[49a*8*16]+[49b*1*1]",
+      "phien_am_raw": "Chí vô vọng động Thượng hoàng chí Mường Việt trú dịch tứ danh Thái Bình phủ hữu Bác Tử tuyền tứ danh Thanh Thuỷ tuyền Chiêu Nghĩa hầu chí Chiêm Chiếu dục yêu công kích chi, toại bại, Tuyên Uy tướng quân Vũ Tư Hoành trận tiền lực chiến, tử chi."
+    },
+    {
+      "lzh_raw": "上皇聞之曰已誤矣然是行也",
+      "folio_ref": "[49b*2*10]",
+      "phien_am_raw": "Thượng hoàng văn chi viết: Dĩ ngộ hĩ Nhiên thị hành dã."
+    },
+    {
+      "lzh_raw": "上皇自将號令嚴明威聲遠震哀牢聞之奔潰",
+      "folio_ref": "[49b*3*3]",
+      "phien_am_raw": "Thượng hoàng tự tướng hiệu lệnh nghiêm minh uy thanh viễn chấn Ai Lao văn chi bôn hội."
+    },
+    {
+      "lzh_raw": "及還至白鶴江江中有石堆浩流船多觸",
+      "folio_ref": "[49b*4*2]",
+      "phien_am_raw": "Cập hoàn, chí Bạch Hạc giang giang trung hữu thạch đồi hạo lưu thuyền đa xúc."
+    },
+    {
+      "lzh_raw": "閣聞其臣曰輔武大王上皇𡧸禱曰御舟安行則加褒賞",
+      "folio_ref": "[49b*4*18]",
+      "phien_am_raw": "Các văn kì thần viết: Phụ Vũ đại vương Thượng hoàng mật đảo viết Ngự chu an hành tắc gia bao thưởng."
+    },
+    {
+      "lzh_raw": "後興孝王討沱江蠻泊白鶴江夜夢神曰前年帝有褒賞之命至是無聞",
+      "folio_ref": "[49b*6*2]",
+      "phien_am_raw": "Hậu Hưng Hiếu Vương thảo Đà Giang man bạc Bạch Hạc giang dạ mộng thần viết: Tiền niên Đế hữu bao thưởng chi mệnh chí thị vô văn."
+    },
+    {
+      "lzh_raw": "興孝王回奏上皇乃加封二字鬼神靈應信不誣矣",
+      "folio_ref": "[49b*7*11]",
+      "phien_am_raw": "Hưng Hiếu Vương hồi tấu Thượng hoàng nãi gia phong nhị tự quỷ thần linh ứng tín bất vu hĩ ."
+    },
+    {
+      "lzh_raw": "以武堯佐為入内行遣門下右司郎中堯佐洪州人與弟農上皇當宁時宁門�之間人君視朝所宁立處",
+      "folio_ref": "[49b*8*13]+[50a*1*1]",
+      "phien_am_raw": "Dĩ Vũ Nghiêu Tá vi Nhập nội hành khiển môn hạ hữu ti lang trung Nghiêu Tá [Hồng châu nhân,]  dữ đệ Nông Thượng hoàng đương trữ thời [trữ môn mat-chu chi gian nhân quân thị triều sở trữ lập xứ,]."
+    },
+    {
+      "lzh_raw": "同登第並以文學稱堯佐為行遣同知内𡧸院至是授是職",
+      "folio_ref": "[50a*1*15]",
+      "phien_am_raw": "đồng đăng đệ tịnh dĩ văn học xưng Nghiêu Tá vi Hành khiển đồng tri Nội mật viện Chí thị thụ thị chức."
+    },
+    {
+      "lzh_raw": "大越史記本紀全書卷之六終",
+      "folio_ref": "[50b*9*1]",
+      "phien_am_raw": "Đại Việt sử ký bản kỷ toàn thư quyển chi lục [chung]."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "vua là “thanh thoát như thần tiên”. Đến khi về nước, [sứ giả] thường nói đến vẻ người thanh tú của vua.  Sau này, sứ ta sang [Nguyên], có người hỏi rằng: “Tôi nghe nói thế tử vẻ người thanh tú nhẹ nhõm như thần tiên có đúng không?”.  Sứ ta trả lời: “Đúng như thế, song cũng là tiêu biểu cho phong thái cả nước”.  Sau Nguyễn Trung Ngạn và Phạm Mại sang Nguyên đáp lễ.  MINH TÔNG HOÀNG ĐẾ.  Tên huý là Mạnh, con thứ tư của Anh Tông, mẹ đích là Thuận Thánh Bảo Từ hoàng thái hậu Trần thị, con gái của Hưng Nhượng Đại Vương Quốc Tảng, mẹ sinh là Chiêu Hiến hoàng thái hậu Trần thị, con gái của Bảo Nghĩa Vương Bình Trọng. Ở ngôi 15 năm, nhường ngôi 28 năm, thọ 58 tuổi, băng ở cung Bảo Nguyên, táng ở Mục Lăng. Vua đem văn minh sửa sang đạo trị nước, làm rạng rỡ công nghiệp của người xưa, giữ lòng trung hậu, lo nghĩ sâu xa, trong yên ngoài phục, kỷ cương đủ bày. Tiếc rằng không nhận biết mưu gian của Khắc Chung, để đến nỗi Quốc Chẩn phải chết, đo là chỗ kém thông minh vậy.  Ất Mão, xuống chiếu cấm cha con, vợ chồng và gia nô không được tố cáo lẫn nhau.  Sử thần Ngô Sĩ Liên nói: Vua vốn nhân hậu với họ hàng, nhất là đối với bậc bề trên mà hiển quý lại càng tôn kính. Kẻ thần hạ hễ ai cùng tên (với họ hàng nhà vua) đều phải đổi cả, như Độ đổi thành Sư Mạnh vì là cùng tên với thượng phụ [Chú giải], Tung đổi thành Thúc Cao vì là cùng tên với Hưng Ninh Vương [Chú giải] (con trưởng của An Ninh vương) [Chú giải]. Lại các tên của chú bác, cô cậu, khi nói đến vẫn kiêng cả. [Vua]  có quyển sổ nhỏ biên những chữ huý không được nói đến, trao cho các hoàng tử và cung phi. Chỉ vì ngài có tấm lòng ấy, nên đã có chính tích ấy.  Tháng 6, hạn hán.  Bấy giờ Trần Khắc Chung làm Hành khiển. Quan ngự sử dâng sớ nói:  “Chức vụ tể tướng, trước hết phải điều hoà âm dương. Nay Khắc Chung ở ngôi tể tướng, không biết phối hợp đất trời cho khí tiết điều hoà, để đến nỗi mưa nắng trái thời, thế là làm quan không được công trạng gì”.  Khắc Chung nói:  “Tôi lạm giữ chức tể tướng, chỉ biết có sức làm những việc mà chức vụ phải làm, còn như hạn hán thì hỏi ở Long Vương. Khắc Chung đâu phải là Long Vương mà đổ tội được?”.  Sau nước sông lên to, vua đích thân đi xem đắp đê. Quan ngự sử tâu:  “Bệ hạ nên chăm sửa đức chính, xem làm gì việc đắp đê nhỏ nhặt”.  Khắc Chung nói:  “Khi dân bị nạn lụt, người làm vua phải cứu giúp tai hoạ khẩn cấp đó, sửa đức chính không gì lớn hơn việc đó, cần gì phải ngồi thinh, tư lự rồi bảo là “sửa đức chính?”.  Có người bàn rằng: “Khắc Chung đổ lỗi cho Long Vương, đài quan chê [đắp đê] là việc nhỏ nhặt, [hai bên] đều sai cả”.  Mùa thu, tháng 8, lấy ngày sinh làm tiết Ninh Thiên.  Tháng 9, có sâu ăn lúa.  Mùa đông, tháng 10, có sâu ăn lúa.  Ban cho Trần Khắc Chung tước Á quan nội hầu.",
+    "Bính Thìn, [Đại Khánh] năm thứ3 [1316], (Nguyên Diên Hựu năm thứ 3). Mùa xuân, tháng 2, xét duyệt quan văn và [Chú giải] hộ khẩu có mức độ khác nhau.  Các quan xét duyệt cho rằng những tấm thiếp đóng ấn gỗ vào năm Nguyên Phong [1251-1258] là giả tạo. Thượng hoàng nghe tin ấy, bảo họ:  “Đó đúng là những tấm thiếp của nhà nước đấy”. Nhân ôn chuyện xưa [Chú giải] mà dụ rằng:  “Những người ở trong triều mà không am hiểu điển cũ thì lỡ việc nhiều lắm”.  Mùa đông, tháng 11, sai tể thần, tôn thất và các quan gặt ruộng tịch điền.  Sai Nhân Huệ Vương Khánh Dư đi Diễn Châu xét duyệt sổ lính, sổ dân, lấy Nội thư hoả chánh chưởng phụng ngự Nguyễn Bính làm phó.  Xong việc về triều, Bính đem tiền bổng dâng nộp. Vua sai hữu ty nhận lấy. Có người hỏi: “Bính nộp tiền bổng mà bệ hạ nhận, thần chưa hiểu là cớ làm sao?”.  Vua đáp: “Bính nộp tiền bổng là thành thực, nếu trẫm không nhận, thì hãm Bính vào tội dối trá, cho nên nhận lấy để tỏ rõ Bính không gian dối”.  Bính là cận thần của Thượng hoàng, tính người trong sạch thẳng thắn, năm trước đứng đầu hành nhân sang sứ nước Nguyên, trở về không mua thứ gì, Thượng hoàng khen ngợi, đặc cách ban thưởng 2 tư. Theo lệ cũ, những người đi sứ Nguyên về, mỗi người được ban tước 2 tư, người đứng đầu hành nhân trở xuống, mỗi người 1 tư. Bính là người trong sạch thẳng thắn nên được 2 tư.  Lấy Trần Hùng Thao làm Thiếu phó.  Đinh Tỵ, [Đại Khánh] năm thứ 4 [1317], (Nguyên Diên Hựu năm thứ 4). Mùa xuân, tháng 3, làm lễ thành hôn cho năm công chúa là Thiên Chân, Ý Trinh, Huy Chân, Huệ Chân, Thánh Chân.  Huy Chân lấy Uy Giản hầu (không rõ tên). Trước đây, mẹ thân sinh Huy Chân là Trần Thị Thái Bình làm cung tần của Thượng hoàng, tính tham lam, thường chiếm đoạt ruộng đất của dân. Có người kiện, vua không giao cho hữu ty, gọi Uy giản tới đưa đơn kiện cho xem và dụ rằng:  “Trẫm không giao cho quan lại xét, sợ làm nhục phi tần của tiên hoàng, ngươi nên theo đơn mà trả [ruộng cho] dân”.  Uy Giản lập tức vâng chiếu trả lại ruộng. Sau Thái Bình chết, Uy Giản đem tất cả ruộng [bà] chiếm đoạt khi trước trả lại cho chủ cũ. Vua vì thế khen ông.  Thượng hoàng ngự cung Trùng Quang. Hình bộ lang trung Phí Trực theo hầu. Chức an phủ Thiên Trường khuyết, sai Trực kiêm làm.  Bấy giờ trộm cướp bắt đầu nổi lên, tên Văn Khánh là đầu sỏ bọn cướp. Có người khai là bắt được một tên cướp, giải lên nộp quan và bảo nó là Văn Khánh. Đến lúc tra hỏi, tên ấy nhận ngay, ai cũng cho là thực, duy có mỗi Trực vẫn ngờ. Án ấy để lâu không giải quyết. Thượng hoàng hỏi chuyện đó, Trực trả lời:  “Mạng người rất trọng, lòng tôi còn có chỗ ngờ, không dám liều lĩnh xử quyết”.  Không bao lâu, Thượng hoàng hỏi lại, Trực trả lời như lần trước. Thượng hoàng giận bảo:  “Nó đã nhận như thế, còn ngờ gì nữa”. Trực tâu:  “Nó không bị tra tấn khổ sở mà điềm nhiên thú nhận, thần trộm lấy làm ngờ”.  Một tháng sau, Văn Khánh quả nhiên bị bắt. Thượng hoàng do đó khen Trực có tài.  Thượng hoàng có lần ban bữa ăn cho vua. Vua nhai rất kỹ, Thượng hoàng nói: “Đàn ông phải ăn như rồng nuốt, cọp cắn, cần gì phải nhai kỹ?”. Khi ban bữa ăn cho vương hầu, thượng hoàng cũng dụ như thế.  Mậu Ngọ, [Đại Khánh] năm thứ 5 [1318], (Nguyên Diên Hựu năm thứ 5). Mùa xuân, tháng 2, ngày 18, đem trưởng công chúa Thiên Chân gả cho Huệ Chính vương (không rõ tên). Phong Huệ làm Phò ký lang.  Mùa thu, tháng 8, ngày 19, Tuyên Từ thái hậu băng.  Sai Huệ Vũ Đại Vương Quốc Chẩn đi đánh Chiêm Thành. Tộc tướng nhà Lý là Hiếu Túc hầu Lý Tất Kiến chết tại trận. Quản Thiên võ quân Phạm Ngũ Lão tung quân đánh phía sau giặc. Quân giặc thua chạy, bắt được rất nhiều. Phong Ngũ Lão tước Quan nội hầu, ban cho phi ngư phù và cho con ông làm quan.  Bấy giờ, Thượng hoàng có ý xuất gia, nên sai cung nhân ăn chay. Các cung nhân đều ngần ngại, duy có nữ quan Nguyễn Thị Diên chặt ngón tay đem dâng. Thượng hoàng ngợi khen, ban cho 40 mẫu ruộng làm lương ăn tu hành ngày sau. Rồi Thị Diên quả nhiên đi tu cho đến lúc mất, Phật hiệu là Tịnh Quang ni.  Mùa đông, phụ táng Tuyên Từ thái hậu ở cạnh lăng Nhân Tông.  Trước đây, Nhân Tông từng dặn lại Anh Tông ngày sau phải đem dì (tức là thái hậu) táng ở cạnh lăng và vẽ bản đồ chôn cất thành huyệt hình thước thợ trao lại. Đến đây, Thượng hoàng theo di mệnh, đào cạnh lăng để chôn. Đất lăng nhiều bùn lầy, tiếng đào đắp vang động cả khu lăng. Thượng hoàng có vẻ lo. Trước đây, khi sắp chôn thái hậu [vào đấy], các quan tâu rằng không nên làm kinh động lăng tẩm. Thượng hoàng nói:  “Tiên đế có lệnh, ta không dám trái. Nếu có tổn hại gì, ta sẽ chịu cả”.  Sau khi chôn không được bao lâu, Thượng hoàng bị bệnh, đầy năm thì băng.  Kỷ Mùi, [Đại Khánh] năm thứ 6 [1319], (Nguyên Diên Hựu năm thứ 6). Mùa hạ, tháng 4, bến Đông Thiên Vương ở Đống Lâm lở 10 trượng.",
+    "Tháng 5, ngày 17, hoàng thái tử Vượng sinh tên hiệu là Thiên Kiến.  Nước to.  Mùa đông, tháng 11, hoàng thái tử Nguyên Trác sinh.  Canh Thân, [Đại Khánh] năm thứ 7 [1320], (Nguyên Diên Hựu năm thứ 7). Mùa xuân, tháng 3, ngày 16, thượng hoàng băng ở cung Trùng Quang phủ Thiên Trường, rước linh cữu vào cửa Tường Phù, quàn tại cung Thánh Từ.  Thượng hoàng tính tình khiêm tốn hoà nhã, hoà mục với người trong họ, mọi việc của triều đình đều tự mình quyết đoán. Khi thư rỗi trong muôn việc bận, Thượng hoàng để tâm tới việc trước thuật. Nhưng viết được gì, vẽ được gì, ngài đều đốt cả. Tập thơ ngự chế tên là Thuỷ vân tuỳ bút, trước khi mất, cũng đốt đi.  Hồi còn trẻ, thích uống rượu, Nhân Tông răn bảo chuyện đó, từ đấy không bao giờ uống nữa. Ngài từng ban tước hơi nhiều cho các quan trong triều. Nhân Tông biết được, sai lấy sổ xem rồi ghi vào trong đó rằng:  “Sao lại có một nước bé bằng bàn tay mà phong quan tước nhiều như thế”, từ đó lại càng thận trọng khi ban chức tước. Ngài không ngại sửa lỗi như vậy đó!.  Quan nô là Hoàng Hộc và Thiên Kiện dùng mưu kế xảo trá, đánh lừa hình quan, người trong hương rốt cuộc phải chịu tội vu cáo. Thượng hoàng biết chuyện, bảo hình quan rằng:  “Tên Hộc gian ngoan xảo quyệt đến thế mà ngục quan không biết suy xét tình lý. Tình ngay lý gian thì không được lấy lý bỏ tình. Phải suy xét cả tình và lý, tình lý không xung đột thì mới là giỏi xử án. Nếu biết tình không gian, thì theo lý mà làm là phải, nếu tình quả là gian rồi, thì lại phải suy xét xem lý ngay hay cong, như vậy, điều gian dối sẽ tự khắc hiện ra, càng không nên tách rời tình lý làm hai mà xét”.  Ngài sáng suốt, thận trọng về hình phạt lại như thế đấy.  Huy Tư được phong hoàng phi, thi theo hầu [thượng hoàng] chưa được ngồi kiệu. Bảo Từ lấy kiệu mình vẫn đi ban cho bà thì ngài trách rằng:  “Bảo Từ có thương yêu Huy Tư thì cho thứ khác là phải, chứ cái kiệu ngồi còn điển chế cũ, không thể cho được!”.  Nguyễn Sĩ Cố, Chu Bộ là cận thần của thái tử. Đến khi thái tử lên ngôi. Cố và Bộ đều vì không có đức hạnh nên đều không được cất nhắc. Cố làm đến Thiên chương các học sĩ, chức này thực đặt làm vì, chứ không có quyền hành gì. Bộ thì chỉ coi mấy bộ cấm binh Khôi. Khi thượng hoàng thân đi đánh Chiêm Thành, Bộ chết trận, Cố thì chết trên đường đi. Hai người này phục vụ Thượng hoàng khó nhọc lâu ngày, nhưng vì tài không thể dùng được, nên đặc họ vào chức nhàn tản và đều cho bổng lộc tước trật ưu hậu cả mà không trao cho thực quyền.  Nguyễn Quốc Phụ làm Nội thư chánh chưởng, là cận thần của Nhân Tông. Khoảng năm Hưng Long [1293-1314] khuyết chức Hành khiển. [Có lần] Thượng hoàng chầu Nhân Tông ở chùa Sùng Nghiêm, Nhân Tông bảo: “Quốc Phụ được đấy!” [Thượng hoàng thưa:  “Nếu lấy ngôi thứ mà bàn, thì [Quốc Phụ] được rồi, chỉ hiềm hắn nghiện rượu thôi!”.  Nhân Tông im lặng rồi không dùng. Quốc Phụ cuối cùng vẫn giữ chức cũ cho đến khi chết. Ngài thận trọng đối với những chức vị đưa về Thiên Trường. Thuyền của Bảo Từ thái hậu có 8 dây kéo, thuyền của Huy Tư hoàng phi có 2 dây kéo. Người coi cấm quan có ý nịnh vua, lấy dây buộc thêm vào thuyền của hoàng phi. Tướng quân Trần Hựu nói:  “Thuyền của thái hậu có 8 dây kéo là quy chế của nhà Trần để tỏ rõ danh phận trên dưới”, lập tước rút gươm cắt dây bỏ bớt đi. Việc đến tai vua, vua khen ông trung thành. Hựu là viên quan cận thần của Thượng hoàng.  Mùa hạ, tháng 6, nước to.  Mùa thu, tháng 8, gió to.  Mùa đông, tháng 10, xuống chiếu rằng những người tranh nhau ruộng đất, nếu khám xét thấy không phải của mình mà cố tranh bậy thì bị truy tố, tính giá tiền ruộng đất, bắt đền gấp đôi. Nếu làm văn khế giả, thì bị chặt một đốt ngón tay bên trái.  Tháng 11, Điện suý thượng tướng quân Phạm Ngũ Lão mất tại phũ đệ vua ban ở vườn cau trong thành, thọ 66 tuổi. Vua nghỉ chầu 5 ngày, đó là ân điển đặc biệt.  Ngũ Lão [người làng] Phù Ủng, [huyện] Đường Hảo [châu] Thượng Hồng, lúc hơn hai mươi tuổi, Hưng Đạo Vương thấy và cho là có kỳ tài, đem con gái nuôi gả cho. [Ngũ Lão] nhân đó, làm gia thần cho vương, được vương dạy bảo thêm, tài nghệ tuyệt vời. Vương tiến cử ông.  Ngũ Lão xuất thân trong hàng quân ngũ, nhưng rất thích đọc sách, là người phóng khoáng, có chí lớn, thích ngâm thơ, tựa như không để ý đến việc võ bị. Nhưng quân ông chỉ huy, thực là đội quân phụ tử, hễ đánh là thắng. Ông có làm bài thơ:  Hoành sáo giang sơn cáp kỷ thu,  Tam quân tỳ hồ khí thôn ngưu.  Nam nhi vị liễu công danh trái,  Tu thính nhân gian thuyết Vũ hầu.  (Vung giáo non sông trải mấy thu,  Ba quân tựa cọp nuốt trôi trâu.  Trai chưa trả nợ công danh được,  Còn thẹn khi nghe chuyện Vũ hầu) [Chú giải].  Ông huấn luyện quân đội rất có kỷ luật, đối đãi tướng hiệu tực như người nhà, cùng đồng cam cộng khổ với binh sĩ, cho nên quân đi tới đâu, không ai dám chống; tất cả chiến lợi phẩm thu được đều sung vào kho quân, coi của cải như không, là bậc danh tướng của một thờ tỏ ra ở bài hịch, Phạm điện suý thì học vấn biểu hiện ở câu thơ, không chỉ có chuyện về nghề võ. Thế mà dùng binh tinh diệu, hễ đánh là thắng, đã tấn công là chiếm được, người xưa cũng không một ai vượt nổi các ông. Lê Phụ Trần thì dũng lược đứng đầu ba quân, một mình một ngựa xông pha trong lúc gian nguy, mà tài văn học của ông đủ để dạy bảo thái tử. Đủ biết, nhà Trần dùng người, vốn căn cứ vào tài năng của họ để trao trách nhiệm. Còn như quân Thiên thuộc (tức là quân Thiên vũ) mà cấm không được vào học. Giả sử có người văn võ toàn tài sinh ra ở trong đó, thì chẳng bị kìm hãm lắm sao!  Tháng 12, ngày 12, táng Thượng hoàng vào Thái lăng ở Yên Sinh (Thái Lăng ở núi Yên Sinh, hai lăng Mục Lăng và Phụ Lăng cũng ở đó), miếu hiệu là Anh Tông, thuỵ hiệu là Hiển Văn Duệ Vũ Khâm Minh Nhân Hiếu Hoàng Đế.  Sử thần Ngô Sĩ Liên nói: Gốc của thiên hạ là ở nước, gốc của nước là ở nhà, gốc của nhà là ở mình. Có dạy được người trong nước. Đời Đường Ngu thịnh trị chẳng qua cũng là như vậy. Kinh Thư ca ngợi Đế Nghiêu dẫn dắt muôn dân bỏ ác làm thiện, đi tới thịnh trị, thì hẳn là vì trước hết ông biết thân yêu họ hàng {1016}, cũng tức là đã thực hiện giáo hoá bắt đầu từ trong nhà vậy. Tôi đọc sử chép về Anh Tông, thấy không ngần ngại sửa bỏ lỗi lầm, kính cẩn thờ phụng cha mẹ, hoà mục với họ hàng, truy tôn tổ tiên làm đế làm hậu, chu đáo trong cúng tế, thận trọng trong tang lễ, đều là phải đạo; trong nhà đủ làm khuôn phép, người ngoài bắt chước theo. Cho nên trên thì Nhân Tông khen là hiếu, dưới thì Minh Tông tuân theo khuôn phép. Nước trở nên văn minh,dân tới chỗ giàu thịnh. Như thế chẳng phải là hiệu quả trị nước vốn ở gốc tu thân tề gia là gì? Dù lời khen trong Thi, Thư {1017 cũng không hơn thế.  Lại nói: Thiên tử mất 7 tháng thì chôn, nay để hơn 9 tháng mới chôn. Có lẽ thế là theo thuyết âm dương chăng {1018}.",
+    "Trước đây, Anh Tông không khoẻ, vua ngày đêm ơ luôn ngoài cửa phòng ngủ của Thượng hoàng, mỗi khi vào thăm thì cùng đi với Quốc Chẩn. Vì Anh Tông tin cậy Quốc Chẩn hơn cả, định đem vua gửi gắm Quốc Chẩn, cho nên không cho vào thăm một mình, mà phải cùng đi với Quốc Chẩn, cốt để cho tình nghĩa vua tôi được khăng khít và không còn nghi ngại gì nữa.  Bấy giờ, Bảo Từ thái hậu cho gọi sư Phổ Huệ đến chùa Phổ Minh mở hội Quán đính [Chú giải]. Anh Tông bệnh vừa chuyển nặng. Phổ Huệ xin được gặp để trình bày việc sống chết. [Anh Tông] sai trả lời rằng:  “Sư hãy đến đây, ta chết rồi, Quan gia có sai bảo gì, thì cứ việc làm. Còn như chuyện sau khi chết, thì sư cũng chưa chết, biết đâu mà trình bày việc chết với ta?”.  Thái học sinh Đặng Tảo thường xuyên đứng hầu bên giường ngự để viết di chiếu. Anh Tông băng, vua đích thân khâm liệm. Chỉ có Quốc phụ cùng Tảo và gia nhi chủ nô là Lê Chung tham gia việc này. Đến khi rước linh cữu về sơn lăng, Tảo, Chung đều tới hầu lăng tẩm. Hàng năm, khi vua bái yết lăng, Tảo thườn lánh đi chổ khác, chỉ có ý nguyện ở lại phụng thờ lăng tẩm mà thôi, chứ không đòi xin gì khác.  Vua thương Tảo nghèo, ban cho 20 mẫu ruộng, sai Trần Thế Hưng mang giấy cho. Ruộng này khi trước đã ban cho thứ phi của vua là Thiên Xuân. Thiên Xuân cứ giữ giấy cũ mà cày cấy, thế mà Tảo vẫn không tranh chấp với bà. Thế Hưng biết chuyện, tâu thực với vua. Vua lập tức thu lại giấy của Thiên Xuân, đem ruộng trả cho Tảo, Tảo cũng chẳng lấy làm mừng.  Chung thì đời mồ mả tổ tiên, bán ruộng đất, nhà cửa, đem gia quyến vợ con đến Yên Sinh, chôn cất và làm nhà ở đấy. Cả hai người đều ở Yên Sinh cho đến khi mất. Sau này Nghệ Hoàng đến Yên Sinh, tưởng nhớ hai người bề tôi đó, liền sai Trần An trùng tu chùa cũ của Tảo và Chung, lại cấp ruộng để thờ cúng, ban tên chùa là chùa Trung Tiết.  Đổi đô Phù Liễn làm Khấu mã quân.  Đói.  Lấy Bùi Mộc Đạc tri Thẩm hình viện sự, kiêm Chuyển vận sứ lộ Hoàng Giang Hạ.  Tân Dậu, [Đại Khánh] năm thứ 8 [1321], (Nguyên Anh Tông Thạc Đức Bạt Lạt Chí Trị năm thứ 10). Mùa xuân, tôn Thuận Thánh Bảo Từ thái thượng hoàng hậu làm Thuận Thánh Bảo Từ hoàng thái hậu, tôn mẹ thân sinh là Huy Tư hoàng phi làm Huy Tư hoàng thái phi (tức là Chiêu Từ hoàng thái hậu).  Tháng 2, gạo 1 thăng nhỏ trị giá 1 quan tiền.  Mùa hạ, lúa chiêm được mùa to.  Mùa đông, tháng 12, hoàng tử thứ ba là Phủ sinh.  Thi các tăng nhân, hỏi kinh Kim Cương.  Ban cho Trần Khắc Chung tước Quan nội hầu.  Sai sứ sang Nguyên mừng Anh Tông lên ngôi.  Lấy Nguyễn Trung Ngạn làm Ngự sử đài thị ngự sử.  Nhâm Tuất, [Đại Khánh] năm thứ 9 [1322], (Nguyên Chí Trị năm thứ 2). Mùa xuân, tháng giêng, lấy Huệ Túc Đại Vương Niên làm Phó ký lang.  Tháng 3, sét đánh tháp Báo Thiên, sụt mất 2 tầng góc bên đông.  Mùa hạ, người Nguyên tranh chấp biên giới. Sai Hình bộ thượng thư, ty Hành khiển là Doãn Bang Hiến sang Nguyên tranh biện. Hiến mất trên đường đi, vua rất thương tiếc.  Quý Hợi, [Đại Khánh] năm thứ 10 [1323], (Nguyên Chí Trị năm thứ 3). Mùa xuân, tháng 8, ngày 22, vua ngự đến nhà Thái học. Có tên Mặc trong quân Thiên thuộc ở Hoàng Giang đỗ khoa thi Thái học sinh, vua xuống chiếu bắt trở lại quân ngũ, làm quân lại quân Thiên đinh, đến khi thi đánh gậy, [Mặc] lại đỗ cao.  Bấy giờ tuyển chọn các quân, lấy người béo trắng làm hạng trên, cho nên quân sĩ không xăm mình nữa là bắt đầu từ đấy.  Xuống chiếu rằng khi tranh ruộng mà ruộng có lúa, thì hãy chia làm 2 phần, bồi thường cho người cày 1 phần, còn 1 phần lưu lại. Đó là theo lời tâu của Đại an phủ Kinh sư kiêm Kiểm pháp quan Nguyễn Dũ. Dũ nổi tiếng ngang với Thiên Hư. Khi Thiên Hư thôi chức Kinh lược sứ Nghệ An, Lâm Bình, vua sai Dũ kế chức ấy. Người Chiêm cũng sợ phục.  Bấy giờ, quan trong triều như bọn Trần Thì Kiến, Đoàn Nhữ Hài, Đỗ Thiên Hư, Mạc Đĩnh Chi, Nguyễn Dũ, Phạm Mai, Phạm Ngộ, Nguyễn Trung Ngạn, Lê Quát, Phạm Sư Mạnh, Lê Duy (Duy người xã Cổ Định, huyện Nông Cống), Trương Hán Siêu, Lê Cư Nhân nối nhau vào triều, nhân tài rộ nở.  Anh em Ngộ, Mại vốn trước là họ Chúc, khi Nhân Tông xuất gia, làm nội học sinh theo hầu. Vua cho rằng họ Chúc không phải là họ lớn, mới đổi cho thành họ Phạm. Ngộ trước tên là Kiên, Mại trước tên là Cố, đều theo học Nguyễn Sĩ Cố. Kiên tránh tên của phán thủ Huệ Nghĩa đổi là Ngộ, Cố tránh tên của thầy, đổi là Mại. Mại ở ngự sử đài [Chú giải], cương trực dám nói, có phong cách người bề tôi can ngăn ngày xưa”. Sau vào chính phủ, không được mấy năm bị bãi chức.  Trung Ngạn tên cũ là Cốt. Khi Anh Tông ngự cung Trùng Quang, có ý muốn xuất gia, có làm bài thơ “Chiêu ẩn” [Chú giải] ban cho Trung Ngạn, Trung Ngạn từ chối không vâng mệnh.  Đĩnh Chi là người liêm khiết, sống rất đạm bạc. Vua rất hiểu ông, sai người ban đêm đem 10 quan tiền bỏ vào nhà ông. Hôm sau, Đĩnh Chi vào chầu, tâu vua hay chuyện đó. Vua bảo: “Không ai đến nhận, cho khanh lấy mà tiêu”. Thời Hiến Tông, ông làm Nhập nội hành khiển Hữu ty lang trung rồi thăng Tả ty lang trung.  Mùa đông, tháng 11, đúc tiền kẽm.  Tháng 12, sách phong con gái trưởng của Huệ Vũ Đại Vương Quốc Chẩn là Huy Thánh công chúa làm Lê Thánh hoàng hậu (tức là Hiến Từ thái hậu).  Lấy Uy Giản hầu (không rõ tên) làm Tham thị triều chính trị quân quốc sự. Thân thuộc có kẻ chê chức ấy thấp. Uy Giản bảo chúng:  “Bọn bay ngu quá, phàm bề tôi được chúa thượng trông tới, đều do ở lòng thánh lựa chọn, chứ không phải là sức người làm nổi, sao lại được càn rỡ nghĩ xằng? Ta may được đội ơn yêu quý, thực đã quá lòng mong muốn rồi, bàn chi đến chức cao hay thấp”.  Vua nghe biết, cho là những lời nói phải.",
+    "Giáp Tý, [Khai Thái] năm thứ 1 [1324], (Nguyên Thái Định năm thứ 1). Mùa xuân, tháng giêng, ngày mồng 1, đổi niên hiệu.  Xét duyệt các sắc mụ nội thị tạp lưu.  Mùa hạ, tháng 4, lấy Huệ Vũ Đại Vương Quốc Chẩn làm Nhập nội quốc phụ thượng tể, Kiểm hiệu thái uý Nhật Duật làm Tá thánh thái sư; Uy Túc công Văn Bích làm Nhập nội phụ quốc thái bảo, Văn Huệ công Quang Triều làm Nhập nội hiệu tư đồ.  Vua Nguyên sai Mã Hợp Mưu [Chú giải], Dương Tông Thuỵ sang báo tin lên ngôi [Chú giải] và trao cho 1 quyển lịch.  Bọn Mưu đi ngựa đến tận đường ở cầu Tây Thấu Trì không xuống. Những người biết tiếng Hán, vâng lệnh tiếp chuyện, từ giờ Thìn đến giờ Ngọ, khí giận càng tăng.  Vua sai Thị ngự sử Nguyễn Trung Ngạn ra đón. Trung Ngạn lấy lẽ bẻ lại, Hợp Mưu đuối lý, phải xuống ngựa bưng chiếu đi bộ. Vua rất hài lòng.  Rồi sau bàn việc trái ý vua, [Ngạn] bị giáng làm Thông phán châu Viêm Lãng, được tiếng là chính sự giỏi. Ít lâu sau, được thăng làm Thiêm tri Thánh Từ cung sự.  Ban cho Trần Bang Cẩn bức tranh và bài thơ. Bấy giờ, Bang Cẩn làm Đại hành khiển thượng thư tả bộc xạ, là người tín thực giữ gìn, giản dị điềm tĩnh, không xa hoa. Vua ban cho bức tranh và bài thơ rằng:  Hình dung cốt cách nại đông hàn,  Tướng mạo đình đình diệc khả khan.  Phong lưu nhất đoạn hồn miêu tận,  Tâm lý nan miêu cảnh cảnh đan.  (Cốt cách dáng hình chịu rét đông,  Hiên ngang tướng mạo thực nên trông.  Phong lưu mọi vẻ đều nên cả,  Vẽ sao canh cánh tấm lòng trung).  Mùa đông, tháng 12, cấm tiền kẽm.  Năm này hạn hán, sâu bọ; trâu bò, gia súa chết nhiều.  Ất Sửu, [Khai Thái] năm thứ 2 [1325], (Nguyên Thái Định năm thứ 2). Mùa xuân, đặt ty Liêm phỏng ở các lộ. Lấy Đặng Lộ làm Liêm phỏng sứ hai lộ Đại Hoàng và An Tiêm.  Mùa thu, tháng 8, ban xuống các điều lệ mới quy định.  Theo quy chế cũ, Hành khiển ty ở cung Quan Triều và viện.  Tư đồ Văn Huệ công Quang Triều mất (thọ 39 tuổi).  Bính Dần, [Khai Thái] năm thứ 3 [1326], (Nguyên Thái Định năm thứ 3). Từ tháng 2, mùa xuân, đến tháng 6 không mưa.  Tháng 3, Trung thư thị lang tri Thẩm hình viện sự Bùi Mộc Đạc mất.  Trước đây, khi Anh Tông sắp băng có bảo vua:  “Mộc Đạc trải thờ ba triều, là người cung kính, thận trọng, giữ gìn, học thức khả quan, nên đãi ngộ cho khéo, chớ để bị người ta ngăn trở”.  Vua sai vẽ chân dung Mộc Đạc cất ở nhà sách, có ý định dùng vào chức to, nhưng chưa kịp thăng thì mất (thọ 62 tuổi).  Mùa thu, tháng 7, xét duyệt các quan văn võ.  Lấy Nội thư hoả chánh chưởng phụng ngự Tạ Bất Căng làm Nhập nội hành khiển, hành Tả ty lang trung. Lấy Trần Khắc Chung làm thiếu bảo, hành Thánh Từ cung Tả ty sự, ban tên tự là Văn Tiết, hàm Đồng trung thư môn hạ bình chương sự.  Buổi quốc sơ, theo quy chế cũ của nhà Lý, hàm Hành khiển có thêm các chữ Trung thư môn hạ bình chương sự. Từ khi thượng tướng Quang Khải ở ngôi tể tướng, chê chức hành khiển và chức tể tướng ngang hàng nhau, mới tâu xin đổi thành Trung thư môn hạ công sự để cho có phân biệt.  Đến đây, vua cho Khắc Chung thăng chức Thiếu bảo, nhưng vẫn làm việc hành khiển; để ưu đãi, nên đặc cách thêm các chữ Trung thư môn hạ bình chương sự, là theo quy chế cũ.  Giáng Nguyễn Trung Ngạn làm An phủ sứ Thanh Hoá.  Trung Ngạn có tính hay sơ xuất. Bấy giờ, Bảo Vũ Vương được ban tước Tạo y thượng vị hầu [Chú giải], Trung Ngạn ghi sổ, lại xếp vào hàng Tử y [Chú giải]. Vua thương ông có tài, vả lại cũng là do lầm lỡ, không bắt tội, nên đuổi ra làm quan bên ngoài. Trung Ngạn từng làm bài thơ tự phụ rằng:  Giới Hiên tiên sinh lang miếu khí,  Diệu kinh dĩ hữu thốn ngưu chí.  Niên phương thập nhị thái học sinh,  Tài đăng thập lục sung đình thí.  Nhị thập hựu tứ nhập gián quan,  Nhị thập hựu lục Yên kinh sứ.  (Giới Hiên tiên sinh tài lang miếu [Chú giải],  Có chí nuốt Hựu sảnh [Chú giải]. Đến thời Dụ Tông, vào chính phủ, giữ trọn tiếng tốt, không phụ là bậc nho giả, thọ hơn 80 tuổi. Có Giới Hiên tập lưu hành ở đời.  Bấy giờ Trương Hán Siêu làm Hành khiển. Một hôm, Siêu nói trong triều rằng hình quan Phạm Ngộ và Lê Duy ăn hối lộ. Vua lập tức sai điều tra. Hán Siêu nói kín với người khác:  “Tôi làm việc ở chính phủ, được chúa thượng tin dùng, cho nên mới nói thế, biết đâu lại có chuyện tra xét này!”.  Vua nghe vậy nói: “Hành khiển là quan ở sảnh, Thẩm hình là quan ở viện, ta đều tín nhiệm cả. Sao lại làm ta tin quan sảnh mà ngờ quan viện?”.  Đến khi tra hỏi, Hán Siêu đuối lý phải phạt 300 quan tiền.  Ít lâu sau, lấy Phạm Ngộ làm Tham tri chính sự đồng tri thượng thư Tả ty sự, chức ngang với Hán Siêu. Ngộ tuy học vấn không bằng Hán Siêu, nhưng làm quan thanh liêm cẩn thận, được tiếng khen ở thời đó.  Huệ Túc Vương đánh Chiêm Thành không thắng lợi trở về. Vua nói:  “Tiên đế tắm mưa gội gió mới bắt được chúa nước nó. Quốc phụ là một trọng thần, phụng mệnh đi đánh [Chú giải], khiến chúa nước giặc là Chế Năng phải chạy sang nước khác (Chế Năng chạy sang Trảo Oa cầu cứu), lập tù trưởng A Nan làm Hiệu Thánh á vương. Nay Huệ Túc chỉ là một vương thôi, uy vọng không  thể sánh với Quốc phụ, thế mà ta cứ ở yên trong cung, trao cho chuyên việc đánh dẹp, muốn bắt sống chúa nó thì làm nổi chăng?”.  Đinh Mão, [Khai Thái] năm thứ 4 [1327], (Nguyên Thái Định năm thứ 4). Mùa hạ, tháng 5, sét đánh lăng tẩm. Quần thần bàn việc ấy. Xuống chiếu phạt bọn Thiếu bảo Trần Khắc Chung, Hành khiển Đoàn Nhữ Hài theo mức độ khác nhau.  Sau hôm sét đánh, các quan họp bàn ở Nội nhân văn cục. Các vương hầu cùng giải lao với Trần Khắc Chung và Đoàn Nhữ Hài. Khắc Chung nói chuyện có giọng hài hước. Nhữ Hài vội đứng dậy bỏ đi. Khắc Chung nói xong mọi người đều cười, bị quan Ngự sử hặc tội. Xuống chiếu phạt Khắc Chung và Nhữ Hài. Nhữ Hài cãi:  “Lúc cười đùa thì thần đã đi rồi”.  Vua nói:  “Nhữ Hài nghe biết là đùa cợt, không ngăn, lại bỏ mà đi, thế là cố ý hãm mọi người vào tội lỗi mà tính kế tránh lỗi cho mình”.  Rốt cuộc vẫn phạt Nhữ Hài.  Có viên quan tên là Hiệu Khả ca ngợi vua giỏi hơn Anh Tông. Vua biến sắc mặt, ngăn không cho nói và bảo:  “Ai mà khen người khác là giỏi hơn cha, thì người ấy hẳn là bất hiếu với cha mẹ, cho nên mới nói ra câu ấy”.  Hiệu Khả không biết chiều cha mẹ, nên vua nói thế để răn đe y.  (Hiệu Khả là người trong lòng trí trá. Có lần, vua lấy ra hai chiếc hòm đựng áo mặc, sai Hiệu Khả xếp loại tốt xấu và bảo Khả: “Một cái do chính tay Thái thượng tự làm, một cái do nội nhân Lê Kế làm, cả hai đều tinh xảo cả, ngươi chỉ xem cái nào khéo hơn”.  Hiệu Khả xem đi xem lại hai ba lần rồi nói úp mở theo kiểu nước đôi: “Chúa thượng có cái khép của chúa thượng, bề tôi cũng có cái khéo của bề t nhưng tấm lòng trung hậu qua đó cũng đủ rõ.  Mậu Thìn, [Khai Thái] năm thứ 5 [1328], (Nguyên Trí Hoà năm thứ 1, từ tháng 9 trở đi là Văn Tông Đồ Thiếp Mục Nhĩ năm Đại Lịch thứ 1). Mùa xuân, tháng 3, giết Quốc phụ thượng tể Quốc Chẩn.  Bấy giờ, vua ở ngôi đã 15 năm, tuổi đã cao mà vẫn chưa lập thái tử. Cha hoàng hậu là Quốc Chẩn giữ ý định đợi hoàng hậu có con rồi sẽ lập. Cương Đông Văn Hiến hầu (không rõ tên) là con (có sách chép là em) của Tá Thánh thái sư Nhật Duật, muốn đánh đổ hoàng hậu để lập hoàng tử Vượng, mới đem 100 lạng vàng đút lót cho gia thần của Quốc Chẩn là Trần Phẫu, bảo nó vu cáo Quốc Chẩn âm mưu phản loạn. Vua tin là thực, giam Quốc Chẩn ở chùa Tư Phúc rồi đem việc ấy hỏi Thiếu bảo Trần Khắc Chung. Khắc Chung cùng cánh với Văn Hiến, lại cùng mẹ với Vượng, đều là người Giáp Sơn và đã từng làm thầy dạy Vượng, liền trả lời: “Bắt hổ thì dễ, thả hổ thì khó”.",
+    "Vua mới cấm tuyệt không cho Quốc Chẩn ăn uống, bắt phải tự tử. Hoàng hậy lấy áo tẩm nước cho Quốc Chẩn uống, uống xong thì chết. Bắt bớ đến hơn trăm người liên can. Mỗi khi xử án, bị can phần nhiều đều kêu oan.  Vài năm sau, gặp khi vợ cả vợ lẽ tên Phẫu ghen nhau, đem chuyện Văn Hiến đút vàng tâu lên vua. Phẫu bị hạ ngục. Ngục quan Lê Duy là người cương trực, xét xử ngay ngày hôm ấy. Tên Phẫu bị lăng trì, nhưng chưa kịp hành hình thì gia nô của Thiệu Võ (không rõ tên) là con của Quốc Chẩn đã ăn sống hết cả thịt của nó. Văn Hiến được miễn tội chết, bị giáng làm dân thường, xoá tên trong sổ [hoàng tộc].  Sử thần Ngô Sĩ Liên nói: Ngôi thái tử là gốc của nước, không thể không lập sớm. Phận chính đích không thể để chi thứ phạm bừa. Vua ở ngôi đã lâu, con thứ đã lớn rồi  mà con chính đích chưa sinh, thì làm thế nào? Tòng quyền là phải. Đợi con đích là chấp chính [Chú giải], lập con thứ là tòng quyền. Đến khi con đích sinh ra, lớn lên, thì gia phong cho con thứ tước vương, còn ngôi thái tử trả về con đích, ai bảo là chẳng nên?.  Có người hỏi rằng: “Lỡ có chuyện không lành, vua cha mất trước thì nguy lắm”.  Xin thưa: Hãy chămchú vào lời dạy thường ngày, nhận rõ lấy những lời trong di chiếu, chọn người bề tôi xã tắc, uỷ cho việc gửi gắm con côi, thì không có lo gì. Huống chi Minh Tông chính mình ở vào cảnh ấy rồi, tất nhiên có thể xử trí được ổn thoả. Quốc Chẩn là người cố chấp không linh hoạtt, để cho kẻ gian thần thừa dịp gieo vạ, đáng thương thay!.  Kinh dịch có câu: “Xét xem có chỗ sáng tỏ thông suốt mà thi hành điển lễ”. Quốc Chẩn có lẽ chưa nghe bao giờ! Nhưng mối oan của ôn không thể không làm cho rõ.  Còn như Trần Khắc Chung cũng là nhân vật của một thời, vua trao cho hắn chức vị sư bảo [Chú giải], và đem việc nước hỏi hắn, đáng lẽ phải hết lòng trung khuyên can, để cho vua mình trở thành Nghiêu Thuấn mới phải. Thế mà lại vào hùa với kẻ quyền quý, làm hại người ngay thẳng, đi theo bọn gian tà, đẩy người lành tới nỗi oan khiên, hãm đức vua vào việc làm tội lỗi. Việc ấy mà nhẫn tâm làm được, thì còn việc gì mà không nhẫn tâm làm nữa? Sau lại xui vua cầu công đi đánh Chiêm Thành, thì cái thói nịnh hót lại lộ ra nữa. Cho nên, bậc làm vua khi dùng người hiền, phải xét kỹ họ, là bởi sợ rằng có đứa tiểu nhân như bọn Khắc Chung có thể lọt vào trong đó vậy.  Lập hoàng tử Vượng làm Đông cung thái tử; phong con thứ là Nguyên Trác làm Cung Tĩnh Đại Vương.  Kỷ Tỵ, [Khai Thái] năm thứ 6 [1329], (từ tháng 2 trở đi là Khai Hựu năm thứ 1, Nguyên Đại Lịch năm thứ 2). Mùa xuân, tháng 2, ngày mồng 7, sách phong Đông cung thái tử Vượng làm Hoàng thái tử.  Ngày 15, vua nhường ngôi, Vượng lên ngôi hoàng đế, đổi niên hiệu là Khai Hựu năm thứ 1. Đại xá. (Vua tự) xưng là Triết Hoàng, Tôn Thượng hoàng là Chương Nghiêu Văn Triết Thái Thượng Hoàng Đế. Tôn Lệ Thánh hoàng hậu làm Hiến Từ thái thượng hoàng hậu (Hiến có sách chép là Huệ). Quần thần dâng tôn hiệu là Thể Nguyên Ngự Cực Duệ Thánh Chí Hiếu Hoàng Đế.  Rước thượng hoàng về ở hành cung Thiên Trường. Các hoàng tử chầu hầu.  Thượng hoàng thường hay bàn đến các nhân vật của bản triều. Thái bảo Uy Túc Văn Bích nói:  “Xét bàn nhân vật để dạy hoàng tử, chỉ nên nhắc tới người thiện, còn kẻ ác hãy bỏ chớ bàn đến, sợ các hoàng tử nghe được, có thể sẽ có người bắt chước”.  Thượng hoàng nói:  “Thiện ác đều phải nêu để đối chiếu, không thể bỏ một bên nào. Nếu con ta quả là hiền, thì nghe điều thiện tất phải theo mà học tập, nghe điều ác tất phải ghét mà tránh xa; thiện, ác đều có thể làm gương được cả. Nếu (con ta) không hiền, thì đợi gì thấy kẻ ác rồi mới làm điều ác? Như Thái Khang [Chú giải] thất đức, là bởi các vua trước chơi bời mà bắt chước hay sao? Tuỳ Dưỡng Đế [Chú giải] luôn mồm nói đến Nghiêu Thuấn, nhưng mọi việc làm của ông ta thì lại như Kiệt, Trụ, có phải là ông hay sao”.  Uy Túc cúi đầu nhận là phải.  Lại một hôm, [thượng hoàng] mời Huệ Túc Vương vào tẩm điện, bảo ông ngồi. Thượng hoàng đang ăn chay. Huệ Túc Vương vốn bài xích Phật Lão, nhân nói:  “Thần không biết ăn chay thì có ích lợi gì?”.  Thượng hoàng đoán biết ý ông, liền dụ rằng:  “Ông cha ta ngày xưa thường ăn cơm chay, cho nên ta bắt chước đó thôi, còn ích lợi gì thì ta không biết”.  Huệ Túc im lặng rồi lui ra.  Phong Tá thánh thái sư Nhật Duật làm Đại Vương.  Mùa đông, Thượng hoàng đi tuần thú đạo Đà Giang, đích thân đi đánh man Ngưu Hống, sai Thiêm tri Nguyễn Trung Ngạn đi theo để biên soạn thực lục.  Trước đó, thời Nhân Tông, Ngưu Hống cùng Đạo Mật vào chầu, cho trở về. Đến nay, chúng làm phản, thả sức cướp bóc; đất cõi Đà Giang về tay chúng cả [Chú giải] lại mưu cướp nhà Hoài Trung. Thượng hoàng quyết định thân chinh. Trần Khắc Chung can rằng:  “Đà Giang vốn có tiếng là đất lam chướng, lại nhiều ghềnh thác chảy xiết, không lợi cho việc hành quân. Chiêm Thành không có lam chướng, khí độc, vả lại đế vương đời trước thân chinh, nhiều lần bắt được chúa nó. Chi bằng bỏ Ngưu Hống đấy mà đánh ChiêmThành là hơn. Thượng hoàng nói:  “Trẫm là cha mẹ dân, nếu sinh dân mắc vào cảnh lầm than thì phải cứu gấp, chả lẽ đi so đo khó dễ lợi hại hay sao?”. Khắc Chung lạy tạ tâu rằng:  “Lòng thánh che chở, nuôi dưỡng rộng khắp, không phải là điều mà trí ngu tối của thần có thể nghĩ tới được”.  Trước đây, khi Thượng hoàng sắp đi đánh Ngưu Hống, người Chiêm Chiêu đế cửa khuyết dâng thư, đinh ninh rằng sẽ xin đem cả trại ra hàng, nên đã khắc phù [Chú giải] làm tin. Thượng hoàng đang muốn lên trên thành trại của họ, bắt chước chuyện vua Hán Vũ Đế lên đài của chúa Hung Nô ngày xưa. Đến khi thân chinh, sai Chiêm Nghĩa tiến sang để tiếp ứng quân nhà vua và dặn rằng:  “Trại Chiêm Chiêu đã ước hẹn xin hàng, phải đợi quân ta tới, không được hành động liều”.  Thượng hoàng đến Mường Việt [Chú giải], đóng quân lại, ban tên [cho đất ấy Chiêu Nghĩa hầu tới Chiêm Chiêu, muốn tâng công, tấn công trại, bị thua. Tuyên uy tướng quân Vũ Tư Hoằng liều sức chiến đấu, chết tại trận. Thượng hoàng nghe tin nói: “Đã lỡ rồi!”.  Song chiến dịch này, Thượng hoàng đích thân chỉ huy, hiệu lệnh nghiêm minh, uy thanh vang dội, Ai Lao nghe tiếng chạy tan.  Khi về đến sông Bạch Hạc, giữa sông có đá ngầm dọc theo dòng chảy. Thuyền đi thường bị chạm phải hay mắc cạn. Nghe nói thần sông ấy là Phụ Vũ Đại Vương. Thượng hoàng khấn thầm: “Nếu thuyền ngự đi được an toàn thì sẽ khen thưởng”.  Sau này Hưng Hiếu Vương đi đánh man Đà Giang, đỗ thuyền trên sông Bạch Hạc, đêm thấy thần báo mộng rằng: “Năm trước vua có lệnh khen thưởng mà đến nay vẫn chưa thấy gì”.  Hưng Hiếu Vương về tâu lại, Thượng hoàng bèn phong thêm cho hai chữ: Quỷ thần thiêng liêng, ứng nghiệm, quả không sai là ngoa vậy.  Lấy Vũ Nghiêu Tá làm Nhập nội hành khiển Môn hạ hữu ty lang trung.  Nghiêu Tá (người Hồng Châu) với em là Nông, đều đỗ cùng một khoa hồi Thượng hoàng còn ở ngôi vua. Anh em đều nổi tiếng văn học, Nghiêu Tá làm Hành khiển đồng tri Nội mật viện sự. Đến nay, trao cho chức này."
+  ]
+}

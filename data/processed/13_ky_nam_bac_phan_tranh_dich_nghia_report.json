@@ -1,0 +1,16 @@
+{
+  "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+  "lang": "vi",
+  "variant": "dich_nghia",
+  "input_path": "data/raw/dvsktt/ngoai_ky_toan_thu/13_ky_nam_bac_phan_tranh.json",
+  "total_loaded": 2,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 2,
+  "total_footnotes_extracted": 15,
+  "unique_rare_cjk_count": 0,
+  "unique_rare_cjk_sample": [],
+  "pua_char_count": 0,
+  "pua_unique_count": 0,
+  "pua_unique_sample": []
+}

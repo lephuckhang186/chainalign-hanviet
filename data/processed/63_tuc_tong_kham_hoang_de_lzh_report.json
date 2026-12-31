@@ -1,0 +1,27 @@
+{
+  "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ban_ky_thuc_luc/63_tuc_tong_kham_hoang_de.json",
+  "total_loaded": 39,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 39,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 6,
+  "unique_rare_cjk_sample": [
+    "㫖",
+    "䘮",
+    "䦕",
+    "𭁈",
+    "𭓇",
+    "𭛁"
+  ],
+  "pua_char_count": 5,
+  "pua_unique_count": 3,
+  "pua_unique_sample": [
+    "U+F060C",
+    "U+F0C47",
+    "U+F0C51"
+  ]
+}

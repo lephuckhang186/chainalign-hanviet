@@ -1,0 +1,16 @@
+{
+  "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
+  "lang": "vi",
+  "variant": "dich_nghia",
+  "input_path": "data/raw/dvsktt/ban_ky_thuc_luc/66_chieu_tong_than_hoang_de.json",
+  "total_loaded": 9,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 9,
+  "total_footnotes_extracted": 74,
+  "unique_rare_cjk_count": 0,
+  "unique_rare_cjk_sample": [],
+  "pua_char_count": 0,
+  "pua_unique_count": 0,
+  "pua_unique_sample": []
+}

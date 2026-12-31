@@ -1,0 +1,25 @@
+{
+  "doc_id": "dvsktt_24_ky_nha_dinh",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ban_ky_toan_thu/24_ky_nha_dinh.json",
+  "total_loaded": 108,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 108,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 8,
+  "unique_rare_cjk_sample": [
+    "㨗",
+    "㨿",
+    "䦕",
+    "䧺",
+    "𡸈",
+    "𦤶",
+    "𱏺",
+    "𱽐"
+  ],
+  "pua_char_count": 0,
+  "pua_unique_count": 0,
+  "pua_unique_sample": []
+}

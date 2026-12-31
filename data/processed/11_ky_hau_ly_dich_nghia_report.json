@@ -1,0 +1,16 @@
+{
+  "doc_id": "dvsktt_11_ky_hau_ly",
+  "lang": "vi",
+  "variant": "dich_nghia",
+  "input_path": "data/raw/dvsktt/ngoai_ky_toan_thu/11_ky_hau_ly.json",
+  "total_loaded": 4,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 4,
+  "total_footnotes_extracted": 7,
+  "unique_rare_cjk_count": 0,
+  "unique_rare_cjk_sample": [],
+  "pua_char_count": 0,
+  "pua_unique_count": 0,
+  "pua_unique_sample": []
+}

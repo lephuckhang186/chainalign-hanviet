@@ -1,0 +1,16 @@
+{
+  "doc_id": "dvsktt_8_ky_thuoc_ngo_tan_tong_te",
+  "lang": "vi",
+  "variant": "dich_nghia",
+  "input_path": "data/raw/dvsktt/ngoai_ky_toan_thu/8_ky_thuoc_ngo_tan_tong_te.json",
+  "total_loaded": 7,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 7,
+  "total_footnotes_extracted": 61,
+  "unique_rare_cjk_count": 0,
+  "unique_rare_cjk_sample": [],
+  "pua_char_count": 0,
+  "pua_unique_count": 0,
+  "pua_unique_sample": []
+}

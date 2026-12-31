@@ -1,0 +1,1252 @@
+{
+  "doc_id": "dvsktt_9_ky_tien_ly",
+  "N_source_sentences": 61,
+  "M_target_sentences": 63,
+  "total_src_chars": 930,
+  "total_tgt_chars": 5214,
+  "corpus_char_ratio_r": 0.1784,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "右属于吳晋宋齊梁起丁未終庚申共三百十四年",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000001",
+      "prov_raw_locator": "seg:1([14b*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "前李紀",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000002",
+      "prov_raw_locator": "seg:2([14b*3*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "前李南帝",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000003",
+      "prov_raw_locator": "seg:3([14b*4*1])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "在位七年",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000004",
+      "prov_raw_locator": "seg:4([14b*4*5])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝志在滅賊救民不幸遭陳霸先侵伐飲恨而没",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000005",
+      "prov_raw_locator": "seg:5([14b*5*1])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "惜夫",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000006",
+      "prov_raw_locator": "seg:6([14b*5*20])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝姓李諱賁龍興太平人也",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000007",
+      "prov_raw_locator": "seg:7([14b*6*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其先北人西漢末苦於征伐避居土七世遂爲南人",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000008",
+      "prov_raw_locator": "seg:8([14b*6*12])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "有文武才初仕梁遭亂歸太平",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000009",
+      "prov_raw_locator": "seg:9([14b*8*1])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時守令暴刻林邑寇邊帝起兵攻逐之稱爲南帝國號萬春都龍邊",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000010",
+      "prov_raw_locator": "seg:10([14b*8*13]+[15a*1*1])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辛酉元年梁七年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000011",
+      "prov_raw_locator": "seg:11([15a*2*1])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大同交州刺史武林侯蕭諮以刻暴失眾心",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000012",
+      "prov_raw_locator": "seg:12([15a*2*8])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝世家豪右天資奇才仕不得志",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000013",
+      "prov_raw_locator": "seg:13([15a*3*4])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又有并韶者富於詞藻詣繏求官",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000014",
+      "prov_raw_locator": "seg:14([15a*3*17])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "梁吏部尙書蔡樽以并姓無前賢除廣陽門郎",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000015",
+      "prov_raw_locator": "seg:15([15a*4*11])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "韶耻之還鄕里從帝謀起兵",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000016",
+      "prov_raw_locator": "seg:16([15a*5*10])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝時監九德州因連結數州豪傑惧響應",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000017",
+      "prov_raw_locator": "seg:17([15a*6*2])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "有朱鳶酋長趙肅者服帝才德首率眾歸焉",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000018",
+      "prov_raw_locator": "seg:18([15a*6*18])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "諮覺之賄輸于帝奔還廣州",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000019",
+      "prov_raw_locator": "seg:19([15a*7*16])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝出據州城即龍編也",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000020",
+      "prov_raw_locator": "seg:20([15a*8*8])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "壬戌二年梁大同八年",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000021",
+      "prov_raw_locator": "seg:21([15a*9*1])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十二月梁帝命孫冋盧子䧺來侵",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000022",
+      "prov_raw_locator": "seg:22([15a*9*10]+[15b*1*1])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冏以春瘴方起請待秋時",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000023",
+      "prov_raw_locator": "seg:23([15b*1*3])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "廣州刺史新喻侯瑍不許武林侯諮趣之",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000024",
+      "prov_raw_locator": "seg:24([15b*1*13])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "子䧺等到合浦死者十六七眾潰而歸",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000025",
+      "prov_raw_locator": "seg:25([15b*2*10])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "諮誣奏冏及子䧺追遛皆賜死",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000026",
+      "prov_raw_locator": "seg:26([15b*3*6])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "癸亥三年梁大同九年",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000027",
+      "prov_raw_locator": "seg:27([15b*4*1])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏四月林邑王寇日南帝命其將范脩擊破之于九德",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000028",
+      "prov_raw_locator": "seg:28([15b*4*10])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "甲子天德元年梁大同十年",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000029",
+      "prov_raw_locator": "seg:29([15b*6*1])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春正月帝因勝敵自稱南越帝即位建元置百官建國號曰萬春望社稷至萬世也",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000030",
+      "prov_raw_locator": "seg:30([15b*6*12])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "起萬壽殿以爲朝會之所",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000031",
+      "prov_raw_locator": "seg:31([15b*8*4])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以趙肅爲太傅并韶范脩等並拜將相官",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000032",
+      "prov_raw_locator": "seg:32([15b*8*14])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乙丑二年梁大同十一年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000033",
+      "prov_raw_locator": "seg:33([16a*1*1])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏六月梁以楊㬓純招反又七妙反爲交州刺史陳霸先爲司馬將兵來侵命定州刺史蕭勃會㬓於江西",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000034",
+      "prov_raw_locator": "seg:34([16a*1*11])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "勃知士卒憚遠役因詭説留㬓",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000035",
+      "prov_raw_locator": "seg:35([16a*3*8])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "㬓集諸將問計",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000036",
+      "prov_raw_locator": "seg:36([16a*4*1])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "覇先曰交州叛换罪由宗室遂使溷亂數州逋誅累歲",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000037",
+      "prov_raw_locator": "seg:37([16a*4*7])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "定州欲偷安目前不顧𡐡計",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000038",
+      "prov_raw_locator": "seg:38([16a*5*9])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "節下奉辞伐罪當死生以之𡸈可逗瀏不進長寇沮眾乎",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000039",
+      "prov_raw_locator": "seg:39([16a*6*1])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "遂勒眾先發𭛁以覇先爲前鋒",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000040",
+      "prov_raw_locator": "seg:40([16a*7*4])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至州帝率眾三萬拒之敗於朱鳶又敗於蘇歷江口帝奔嘉寧城",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000041",
+      "prov_raw_locator": "seg:41([16a*7*16])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "梁兵追圍之",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000042",
+      "prov_raw_locator": "seg:42([16a*9*3])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丙寅三年梁中大同元年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000043",
+      "prov_raw_locator": "seg:43([16b*1*1])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春正月覇先等克嘉寧城",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000044",
+      "prov_raw_locator": "seg:44([16b*1*11])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝入新昌獠中",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000045",
+      "prov_raw_locator": "seg:45([16b*1*21])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "梁兵遂屯嘉寧江口",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000046",
+      "prov_raw_locator": "seg:46([16b*2*5])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋八月帝復率二萬自獠中率屯典澈湖大造舟艦充塞湖中",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000047",
+      "prov_raw_locator": "seg:47([16b*2*13])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "梁兵憚之頓湖口不敢進",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000048",
+      "prov_raw_locator": "seg:48([16b*3*18])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "覇先謂諸將曰我師已老將士疲勞且孤軍無援入人心腹若一戰不利𡸈望生全",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000049",
+      "prov_raw_locator": "seg:49([16b*4*9])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "今藉其屢敗人情未固夷獠烏合易爲摧殄正當共出百死决力取之無故停留時事去矣",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000050",
+      "prov_raw_locator": "seg:50([16b*6*3])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "諸將皆默然莫應",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000051",
+      "prov_raw_locator": "seg:51([16b*7*19])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是夜江水暴漲七尺注湖中",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000052",
+      "prov_raw_locator": "seg:52([16b*8*7])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "覇先勒所部兵隨流水先進",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000053",
+      "prov_raw_locator": "seg:53([16b*8*18])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "梁眾皷譟而前",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000054",
+      "prov_raw_locator": "seg:54([16b*9*10])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝素不爲備因大潰退保屈獠洞中治兵欲復戰委大將趙光復守國調兵擊覇先",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000055",
+      "prov_raw_locator": "seg:55([16b*9*16]+[17a*1*1])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁卯四年梁太清元年",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000056",
+      "prov_raw_locator": "seg:56([17a*3*1])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春正月朔日食",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000057",
+      "prov_raw_locator": "seg:57([17a*3*10])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "趙光復與陳覇先將持未决勝負",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000058",
+      "prov_raw_locator": "seg:58([17a*3*17])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "而覇先軍甚盛光復度不能之乃退保夜澤其澤在朱鳶周廻不知里數草木榛莽叢薄交蔽中有基地可居四靣泥淖沮洳人馬難行惟用獨木小舟篙行於水草之上乃可到",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000059",
+      "prov_raw_locator": "seg:59([17a*4*8])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然非諳識岐路則迷不知處誤墮水中爲虫蛇所傷死",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000060",
+      "prov_raw_locator": "seg:60([17a*7*19])"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "光復諳得脉絡率二萬餘人屯澤中址晝則泯",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_lzh_original_000061",
+      "prov_raw_locator": "seg:61([17a*9*2])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trở lên thuộc Ngô, Tấn, Tống, Tề, Lương, từ năm Đinh Mùi đến năm Canh Thân, cộng 314 năm [227-540].",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KỶ NHÀ TIỀN LÝ.",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "TIỀN LÝ NAM ĐẾ.",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở ngôi 7 năm [541-547].",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua có chí diệt giặc cứu dân, không may bị Trần Bá Tiên sang đánh chiếm, nuốt hận mà chết.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiếc thay!",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua họ Lý, tên huý là Bí {135, người Thái Bình [phủ] Long Hưng {136.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tổ tiên là người Bắc, cuối thời Tây Hán khổ về việc đánh dẹp, mới tránh sang ở đất phương Nam, được 7 đời thì thành người Nam.",
+      "char_len": 126,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua có tài văn võ, trước làm quan với nhà Lương, gặp loạn, trở về Thái Bình.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ bọn thú lệnh tàn bạo hà khắc, Lâm Ấp cướp phá ngoài biên, vua dấy binh đánh đuổi được, xưng là Nam Đế, đặt quốc hiệu là Vạn Xuân, đóng đô ở Long Biên {137}.",
+      "char_len": 164,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tân Dậu, năm thứ 1, (Lương Đại Đồng năm thứ 7).",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thứ sử Giao Châu là Vũ Lâm hầu Tiêu Tư, vì hà khắc tàn bạo, mất lòng người.",
+      "char_len": 75,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua vốn con nhà hào trưởng, thiên tư lỗi lạc, làm quan không được vừa ý.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại có người là Tinh Thiều giỏi từ chương từng đến [kinh đô nhà Lương] xin được chọn làm quan.",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thượng thư bộ Lại nhà Lương là Sái Tôn cho rằng họ Tinh trước không có ai hiển đạt, nên chỉ bổ cho chức Quảng Dương môn lang.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiều lấy làm nhục, trở về làng, theo vua mưu việc dấy binh.",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua bấy giờ làm chức Giám quân ở châu Cửu Đức {138, nhân liên kết với hào kiệt mấy châu, đều hưởng ứng.",
+      "char_len": 103,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có Triệu Túc tù trưởng ở Chu Diên {139 phục tài đức của vua, bèn dẫn đầu đem quân theo về.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiêu Tư biết việc, đem của đến hối lộ cho vua, rồi chạy về Quảng Châu.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua ra chiếm giữ châu thành (tức là Long Biên).",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhâm Tuất, năm thứ 2, (Lương Đại Đồng năm thứ 8).",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 12, vua Lương sai Tôn Quýnh, Lư Tử Hùng sang xâm chiếm.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quýnh lấy cớ là chướng khí mùa xuân đương bốc, xin đợi đến mùa thu.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ Thứ sử Quảng Châu là Tân Dụ hầu Hoán {140 không cho, Vũ Lâm hầu cũng thúc giục.",
+      "char_len": 87,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn Tử Hùng đi đến Hợp Phố, 10 phần chết đến 6, 7 phần, quân tan rã mà về.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiêu Tư tâu vu [với vua Lương] rằng Quýnh và Tử Hùng dùng dằng không chịu đi, đều bị buộc phải tự tử.",
+      "char_len": 101,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Hợi, năm thứ 3, (Lương Đại Đồng năm thứ 9).",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 4, vua Lâm Ấp cướp quận Nhật Nam, vua sai tướng là Phạm Tu đánh tan ở Cửu Đức.",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáp Tý [Thiên Đức] năm thứ 1, (Lương Đại Đồng năm thứ 10).",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, vua nhân thắng giặc, tự xưng là Nam Việt Đế, lên ngôi, đặt niên hiệu, lập trăm quan, dựng quốc hiệu là Vạn Xuân, ý mong cho xã tắc truyền đến muôn đời vậy.",
+      "char_len": 178,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dựng điện Vạn Thọ làm nơi triều hội.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Triệu Túc làm Thái Phó, bọn Tinh Thiều, Phạm Tu đều làm tướng văn, tướng võ.",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ất Sửu [Thiên Đức] năm thứ 2, (Lương Đại Đồng năm thứ 11).",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 6, nhà Lương cho Dương Thiêu {141 làm Thứ sử Giao Châu, Trần Bá Tiên làm Tư mã, đem quân sang xâm, sai Thứ sử Định Châu là Tiêu Bột hội với bọn Thiêu ở Giang Tây {142.",
+      "char_len": 181,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bột biết các quân lính sợ đi đánh xa, nhân đó nói dối để giữ Thiêu ở lại.",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiêu học các tướng để hỏi kế.",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bá Tiên nói: \"Giao Châu làm phản, tội do người tông thất {143 để mấy châu hỗn loạn, trốn tội đã nhiều năm nay.",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "[Thứ sử] Định Châu chỉ muốn trộm yên trước mắt, không nghĩ đến kế lớn.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiết hạ {144 vâng chiếu đi đánh kẻ có tội, phải nên liều sống chết, há nên dùng dằng không tiến để nuôi cho thế giặc thêm mạnh mà làm ngăn trở quân mình hay sao?\"",
+      "char_len": 162,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rồi Bá Tiên đem quân đi trước, Thiêu cho Bá Tiên làm tiên phong.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi [quân của Bá Tiên] đến Giao Châu, vua đem 3 vạn quân ra chống cự, bị thua ở Chu Diên, lại thua ở cửa sông Tô Lịch, vua chạy về thành Gia Ninh {145.",
+      "char_len": 151,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân Lương đuổi theo vây đánh.",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bính Dần [Thiên Đức] năm thứ 3, (Lương Đại Đồng năm thứ 1).",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, bọn Bá Tiên đánh lấy được thành Gia Ninh.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua chạy vào đất người Lạo ở Tân Xương.",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân Lương đóng ở cửa sông Gia Ninh.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 8, vua lại đem 2 vạn quân từ trong đất Lạo ra đóng ở hồ Điển Triệt {146, đóng nhiều thuyền đậu chật cả mặt hồ.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân Lương sợ, cứ đóng lại ở cửa hồ không dám tiến vào.",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trần Bá Tiên bảo các tướng rằng: \"Quân ta ở đây đã lâu, tướng sĩ mỏi mệt, vả lại thế cô không có tiếp viện.",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiến sâu vào trong lòng [nước] người, nếu một đánh mà không thắng, thì đừng mong sống sót.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay nhân lúc bọ họ vừa thua luôn mấy trận, lòng người chưa vững, mà người Di Lạo ô hợp, dễ đánh giết, chính nên cùng ra tay liều chết, cố sức đánh lấy, không có cớ gì mà dừng lại thì lỡ mất thời cơ\".",
+      "char_len": 199,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các tướng đều im lặng, không ai hưởng ứng.",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đêm hôm ấy nước sông lên mạnh, dâng cao 7 thước, tràn đổ vào hồ.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bá Tiên đem quân bản bộ theo dòng nước tiến trước vào.",
+      "char_len": 54,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân Lương đánh trống reo hò mà tiến.",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua vốn không phòng bị, vì thế quân vỡ, phải lui giữ ở trong động Khuất Lạo {147 để sửa binh đánh lại, uỷ cho đại tướng là Triệu Quang Phục giữ việc nước, điều quân đi đánh Bá Tiên.",
+      "char_len": 181,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Mão [Thiên Đức] năm thứ 4, (Lương Thái Thanh năm thứ 1).",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, ngày mồng 1, nhật thực.",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Triệu Quang Phục cầm cự với Trần Bá Tiên, chưa phân thắng bại.",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng quân của Bá Tiên rất đông, Quang Phục liệu thế không chống nổi bèn lui về giữ đầm Dạ Trạch {148.",
+      "char_len": 102,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đầm này ở huyện Chu Diên, chu vi không biết bao nhiêu dặm, cỏ cây um tùm, bụi rậm che kín, ở giữa có nền đất cao có thể ở được, bốn mặt bùn lầy, người ngựa khó đi, chỉ có thể dùng thuyền độc mộc nhỏ chống sào đi lướt trên cỏ nước mới có thể đến được.",
+      "char_len": 250,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng nếu không quen biết đường lối thì lạc không biết là đâu, lỡ rơi xuống nước liền bị rắn độc cắn chết.",
+      "char_len": 106,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_9_ky_tien_ly",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quang Phục thuộc rõ đường đi lối lại, đem hơn 2 vạn người vào đóng ở nền đất trong đầm, ban ngày",
+      "char_len": 96,
+      "parent_segment_id": "dvsktt_9_ky_tien_ly_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    }
+  ]
+}

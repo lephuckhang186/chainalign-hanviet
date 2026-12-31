@@ -1,0 +1,136 @@
+{
+  "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+  "slug": "4-Ky-thuoc-Tay-Han",
+  "title": "Kỷ Thuộc Tây Hán",
+  "page_title": "Kỷ Thuộc Tây Hán [ 2 trang ]",
+  "hierarchy": [
+    "Ngoại kỷ toàn thư"
+  ],
+  "section": "Ngoại kỷ toàn thư",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/4-Ky-thuoc-Tay-Han?uiLang=vn",
+  "total_pages_crawled": 2,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "1a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/4_ky_thuoc_tay_han_pages/page_000.html",
+      "raw_html_sha256": "695e04b8e83cece6f86cf133e1b81fab24f39cd44fb89d60b5c1675be4587c92"
+    },
+    {
+      "curPg": "1",
+      "page_label": "1b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/4_ky_thuoc_tay_han_pages/page_001.html",
+      "raw_html_sha256": "aa8779ca13503f207a4584b33aaf36a52c5315d1def8a33fd95c044dbc52447c"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "大越史記外紀全書卷之三",
+      "folio_ref": "[1a*1*1]",
+      "phien_am_raw": "Đại Việt Sử Ký Ngoại Kỷ Toàn Thư Quyển Chi Tam."
+    },
+    {
+      "lzh_raw": "屬西漢紀",
+      "folio_ref": "[1a*2*1]",
+      "phien_am_raw": "Thuộc Tây Hán KỶ."
+    },
+    {
+      "lzh_raw": "辛未漢元封元年",
+      "folio_ref": "[1a*3*1]",
+      "phien_am_raw": "Tân Mùi [Hán Nguyên Phong nguyên niên]."
+    },
+    {
+      "lzh_raw": "我越既属于漢漢以石戴爲九郡太守漢制以州領郡除珠崖耳皆在海中餘七郡属交州戴爲州太守西漢守任治所在龍淵即龍編東漢在麋冷即安朗及戴卒漢昭帝以周章代之",
+      "folio_ref": "[1a*3*8]",
+      "phien_am_raw": "Ngã Việt ký thuộc vu Hán, Hán dĩ Thạch Đái vi cửu quận Thái Thú [Hán chế dĩ châu lãnh quận, trừ Châu Nhai Nhĩ giai tại hải trung, dư thất quận thuộc Giao Châu, Đái vi châu Thái thú. Tây Hán thú nhiệm trị sở tại Long Uyên tức Long Biên, Đông Hán tại Mê Linh tức Yên Lãng], Cập Đái tốt, Hán Chiêu Đế dĩ Chu Chương đại chi."
+    },
+    {
+      "lzh_raw": "至王莽末交州牧鄧讓及諸郡閉境自守漢將岑彭素厚善讓與讓書陳漢家威德",
+      "folio_ref": "[1a*5*22]",
+      "phien_am_raw": "Chí Vương Mãng mạt, Giao Châu mục Đặng Nhượng cập chư quận bế cảnh tự thủ, Hán tướng Sầm Bành tố hậu thiện Nhượng, dữ Nhượng thư trần Hán gia uy đức."
+    },
+    {
+      "lzh_raw": "於是率交趾太守錫光及諸郡太守杜穆等遣使貢献于漢",
+      "folio_ref": "[1a*7*11]",
+      "phien_am_raw": "Ư thị suất Giao Chỉ Thái thú Tích Quang cập chư quận Thái thú Đỗ Mục đẳng khiển sử cống hiến vu Hán."
+    },
+    {
+      "lzh_raw": "漢悉封爲列侯",
+      "folio_ref": "[1a*8*15]",
+      "phien_am_raw": "Hán tất phong vi liệt hầu."
+    },
+    {
+      "lzh_raw": "當時漢光武建武五年己丑也",
+      "folio_ref": "[1a*9*2]",
+      "phien_am_raw": "Đương thời Hán Quang Vũ Kiến Vũ Ngũ niên Kỷ Sửu dã."
+    },
+    {
+      "lzh_raw": "錫光漢中人在交止敎民以禮義",
+      "folio_ref": "[1a*9*14]+[1b*1*1]",
+      "phien_am_raw": "Tích Quang Hán Trung nhân, tại Giao Chỉ, giáo dân dĩ lễ nghĩa."
+    },
+    {
+      "lzh_raw": "復以任延爲九真太守",
+      "folio_ref": "[1b*1*8]",
+      "phien_am_raw": "Phục dĩ Nhâm Diên vi Cửu Chân Thái thú."
+    },
+    {
+      "lzh_raw": "延宛人",
+      "folio_ref": "[1b*1*17]",
+      "phien_am_raw": "Diên Uyển nhân."
+    },
+    {
+      "lzh_raw": "九真俗以漁獵爲業不事耕種",
+      "folio_ref": "[1b*2*1]",
+      "phien_am_raw": "Cửu Chân tục dĩ ngư liệp vi nghiệp, bất sự canh chủng."
+    },
+    {
+      "lzh_raw": "延乃敎民墾闢歲歲耕種百姓充給",
+      "folio_ref": "[1b*2*13]",
+      "phien_am_raw": "Diên nãi giáo dân khẩn tịch tuế tuế canh chủng, bách tính sung cấp."
+    },
+    {
+      "lzh_raw": "貧民無聘禮者延令長吏以下省俸祿以賑助之同時娶者二千人",
+      "folio_ref": "[1b*3*8]",
+      "phien_am_raw": "Bần dân vô sính lễ giả, Diên lệnh trưởng lại dĩ hạ tỉnh bổng lộc dĩ chẩn trợ chi, đồng thời thú giả nhị thiên nhân."
+    },
+    {
+      "lzh_raw": "視事四年召還",
+      "folio_ref": "[1b*4*15]",
+      "phien_am_raw": "Thị sự tứ niên triệu hoàn."
+    },
+    {
+      "lzh_raw": "九真人爲之立祠",
+      "folio_ref": "[1b*5*2]",
+      "phien_am_raw": "Cửu Chân nhân vị chi lập từ."
+    },
+    {
+      "lzh_raw": "其生子置名皆曰任焉",
+      "folio_ref": "[1b*5*9]",
+      "phien_am_raw": "Kì sinh tử trí danh giai viết Nhâm yên."
+    },
+    {
+      "lzh_raw": "嶺南文風始二守焉",
+      "folio_ref": "[1b*5*18]",
+      "phien_am_raw": "Lĩnh Nam văn phong thuỷ nhị thú yên."
+    },
+    {
+      "lzh_raw": "己亥漢光武劉秀建武十五年",
+      "folio_ref": "[1b*7*1]",
+      "phien_am_raw": "Kỉ Hợi, [Hán Quang Vũ Lưu Tú, Kiến Vũ thập ngũ niên]."
+    },
+    {
+      "lzh_raw": "交趾太守蘇定爲政貪暴徵女王起兵攻之",
+      "folio_ref": "[1b*7*13]",
+      "phien_am_raw": "Giao Chỉ Thái thú Tô Định vi chính tham bạo, Trưng Nữ Vương khởi binh công chi."
+    },
+    {
+      "lzh_raw": "右属于漢自辛未至己亥凣一百四十九年",
+      "folio_ref": "[1b*9*1]",
+      "phien_am_raw": "Hữu thuộc vu Hán, tự Tân Mùi chí Kỷ Hợi, phàm nhất bách tứ thập cửu niên."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "KỶ THUỘC TÂY HÁN.  Nhà Hán cho Thạch Đái làm Thái Thú 9 quận. (Chế độ nhà Hán lấy châu lãnh quận, trừ hai quận Châu Nhai, Đạm Nhĩ đều ở giữa biển, còn 7 quận thuộc về Giao Châu, Đái làm châu Thái thú [Chú giải]. Thời Tây Hán, trị sở của Thái Thú đặt tại Long Uyên, tức là Long Biên, thời Đông Hán đặt tại Mê Linh tức là Yên Lăng [Chú giải]. Đến khi Đái chết, Hán Chiêu Đế lấy Chu Chương thay. Đến cuối đời Vương Mãng, châu mục Giao Châu là Đặng Nhượng cùng các quận đóng chặn bờ cõi để tự giữ. Tướng nhà Hán là Sầm Bành vốn quen thân với Nhượng, gửi thư cho Nhượng bày tỏ uy đức của nhà Hán. Thế rồi [Nhượng] bảo Thái thú Giao Chỉ là Tích Quang và Thái thú các quận là bọn Đỗ Mục sai sứ sang cống hiến nhà Hán. Nhà Hán đều phong cho những người ấy tước hầu. Bấy giờ là năm Kỷ Sửu thời Hán Quang Vũ năm Kiến Vũ thứ 5 [29]. Tích Quang người quận Hán Trung, khi ở Giao Chỉ, lấy lễ nghĩa dạy dân. Lại lấy Nhâm Diên làm Thái thú Cửu Chân. Diên là người Uyển [huyện]. Tục người Cửu Chân chỉ làm nghề đánh cá, đi săn, không biết cày cấy. Diên mới dạy dân khai khẩn ruộng đất, hàng năm cày trồng, trăm họ no đủ. Dân nghèo không có sính lễ cưới vợ, Diên bảo các trưởng lại trở xuống bớt bổng lộc ra để giúp đỡ, cùng một lúc lấy vợ có đến 2.000 người. Diên coi việc được 4 năm thì bị gọi về. Người Cửu Chân làm đền thờ. Những người đẻ con đều đặt tên là Nhâm. Phong tục văn minh của đất Lĩnh Nam bắt đầu từ hai thái thú ấy.  Kỷ Hợi, [39], (Hán Quang Vũ Lưu Tú, Kiến Vũ năm thứ 15) . Thái thú Giao Chỉ là Tô Định chính sự tham lam tàn bạo, Trưng Nữ Vương dấy binh đánh.  Trở lên là [kỷ] thuộc nhà Hán, từ năm Tân Mùi đến năm Kỷ Hợi, cộng 149 năm [110 TCN - 39]."
+  ]
+}

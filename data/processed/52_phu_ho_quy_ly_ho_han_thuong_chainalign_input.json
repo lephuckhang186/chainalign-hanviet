@@ -1,0 +1,1262 @@
+{
+  "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+  "N_source_sentences": 62,
+  "M_target_sentences": 63,
+  "total_src_chars": 1174,
+  "total_tgt_chars": 5808,
+  "corpus_char_ratio_r": 0.2021,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "官公同檢度修簿五年乃成",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000001",
+      "prov_raw_locator": "seg:1([33a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "無供結者取為田公少帝名𭴣順宗子也",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000002",
+      "prov_raw_locator": "seg:2([33a*1*12])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "在位二年季犛篡位廢為保寕大王",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000003",
+      "prov_raw_locator": "seg:3([33a*2*9])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "附胡季犛漢蒼季犛字理元自推其先祖胡興逸本浙江人五季後漢時來守演州",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000004",
+      "prov_raw_locator": "seg:4([33a*3*1])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其後家居本州之泡突鄕因為寨主至李時取月的公主生月端公主",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000005",
+      "prov_raw_locator": "seg:5([33a*4*3])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至十二代孫胡廉徒居清化大吏鄕為宣尉黎訓𱻊子",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000006",
+      "prov_raw_locator": "seg:6([33a*4*30])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "自此以黎為姓",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000007",
+      "prov_raw_locator": "seg:7([33a*5*17])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛其四世孫也",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000008",
+      "prov_raw_locator": "seg:8([33a*5*23])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陳藝宗時自祗侯四局正掌陞樞𡧸大使迁小司空進封司平章事累加輔政太師攝政欽德興烈大王國祖章皇遂移陳祚國號大󰔄復姓胡未踰年以位與其子漢蒼",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000009",
+      "prov_raw_locator": "seg:9([33a*5*30])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢蒼舊名火僣位六年餘",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000010",
+      "prov_raw_locator": "seg:10([33a*7*27])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後父子皆為明人所擄〇",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000011",
+      "prov_raw_locator": "seg:11([33a*8*3])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "舊以二胡紀年今黜而正之",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000012",
+      "prov_raw_locator": "seg:12([33a*8*13])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "己卯建新二年明太祖建文元年夏四月季犛逼令帝出",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000013",
+      "prov_raw_locator": "seg:13([33a*8*24])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "家奉道教居淡水村玉清觀𡧸使内寝學生阮謹隨行護視",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000014",
+      "prov_raw_locator": "seg:14([33b*1*1])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝問曰汝之侍我欲何為耶謹不忍言",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000015",
+      "prov_raw_locator": "seg:15([33b*2*6])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛作詩告謹曰元君不死汝當死之",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000016",
+      "prov_raw_locator": "seg:16([33b*3*3])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又作詩上元君曰前有庸暗君昏德及靈德何不早安排徒使劳人力謹遂進毒藥不死又進椰漿而斷食又不子",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000017",
+      "prov_raw_locator": "seg:17([33b*3*18])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至是令軍騎衛上将軍范可永縊之",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000018",
+      "prov_raw_locator": "seg:18([33b*6*8])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "塟安生陵廟號順宗〇",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000019",
+      "prov_raw_locator": "seg:19([33b*7*4])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太保陳沆上將軍陳渴真等謀誅季犛不克死之",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000020",
+      "prov_raw_locator": "seg:20([33b*7*13])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是日季犛會盟於頓山",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000021",
+      "prov_raw_locator": "seg:21([33b*8*14])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "渴真等已有誅之之意",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000022",
+      "prov_raw_locator": "seg:22([33b*9*5])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛坐渴真家樓以觀之比天子幸廟泊寺之例",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000023",
+      "prov_raw_locator": "seg:23([33b*9*14]+[34a*1*1])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "可永姪范祖𠬧及刺客范牛悉按劎欲進",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000024",
+      "prov_raw_locator": "seg:24([34a*1*15])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "渴真瞪目止之遂不果",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000025",
+      "prov_raw_locator": "seg:25([34a*2*13])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛心動而起衛士擁下樓",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000026",
+      "prov_raw_locator": "seg:26([34a*3*4])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "牛悉擲劎於地曰舉眾徒死耳",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000027",
+      "prov_raw_locator": "seg:27([34a*3*15])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "事覺宗室沆柱國日暾将軍陳渴真范可永行遣何德鄰梁元彪范翁善范牛悉等僚屬親戚凡三百七十餘人皆被殺没籍其家女人為婢男子自一歳以上或生瘞於地或沉於水",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000028",
+      "prov_raw_locator": "seg:28([34a*4*9])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "逮捕餘黨連年不絶",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000029",
+      "prov_raw_locator": "seg:29([34a*8*7])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "相識者但以目而不敢偶語",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000030",
+      "prov_raw_locator": "seg:30([34a*8*15])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "人家不容行人宿歇有宿歇者則吿鄰家公同審問帖子行李經由以為保証",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000031",
+      "prov_raw_locator": "seg:31([34a*9*8]+[34b*1*1])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "各社並置廵店日夜廵警",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000032",
+      "prov_raw_locator": "seg:32([34b*2*2])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "盟誓之禮自此不復行矣",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000033",
+      "prov_raw_locator": "seg:33([34b*2*12])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "渴真永寕縣何朗人三代為上?軍",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000034",
+      "prov_raw_locator": "seg:34([34b*3*4])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "世傳渴真臨刑時上頓山驚號三聲死踰三日靣猶生蠅蚋不敢集",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000035",
+      "prov_raw_locator": "seg:35([34b*3*18])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後或遇旱禱雨輙應",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000036",
+      "prov_raw_locator": "seg:36([34b*5*8])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "元彪宣光人",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000037",
+      "prov_raw_locator": "seg:37([34b*5*16])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先祖世充李朝撮通王兼父道",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000038",
+      "prov_raw_locator": "seg:38([34b*6*3])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "子文献桂並封侯",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000039",
+      "prov_raw_locator": "seg:39([34b*6*15])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "桂子孝抱以擊唆都功封冠服侯",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000040",
+      "prov_raw_locator": "seg:40([34b*7*4])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "孝抱生世則封勒順侯",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000041",
+      "prov_raw_locator": "seg:41([34b*7*17])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "世則生菊孫為觀察使",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000042",
+      "prov_raw_locator": "seg:42([34b*8*8])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "菊孫生元彪",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000043",
+      "prov_raw_locator": "seg:43([34b*8*17])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰季犛至是罪惡貫盈矣",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000044",
+      "prov_raw_locator": "seg:44([35a*1*1])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陳沆先期交懽将相矣",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000045",
+      "prov_raw_locator": "seg:45([35a*1*16])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "苟䏻臨機而斷聲以弑君之罪倂可永誅之則名正言順而事濟矣",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000046",
+      "prov_raw_locator": "seg:46([35a*2*8])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "惜其猶豫懾怯取敗也",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000047",
+      "prov_raw_locator": "seg:47([35a*3*17])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "六月季犛自稱國祖章皇服蒲黃色居仁壽宫依太子例出入用黃盖十二柄子漢蒼稱攝太傅居皇元殿之右",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000048",
+      "prov_raw_locator": "seg:48([35a*5*2])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "元澄為司徒",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000049",
+      "prov_raw_locator": "seg:49([35a*7*9])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "榜文曰奉攝政國祖章皇但稱予而未敢稱朕",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000050",
+      "prov_raw_locator": "seg:50([35a*7*14])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰楚公子圉未篡之前設服離衛蒲宫有前踞傲整居先露其氣以挫折於人人無或違然後無所忌憚而大肆其惡",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000051",
+      "prov_raw_locator": "seg:51([35a*9*1]+[35b*1*1])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "胡氏所為同出一?秋七月清化古滕人阮用甫上書其畧曰章皇何號蒲黃何色𥘾先帝顧托何季犛囚數日餘乃釋〇",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000052",
+      "prov_raw_locator": "seg:52([35b*2*17])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "八月盗阮汝盖竄鐵山偽造寳鈔行使",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000053",
+      "prov_raw_locator": "seg:53([35b*6*4])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "會順宗見弑渴真被殺遂招誘良民得眾萬餘徃來立石底江歷山沱江傘圓等處恣行侵掠州縣不能制〇",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000054",
+      "prov_raw_locator": "seg:54([35b*7*1])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "九月移杲田罪人就清化湘没社〇",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000055",
+      "prov_raw_locator": "seg:55([35b*9*7]+[36a*1*1])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "令陳寗督清化府人樹刺竹於城西邊",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000056",
+      "prov_raw_locator": "seg:56([36a*1*3])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "南自頓山北自安縣直至泡潭口西自域山可朗市至𤂬江園繞為羅城",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000057",
+      "prov_raw_locator": "seg:57([36a*1*18])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "人民道笋者處死",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000058",
+      "prov_raw_locator": "seg:58([36a*3*10])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "拖林野設舘舍有大津橋至潭舍渡以便軍民徃來憇歇〇",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000059",
+      "prov_raw_locator": "seg:59([36a*3*18])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大吏江置廵檢所令施大索於江中凡上水船使之曳索隨次而行不得爭先〇",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000060",
+      "prov_raw_locator": "seg:60([36a*5*5])"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月改流罪人為浚渠兵浚圍沉濠等港至河華海口以便舟船徃來〇",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000061",
+      "prov_raw_locator": "seg:61([36a*6*18])"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十二月命東路安撫使阮鵬𱑏討阮汝盖平之鵬𱑏北江東岸人",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_lzh_original_000062",
+      "prov_raw_locator": "seg:62([36a*8*11])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "cùng khám xét, đo đạc, lập thành sổ sách, 5 năm mới xong.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ruộng nào không có giấy khai sinh báo hay cam kết thì lấy làm quan điền.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "THIẾU ĐẾ.",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tên là An, là con trưởng của Thuận Tông, ở ngôi 2 năm, Quý Ly cướp ngôi, phế làm Bảo Ninh Đại Vương.",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: HỒ QUÝ LY và HÁN THƯƠNG.",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly tên tự là Lý Nguyên, tự suy tổ tiên là Hồ Hưng Dật vốn người Chiết Giang, đời Hậu Hán thời Ngũ Quý sang làm Thái thú Diễn Châu.",
+      "char_len": 134,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau đó, làm nhà ở hương Bào Đột châu này, rồi là trại chủ.",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đời Lý, [có người] lấy công chúa Nguyệt Đích, sinh ra công chúa Nguyệt Đoan, đến đời cháu thứ 12 là Hồ Liêm dời đến ở hương Đại Lại, Thanh Hoá, làm con nuôi tuyên uý Lê Huấn, từ đấy lấy Lê làm họ mình.",
+      "char_len": 205,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly là cháu bốn đời của Huấn.",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đời Trần Nghệ Tông, từ chức Chi hậu tứ cục chánh chưởng thăng lên Khu mật đại sứ, lên Tiểu tư không, tiến phong Đồng bình chương sự, liên tiếp gia phong tới Phụ chính thái sư nhiếp chính, Khâm Đức Hưng Liệt Đại Vương, Quốc Tổ Chương Hoàng, rồi thay ngôi nhà Trần, đặt quốc Kỷ Mão, [Kiến Tân] năm thứ 2, (Minh Thái Tổ Kiến Văn năm thứ 1 ).",
+      "char_len": 338,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 4, Quý Ly cương bức vua phải xuất gia thờ Đạo giáo, ra ở quán Ngọc Thanh thôn Đạm Thuỷ, mật sai nội tẩm học sinh Nguyễn Cẩn đi theo để trông coi.",
+      "char_len": 159,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua hỏi rằng: \"Người theo hầu ta muốn làm gì chăng?\".",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cẩn không nỡ trả lời.",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly làm bài thơ bảo Cẩn rằng: \"Nguyên Quân không chết, thì ngươi phải chết!\".",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại làm bài thơ đưa cho Nguyên Quân rằng: Tiền hữu dung ám quân, Hôn Đức cập Linh Đức.",
+      "char_len": 86,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hà bất tảo an bài, Đồ sử lao nhân lực.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Trước đó vua hèn ngu, Hôn Đức và Linh Đức.",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sao không sớm liệu đi, Để cho người nhọc sức?).",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cẩm bèn dâng thuốc độc.",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua không chết, lại dâng nước dừa và không cho ăn mà vẫn không chết.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đây, sai Xa kỵ vệ thượng tướng quân Phạm Khả Vĩnh thắt cổ chết.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chôn ở lăng Yên Sinh, miếu hiệu là Thuận Tông.",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn Thái bảo Trần Hãng, Thượng tướng quân Trần Khát Chân mưu giết Quý Ly khô để xem, y như lệ thiên tử ngự đến miếu đến chùa.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cháu Khả Vĩnh là Phạm Tổ Thu và thích khách là Phạm Ngưu Tất cầm gươm định lên, Khát Chân trừng mắt ngăn lại, nên việc không xong.",
+      "char_len": 130,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly chột dạ đứng dậy, vệ sĩ hộ vệ xuống lầu.",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngưu Tất vứt gươm xuống đất nói: \"Chết uổng cả lũ thôi\".",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sự việc bị phát giác, bọn tôn thất Hãng, Trụ quốc Nhật Đôn, tướng quân Trần Khát Chân, Phạm Khả Vĩnh, hành khiển Hà Đức Lân, Lương Nguyên Bửu, Phạm Ông Thiện, Phạm Ngưu Tất và các liêu thuộc, thân thích gồm hơn 370 người đều bị giết cả, tịch thu gia sản, con gái bắt làm nô tỳ, con trai từ 1 tuổi trở lên bị chôn sống, hoặc bị dìm nước.",
+      "char_len": 336,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lùng bắt dư đảng liền mấy năm không ngớt.",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người quen biết nhau chỉ đưa mắt ra hiệu, không dám nói chuyện với nhau.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà dân không được chứa người đi đường ngủ trọ, hễ có người ngủ trọ, thì phải báo nhà láng giềng, cùng nhau xét hỏi giấy tờ, hành lý, lý do đi qua để làm chứng cứ bảo lĩnh.",
+      "char_len": 172,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các xã đều đặt điểm tuần, ngày đêm tuần tra canh giữ.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lễ minh thệ từ đó không cử hành nữa.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khát Chân người Hà Lãng, huyện Vĩnh Linh, ba đời làm thượng tướng quân.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người đời truyền Khát Chân khi sắp bị hành hình, lên núi Đốn Sơn gào thét 3 tiếng, chết qua 3 ngày sắc mặt vẫn như khi sống, ruồi nhặng không dám bâu.",
+      "char_len": 150,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau có hạn hán, cầu mưa thì ứng nghiệm ngay.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nguyên Bưu người Tuyên Quang, tiên tổ là Thế Sung làm Toát Thông Vương kiêm phụ đạo ở triều Lý.",
+      "char_len": 95,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các con là Văn, Hiến, Quế đều được phong hầu.",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Con của Quế là Hiếu Bão vì có công đánh Toa Đô được phong Quan phục hầu; Hiếu Bão sinh ra Thế Tắc được phong Lặc Thuận hầu; Thế Tắc sinh ra Cúc Tôn làm Quan sát sứ; Cúc Tôn sinh ra Nguyên Bưu.",
+      "char_len": 192,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Quý Ly đến đây tội ác đã chất đầy rồi.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trần Hãng đã đi lại, hẹn ước với các tướng văn tướng võ từ trước, nếu biết thừa cơ quyết đoán, vạch tội giết vua của Quý Ly, hiệp sức với Khả Vĩnh mà giết nó đi, thì danh chính ngôn thuận, mà việc cũng xong rồi.",
+      "char_len": 211,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đánh tiếc lại do dự, sợ sệt, đến nỗi chuốc lấ y bại vong.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 6, Quý Ly tự xưng là Quốc Tổ Chương Hoàng, mặc áo màu bồ hoàng, ở cung Nhân Thọ, ra vào theo lệ thái tử, dùng 12 chiếc lọng vàng.",
+      "char_len": 135,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Con là Hán Thương xưng là Nhiếp thái phó, ở bên hữu điện Hoàng Nguyên.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nguyên Trừng làm tư đồ.",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bảng văn thì đề là Phụng Nhiếp Chính Quốc Tổ Chương Hoàng, chỉ xưng là \"dư\" mà chưa dám xưng \"trẫm\".",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Công tử Ngữ nước Sở trước khi cướp ngôi, đặt phục chế, bày quân hầu, kết cỏ bồ như cung vua, ngang nhiên ngạo mạn, lộ vẻ hung hăng để làm nhụt chí mọi người.",
+      "char_len": 182,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thấy không ai dám chống lại, bấy giờ mới không còn kiêng sợ gì nữa mà trổ hết ngón ác.",
+      "char_len": 86,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Việc làm của họ Hồ cũng cùng một duộc!.",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 7, Nguyễn Dụng Phủ, người Cổ Đằng phủ Thanh Hoá dâng thư đại ý nói rằng: Chương Hoàng là hiệu gì?",
+      "char_len": 112,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bồ hoàng là sắc gì?",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đối với việc phó thách cuả tiên đế thì thế nào?",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly bắt giam mấy ngày rồi tha.",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 8, tên cướp Nguyễn Nhữ Cái trốn vào núi Thiết Sơn làm giả tiền giấy tiêu dùng.",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Gặp lúc Thuận Tông bị giết, Khát Chân bị chém, mới chiêu dụ dân lành được hơn vạn người, hoạt động ở các xứ Lập Thạch, sông Đáy, Lịch Sơn, sông Đà, Tản Viên, cướp bóc bừa bãi, các châu huyện không sao chống được.",
+      "char_len": 212,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 9, dời các tội nhân giam ở Cảo Điền vào xã Tương Một,Thanh Hoá.",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sai Trần Ninh dốc suất người phủ Thanh Hoá trồng tre gai ở phía tây thành, phía nam từ Đốn Sơn, phía bắc từ An Tôn đến tận cửa Bào Đàm, phía tây từ chợ Khả Lãng ở Vực Sơn đến sông Lỗi Giang, vây quanh làm toà thành lớn bọc phía ngoài.",
+      "char_len": 234,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dân chúng ai lấy trộm măng thì bị xử tử.",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dọc rừng rậm và đồng hoang dựng các quán xá, từ cầu Đại Tân đến bến Đàm Xá để tiện cho quân dân qua lại nghỉ ngơi.",
+      "char_len": 114,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đặt sở tuần kiểm ở sông Đại Lại.",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sai chăng dây chão to ở giữa sông phàm các thuyền trên sông phải kéo dây theo thứ tự mà đi, không được tranh nhau đi trước.",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, đổi người có tội đi đày làm lính khơi mương, sai đi khơi các con kênh Vi, kênh Trầm, kênh Hào, đến tận cửa biển Hà Hoa để tiện thuyền bè qua lại.",
+      "char_len": 165,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 12, sai Nguyễn Bằng Cử, An phủ sứ Đông Lộ đi đánh Nguyễn Nhữ Cái, dẹp yên được.",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Bằng Cử người huyện Đông Ngàn, Bắc Giang).",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    }
+  ]
+}

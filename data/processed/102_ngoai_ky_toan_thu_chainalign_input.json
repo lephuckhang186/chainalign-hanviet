@@ -1,0 +1,482 @@
+{
+  "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+  "N_source_sentences": 23,
+  "M_target_sentences": 24,
+  "total_src_chars": 548,
+  "total_tgt_chars": 3025,
+  "corpus_char_ratio_r": 0.1812,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記外紀全書",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000001",
+      "prov_raw_locator": "seg:1([1a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史以記事也而事之得失為将來之鑒戒",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000002",
+      "prov_raw_locator": "seg:2([1a*2*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "古者列國各有史如魯之春秋晉之擣杌楚之乘是已大越居五嶺之南乃天限南北也",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000003",
+      "prov_raw_locator": "seg:3([1a*2*17])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其始祖出於神農氏之後乃天啟真主也所以䏻與北朝各帝一方焉",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000004",
+      "prov_raw_locator": "seg:4([1a*4*15])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "奈史籍闕於紀載而事實出於傳聞文涉恠誕事或遺忘以至謄寫之失真紀録之繁冗徒為嵬目将何鑒焉",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000005",
+      "prov_raw_locator": "seg:5([1a*6*6])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至陳太宗始命學士黎文休重修自趙武帝以下至李招皇初年",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000006",
+      "prov_raw_locator": "seg:6([1a*8*12]+[1b*1*1])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "本朝仁宗又命修史潘孚先續編自陳太宗以下至明人睘國皆以大越史記名",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000007",
+      "prov_raw_locator": "seg:7([1b*1*6])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然後歷代事蹟彰可鑒",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000008",
+      "prov_raw_locator": "seg:8([1b*3*11])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "文休陳時大手筆也孚先聖朝故老人也皆奉詔編其本國之史旁蒐遺史會輯成書史後之覽者無遺憾焉可也",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000009",
+      "prov_raw_locator": "seg:9([1b*4*3])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "而記志猶有未僃義例猶有未當文字猶有未安讀者不能無憾焉",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000010",
+      "prov_raw_locator": "seg:10([1b*6*16])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "獨胡宗鷟越史綱目有作書事慎重而有法評事切當而不冗殆亦庶幾",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000011",
+      "prov_raw_locator": "seg:11([1b*8*6])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然而兵火之後其書不傳",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000012",
+      "prov_raw_locator": "seg:12([1b*9*16]+[2a*1*1])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "盖成之至難",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000013",
+      "prov_raw_locator": "seg:13([2a*1*8])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "意若有待",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000014",
+      "prov_raw_locator": "seg:14([2a*1*13])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "皇上中興崇儒重道儒典考文廼於光順年間詔求也史及家人所藏古今傳記悉令奏進以僃參考",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000015",
+      "prov_raw_locator": "seg:15([2a*2*1])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又命儒臣討論編次臣前在史院嘗預焉及再入也而其書已上進藏之東閤莫得之見",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000016",
+      "prov_raw_locator": "seg:16([2a*5*7])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "竊自惟念幸祭明時漸無補報輙不自揆取先正二書校正編摩增入外紀一卷凣若干卷名曰大越史記全書",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000017",
+      "prov_raw_locator": "seg:17([2a*7*11])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "事有遺忘者補之例有未當者正之文有未安者改之間有𦎍惡可以勸懲者贅鄙見於其後",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000018",
+      "prov_raw_locator": "seg:18([2a*9*17]+[2b*1*1])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "極知僭妄罪無所逃然職在當為不敢以才識謭陋為辭",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000019",
+      "prov_raw_locator": "seg:19([2b*2*17])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "謹編定成書留之史舘",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000020",
+      "prov_raw_locator": "seg:20([2b*4*3])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "雖未能公是於萬年猶足資󰏲考之一助云",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000021",
+      "prov_raw_locator": "seg:21([2b*4*12])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "洪德十年歳在己亥冬至節",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000022",
+      "prov_raw_locator": "seg:22([3a*3*1])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賜大寶壬戌科同進士禮部右侍郎朝列大夫兼兼史官修𢮪吳士連序",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_lzh_original_000023",
+      "prov_raw_locator": "seg:23([3a*8*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bài tựa Sách Đại Việt Sử Ký Ngoại Kỷ Toàn Thư Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau.",
+      "char_len": 117,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đời xưa các nước, nước nào cũng có sử, như Xuân thu của nước Lỗ, Đào Ngột của nước Tấn, Thặng của nước Sở đều là sách sử.",
+      "char_len": 121,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nước Đại Việt ở phía nam Ngũ Lĩnh, thế là trời đã phân chia giới hạn Nam – Bắc.",
+      "char_len": 79,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuỷ tổ chủa ta là dòng dõi họ Thần Nông, thế là trời sinh chân chúa, có thể cùng với Bắc triều mỗi bên làm đế một phương.",
+      "char_len": 122,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng vì thiếu sử sách biên chép mà sự thực đều nghe truyền miệng, lời ghi có phần quái đản, sự việc có khi quên sót, cho đến có khi viết chữ không đúng, ghi chép rườm rà, chỉ làm loạn mắt, còn dùng làm gương sao được.",
+      "char_len": 218,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đời Trần Thái Tông mới sai học sĩ Lê Văn Hưu soạn lại từ Triệu Vũ Đế trở xuống đến năm đầu Lý Chiêu Hoàng.",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bản triều vua Nhân Tông lại sai quan tu sử Phan Phu Tiên chép nối từ Trần Thái Tông trở xuống đến khi người Minh về nước, đều gọi là sách Đại Việt Sử Ký.",
+      "char_len": 153,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đó về sau sự tích các triều đại mới rõ ràng có thể xem được.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Văn Hưu là đại thủ bút thời Trần, Phu Tiên là bậc cố lão của thánh triều ta, đều vâng chiếu biên soạn lịch sử của nước ta, tìm thêm các sách sử còn sót lại, gom hợp thành sách để cho người xem đời sau không có gì phải tiếc nữa là được.",
+      "char_len": 235,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song ghi chép còn có chỗ chưa đủ, nghĩa lệ còn có chỗ chưa đáng, văn tự còn có chỗ chưa ổn; người không khỏi có chỗ còn chưa vừa ý.",
+      "char_len": 131,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Riêng có bộ Đại Sử Cương Mục của Hồ Tông Thốc làm là ghi chép sự việc thận trọng mà có phương pháp, bình luận sự việc thiết đáng mà không rườm rà, cũng gần hy vọng được.",
+      "char_len": 169,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng sau khi binh lửa, sách ấy không truyền.",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Như vậy hoàn thành bộ sử thật rất khó.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ý như còn chờ [đến ngày nay].",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hoàng thượng trung hưng cơ nghiệp, sùng nho trọng đạo, chăm sóc sách vở, khảo xét văn chương, khoảng năm Quang Thuận [1460 – 1469] xuống chiếu tìm kiếm dã sử và các truyện ký xưa nay, do các tư nhân cất giữ, đều ra lệnh dâng cả lên để sẵn tham khảo.",
+      "char_len": 249,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại sai các nho thần thảo luận biên sắp, thần lúc trước ở Sử viện, đã được dự vào việc ấy.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến khi thần lại vào Sử viện thì sách ấy đã dâng lên chứa ở Đông các, không được trông thấy nữa.",
+      "char_len": 96,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trộm nghĩ rằng: may gặp thời trong sáng, thẹn không chút báo đền, bèn không tự lượng sức mình, lấy hai bộ sách của tiên hiền ra hiệu chính, biên soạn lại, thêm vào một quyển Ngoại Kỷ, tất cả gồm mấy quyển, lấy tên là Đại Việt Sử Ký Toàn Thư.",
+      "char_len": 241,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có việc nào quên sót thì bổ sung thêm, lệ nào chưa thoả đáng thì cải chính lại; văn có chỗ nào chưa ổn thì đổi đi, thỉnh thoảng gặp những việc thiện ác có thể khuyên răn được thì góp thêm ý kiến quê mùa ở sau.",
+      "char_len": 209,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần rất biết như thế là càn bậy, lạm phép, tội không trốn được, nhưng chức phận phải làm, không dám lấy tài chức nông cạn, bỉ lậu mà từ chối được.",
+      "char_len": 147,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kính cẩn biên dịch thành sách, lưu ở Sử quán.",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tuy chưa thể nhận định công bằng lời phải trái cho muôn năm, song cũng có thể giúp đỡ đôi chút cho việc tra cứu vậy.",
+      "char_len": 116,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Niên hiệu Hồng Đức thứ 10, năm Kỷ Hợi, tiết Đông chí.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_102_ngoai_ky_toan_thu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tứ Đại Bảo Nhâm Tuất khoa đồng Tiến sĩ, Lễ bộ Hữu thị lang, Triều liệt đại phu kiêm Quốc tử giám tư nghiệp, kiêm Sử quan tu soạn, Ngô Sĩ Liên đề tựa.",
+      "char_len": 149,
+      "parent_segment_id": "dvsktt_102_ngoai_ky_toan_thu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    }
+  ]
+}

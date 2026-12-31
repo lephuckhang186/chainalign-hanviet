@@ -1,0 +1,40 @@
+{
+  "doc_id": "dvsktt_67_cung_hoang_de",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ban_ky_thuc_luc/67_cung_hoang_de.json",
+  "total_loaded": 157,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 157,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 16,
+  "unique_rare_cjk_sample": [
+    "㓂",
+    "㢤",
+    "㫋",
+    "㬰",
+    "㱕",
+    "䂓",
+    "䏻",
+    "䖏",
+    "䧺",
+    "𠃔",
+    "𣫂",
+    "𭁈",
+    "𭓇",
+    "𭛁",
+    "𱏺",
+    "𱑏"
+  ],
+  "pua_char_count": 14,
+  "pua_unique_count": 6,
+  "pua_unique_sample": [
+    "U+F017E",
+    "U+F0504",
+    "U+F07F8",
+    "U+F0C47",
+    "U+F0C51",
+    "U+F0C9D"
+  ]
+}

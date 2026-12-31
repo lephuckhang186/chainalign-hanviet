@@ -1,0 +1,19 @@
+{
+  "doc_id": "dvsktt_83_chan_tong_thuan_hoang_de",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ban_ky_tuc_bien/83_chan_tong_thuan_hoang_de.json",
+  "total_loaded": 67,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 67,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 2,
+  "unique_rare_cjk_sample": [
+    "㫖",
+    "𨢄"
+  ],
+  "pua_char_count": 0,
+  "pua_unique_count": 0,
+  "pua_unique_sample": []
+}

@@ -14,12 +14,14 @@ build/
 .mypy_cache/
 .ruff_cache/
 
-# --- Data & Large Artifacts (chỉ giữ manifest/sample nhỏ) ---
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
-!data/manifest.json
+# --- Data & Large Artifacts ---
+# Giữ lại: data/manifest.json, data/gold/, data/processed/ (độc nhất) và data/raw/dvsktt/**/*.json (~8.6 MB)
+# Bỏ qua: HTML thô từng trang (~130 MB), bản lưu cũ _archive/, bản trùng _duplicates/, và workspace trung gian gold_work/
+data/raw/_archive/
+data/raw/**/*_pages/
+data/raw/**/*.html
+data/processed/_duplicates/
+data/gold_work/
 
 # Cache model / embedding nặng (LaBSE, numpy arrays, checkpoints)
 *.npy

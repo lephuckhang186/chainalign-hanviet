@@ -1,0 +1,27 @@
+{
+  "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ngoai_ky_toan_thu/13_ky_nam_bac_phan_tranh.json",
+  "total_loaded": 54,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 54,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 8,
+  "unique_rare_cjk_sample": [
+    "㱕",
+    "䏻",
+    "䧺",
+    "𡻕",
+    "𦤶",
+    "𨺻",
+    "𪚔",
+    "𭛁"
+  ],
+  "pua_char_count": 1,
+  "pua_unique_count": 1,
+  "pua_unique_sample": [
+    "U+F0C46"
+  ]
+}

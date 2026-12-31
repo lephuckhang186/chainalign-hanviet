@@ -1,0 +1,802 @@
+{
+  "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+  "N_source_sentences": 39,
+  "M_target_sentences": 40,
+  "total_src_chars": 876,
+  "total_tgt_chars": 4573,
+  "corpus_char_ratio_r": 0.1916,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝篤志好𭓇親賢樂善足爲承平之良主不幸早殁惜哉]其母荘順皇太后阮氏諱環天施平陵人也",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000001",
+      "prov_raw_locator": "seg:1([36a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以洪德十九年八月初一日而生帝",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000002",
+      "prov_raw_locator": "seg:2([36a*2*18])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "景統二年三月立爲皇太子",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000003",
+      "prov_raw_locator": "seg:3([36a*3*14])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及憲宗崩遂即皇帝位改元泰貞以生日爲天明聖節稱嗣皇後追上尊謚廟號肅宗",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000004",
+      "prov_raw_locator": "seg:4([36a*4*8])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝既即位稱嗣皇告天地宗廟",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000005",
+      "prov_raw_locator": "seg:5([36a*7*1])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "尊祖母長樂皇太后爲太皇太后",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000006",
+      "prov_raw_locator": "seg:6([36a*7*13])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋七月郭有嚴等奉使還自明",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000007",
+      "prov_raw_locator": "seg:7([36a*9*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "八月初一日以生日爲天明聖節",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000008",
+      "prov_raw_locator": "seg:8([36a*9*13]+[36b*1*1])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是月有長星見西北",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000009",
+      "prov_raw_locator": "seg:9([36b*1*9])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "九月初八日奉寶冊上大行皇帝尊謚曰體天凝道懋德至仁昭文紹武宣哲欽聖彰孝睿皇帝廟號憲宗",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000010",
+      "prov_raw_locator": "seg:10([36b*2*1])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "母貴妃爲荘順明懿皇太后",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000011",
+      "prov_raw_locator": "seg:11([36b*4*6])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "逆人段世儂等伏誅",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000012",
+      "prov_raw_locator": "seg:12([36b*4*17])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時世儂反於髙平捕獲之及其黨五百餘人皆伏誅",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000013",
+      "prov_raw_locator": "seg:13([36b*5*8])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月十八日甲辰憲宗皇帝梓宫𭛁引回西京",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000014",
+      "prov_raw_locator": "seg:14([36b*7*1])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十一月初八日遷塟裕陵",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000015",
+      "prov_raw_locator": "seg:15([36b*8*2])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "禮官按故事奏請立碑",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000016",
+      "prov_raw_locator": "seg:16([36b*8*12])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝可其奏乃命文臣阮仁浹范盛程志森等󰱇碑文",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000017",
+      "prov_raw_locator": "seg:17([36b*9*4]+[37a*1*1])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "遣使如明",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000018",
+      "prov_raw_locator": "seg:18([37a*1*6])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吏部左侍郎鄧讚撿討屈瓊玖户科都給事中刘光輔等歳貢兵部右侍郎阮鄰監察御史阮敬嚴等告哀禮部右侍郎阮寶珪東閣校書陳曰良校理武珠等求封",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000019",
+      "prov_raw_locator": "seg:19([37a*1*10])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是月初八日帝弗豫",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000020",
+      "prov_raw_locator": "seg:20([37a*5*5])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "初帝即位出囚人放宫女停不急之務减偏重之役抑貢献省力役任勳舊攢威權抑戒外戚发篤親藩凡經綸大經建立大本無所不用其極",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000021",
+      "prov_raw_locator": "seg:21([37a*5*13])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天下臣民皆拭目以觀初政以爲成康文景復見於今日",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000022",
+      "prov_raw_locator": "seg:22([37a*9*1]+[37b*1*1])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十二月初六日壬戌帝勑諭朝臣屏山侯黎廣度贑川伯黎能讓及文武臣僚等朕疾未痊慮付托重寄恐有未堪",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000023",
+      "prov_raw_locator": "seg:23([37b*1*6])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先皇帝第二子濬賢明仁孝可嗣正統以承祖宗以撫臣民",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000024",
+      "prov_raw_locator": "seg:24([37b*3*16])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大臣百官盡其忠貞以輔成大業棊親王僣于天位天下共誅之",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000025",
+      "prov_raw_locator": "seg:25([37b*5*5])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "初七日癸亥帝疾大漸八日甲子崩于皇極殿遺詔百官䘮服一循古禮",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000026",
+      "prov_raw_locator": "seg:26([37b*6*13])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十八日甲戌中軍都督府左都督屏山侯黎廣度宗人令叙恩使黎能讓暨公侯伯駙馬都尉五府六部御史󰱑東閣翰林六寺六科提刑十三道等官詣興明殿奉迎憲宗第二子濬即皇帝位",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000027",
+      "prov_raw_locator": "seg:27([37b*8*7]+[38a*1*1])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大赦改元以明年爲端慶元年",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000028",
+      "prov_raw_locator": "seg:28([38a*3*15])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時阮寶珪如明未過䦕再改封表文送𭁈寶珪奉行",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000029",
+      "prov_raw_locator": "seg:29([38a*4*11])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是時頒大赦詔",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000030",
+      "prov_raw_locator": "seg:30([38a*5*16])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "條于天下其一中進士科未有除用而病故者許子孫蔭如官員例并入流試官許饒一男󰱇丁壮一男",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000031",
+      "prov_raw_locator": "seg:31([38a*6*6])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "二十五日定五城門外作直店例",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000032",
+      "prov_raw_locator": "seg:32([38a*8*12])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "勑㫖五城門外效力神武殿前構作瓦屋二連每連七間",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000033",
+      "prov_raw_locator": "seg:33([38a*9*9]+[38b*1*1])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "每日該把門用一人出直店譏察并錦衣肅清員人亦在",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000034",
+      "prov_raw_locator": "seg:34([38b*1*14])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夜間内臣即在󰱑門内",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000035",
+      "prov_raw_locator": "seg:35([38b*3*2])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "若一連神武殿前效力用二員軍二十人盾五十靣手箭五枝宿直如法",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000036",
+      "prov_raw_locator": "seg:36([38b*3*11])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "二十六日勑㫖五府軍店外作木柜例",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000037",
+      "prov_raw_locator": "seg:37([38b*5*5])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "係外店每店相󰘌並著木柜柱要大每店用鈎五柄有尖頭頭亦有鈎置在店两頭守把",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000038",
+      "prov_raw_locator": "seg:38([38b*6*4])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "官員軍人並在直店不得湊作以别務",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_lzh_original_000039",
+      "prov_raw_locator": "seg:39([38b*8*5])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua dốc chí hiếu học, thân người hiền, vui việc thiện, xứng đáng là vị vua giỏi giữ cơ nghiệp thái bình, không may mất sớm, tiếc thay!",
+      "char_len": 134,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mẹ ngài là Trang Thuận hoàng thái hậu Nguyễn thị, huý là Hoàn, người làng Bình Lăng, huyện Thiên Thi.",
+      "char_len": 101,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm Hồng Đức thứ 19 tháng 8, ngày mồng 1 sinh vua.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm Cảnh Thống thứ 2, tháng 3 được lập làm Hoàng thái tử.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến khi Hiến Tông băng, liền lên ngôi hoàng đế, đổi niên hiệu là Thái Trinh, lấy ngày sinh làm Thiên minh thánh tiết, tự xưng là Tự Hoàng, sau được truy dâng tôn thuỵ, miếu hiệu là Túc Tông.",
+      "char_len": 190,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua lên ngôi, xưng là Tự Hoàng, làm lễ cáo trời đất tông miếu.",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tôn tổ mẫu Trường lạc hoàng thái hậu là Thái hoàng thái hậu.",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 7, bọn Quách Hữu Nghiêm vâng mệnh đi sứ nhà Minh trở về.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 8, ngày mồng 1, lấy ngày sinh làm Thiên minh thánh tiết.",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng này, có sao Chổi mọc ở phương tây bắc.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 9, ngày mồng 8, kính mang bảo sách dâng tên thuỵ cho Đại Hành Hoàng Đế là Thể Thiên Ngưng Đạo Mậu Đức Chí Chiêu Văn Thiệu Vũ Tuyên Triết Khâm Thánh Chương Hiếu Duệ Hoàng Đế, miếu hiệu là Hiến Tông.",
+      "char_len": 203,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tôn bà quý phi sinh ra vua làm Trang Thuận Minh Ý Hoàng Thái Hậu.",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn phản nghịch Đoàn Thế Nùng bị giết.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ, Thế Nùng làm phản ở Cao Bằng, bị bắt cùng với bè đảng hơn 500 người, đều bị giết.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, ngày Giáp Thìn 18, đưa linh cữu của Hiến Tông về Tây Kinh.",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 11, ngày mồng 8, đưa táng Hiến Tông ở Dụ Lăng.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lễ bộ xét lệ cũ, tâu xin dựng bia.",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua y lời tâu, bèn sai văn thần là bọn Nguyễn Nhân Thiếp, Phạm Thịnh, Trình Chí Sâm soạn văn bia.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sai sứ sang nhà Minh.",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn Lại bộ thị lang Đặng Tán, Kiểm thảo Khuất Quỳnh Cửu, Hộ khoa đô cấp sự trung Lưu Quang Phụ đi tuế cống; bọn Binh bộ hữu thị lang Nguyễn Lân, Giám sát ngự sử Nguyễn Kính Nghiêm đi báo tang; bọn Lễ bộ hữu thị lang Nguyễn Bảo Khuê, Đông các hiệu thư Trần Viết Lương, Hiệu thư Vũ Châu đi cầu phong.",
+      "char_len": 298,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng này, ngày mồng 8, vua không khoẻ.",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi vua mới lên ngôi, tha tù nhân, thả cung nữ, ngừng những việc không cần kíp, giảm những việc nặng nhọc, bớt đồ dâng cống, giảm nhẹ lực dịch, dùng bề tôi cũ có công, nắm giữ mọi uy quyền; hạn chế, răn đe thế lực họ ngoại, dốc lòng thương yêu các vị thân vương, mọi việc sửa sang nghiệp lớn, dựng đặt gốc lớn, không điều gì không đến nơi đến chốn.",
+      "char_len": 348,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần dân trong nước đều chăm chú dõi nhìn chính sự buổi đầu, cho rằng ngày nay lại được trông thấy đời thịnh trị của Thành, Khang, Văn, Cảnh.",
+      "char_len": 141,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 12, ngày Nhâm Tuất mồng 6, vua sắc dụ triều thần là bọn Bình Sơn hầu Lê Quảng Độ, Cống Xuyên bá Lê Năng Nhượng, và các quan văn võ rằng: Bệnh trẫm chưa khỏi, lo rằng việc phó thác nặng nề e sẽ không kham nổi.",
+      "char_len": 214,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Con thứ hai của Tiên hoàng đế là Tuấn, là người hiền minh, nhân hiếu, có thể nối được ngôi chính thống, để thừa kế tổ tông, vỗ về thần dân.",
+      "char_len": 139,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại thần và các quan hãy hết lòng trung trinh để giúp nên nghiệp lớn; thân vương nào dám tiếm vượt ngôi trời thì người trong nước cùng nhau giết đi.",
+      "char_len": 148,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngày Quý Hợi, mồng 7, vua ốm nặng; ngày Giáp Tý mồng 8, vua băng ở điện Hoàng Cực, có di chiếu cho các quan để tang theo đúng lễ cổ.",
+      "char_len": 132,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngày Giáp Tuất 18, Trung quân đô đốc phủ tả đô đốc Bình Sơn hầu Lê Quảng Độ, Tông nhân lệnh Tự ân sứ Lê Năng Nhượng cùng các công, hầu, bá, phò mã, đô uý, các quan năm phủ, sáu bộ, Ngự sử đài, Đông các, Hàn lâm, Lục tự, Lục khoa, đề hình các quan 13 đạo, đến điện Hưng Minh kính đón con thứ hai của Hiến Tông là Tuấn lên ngôi Hoàng đế.",
+      "char_len": 335,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại xá, đổi niên hiệu lấy sang năm là năm Đoan Khánh thứ 1.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ, Nguyễn Bảo Khuê sang sứ nhà Minh chưa qua cửa ải, lại sửa đổi tờ biểu cầu phong khác giao cho Bảo Khuê mang đi.",
+      "char_len": 120,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ, ban chiếu đại xá cả nước.",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trong chiếu có một điều là người đỗ khoa tiến sĩ chưa được bổ dụng mà ốm chết thì cho con cháu được tập ấm như lệ của các quan viên, và các thí quan nhập lưu thì cho 1 con trai được nhiêu miễn, chỉ tuyển 1 con trai làm tráng đinh thôi.",
+      "char_len": 235,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngày 25, định lệ làm điếm trực canh ngoài cửa Ngũ Thành.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có sắc chỉ rằng: Ở ngoài cửa Ngũ Thành, các vệ Hiệu lực, Thần vũ, Điện tiền, phải làm hai dãy nhà ngói, mỗi dãy 7 gian.",
+      "char_len": 119,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hàng ngày, đơn vị giữ cửa dùng 1 người ra điếm trực để xét hỏi người qua lại, các nhân viên túc thanh của vệ Cẩm y cũng phải ở đó.",
+      "char_len": 130,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ban đêm, nội thần phải ở trong cửa đài.",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn mỗi dãy nhà thì dùng 2 viên quan, 20 lính, 50 chiếc mộc, 5 cây thủ tiễn của các vệ Thần vũ, Điện tiền, Hiệu lực để túc trực theo như pháp lệnh.",
+      "char_len": 147,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngày 26, có sắc chỉ định lệ làm gióng gỗ ở ngoài điếm quân của năm phủ.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu điếm ở ngoài thì ở chỗ các điếm cách nhau đều phải làm gióng gỗ, cột gióng phải to, mỗi điếm dùng 5 câu liêm có đầu nhọn, trên đầu cũng có nóc, để ở hai đầu điếm để canh giữ.",
+      "char_len": 178,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_63_tuc_tong_kham_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quan viên và binh lính đều phải trực ở điếm, không được sai phái đi làm việc khác.",
+      "char_len": 82,
+      "parent_segment_id": "dvsktt_63_tuc_tong_kham_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    }
+  ]
+}

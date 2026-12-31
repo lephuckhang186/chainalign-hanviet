@@ -1,0 +1,1592 @@
+{
+  "doc_id": "dvsktt_1_ky_hong_bang_thi",
+  "N_source_sentences": 76,
+  "M_target_sentences": 82,
+  "total_src_chars": 1407,
+  "total_tgt_chars": 7373,
+  "corpus_char_ratio_r": 0.1908,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記外紀全書卷之一",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000001",
+      "prov_raw_locator": "seg:1([1a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "朝列大夫國子監司業兼史官修撰臣吳士連編",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000002",
+      "prov_raw_locator": "seg:2([1a*2*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "按黄帝時建萬國以交趾界於西南遠在百粤之表",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000003",
+      "prov_raw_locator": "seg:3([1a*4*1])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "堯命𦏁氏宅南交定南方交趾之地",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000004",
+      "prov_raw_locator": "seg:4([1a*5*4])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "禹别九州百粤爲楊州域交趾属焉",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000005",
+      "prov_raw_locator": "seg:5([1a*6*1])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "成周時始稱越裳氏越之名肇於此云",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000006",
+      "prov_raw_locator": "seg:6([1a*6*15])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "鴻龐氏紀",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000007",
+      "prov_raw_locator": "seg:7([1a*8*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "涇陽王",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000008",
+      "prov_raw_locator": "seg:8([1a*9*1])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "諱祿續神農氏之後也",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000009",
+      "prov_raw_locator": "seg:9([1b*1*1])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "壬戌元年",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000010",
+      "prov_raw_locator": "seg:10([1b*2*1])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "初炎帝神農氏三世孫帝明生帝宜既而南廵至五嶺接得鶩僊女生王",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000011",
+      "prov_raw_locator": "seg:11([1b*2*5])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王聖智聰明帝明奇之欲使嗣位",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000012",
+      "prov_raw_locator": "seg:12([1b*3*14])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王固讓其兄不敢奉命",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000013",
+      "prov_raw_locator": "seg:13([1b*4*8])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝明於是立帝宜爲嗣治北方封王爲涇陽王治南方號赤鬼國",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000014",
+      "prov_raw_locator": "seg:14([1b*4*17])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王娶洞庭君女曰神龍生貉龍君按唐紀涇陽時有牧羊父自謂洞庭君少女嫁涇川次子被黜寄書與柳毅奏洞庭君則涇川洞庭世爲婚姻有自",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000015",
+      "prov_raw_locator": "seg:15([1b*6*4])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "來矣",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000016",
+      "prov_raw_locator": "seg:16([1b*8*3])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "貉龍君",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000017",
+      "prov_raw_locator": "seg:17([1b*9*1])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "諱崇䌫涇陽王之子也",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000018",
+      "prov_raw_locator": "seg:18([2a*1*1])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "君娶帝來女曰嫗姬生百男俗傳生百卵是爲百粤之祖",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000019",
+      "prov_raw_locator": "seg:19([2a*2*1])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一日謂姬曰我是龍種爾是僊種水火相尅合併實難",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000020",
+      "prov_raw_locator": "seg:20([2a*3*2])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃與之相别分五十子從母歸山五十子從父居南居南作歸南海封其長爲䧺王嗣君位",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000021",
+      "prov_raw_locator": "seg:21([2a*4*4])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吴士連曰天地開肈之時有以氣化者盤古氏是也",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000022",
+      "prov_raw_locator": "seg:22([2a*6*1])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "有氣化然後有形化莫非陰陽二氣也",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000023",
+      "prov_raw_locator": "seg:23([2a*7*5])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "易曰天地絪緼萬物化醇男女媾精萬物化生",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000024",
+      "prov_raw_locator": "seg:24([2a*8*2])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "故有夫婦然後有父子有父子然後有君臣",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000025",
+      "prov_raw_locator": "seg:25([2a*9*2])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然而聖賢之生必異乎常乃天所命",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000026",
+      "prov_raw_locator": "seg:26([2b*1*1])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吞玄鳥卵而生商履巨人跡而興周皆紀其實然也",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000027",
+      "prov_raw_locator": "seg:27([2b*1*15])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "神農氏之後帝明得鶩僊女而生涇陽王是爲百粤始祖",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000028",
+      "prov_raw_locator": "seg:28([2b*2*17])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王娶神龍女生貉龍君君娶帝來女而生育有百男之祥",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000029",
+      "prov_raw_locator": "seg:29([2b*4*3])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "此其所以能肇我越之基也歟考之通鑑外紀帝來帝宜之子㨿此所載涇陽王帝宜之弟乃相爲婚姻蓋世尙鴻荒禮樂未著而然者歟䧺王",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000030",
+      "prov_raw_locator": "seg:30([2b*5*7])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "貉龍君之子也缺諱都峯州今白鶴縣是也",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000031",
+      "prov_raw_locator": "seg:31([3a*1*1])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "雄王之立也建國號文郎國其國東夾南海西抵巴蜀北至洞庭湖南接胡孫國即占城國今廣南是也分國爲十五部曰交趾曰朱鳶曰武寧曰福祿曰越裳曰寧海曰陽泉曰陸海曰武定曰懷驩曰九真曰平文曰新興曰九德以臣属焉其曰文郎王所都也",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000032",
+      "prov_raw_locator": "seg:32([3a*2*1])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "置相曰貉候將曰貉將貉將後訛爲雄將王子曰官郎王女曰媚娘",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000033",
+      "prov_raw_locator": "seg:33([3a*6*11])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "有司曰蒲政世世以父傳子曰父道",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000034",
+      "prov_raw_locator": "seg:34([3a*7*19])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "世主皆號雄王",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000035",
+      "prov_raw_locator": "seg:35([3a*8*10])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時山麓之民見江河濮水皆聚魚鰕率相魚食爲蛟蛇所傷白於王",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000036",
+      "prov_raw_locator": "seg:36([3a*8*16]+[3b*1*1])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王曰山蠻之種與水族實殊彼好同惡異故有此病",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000037",
+      "prov_raw_locator": "seg:37([3b*1*4])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃命人以墨跡畵水恠於身",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000038",
+      "prov_raw_locator": "seg:38([3b*2*5])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "自是蛟龍見之無咬傷之害",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000039",
+      "prov_raw_locator": "seg:39([3b*2*16])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "百粤文身之俗盖始此",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000040",
+      "prov_raw_locator": "seg:40([3b*3*8])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "雄王六世武寧部扶董鄕有富家翁生一南三歲餘飲食肥大不能言笑",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000041",
+      "prov_raw_locator": "seg:41([3b*3*17])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "適國内有警王命人求能却敵者",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000042",
+      "prov_raw_locator": "seg:42([3b*5*8])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其日小兒忽能言告其母邀天使來曰願得一劍一馬君無憂也",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000043",
+      "prov_raw_locator": "seg:43([3b*6*2])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王賜之劍馬小兒即躍馬揮劍而前官軍從後破賊于武寧山",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000044",
+      "prov_raw_locator": "seg:44([3b*7*8])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "脚賊自倒戈相攻死者甚󰕛餘黨羅拜呼天將即皆來降",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000045",
+      "prov_raw_locator": "seg:45([3b*8*13])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "小而躍馬騰空而去",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000046",
+      "prov_raw_locator": "seg:46([3b*9*16]+[4a*1*1])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王命開所居園宅立廟時祀焉",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000047",
+      "prov_raw_locator": "seg:47([4a*1*5])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後李太祖封爲冲天神王其神祠在扶董鄕建初寺測",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000048",
+      "prov_raw_locator": "seg:48([4a*1*17])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "周成王時我越始聘于周未詳第幾世稱越裳氏献白雉",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000049",
+      "prov_raw_locator": "seg:49([4a*2*19])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "周公曰政令不施君子不臣其人命作指南車送還本國",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000050",
+      "prov_raw_locator": "seg:50([4a*3*19])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時屬季世王有女曰媚娘美而艷",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000051",
+      "prov_raw_locator": "seg:51([4a*5*1])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "蜀王聞之誥王求爲婚",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000052",
+      "prov_raw_locator": "seg:52([4a*5*14])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王欲從之雄侯止之曰彼欲圖我以婚姻爲由耳",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000053",
+      "prov_raw_locator": "seg:53([4a*6*4])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "蜀王以是㗸怨",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000054",
+      "prov_raw_locator": "seg:54([4a*7*4])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王欲求可配者謂群臣曰此女是僊種才德兼備者方可爲姻",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000055",
+      "prov_raw_locator": "seg:55([4a*7*10])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時見二姻自外來拜見庭下求爲婚姻",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000056",
+      "prov_raw_locator": "seg:56([4a*8*15])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王異而問之對曰一爲山精一爲水精皆在境内聞明王有聖女敢來請命",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000057",
+      "prov_raw_locator": "seg:57([4a*9*11]+[4b*1*1])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王曰我有一女𡸈得两賢乎",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000058",
+      "prov_raw_locator": "seg:58([4b*2*2])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃納來日能具聘禮先來即與",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000059",
+      "prov_raw_locator": "seg:59([4b*2*13])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "兩賢應諾拜謝而歸",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000060",
+      "prov_raw_locator": "seg:60([4b*3*6])"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明日山精將珍寶金銀山禽野獸等物來献",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000061",
+      "prov_raw_locator": "seg:61([4b*3*14])"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王如約嫁之",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000062",
+      "prov_raw_locator": "seg:62([4b*4*12])"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "山精迎回傘圓高峯居之",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000063",
+      "prov_raw_locator": "seg:63([4b*4*17])"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "水精亦將聘財後至恨悔不及遂興雲作雨激水漲溢率水族追之",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000064",
+      "prov_raw_locator": "seg:64([4b*5*8])"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王與山精張鐵鋼横截慈廉上流以扞之",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000065",
+      "prov_raw_locator": "seg:65([4b*6*15])"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "水精從别江自莅仁入廣威山脚緣岸上喝江口出大江入陀江擊傘圓處處𮢶爲淵爲潭積水圖襲之",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000066",
+      "prov_raw_locator": "seg:66([4b*7*12])"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "山精神化呼得蠻人編竹爲籬禦水以弩射之鱗介諸種中箭避走",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000067",
+      "prov_raw_locator": "seg:67([4b*9*14]+[5a*1*1])"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "終莫能犯也俗傳山精水精是後世讐每年大水常相攻云",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000068",
+      "prov_raw_locator": "seg:68([5a*2*2])"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "傘圓乃我越巔山其靈應㝡爲顯驗",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000069",
+      "prov_raw_locator": "seg:69([5a*2*25])"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "媚娘既嫁山精蜀王憤怒嘱其子孫必滅文郎而併其國",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000070",
+      "prov_raw_locator": "seg:70([5a*3*12])"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至孫蜀泮有勇畧乃攻取之",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000071",
+      "prov_raw_locator": "seg:71([5a*4*15])"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰雄王之世建侯立屏分國爲十五部",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000072",
+      "prov_raw_locator": "seg:72([5a*6*1])"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十五部之外各有長佐",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000073",
+      "prov_raw_locator": "seg:73([5a*7*3])"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "而庶子以其次分治焉",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000074",
+      "prov_raw_locator": "seg:74([5a*7*12])"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其五十子從母歸山安知不如是耶蓋母爲君長諸子各主一方也",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000075",
+      "prov_raw_locator": "seg:75([5a*8*3])"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以今蠻酋有男父道",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_lzh_original_000076",
+      "prov_raw_locator": "seg:76([5a*9*11])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "ĐẠI VIỆT SỬ KÝ NGOẠI KỶ TOÀN THƯ.",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp, Kiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên.",
+      "char_len": 88,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xét: Thời Hoàng Đế dựng muôn nước, lấy địa giới Giao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Nghiêu sai Hy thị đến ở Nam Giao để định đất Giao Chỉ ở phương Nam.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Vũ chia chín châu thì Bách Việt thuộc phần đất châu Dương, Giao Chỉ thuộc về đấy.",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đời Thành Vương nhà Chu [1063-1026 TCN] mới gọi là Việt Thường thị, tên Việt bắt đầu có từ đấy.",
+      "char_len": 98,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KỶ HỒNG BÀNG THỊ.",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KINH DƯƠNG VƯƠNG.",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tên huý là Lộc Tục, con cháu họ Thần Nông.",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhâm Tuất, năm thứ 1.",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xưa cháu ba đời của Viêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi, sau Đế Minh nhân đi tuần phương Nam, đến Ngũ Lĩnh lấy con gái Vụ Tiên, sinh ra vua [Kinh Dương Vương].",
+      "char_len": 171,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua là bậc thánh trí thông minh, Đế Minh rất yêu quý, muốn cho nối ngôi.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua cố nhường cho anh, không dám vâng mệnh.",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đế Minh mới lập Đế Nghi là con nối ngôi, cai quản phương Bắc, phong cho vua làm Kinh Dương Vương, cai quản phương Nam, gọi là nước Xích Quỷ.",
+      "char_len": 140,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua lấy con gái Động Đình Quân tên là Thần Long sinh ra Lạc Long Quân (Xét: Đường kỷ chép: thời Kinh Dương có người đàn bà chăn dê, tự xưng là con gái út của Động Đình Quân, lấy con thứ của Kinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với Động Đình Quân.",
+      "char_len": 255,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế thì Kinh Xuyên và Động Đình đời đời làm thông gia với nhau đã từ lâu rồi).",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "LẠC LONG QUÂN.",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tên huý là Sùng Lãm, con của Kinh Dương Vương.",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm con trai (tục truyền sinh trăm trứng), là tổ của Bách Việt.",
+      "char_len": 109,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống rồng, nàng là giống tiên, thuỷ hoả khắc nhau, chung hợp thật khó\".",
+      "char_len": 108,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn từ biệt nhau, chia 50 con theo mẹ về núi, 50 con theo cha về ở miền Nam (có bản chép là về Nam Hải), phong cho con trưởng làm Hùng Vương, nối ngôi vua.",
+      "char_len": 155,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Khi trời đất mới mở mang, có thứ do khí hoá ra, đó là Bàn Cổ thị.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có khí hoá ra rồi sau có hình hoá, không thứ gì ngoài hai khí âm dương cả.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kinh Dịch nói: \"Trời đất nung ủ, vạn vật thuần hoá, đực cái hợp tinh, vạn vật hoá sinh\".",
+      "char_len": 88,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho nên có vợ chồng rồi sau mới có cha con, có cha con rồi sau mới có vua tôi.",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng thánh hiền sinh ra, tất có khác thường, đó là do mệnh trời.",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nuốt trứng chim huyền điểu mà sinh ra nhà Thương, giẫm vết chân người khổng lồ mà dấy nhà Chu, đều là ghi sự thực như thế.",
+      "char_len": 122,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Con cháu Thần Nông thị là Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương Vương, tức là thuỷ tổ của Bách Việt.",
+      "char_len": 109,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vương lấy con gái Thần Long sinh ra Lạc Long Quân, Lạc Long Quân lấy con gái Đế Lai mà có phúc lành sinh trăm con trai.",
+      "char_len": 119,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đó chẳng phải là cái đã gây nên cơ nghiệp của nước Việt ta hay sao?",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xét sách Thông Giám Ngoại kỷ nói: Đế Lai là con Đế Nghi; cứ theo sự ghi chép ấy thì Kinh Dương Vương là em ruột Đế Nghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn hoang sơ, lễ nhạc chưa đặt mà như thế chăng?",
+      "char_len": 210,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "HÙNG VƯƠNG.",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Con Lạc Long Quân (không rõ tên huý), đóng đô ở Phong Châu (nay là huyện Bạch Hạc).",
+      "char_len": 83,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hùng Vương lên ngôi, đặt quốc hiệu là Văn Lang (nước này đông giáp biển Nam Hải, tây đến Ba Thục, bắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức nước Chiêm Thành, nay là Quảng Nam), chia nước làm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc, Việt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ Định, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng, Cửu Đức; đều là đất thần thuộc của Hùng Vương; còn bộ gọi là Văn Lang là nơi vua đóng đô.",
+      "char_len": 430,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là Lạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng Tướng ).",
+      "char_len": 101,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Con trai vua gọi là Quan Lang, con gái vua gọi là Mị Nương.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quan coi việc gọi là Bồ Chính, đời đời cha truyền con nối, gọi là phụ đạo.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua các đời đều gọi là Hùng Vương.",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ dân ở rừng núi thấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau đi bắt cá để ăn, thường bị thuồng luồng làm hại, đến thưa với vua.",
+      "char_len": 142,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua nói: \"Người man ở núi khác với các loài thuỷ tộc; các thuỷ tộc ấy ưa cùng loài mà ghét khác loài, cho nên mới bị chúng làm hại.",
+      "char_len": 131,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rồi vua bảo mọi người lấy mực vẽ hình thuỷ quái ở mình.",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đấy thuồng luồng trông thấy không cắn hại nữa.",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tục vẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đời Hùng Vương thứ 6, ở hương Phù Đổng, bộ Vũ Ninh có người nhà giàu, sinh một con trai, đến năm hơn ba tuổi ăn uống béo lớn nhưng không biết nói cười.",
+      "char_len": 151,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Gặp lúc trong nước có tin nguy cấp, vua sai người đi tìm người có thể đánh lui được giặc.",
+      "char_len": 89,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngày hôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên sứ vào, nói: \"Xin cho một thanh gươm, một con ngựa, vua không phải lo gì\".",
+      "char_len": 130,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua ban cho gươm và ngựa, đứa trẻ liền phi ngựa vung gươm tiến lên trước, quan quân theo sau, đánh tan quân giặc ở chân núi Vũ Ninh.",
+      "char_len": 132,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân giặc tự quay giáo đánh lẫn nhau, chết rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy là thiên tướng, liền đến xin hàng cả.",
+      "char_len": 136,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đứa trẻ phi ngựa lên trời mà đi.",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua sai sửa sang chỗ vường nhà của đứa trẻ để lập đền thờ, tuế thời cúng tế.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Về sau, Lý Thái Tổ phong là Xung Thiên Thần Vương.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Đền thờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thời Thành Vương nhà Chu [1063-1026 TCN], nước Việt ta lần đầu sang thăm nhà Chu (không rõ vào đời Hùng Vương thứ mấy), xưng là Việt Thường thị, hiến chim trĩ trắng.",
+      "char_len": 165,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chu Công nói: \"Chính lệnh không ban đến thì người quân tử không coi người ta là bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả về nước.",
+      "char_len": 140,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cuối thời Hùng Vương, vua có con gái gọi là Mị Nương, nhan sắc xinh đẹp.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thục Vương nghe tiếng, đến cầu hôn.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua muốn gả, nhưng Hùng hầu can rằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân làm cớ mà thôi\".",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thục Vương vì chuyện ấy để bụng oán giận.",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua muốn tìm người xứng đáng để gả, bảo các bề tôi rằng: \"Đứa con gái này là giống tiên, người nào có đủ tài đức mới cho làm rể\".",
+      "char_len": 129,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ có hai người từ ngoài đến, lạy dưới sân để cầu hôn.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua lấy làm lạ, hỏi thì họ thưa rằng một người là Sơn Tinh, một người là Thuỷ Tinh, đều ở trong cõi cả, nghe nhà vua có thánh nữ, đánh bạo đến xin lĩnh mệnh.",
+      "char_len": 157,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua nói: \"Ta có một người con gái, lẽ nào lại được cả hai rể hiền?\".",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn hẹn đến ngày hôm sau, ai đem đủ sính lễ đến trước thì gả cho người ấy.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hai người vâng lời, lạy tạ ra về.",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hôm sau, Sơn Tinh đem các đồ châu báu vàng bạc, chim núi thú rừng đến dâng.",
+      "char_len": 75,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua y hẹn gả con cho.",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sơn Tinh đón vợ về ở ngọn núi cao trên núi Tản Viên.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuỷ Tinh cũng đem sính lễ đến sau, giận tiếc là không kịp, bèn kéo mây làm mưa, dâng nước tràn ngập, đem các loài thuỷ tộc đuổi theo.",
+      "char_len": 134,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua cùng Sơn Tinh lấy lưới sắt chăng ngang thượng lưu sông Từ Liêm để chặn lại.",
+      "char_len": 79,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuỷ Tinh theo sông khác, từ Ly Nhân vào chân núi Quảng Oai rồi theo dọc bờ lên cửa sông Hát, ra sông lớn mà rẽ vào sông Đà để đánh Tản Viên, nơi nơi đào sâu thành vực thành chằm, chứa nước để mưu đánh úp.",
+      "char_len": 205,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sơn Tinh có phép thần biến hoá, gọi người man đan tre làm rào chắn nước, lấy nỏ bắn xuống, các loài có vẩy và có vỏ trúng tên đều chạy trốn cả.",
+      "char_len": 143,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rốt cuộc Thuỷ Tinh không thể xâm phạm được núi Tản Viên.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Tục truyền Sơn Tinh và Thuỷ Tinh từ đấy về sau đời đời thù oán, mỗi năm mùa nước to thường vẫn đánh nhau).",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Núi Tản Viên là dãy núi cao của nước Việt ta, sự linh thiêng rất ứng nghiệm.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mị Nương đã lấy Sơn Tinh, Thục Vương tức giận, dặn lại con cháu phải diệt Văn Lang mà chiếm lấy nước.",
+      "char_len": 101,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đời cháu là Thục Phán có dũng lược, bèn đánh lấy nước.",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Thời Hùng Vương đặt chư hầu để làm phên giậu, chia nước làm 15 bộ.",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở 15 bộ ấy đều có trưởng và tá.",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua theo thứ bậc cắt đặt các con thứ để cai trị.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nói 50 con theo mẹ về núi, làm sao biết không phải là như thế?",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vì mẹ làm quân trưởng, các con đều làm chúa một phương.",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_1_ky_hong_bang_thi",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cứ xem như tù trưởng người man ngày nay xưng là nam phụ đạo,",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_1_ky_hong_bang_thi_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    }
+  ]
+}

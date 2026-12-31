@@ -1,0 +1,1352 @@
+{
+  "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+  "N_source_sentences": 60,
+  "M_target_sentences": 74,
+  "total_src_chars": 1501,
+  "total_tgt_chars": 7302,
+  "corpus_char_ratio_r": 0.2056,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "戊申十六年莫改永定爲景曆元年明嘉靖二十七年春正月二十九日帝崩",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000001",
+      "prov_raw_locator": "seg:1([9a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太子暄立以明年爲順平元年",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000002",
+      "prov_raw_locator": "seg:2([9a*2*5])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "上大行皇帝尊號曰裕皇帝廟號荘宗",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000003",
+      "prov_raw_locator": "seg:3([9a*2*17])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莫封范瓊爲榮郡公及其子瑤爲富州侯",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000004",
+      "prov_raw_locator": "seg:4([9a*4*1])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "瓊青池盛烈人〇",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000005",
+      "prov_raw_locator": "seg:5([9a*4*17])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莫遣黎光賁如明歲貢",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000006",
+      "prov_raw_locator": "seg:6([9a*5*4])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "中宗武皇帝諱暄莊宗長子在位八年壽二十二歲附莫福原八年帝委任忠謀勦誅僣簒可謂有帝王之畧然享齡不久先王境土未盡克復惜哉己酉順平元年莫景曆二年>>明嘉靖二十八年莫以東道将缺名爲經國公北道将莫廷科爲嘉國公西道将阮敬爲太尉西國公阮凱康爲太尉端國公並賜姓莫",
+      "char_len": 122,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000007",
+      "prov_raw_locator": "seg:7([9a*6*1]+[9b*1*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "南道将黎伯驪爲太宰奉國公及上下臣属皆受封以圖保守境土〇",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000008",
+      "prov_raw_locator": "seg:8([9b*2*1])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莫福原棄昇龍城正殿移居外境内騷動",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000009",
+      "prov_raw_locator": "seg:9([9b*3*10])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三月以范篤爲金吾衛掌事封廣郡公",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000010",
+      "prov_raw_locator": "seg:10([9b*5*1])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "篤永福土山人庚戌二年莫景曆三年〇",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000011",
+      "prov_raw_locator": "seg:11([9b*5*16])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明嘉靖二十九年莫開會試科",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000012",
+      "prov_raw_locator": "seg:12([9b*6*11])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賜陳文寶陳聞阮明揚等進士及第黎欽等四人進士出身阮承休等十八人同進士出身",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000013",
+      "prov_raw_locator": "seg:13([9b*6*24])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時莫福原聽范瓊范瑤父子讒言",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000014",
+      "prov_raw_locator": "seg:14([9b*9*1])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "南道将太宰奉國公黎伯驪及其子普郡公黎克慎文臣吏部尙書御史𱼫都御史東閣大學士八侍經筵舒郡公阮倩及其子阮倦阮俛等各率本部兵百餘夜遁入清華隘䦕請降",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000015",
+      "prov_raw_locator": "seg:15([9b*9*14]+[10a*1*1])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "許之",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000016",
+      "prov_raw_locator": "seg:16([10a*4*12])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "因詣闕拜謁",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000017",
+      "prov_raw_locator": "seg:17([10a*4*14])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝大喜賞賜慰勞",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000018",
+      "prov_raw_locator": "seg:18([10a*5*1])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "自是豪傑之士雲集響應莫不歡心",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000019",
+      "prov_raw_locator": "seg:19([10a*5*8])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辛亥三年莫景曆四年明嘉靖三十年莫使敬典等督兵討莫正中及范子儀于安廣逐之獲子儀送赴京斬之傅首于明",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000020",
+      "prov_raw_locator": "seg:20([10a*7*1])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明人不受遂還之",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000021",
+      "prov_raw_locator": "seg:21([10a*9*5])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "正中奔入明國境死于明",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000022",
+      "prov_raw_locator": "seg:22([10a*9*12]+[10b*1*1])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "本紀云初范子儀常欲立弘王正中爲莫嗣而莫諸宗王大臣謀立福原正中不得立乃與子儀作乱入寇于明明人多被其害至此明青于莫曰藩臣無禮容縱刼人侵掠大國可興兵致討以免邊釁時明欲起兵來莫氏大恐密使小卒拎獲之斬首使人送于明至其地常爲瘟災人畜病瘴因此明人還之太師諒國公鄭檢使莫降将黎伯驪與武文密等進迫京師",
+      "char_len": 141,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000023",
+      "prov_raw_locator": "seg:23([10b*1*3])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莫福原奔金城留莫敬典爲都總師将兵拒守",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000024",
+      "prov_raw_locator": "seg:24([10b*6*5])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "壬子四年莫景曆五年>>明嘉靖三十一年太師鄭檢領兵畧定西南",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000025",
+      "prov_raw_locator": "seg:25([10b*8*1])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莫西道将太尉端郡公阮凱康率兵歸順至安場帝慰勞賞賜仍其職爵",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000026",
+      "prov_raw_locator": "seg:26([10b*8*29]+[11a*1*1])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "癸丑五年莫景曆六年>>明嘉靖三十二年帝移立行在于安場〇",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000027",
+      "prov_raw_locator": "seg:27([11a*2*1])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莫開會試科",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000028",
+      "prov_raw_locator": "seg:28([11a*2*28])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賜阮亮采黄珣陳永綏等進士及第阮義立等五人進士出身阮公族等十二人同進士出身",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000029",
+      "prov_raw_locator": "seg:29([11a*3*5])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "甲寅六年莫改景曆爲光寶元年明嘉靖三十三年太師諒國公鄭檢移行營于汴上軍氣增銳四方賢士多來歸附〇",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000030",
+      "prov_raw_locator": "seg:30([11a*6*1])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "設制科取士賜丁拨箤等五人第一甲制科出身朱光著等八人第二甲同制科出身",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000031",
+      "prov_raw_locator": "seg:31([11a*8*2])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十月初一日以金吾衛掌衛事廣郡公范篤爲太保",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000032",
+      "prov_raw_locator": "seg:32([11b*1*1])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乙卯七年莫光寶二年>>明嘉靖三十四年八月莫使謙王莫敬典将兵入寇清華以壽郡公缺名節制南道兵領舟百餘隻爲先鋒進至神符海口駐營",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000033",
+      "prov_raw_locator": "seg:33([11b*3*1])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "次日敬典率軍會于大頼江使壽郡公督率本部兵前進駐營金山",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000034",
+      "prov_raw_locator": "seg:34([11b*5*15])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太師諒國公鄭檢大會諸将謀曰賊特眾輕我我以伏計待之可成擒矣",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000035",
+      "prov_raw_locator": "seg:35([11b*7*5])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃使人先戒沿江两岸民人不得驚動各相接堵如故",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000036",
+      "prov_raw_locator": "seg:36([11b*8*14])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又使中官太尉䧺國公丁公督諸行将黎伯驪阮凱康阮倩黎克慎等及本部兵象先伏于江之南上自安定山下至軍安山",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000037",
+      "prov_raw_locator": "seg:37([11b*9*17]+[12a*1*1])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太師鄭檢親督大兵伏于江北上自白石山下至金山復選象五十隻伏于金山之下",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000038",
+      "prov_raw_locator": "seg:38([12a*3*11])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又使廣郡公范篤領水軍及督諸降将阮倦等戰船十餘隻㨿上流自有執江至金盃江徃來爲掎角之勢",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000039",
+      "prov_raw_locator": "seg:39([12a*5*7])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "次日巳時賊兵船過金山至翁龔市戰船中聞笙管𰙔弦之聲如入無人之地",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000040",
+      "prov_raw_locator": "seg:40([12a*7*12])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "日向午聽軍安山炮聲一起沿江两岸各起連炮七響",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000041",
+      "prov_raw_locator": "seg:41([12a*9*6]+[12b*1*1])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太師鄭檢縱兵大擊下流象已渡河",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000042",
+      "prov_raw_locator": "seg:42([12b*1*9])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "范篤阮倦等船兵亦順流而下两岸兵象奮力爭先",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000043",
+      "prov_raw_locator": "seg:43([12b*2*4])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賊兵遂倒戈抛甲棄船下水各自迯生",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000044",
+      "prov_raw_locator": "seg:44([12b*3*6])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "壽郡公自料不䏻脱自投于水",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000045",
+      "prov_raw_locator": "seg:45([12b*4*3])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "潮郡公武師鑠獲之俘虜莫兵甚眾",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000046",
+      "prov_raw_locator": "seg:46([12b*4*15])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "繋壽郡公于象皆献之營門及生擒賊将大小數十員",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000047",
+      "prov_raw_locator": "seg:47([12b*5*11])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賊兵死者塞河河水皆赤",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000048",
+      "prov_raw_locator": "seg:48([12b*6*14])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "收獲噐械不可勝數賊兵數萬餘眾死亡畧盡",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000049",
+      "prov_raw_locator": "seg:49([12b*7*6])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "敬典驚惧破膽自收殘卒回京邑",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000050",
+      "prov_raw_locator": "seg:50([12b*8*6])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太師進捷表以聞悉令斬賊将壽郡公等數十人于同禄山",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000051",
+      "prov_raw_locator": "seg:51([12b*9*1]+[13a*1*1])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丙辰八年莫光寶三年>>明嘉靖三十五年春正月二十四日帝崩無嗣",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000052",
+      "prov_raw_locator": "seg:52([13a*2*1])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太師諒國公鄭檢及諸大臣等𬢱曰國不可一日無君",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000053",
+      "prov_raw_locator": "seg:53([13a*3*2])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃詔使人訪求黎氏子孫立之尋得藍國公黎除之玄孫黎維邦於東山布衛鄕迎立之",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000054",
+      "prov_raw_locator": "seg:54([13a*4*5])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大赦",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000055",
+      "prov_raw_locator": "seg:55([13a*6*2])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以明年爲天祐元年",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000056",
+      "prov_raw_locator": "seg:56([13a*6*4])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "上大行皇帝尊號曰武皇帝廟號中宗〇",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000057",
+      "prov_raw_locator": "seg:57([13a*6*12])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以太保廣郡公范篤爲兵部尙書掌部事",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000058",
+      "prov_raw_locator": "seg:58([13a*7*10])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莫開會試科",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000059",
+      "prov_raw_locator": "seg:59([13a*9*1])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賜范鎮杜汪阮堯佐等進士及第",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_lzh_original_000060",
+      "prov_raw_locator": "seg:60([13a*9*6])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mậu Thân, [Nguyên Hoà] năm thứ 16, (Mạc đổi Vĩnh Định thành Cảnh Lịch năm thứ 1; Minh Gia Tĩnh năm thứ 27).",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, ngày 29, vua băng, Thái tử Huyên lên ngôi, lấy năm sau làm Thuận Bình năm thứ 1.",
+      "char_len": 103,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dâng tôn hiệu cho Đại Hành Hoàng Đế là Trang Tông.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Mạc phong Phạm Quỳnh làm Vinh quận công, và con là Dao làm Phú xuyên hầu.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Quỳnh người xã Thịnh Liệt, huyện Thanh Trì).",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Mạc sai bọn Lê Tiên Quý sang tuế cống nhà Minh.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trung Tông Hoàng Đế (Tên húy là Huyên, là con trưởng của Trang Tông, ở ngôi 8 năm, thọ 22 tuổi) Phụ: Họ Mạc (Phúc Nguyễn 8 năm) Vua uỷ nhiệm bậc trung thần mưu lược, đánh giết kẻ tiếm hiệu cướp ngôi, có thể gọi là có tài lược đế vương, song hưởng thọ không lâu, đất đai của tiên vương chưa thu phục được hết, tiếc thay!",
+      "char_len": 319,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ Dậu, [Thuận Bình] năm thứ 1, (Mạc Cảnh Lịch năm thứ 2; Minh Gia Tĩnh năm thứ 28).",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Mạc lấy tướng Đông đạo (không rõ tên) làm Thiệu quốc công, tướng Bắc đạo Mạc Đình Khoa làm Gi thái uý Tây quốc công, Nguyễn Khải Khang làm thái uý Đoan quốc công, đều cho họ Mạc; tướng Nam đạo Lê Bá Ly làm thái tể Phụng quốc công, cùng các thần thuộc trên dưới đều được phong để mưu giữ đất đai bờ cõi.",
+      "char_len": 305,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mạc Phúc Nguyên bỏ chính điện ở thành Thăng Long, dời ra ở ngoại thành, trong cõi rối loạn.",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 3, lấy Phạm Đốc làm Kinh ngô vệ chưởng vệ sự, phong Quảng quận công (Đốc người xã Thổ Sơn, huyện Vĩnh Phúc ).",
+      "char_len": 115,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Canh Tuất, [Thuận Bình] năm thứ 2, (Mạc Cảnh Lịch năm thứ 3; Minh Gia Tĩnh năm thứ 29).",
+      "char_len": 87,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Mạc mở khoa thi Hội.",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho bọn Trần Văn Bảo, Trần Văn, Nguyễn Minh Dương đỗ tiến sĩ cập đệ; bọn Lê Khâm 4 người đỗ tiến sĩ xuất thân, bọn Nguyễn Thừa Hưu 18 người đỗ đồng tiến sĩ xuất thân.",
+      "char_len": 166,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ Mạc Phúc Nguyên nghe lời dèm pha của cha con Phạm Quỳnh, Phạm Dao, cho nên tướng Nam đạo, Thái tể Phụng quốc công Lê Bá Ly và con là Phổ quận công Lê Khắc Thận; văn thần là Lại bộ thượng thư ngự sử đài đô ngự sử, Đông các đại học sĩ nhập thị kinh diên Thư quận công Nguyễn Thiến và con là Nguyễn Quyện, Nguyễn Phủ, mỗi người đem hơn trăm quân bản bộ đi đêm trốn vào cửa ải Thanh Hoa xin hàng.",
+      "char_len": 400,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua cho hàng.",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn họ đến cửa khuyết lạy chào.",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua cả mừng, ban thưởng và uý lạo cho.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đó, hào kiệt các nơi kéo đến hưởng ứng như mây trời quần tụ, ai cũng vui lòng.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tân Hợi, [Thuận Bình] năm thứ 3, (Mạc Cảnh Lịch năm thứ 4; Minh Gia Tĩnh năm thứ 30).",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Mạc sai bọn Kinh Điển đốc quân đi đánh Mạc Chính Trung và Phạm Tử Nghi ở Yên Quảng.",
+      "char_len": 86,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đuổi đánh và bắt được Tử Nghi đưa về Kinh sư chém lấy đầu gửi sang nước Minh.",
+      "char_len": 77,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người Minh không nhận, trả lại.",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chính Trung chạy vào đất Minh rồi chết ở đấy.",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "( Bản kỷ viết: Trước kia, Phạm Tử Nghi vẫn định lập Hoằng Vương Chính Trung làm người nối ngôi họ Mạc, nhưng các thân vương trong họ và đại thần của họ Mạc lại mưu lập Phúc Nguyên.",
+      "char_len": 180,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chính Trung không được lập, mới cùng với Tử Nghi nổi loạn, và cướp bên nước Minh, người Minh bị nhiều tai hoạ.",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đấy, nhà Minh trách họ Mạc là phiên thần vô lễ, dung túng bọn cướp nước sang cướp bóc đại quốc, sẽ phải đem quân sang, họ Mạc rất sợ, liền ngầm sai kẻ tiểu tốt đi bắt được Tử Nghi, chém đầu sai người đưa sang nhà Minh.",
+      "char_len": 222,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng hễ đi tới đâu là hay sinh ôn dịch ở đó, làm chết hại nhiều người và súc vật, nên người Minh phải trả lại).",
+      "char_len": 112,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái sư Lượng quốc công sai hàng tướng của họ Mạc là Lê Bá Ly cùng với bọn Vũ Văn Mật tiến quân sát đến Kinh sư.",
+      "char_len": 112,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mạc Phúc Hải chạy về Kim Thành, để Mạc Kính Điển làm đô tổng soái ở lại cầm quân chống giữ.",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhâm Tý, [Thuận Bình] năm thứ 4, (Mạc Cảnh Lịch năm thứ 5; Minh Gia Tĩnh năm thứ 31).",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái sư Trịnh Kiểm đem quân đi đánh dẹp miền tây nam vua uý lạo, ban thưởng, vẫn cho giữ chức tước như cũ.",
+      "char_len": 106,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Sửu, [Thuận Bình] năm thứ 5, (Mạc Cảnh Lịch năm thứ 6; Minh Gia Tĩnh năm thứ 32).",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua dời hành tại đến Yên Trường.",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Mạc mở khoa thi Hội, cho bọn Nguyễn Lượng Thái, Hoàng Tuân, Trần Vĩnh Tuy đỗ tiến sĩ cập đệ; bọn Nguyễn Nghĩa Lập 5 người đỗ tiến sĩ xuất thân, bọn Nguyễn Công Tộc 12 người đỗ đồng tiến sĩ xuất thân.",
+      "char_len": 202,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáp Dần, [Thuận Bình] năm thứ 6, (Họ Mạc đổi niên hiệu Cảnh Lịch thành Quang Bảo năm thứ 1; Minh Gia Tĩnh năm thứ 33).",
+      "char_len": 119,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái sư Lượng quốc công Trịnh Kiểm dời hành dinh đến Biện Thượng.",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế quân thêm mạnh, hiền sĩ bốn phương nhiều người quy phụ.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mở chế khoa, chọn kẻ sĩ.",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho bọn Đinh Bạt Tuy 5 người đỗ đệ nhất giáp chế khoa xuất thân; bọn Chu Quang Trứ 8 người đỗ đệ nhị giáp đồng chế khoa xuất thân.",
+      "char_len": 130,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 10, ngày mồng 1, lấy Kim ngô vệ chưởng vệ sự Quảng quận công Phạm Đốc làm thái bảo.",
+      "char_len": 89,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ất Mão, [Thuận Bình] năm thứ 7, (Mạc Quang Bảo năm thứ 2; Minh Gia Tĩnh năm thứ 34).",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 8, họ Mạc sai Khiêm Vương Mạc Kính Điển đem quân vào cướp Thanh Hoá; lấy Thọ quận công (không rõ tên) tiết chế quân Nam đạo, đem hơn 100 chiếc thuyền làm tiên phong, tiến đến cửa biển Thần Phù đóng dinh.",
+      "char_len": 209,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hôm sau, Kính Điển đem quân đến hội ở sông Đại Lại, sai Thọ quận công đốc suất quân bản bộ đi trước, đóng dinh ở núi Kim Sơn.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái sư Lượng quốc công Trịnh Kiểm đại hội các tướng bàn rằng: Giặc cậy đông khinh ta, ta dùng kế mai phục đợi chúng, thế nào cũng bắt được.",
+      "char_len": 140,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn sai người dặn trước dân chúng hai bờ sông không được kinh động, ai nấy cứ vững yên như cũ.",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại sai trung quan là Thái uý Hùng quốc công Đình Công đốc suất bọn hàng tướng Lê Bá Ly, Nguyễn Khải Khang, Nguyễn Thiến, Lê Khắc Thận cùng binh tướng bản bộ mai phục sẵn ở phía nam sông, trên từ núi Yên Định, dưới đến núi Quân Yên.",
+      "char_len": 232,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái sư Trịnh Kiểm đích thân đốc suất đại quân mai phục ở phía bắc sông, trên từ núi Bạch Thạch, dưới đến núi Kim Sơn, lại chọn 50 con voi phục ở chân núi Kim Sơn.",
+      "char_len": 163,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại sai Quảng quận công Phạm Đốc đem thuỷ quân và chỉ huy bọn hàng tướng Nguyễn Quyện đem hơn 10 chiếc thuyền chiến chiếm cứ mạn thượng lưu từ sông Hữu Chấp đến sông Kim Bôi, đi đi lại lại làm thế ỷ dốc.",
+      "char_len": 203,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hôm sau, giờ Tỵ, thuyền giặc qua Kim Sơn, đến chợ Ông Cung.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trong chiến thuyền, nghe tiếng đàn sáo ca hát, như vào chỗ không người.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Gần trưa, nghe một tiếng súng nổ ở núi Quân Sơn, dọc hai bờ sông liên tiếp có bảy tiếng súng đáp lại.",
+      "char_len": 101,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái sư Trịnh Kiểm tung quân đánh lớn, voi ở hạ lưu đã qua sông.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Binh thuyền của bọn Phạm Đốc, Nguyễn Quyện đã thuận dòng mà xuống.",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Binh tượng hai bên bờ hăng hái tranh nhau tiến lên trước.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân giặc quay ngược giáo, vứt bỏ áo giáp, chiến thuyền, nhảy xuống sông trốn chạy.",
+      "char_len": 83,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thọ quận công tự liệu không thể thoát được, nhảy xuống sông trốn, bị Triều quận công Vũ Sư Thước bắt sống.",
+      "char_len": 106,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân Mạc bị bắt rất nhiều.",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trói Thọ quận công trên lưng voi đem nộp ở cửa dinh cùng với mấy chục viên tướng giặc lớn nhỏ đã bắt được.",
+      "char_len": 106,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân giặc chết nhiều, xác nghẹn cả sông, nước sông đỏ lòm.",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thu được khí giới nhiều không kể xiết.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mấy vạn quân giặc chết gần hết.",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kính Điển sợ vỡ mật, thu nhặt tàn quân quay về Kinh sư.",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái sư dâng biểu báo tin thắng trận, vua sai chém hết vài chục tên tướng giặc như bọn Thọ quận công ở núi Đồng Lộc.",
+      "char_len": 116,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bính Thìn, [Thuận Bình] năm thứ 8, (Mạc Quang Bảo năm thứ 3; Minh Gia Tĩnh năm thứ 35).",
+      "char_len": 87,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, ngày 24.",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua băng, không có con nối.",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái sư Lượng quốc công Trịnh Kiểm bàn với các đại thần rằng: Nước không thể một ngày không có vua.",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Liền sai người đi tìm con cháu họ Lê lập lên, tìm được cháu bốn đời của Lam quốc công Lê Trừ là Lê Duy Bang ở hương Bố Vệ, huyện Đông Sơn, đón về lập làm vua.",
+      "char_len": 158,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại xá, lấy năm sau làm năm Thiên Hựu thứ 1.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dâng tôn hiệu cho Đại Hành Hoàng Đế và Vũ Hoàng Đế, miếu hiệu là Trung Tông.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Thái bảo Quảng quận công Phạm Đốc làm Binh bộ thượng thư chưởng bộ sự.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Mạc mở khoa thi Hội.",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho bọn Phạm Trấn, Đỗ Uông và Nguyễn Nghiêu Tá đỗ tiến sĩ cập đệ;",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_74_trung_tong_vu_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    }
+  ]
+}
