@@ -148,9 +148,24 @@
       "phien_am_raw": "Hán chủ thụ Đình Nghệ tước vị, dĩ Lí Tiến vi Giao Châu thứ sử, dữ Lí Khắc Chính thủ kì thành, vị tả hữu viết: \"Giao Chỉ dân hiếu loạn, đãn khả ki mi nhi dĩ\"."
     },
     {
-      "lzh_raw": "史臣吳士連曰劉𪚔當北朝擾亂之時席兄舊業建國紀元與曲顥爭覊卒擒承美取交州䧺",
-      "folio_ref": "[18a*8*1]",
-      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Lưu Nghiễm đương Bắc triều nhiễu loạn chi thời, tịch huynh cựu nghiệp kiến quốc kỷ nguyên, dữ Khúc Hạo tranh bá, tốt cầm Thừa Mĩ, thủ Giao Châu, hùng.."
+      "lzh_raw": "史臣吳士連曰劉𪚔當北朝擾亂之時席兄舊業建國紀元與曲顥爭覊卒擒承美取交州䧺據一方與北朝諸僣國相頡頑",
+      "folio_ref": "[18a*8*1]+[18b*1*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Lưu Nghiễm đương Bắc triều nhiễu loạn chi thời, tịch huynh cựu nghiệp kiến quốc kỷ nguyên, dữ Khúc Hạo tranh bá, tốt cầm Thừa Mĩ, thủ Giao Châu, hùng cứ nhất phương, dữ Bắc triều chư tiếm quốc tương hiệt ngoan."
+    },
+    {
+      "lzh_raw": "故前吳王之興雖殲其子殁其軍而不䏻守其地劉氏之綂綿綿不絶至宋祖興而其地始入於宋焉",
+      "folio_ref": "[18b*1*13]",
+      "phien_am_raw": "Cố Tiền Ngô Vương chi hưng, tuy tiêm kì tử, một kì quân, nhi bất năng thủ kì địa, Lưu thị chi thống miên miên bất tuyệt, chí Tống tổ hưng nhi kì địa thuỷ nhập ư Tống yên."
+    },
+    {
+      "lzh_raw": "辛卯唐明宗嗣原長興二年",
+      "folio_ref": "[18b*4*1]",
+      "phien_am_raw": "Tân Mão, [Đường Minh Tông Tự Nguyên Trường Hưng nhị niên]."
+    },
+    {
+      "lzh_raw": "冬十二月楊廷藝養假子三千人圖恢復",
+      "folio_ref": "[18b*4*12]",
+      "phien_am_raw": "Đông, thập nhị nguyệt, Dương Đình Nghệ dưỡng giả tử tam thiên nhân, đồ khôi phục."
     },
     {
       "lzh_raw": "李進知之馳以告漢主",
@@ -191,26 +206,6 @@
       "lzh_raw": "是歲唐亡",
       "folio_ref": "[18b*9*22]",
       "phien_am_raw": "Thị tuế Đường vong."
-    },
-    {
-      "lzh_raw": "據一方與北朝諸僣國相頡頑",
-      "folio_ref": "[18b*1*1]",
-      "phien_am_raw": "cứ nhất phương, dữ Bắc triều chư tiếm quốc tương hiệt ngoan."
-    },
-    {
-      "lzh_raw": "故前吳王之興雖殲其子殁其軍而不䏻守其地劉氏之綂綿綿不絶至宋祖興而其地始入於宋焉",
-      "folio_ref": "[18b*1*13]",
-      "phien_am_raw": "Cố Tiền Ngô Vương chi hưng, tuy tiêm kì tử, một kì quân, nhi bất năng thủ kì địa, Lưu thị chi thống miên miên bất tuyệt, chí Tống tổ hưng nhi kì địa thuỷ nhập ư Tống yên."
-    },
-    {
-      "lzh_raw": "辛卯唐明宗嗣原長興二年",
-      "folio_ref": "[18b*4*1]",
-      "phien_am_raw": "Tân Mão, [Đường Minh Tông Tự Nguyên Trường Hưng nhị niên]."
-    },
-    {
-      "lzh_raw": "冬十二月楊廷藝養假子三千人圖恢復",
-      "folio_ref": "[18b*4*12]",
-      "phien_am_raw": "Đông, thập nhị nguyệt, Dương Đình Nghệ dưỡng giả tử tam thiên nhân, đồ khôi phục."
     },
     {
       "lzh_raw": "丁酉晋天福二年",

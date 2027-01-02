@@ -882,19 +882,9 @@
       "phien_am_raw": "Chí thị, chư thế gia công thần Chiêm nô cư điền trang diệc đào hồi quốc."
     },
     {
-      "lzh_raw": "武耿驛奏言作乱者",
-      "folio_ref": "[47b*9*11]",
-      "phien_am_raw": "Vũ Cảnh dịch tấu ngôn, tác loạn giả,.."
-    },
-    {
-      "lzh_raw": "九月吏科都給事中楊德簡奏言臣等奉查洪德七年間勑㫖國子監生三舍生年三十以上本官方得保󰱇除用八年間勑㫖崇文舘秀林",
-      "folio_ref": "[48a*7*1]",
-      "phien_am_raw": "Cửu nguyệt, Lại khoa đô cấp sự trung Dương Đức Giản tấu ngôn: \"Thần đẳng phụng tra, Hồng Đức thất niên gian sắc chỉ, Quốc tử giám sinh, Tam xá sinh niên tam thập dĩ thượng bản quan phương đắc bảo tuyển trừ dụng; bát niên gian sắc chỉ, Sùng Văn quán, Tú lâm.."
-    },
-    {
-      "lzh_raw": "占人",
-      "folio_ref": "[48a*1*1]",
-      "phien_am_raw": "Chiêm nhân."
+      "lzh_raw": "武耿驛奏言作乱者占人",
+      "folio_ref": "[47b*9*11]+[48a*1*1]",
+      "phien_am_raw": "Vũ Cảnh dịch tấu ngôn, tác loạn giả, Chiêm nhân."
     },
     {
       "lzh_raw": "帝令殺占人殆盡不知作乱者占人制謾等",
@@ -922,9 +912,9 @@
       "phien_am_raw": "Thu, bát nguyệt, chiếu bổ Chiêm nhân câu chấp giả, tận sát chi."
     },
     {
-      "lzh_raw": "局儒生本官保結考試年深才幹并會試中塲並得除用",
-      "folio_ref": "[48b*1*1]",
-      "phien_am_raw": "cục nho sinh bản quan bảo kết khảo thí, niên thâm, tài cán tịnh Hội thí trúng trường tịnh đắc trừ dụng."
+      "lzh_raw": "九月吏科都給事中楊德簡奏言臣等奉查洪德七年間勑㫖國子監生三舍生年三十以上本官方得保󰱇除用八年間勑㫖崇文舘秀林局儒生本官保結考試年深才幹并會試中塲並得除用",
+      "folio_ref": "[48a*7*1]+[48b*1*1]",
+      "phien_am_raw": "Cửu nguyệt, Lại khoa đô cấp sự trung Dương Đức Giản tấu ngôn: \"Thần đẳng phụng tra, Hồng Đức thất niên gian sắc chỉ, Quốc tử giám sinh, Tam xá sinh niên tam thập dĩ thượng bản quan phương đắc bảo tuyển trừ dụng; bát niên gian sắc chỉ, Sùng Văn quán, Tú lâm cục nho sinh bản quan bảo kết khảo thí, niên thâm, tài cán tịnh Hội thí trúng trường tịnh đắc trừ dụng."
     },
     {
       "lzh_raw": "臣窃見監生儒生年未至三十充未滿十五年但以會試中塲徃徃僥倖求進有所攪擾不便",

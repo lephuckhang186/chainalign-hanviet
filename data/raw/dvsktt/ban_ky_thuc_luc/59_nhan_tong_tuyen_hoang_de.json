@@ -906,9 +906,14 @@
       "phien_am_raw": "Nhưng khiển Nhập nội tư mã Lê Ê lĩnh binh ngũ thiên nhân hộ tống Mạnh Vượng nhị đệ dao thụ Chiêu thảo sứ, tri Phục Lễ châu đại lĩnh Mạnh Vượng chi chúng tịnh tịch một Mạnh Vượng gia sản."
     },
     {
-      "lzh_raw": "孟旺素㓙暴人不歸心陰使人毒殺其部黨部黨",
-      "folio_ref": "[63a*8*18]",
-      "phien_am_raw": "Mạnh Vượng tố hung bạo, nhân bất quy tâm, âm sử nhân độc sát kì bộ đảng, bộ đảng.."
+      "lzh_raw": "孟旺素㓙暴人不歸心陰使人毒殺其部黨部黨莫不仇怨",
+      "folio_ref": "[63a*8*18]+[63b*1*1]",
+      "phien_am_raw": "Mạnh Vượng tố hung bạo, nhân bất quy tâm, âm sử nhân độc sát kì bộ đảng, bộ đảng mạc bất cừu oán."
+    },
+    {
+      "lzh_raw": "至是聞官軍至爭先殺其二孤拘囚其妻妾奴婢并金銀財物送納轅門",
+      "folio_ref": "[63b*1*5]",
+      "phien_am_raw": "Chí thị, văn quan quân chí, tranh tiên sát kì nhị cô, câu tù kì thê thiếp nô tì tịnh kim ngân tài vật tống nạp viên môn."
     },
     {
       "lzh_raw": "而黎醯善於慰撫秋毫無犯按堵如故州人大悅",
@@ -931,24 +936,9 @@
       "phien_am_raw": "Dục đáo biên tằng vô thẩm phỏng thính tín hành lộ nhân ngôn tức hồi tấu hữu Bắc phương khâm sai nhị tư quan kị Quảng Đông trấn thủ tổng binh quản lĩnh binh mã lai thậm chúng."
     },
     {
-      "lzh_raw": "帝命司㓂黎克復左右納言阮夢荀阮文富右司侍郎陶公僎中丞何栗并西道參同知阮叔惠阮蘭裴擒虎程昱",
-      "folio_ref": "[63b*7*11]",
-      "phien_am_raw": "Đế mệnh Tư khấu Lê KHắc Phục, tả hữu nạp ngôn Nguyễn Mộng Tuân, Nguyễn Văn Phú, hữu ti thị lang Đào Công Soạn, Trung thừa Hà Lật tịnh Tây đạo tham đồng tri Nguyễn Thúc Huệ, Nguyễn Lan, Bùi Cầm Hổ, Trình Dục.."
-    },
-    {
-      "lzh_raw": "莫不仇怨",
-      "folio_ref": "[63b*1*1]",
-      "phien_am_raw": "mạc bất cừu oán."
-    },
-    {
-      "lzh_raw": "至是聞官軍至爭先殺其二孤拘囚其妻妾奴婢并金銀財物送納轅門",
-      "folio_ref": "[63b*1*5]",
-      "phien_am_raw": "Chí thị, văn quan quân chí, tranh tiên sát kì nhị cô, câu tù kì thê thiếp nô tì tịnh kim ngân tài vật tống nạp viên môn."
-    },
-    {
-      "lzh_raw": "審刑院副使程旻内密院參知黎文徃會",
-      "folio_ref": "[64a*1*1]",
-      "phien_am_raw": "Thẩm hình viện phó sứ Trình Mân, Nội mật viện tham tri Lê Văn vãng hội."
+      "lzh_raw": "帝命司㓂黎克復左右納言阮夢荀阮文富右司侍郎陶公僎中丞何栗并西道參同知阮叔惠阮蘭裴擒虎程昱審刑院副使程旻内密院參知黎文徃會",
+      "folio_ref": "[63b*7*11]+[64a*1*1]",
+      "phien_am_raw": "Đế mệnh Tư khấu Lê KHắc Phục, tả hữu nạp ngôn Nguyễn Mộng Tuân, Nguyễn Văn Phú, hữu ti thị lang Đào Công Soạn, Trung thừa Hà Lật tịnh Tây đạo tham đồng tri Nguyễn Thúc Huệ, Nguyễn Lan, Bùi Cầm Hổ, Trình Dục Thẩm hình viện phó sứ Trình Mân, Nội mật viện tham tri Lê Văn vãng hội."
     },
     {
       "lzh_raw": "又命下南策府同知黎舌領兵萬二千餘人會同安󰘊鎮各軍防僃邉事",

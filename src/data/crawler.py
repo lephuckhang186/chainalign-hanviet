@@ -251,12 +251,91 @@ def _should_merge_cross_page_segment(prev: Dict[str, str], nxt: Dict[str, str]) 
     return True
 
 
+def normalize_intra_page_folio_order(
+    segments: List[Dict[str, str]],
+) -> Tuple[List[Dict[str, str]], bool]:
+    """
+    Sắp xếp lại các đoạn Hán văn bị đảo cột trong cùng một tờ mộc bản trên HTML nguồn
+    (VD: cột 7 bị đẩy lên đầu trang trước cột 1 ở bài 64, hoặc cột 1 dòng 1 bị đẩy xuống
+    cuối trang ở bài 86).
+
+    Điều kiện kích hoạt bảo thủ (tránh đụng các trường hợp gõ nhầm dòng hoặc nhiều tờ trên 1 trang):
+    - Trang có >= 2 đoạn và mọi đoạn đều có folio_ref hợp lệ theo FOLIO_COORD_RE.
+    - Mọi đoạn trên trang dùng chung một nhãn tờ (không phân biệt hoa/thường).
+    - Tồn tại ít nhất một cặp kề nhau bị đảo cột nghiêm ngặt (col[i] > col[i+1]).
+    """
+    if len(segments) < 2:
+        return list(segments), False
+
+    parsed: List[Tuple[int, int, int, Dict[str, str]]] = []
+    folio_labels = set()
+    for idx, seg in enumerate(segments):
+        m = FOLIO_COORD_RE.match((seg.get("folio_ref") or "").strip())
+        if not m:
+            return list(segments), False
+        folio_labels.add(m.group(1).strip().lower())
+        parsed.append((int(m.group(2)), int(m.group(3)), idx, seg))
+
+    if len(folio_labels) != 1:
+        return list(segments), False
+
+    has_col_inversion = any(
+        parsed[i][0] > parsed[i + 1][0] for i in range(len(parsed) - 1)
+    )
+    if not has_col_inversion:
+        return list(segments), False
+
+    ordered = [item[3] for item in sorted(parsed, key=lambda x: (x[0], x[1], x[2]))]
+    return ordered, True
+
+
+def rebuild_raw_json_from_pages(json_path: Path) -> Tuple[Dict[str, object], int, bool]:
+    """
+    Tái dựng trường `segments` và `dich_nghia_paragraphs` của tệp JSON thô từ các tệp HTML
+    đã lưu trong `pages[*].raw_html_path` (áp dụng chuẩn hóa thứ tự cột theo folio_ref
+    và nối câu vắt trang). Chỉ ghi đè tệp khi nội dung thực sự thay đổi.
+
+    Trả về: (payload, số trang đã sắp xếp lại cột, có ghi đè tệp hay không).
+    """
+    payload = json.loads(json_path.read_text(encoding="utf-8"))
+    pages_meta = payload.get("pages") or []
+    if not pages_meta:
+        return payload, 0, False
+
+    parsed_pages: List[Dict[str, object]] = []
+    reordered_pages = 0
+    for pinfo in pages_meta:
+        html_path = Path(pinfo.get("raw_html_path", ""))
+        if not html_path.exists():
+            raise FileNotFoundError(f"Thiếu tệp HTML gốc để tái dựng: {html_path}")
+        parsed = parse_detail_page(html_path.read_text(encoding="utf-8", errors="replace"))
+        _, was_reordered = normalize_intra_page_folio_order(parsed["segments"])  # type: ignore[arg-type]
+        if was_reordered:
+            reordered_pages += 1
+        parsed_pages.append(parsed)
+
+    merged_segs, merged_dn = merge_parsed_pages(parsed_pages)
+    changed = (
+        merged_segs != payload.get("segments")
+        or merged_dn != payload.get("dich_nghia_paragraphs")
+    )
+    if changed:
+        payload["segments"] = merged_segs
+        payload["dich_nghia_paragraphs"] = merged_dn
+        json_path.write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+    return payload, reordered_pages, changed
+
+
 def merge_parsed_pages(
     pages: List[Dict[str, object]],
 ) -> Tuple[List[Dict[str, str]], List[str]]:
     """
     Ghép nội dung nhiều tờ mộc bản của cùng 1 bài thành văn bản liền mạch,
-    tự động nối các câu bị cắt ngang ở cuối tờ trước và tiếp nối ở đầu tờ sau.
+    tự động chuẩn hóa thứ tự cột bị đảo trong từng tờ theo folio_ref rồi nối
+    các câu bị cắt ngang ở cuối tờ trước và tiếp nối ở đầu tờ sau.
     """
     merged_segments: List[Dict[str, str]] = []
     merged_dich_nghia: List[str] = []
@@ -265,6 +344,7 @@ def merge_parsed_pages(
         page_segs: List[Dict[str, str]] = [
             dict(seg) for seg in page.get("segments", [])  # type: ignore[union-attr]
         ]
+        page_segs, _ = normalize_intra_page_folio_order(page_segs)
         page_dn: List[str] = list(page.get("dich_nghia_paragraphs", []))  # type: ignore[arg-type]
 
         # Nối Hán văn & Phiên âm nếu cuối trang trước bị cắt ngang và vượt qua các guard an toàn

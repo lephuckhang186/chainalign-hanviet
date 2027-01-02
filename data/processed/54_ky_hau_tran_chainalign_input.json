@@ -1,6 +1,6 @@
 {
   "doc_id": "dvsktt_54_ky_hau_tran",
-  "N_source_sentences": 227,
+  "N_source_sentences": 225,
   "M_target_sentences": 241,
   "total_src_chars": 4363,
   "total_tgt_chars": 23032,
@@ -391,1890 +391,1870 @@
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "季犛漢蒼率将佐官屬",
-      "char_len": 9,
+      "text": "季犛漢蒼率将佐官屬過海回清化",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000039",
-      "prov_raw_locator": "seg:39([2b*9*10])"
+      "prov_raw_locator": "seg:39([2b*9*10]+[3a*1*1])"
     },
     {
       "sent_idx": 39,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "胡軍不戰而潰",
-      "char_len": 6,
+      "text": "二十三日明人犯𤂬江",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000040",
-      "prov_raw_locator": "seg:40([3a*1*15])"
+      "prov_raw_locator": "seg:40([3a*1*6])"
     },
     {
       "sent_idx": 40,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "二十九日明人犯典更海口",
-      "char_len": 11,
+      "text": "胡軍不戰而潰",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000041",
-      "prov_raw_locator": "seg:41([3a*2*3])"
+      "prov_raw_locator": "seg:41([3a*1*15])"
     },
     {
       "sent_idx": 41,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "胡軍揭舟自潰",
-      "char_len": 6,
+      "text": "二十九日明人犯典更海口",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000042",
-      "prov_raw_locator": "seg:42([3a*2*14])"
+      "prov_raw_locator": "seg:42([3a*2*3])"
     },
     {
       "sent_idx": 42,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "二胡?避深江不果",
-      "char_len": 8,
+      "text": "胡軍揭舟自潰",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000043",
-      "prov_raw_locator": "seg:43([3a*3*2])"
+      "prov_raw_locator": "seg:43([3a*2*14])"
     },
     {
       "sent_idx": 43,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "魏栻請二胡焚身",
-      "char_len": 7,
+      "text": "二胡?避深江不果",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000044",
-      "prov_raw_locator": "seg:44([3a*3*10])"
+      "prov_raw_locator": "seg:44([3a*3*2])"
     },
     {
       "sent_idx": 44,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "曰國以近亡王者不死人手",
-      "char_len": 11,
+      "text": "魏栻請二胡焚身",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000045",
-      "prov_raw_locator": "seg:45([3a*3*17])"
+      "prov_raw_locator": "seg:45([3a*3*10])"
     },
     {
       "sent_idx": 45,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "季犛怒斬之〇",
-      "char_len": 6,
+      "text": "曰國以近亡王者不死人手",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000046",
-      "prov_raw_locator": "seg:46([3a*4*10])"
+      "prov_raw_locator": "seg:46([3a*3*17])"
     },
     {
       "sent_idx": 46,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "五月五日明人犯日南州奇羅海口阮大阮大先事胡氏後叛胡降于明至是引明人來侵獲右相國季貔及其子判中都阮𠧨",
-      "char_len": 49,
+      "text": "季犛怒斬之〇",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000047",
-      "prov_raw_locator": "seg:47([3a*4*16])"
+      "prov_raw_locator": "seg:47([3a*4*10])"
     },
     {
       "sent_idx": 47,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "十一日明人犯永寧",
-      "char_len": 8,
+      "text": "五月五日明人犯日南州奇羅海口阮大阮大先事胡氏後叛胡降于明至是引明人來侵獲右相國季貔及其子判中都阮𠧨",
+      "char_len": 49,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000048",
-      "prov_raw_locator": "seg:48([3a*7*4])"
+      "prov_raw_locator": "seg:48([3a*4*16])"
     },
     {
       "sent_idx": 48,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "衛軍王柴胡等七人獲季犛於止止灘",
-      "char_len": 15,
+      "text": "十一日明人犯永寧",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000049",
-      "prov_raw_locator": "seg:49([3a*7*12])"
+      "prov_raw_locator": "seg:49([3a*7*4])"
     },
     {
       "sent_idx": 49,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "交州右衛軍季保等十人獲左相國澄於奇羅海口",
-      "char_len": 20,
+      "text": "衛軍王柴胡等七人獲季犛於止止灘",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000050",
-      "prov_raw_locator": "seg:50([3a*8*9])"
+      "prov_raw_locator": "seg:50([3a*7*12])"
     },
     {
       "sent_idx": 50,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二日莫邃下頭目",
-      "char_len": 8,
+      "text": "交州右衛軍季保等十人獲左相國澄於奇羅海口",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000051",
-      "prov_raw_locator": "seg:51([3a*9*11])"
+      "prov_raw_locator": "seg:51([3a*8*9])"
     },
     {
       "sent_idx": 51,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "過海回清化",
-      "char_len": 5,
+      "text": "十二日莫邃下頭目阮如卿等獲漢倉及其太子芮於髙望山中",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000052",
-      "prov_raw_locator": "seg:52([3a*1*1])"
+      "prov_raw_locator": "seg:52([3a*9*11]+[3b*1*1])"
     },
     {
       "sent_idx": 52,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "二十三日明人犯𤂬江",
-      "char_len": 9,
+      "text": "胡杜范六材阮彦光段󰲧󰲧音蓬皆被擒",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000053",
-      "prov_raw_locator": "seg:53([3a*1*6])"
+      "prov_raw_locator": "seg:53([3b*1*18])"
     },
     {
       "sent_idx": 53,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "阮如卿等獲漢倉及其太子芮於髙望山中",
-      "char_len": 17,
+      "text": "其餘陳日昭阮飛卿阮謹杜满並以先降",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000054",
-      "prov_raw_locator": "seg:54([3b*1*1])"
+      "prov_raw_locator": "seg:54([3b*2*17])"
     },
     {
       "sent_idx": 54,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "胡杜范六材阮彦光段󰲧󰲧音蓬皆被擒",
-      "char_len": 16,
+      "text": "惟行遣右參知政事吳免直長喬表赴水死",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000055",
-      "prov_raw_locator": "seg:55([3b*1*18])"
+      "prov_raw_locator": "seg:55([3b*3*13])"
     },
     {
       "sent_idx": 55,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "其餘陳日昭阮飛卿阮謹杜满並以先降",
-      "char_len": 16,
+      "text": "免之死也其妻阮氏仰天嘆曰吾夫事主一生受禄今而死節是得所也",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000056",
-      "prov_raw_locator": "seg:56([3b*2*17])"
+      "prov_raw_locator": "seg:56([3b*4*12])"
     },
     {
       "sent_idx": 56,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "惟行遣右參知政事吳免直長喬表赴水死",
-      "char_len": 17,
+      "text": "又何怨乎妾若苟活𡸈無所之但夫道君恩一時辜負吾不忍也寧相隨耳",
+      "char_len": 29,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000057",
-      "prov_raw_locator": "seg:57([3b*3*13])"
+      "prov_raw_locator": "seg:57([3b*6*4])"
     },
     {
       "sent_idx": 57,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "免之死也其妻阮氏仰天嘆曰吾夫事主一生受禄今而死節是得所也",
-      "char_len": 28,
+      "text": "言訖亦赴水死",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000058",
-      "prov_raw_locator": "seg:58([3b*4*12])"
+      "prov_raw_locator": "seg:58([3b*7*15])"
     },
     {
       "sent_idx": 58,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "又何怨乎妾若苟活𡸈無所之但夫道君恩一時辜負吾不忍也寧相隨耳",
-      "char_len": 29,
+      "text": "史臣吳士連曰吳免之妻阮氏非徒死義而已其言足為世勸",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000059",
-      "prov_raw_locator": "seg:59([3b*6*4])"
+      "prov_raw_locator": "seg:59([3b*9*1]+[4a*1*1])"
     },
     {
       "sent_idx": 59,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "言訖亦赴水死",
-      "char_len": 6,
+      "text": "故表而出之",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000060",
-      "prov_raw_locator": "seg:60([3b*7*15])"
+      "prov_raw_locator": "seg:60([4a*1*8])"
     },
     {
       "sent_idx": 60,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "史臣吳士連曰吳免之妻阮氏非徒死義而已其言足為世勸",
-      "char_len": 24,
+      "text": "初二胡之到奇羅也欲奔新平民有父老拜謁曰此處名覊黎上有天擒山其兆不祥",
+      "char_len": 33,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000061",
-      "prov_raw_locator": "seg:61([3b*9*1]+[4a*1*1])"
+      "prov_raw_locator": "seg:61([4a*2*1])"
     },
     {
       "sent_idx": 61,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "故表而出之",
-      "char_len": 5,
+      "text": "願勿留",
+      "char_len": 3,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000062",
-      "prov_raw_locator": "seg:62([4a*1*8])"
+      "prov_raw_locator": "seg:62([4a*3*16])"
     },
     {
       "sent_idx": 62,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "初二胡之到奇羅也欲奔新平民有父老拜謁曰此處名覊黎上有天擒山其兆不祥",
-      "char_len": 33,
+      "text": "斬之",
+      "char_len": 2,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000063",
-      "prov_raw_locator": "seg:63([4a*2*1])"
+      "prov_raw_locator": "seg:63([4a*4*1])"
     },
     {
       "sent_idx": 63,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "願勿留",
-      "char_len": 3,
+      "text": "至是果於此就縛〇",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000064",
-      "prov_raw_locator": "seg:64([4a*3*16])"
+      "prov_raw_locator": "seg:64([4a*4*3])"
     },
     {
       "sent_idx": 64,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "斬之",
-      "char_len": 2,
+      "text": "明人計所獲府州四十八縣一百六十八户三百一十二萬九千七百象一百一十二馬四百二十牛三萬五千七百五十船八天八百六十五〇",
+      "char_len": 56,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000065",
-      "prov_raw_locator": "seg:65([4a*4*1])"
+      "prov_raw_locator": "seg:65([4a*4*11])"
     },
     {
       "sent_idx": 65,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "至是果於此就縛〇",
-      "char_len": 8,
+      "text": "初黃晦卿受命治升華",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000066",
-      "prov_raw_locator": "seg:66([4a*4*3])"
+      "prov_raw_locator": "seg:66([4a*7*13])"
     },
     {
       "sent_idx": 66,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明人計所獲府州四十八縣一百六十八户三百一十二萬九千七百象一百一十二馬四百二十牛三萬五千七百五十船八天八百六十五〇",
-      "char_len": 56,
+      "text": "到郡時以土官大知州鄧悉范世矜為腹心悉",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000067",
-      "prov_raw_locator": "seg:67([4a*4*11])"
+      "prov_raw_locator": "seg:67([4a*8*4])"
     },
     {
       "sent_idx": 67,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "初黃晦卿受命治升華",
-      "char_len": 9,
+      "text": "與左州判阮嚕素以功相忌",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000068",
-      "prov_raw_locator": "seg:68([4a*7*13])"
+      "prov_raw_locator": "seg:68([4a*9*4])"
     },
     {
       "sent_idx": 68,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "到郡時以土官大知州鄧悉范世矜為腹心悉",
-      "char_len": 18,
+      "text": "會二胡西行為明人所逼書報晦卿取遷民三之一併土軍史嚕領之為勤王以勑封古壘縣上侯制摩奴難為升華郡王以撫占城之?",
+      "char_len": 53,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000069",
-      "prov_raw_locator": "seg:69([4a*8*4])"
+      "prov_raw_locator": "seg:69([4a*9*15]+[4b*1*1])"
     },
     {
       "sent_idx": 69,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "與左州判阮嚕素以功相忌",
-      "char_len": 11,
+      "text": "晦卿皆隐不以示眾",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000070",
-      "prov_raw_locator": "seg:70([4a*9*4])"
+      "prov_raw_locator": "seg:70([4b*3*15])"
     },
     {
       "sent_idx": 70,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "會二胡西行為明人所逼書報晦卿取遷民三之一併土軍史嚕領之為勤王以勑封古壘縣上侯制摩奴難為升華郡王以撫占城之?",
-      "char_len": 53,
+      "text": "及占城舉兵欲𠬧故地遷民驚散",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000071",
-      "prov_raw_locator": "seg:71([4a*9*15]+[4b*1*1])"
+      "prov_raw_locator": "seg:71([4b*4*5])"
     },
     {
       "sent_idx": 71,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "晦卿皆隐不以示眾",
-      "char_len": 8,
+      "text": "晦卿等回化州獨摩奴㐌難與占城相拒勢孤力屈為占人所殺",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000072",
-      "prov_raw_locator": "seg:72([4b*3*15])"
+      "prov_raw_locator": "seg:72([4b*4*18])"
     },
     {
       "sent_idx": 72,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "及占城舉兵欲𠬧故地遷民驚散",
-      "char_len": 13,
+      "text": "晦卿先於義州約眾盟誓",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000073",
-      "prov_raw_locator": "seg:73([4b*4*5])"
+      "prov_raw_locator": "seg:73([4b*6*7])"
     },
     {
       "sent_idx": 73,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "晦卿等回化州獨摩奴㐌難與占城相拒勢孤力屈為占人所殺",
-      "char_len": 25,
+      "text": "嚕知悉與晦卿有異圖嚕不預盟",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000074",
-      "prov_raw_locator": "seg:74([4b*4*18])"
+      "prov_raw_locator": "seg:74([4b*6*17])"
     },
     {
       "sent_idx": 74,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "晦卿先於義州約眾盟誓",
-      "char_len": 10,
+      "text": "晦卿之回化州也嚕領迁民陸行差遲",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000075",
-      "prov_raw_locator": "seg:75([4b*6*7])"
+      "prov_raw_locator": "seg:75([4b*7*12])"
     },
     {
       "sent_idx": 75,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "嚕知悉與晦卿有異圖嚕不預盟",
-      "char_len": 13,
+      "text": "悉水行先至",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000076",
-      "prov_raw_locator": "seg:76([4b*6*17])"
+      "prov_raw_locator": "seg:76([4b*8*9])"
     },
     {
       "sent_idx": 76,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "晦卿之回化州也嚕領迁民陸行差遲",
-      "char_len": 15,
+      "text": "順化路鎮撫使阮豐拒之不納",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000077",
-      "prov_raw_locator": "seg:77([4b*7*12])"
+      "prov_raw_locator": "seg:77([4b*8*14])"
     },
     {
       "sent_idx": 77,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "悉水行先至",
-      "char_len": 5,
+      "text": "悉力戰殺豐遂入城又與嚕戰月餘",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000078",
-      "prov_raw_locator": "seg:78([4b*8*9])"
+      "prov_raw_locator": "seg:78([4b*9*8]+[5a*1*1])"
     },
     {
       "sent_idx": 78,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "順化路鎮撫使阮豐拒之不納",
-      "char_len": 12,
+      "text": "嚕無援乃挈家去占城",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000079",
-      "prov_raw_locator": "seg:79([4b*8*14])"
+      "prov_raw_locator": "seg:79([5a*1*4])"
     },
     {
       "sent_idx": 79,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "悉力戰殺豐遂入城又與嚕戰月餘",
-      "char_len": 14,
+      "text": "晦卿以嚕母及家属殺之",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000080",
-      "prov_raw_locator": "seg:80([4b*9*8]+[5a*1*1])"
+      "prov_raw_locator": "seg:80([5a*1*13])"
     },
     {
       "sent_idx": 80,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "嚕無援乃挈家去占城",
-      "char_len": 9,
+      "text": "占城授嚕大官",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000081",
-      "prov_raw_locator": "seg:81([5a*1*4])"
+      "prov_raw_locator": "seg:81([5a*2*5])"
     },
     {
       "sent_idx": 81,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "晦卿以嚕母及家属殺之",
-      "char_len": 10,
+      "text": "後明索嚕至金陵假授湖廣指揮使尋殺之",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000082",
-      "prov_raw_locator": "seg:82([5a*1*13])"
+      "prov_raw_locator": "seg:82([5a*2*11])"
     },
     {
       "sent_idx": 82,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "占城授嚕大官",
-      "char_len": 6,
+      "text": "二胡既敗世矜回新平迎降明人於乂安領張輔知府劄擄掠人民而還",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000083",
-      "prov_raw_locator": "seg:83([5a*2*5])"
+      "prov_raw_locator": "seg:83([5a*3*10])"
     },
     {
       "sent_idx": 83,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "後明索嚕至金陵假授湖廣指揮使尋殺之",
-      "char_len": 17,
+      "text": "占城復㨿升華因㓂化州",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000084",
-      "prov_raw_locator": "seg:84([5a*2*11])"
+      "prov_raw_locator": "seg:84([5a*5*2])"
     },
     {
       "sent_idx": 84,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "二胡既敗世矜回新平迎降明人於乂安領張輔知府劄擄掠人民而還",
-      "char_len": 28,
+      "text": "悉請官属於輔以管之",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000085",
-      "prov_raw_locator": "seg:85([5a*3*10])"
+      "prov_raw_locator": "seg:85([5a*5*12])"
     },
     {
       "sent_idx": 85,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "占城復㨿升華因㓂化州",
-      "char_len": 10,
+      "text": "占城引軍還",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000086",
-      "prov_raw_locator": "seg:86([5a*5*2])"
+      "prov_raw_locator": "seg:86([5a*6*3])"
     },
     {
       "sent_idx": 86,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "悉請官属於輔以管之",
-      "char_len": 9,
+      "text": "至是悉令人送晦卿歸至丹咍海口自刎死",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000087",
-      "prov_raw_locator": "seg:87([5a*5*12])"
+      "prov_raw_locator": "seg:87([5a*6*8])"
     },
     {
       "sent_idx": 87,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "占城引軍還",
-      "char_len": 5,
+      "text": "輔以其首梟東都市〇",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000088",
-      "prov_raw_locator": "seg:88([5a*6*3])"
+      "prov_raw_locator": "seg:88([5a*7*7])"
     },
     {
       "sent_idx": 88,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "至是悉令人送晦卿歸至丹咍海口自刎死",
-      "char_len": 17,
+      "text": "張輔沐晟差都督僉事柳昇横海将軍魯麟神機将軍張勝都指揮俞讓指揮同知梁鼎指揮僉事申誌俘送季犛及其子漢蒼澄澈汪孫芮滷范幼孫五郎弟季貔姪元𠧨子騂叔驊伯駿廷燁廷爌󰱀臣東山鄕侯胡杜行遣阮彦光黎景琦將軍縣伯段󰲧亭伯陳湯夢中郎将范六才及其印信至金陵以献〇",
+      "char_len": 119,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000089",
-      "prov_raw_locator": "seg:89([5a*6*8])"
+      "prov_raw_locator": "seg:89([5a*7*16]+[5b*1*1])"
     },
     {
       "sent_idx": 89,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "輔以其首梟東都市〇",
-      "char_len": 9,
+      "text": "胡氏之到金陵也明帝問曰中國如此何不畏服而敢憑淩抗拒具以不對曰嘗告諸來使者不為才知",
+      "char_len": 40,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000090",
-      "prov_raw_locator": "seg:90([5a*7*7])"
+      "prov_raw_locator": "seg:90([5b*5*9])"
     },
     {
       "sent_idx": 90,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "張輔沐晟差都督僉事柳昇横海将軍魯麟神機将軍張勝都指揮俞讓指揮同知梁鼎指揮僉事申誌俘送季犛及其子漢蒼澄澈汪孫芮滷范幼孫五郎弟季貔姪元𠧨子騂叔驊伯駿廷燁廷爌󰱀臣東山鄕侯胡杜行遣阮彦光黎景琦將軍縣伯段󰲧亭伯陳湯夢中郎将范六才及其印信至金陵以献〇",
-      "char_len": 119,
+      "text": "明遂以王汝相同彦栩䏓均黎師凱假授京北侍郎山西陝西山東參政遣人護送中途殺之〇",
+      "char_len": 37,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000091",
-      "prov_raw_locator": "seg:91([5a*7*16]+[5b*1*1])"
+      "prov_raw_locator": "seg:91([5b*7*13])"
     },
     {
       "sent_idx": 91,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "胡氏之到金陵也明帝問曰中國如此何不畏服而敢憑淩抗拒具以不對曰嘗告諸來使者不為才知",
-      "char_len": 40,
+      "text": "秋七月暴風大水",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000092",
-      "prov_raw_locator": "seg:92([5b*5*9])"
+      "prov_raw_locator": "seg:92([5b*9*14]+[6a*1*1])"
     },
     {
       "sent_idx": 92,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明遂以王汝相同彦栩䏓均黎師凱假授京北侍郎山西陝西山東參政遣人護送中途殺之〇",
-      "char_len": 37,
+      "text": "明人以山林隐逸𢙇才抱德聰明正直挺身自拨明經能文博學有才練達吏事能曉書筭言語利便孝悌力田相貌魁偉脊力勇敢慣習海道磚巧香匠等科搜尋名人正身陸續送金陵授官回任府州縣",
+      "char_len": 79,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000093",
-      "prov_raw_locator": "seg:93([5b*7*13])"
+      "prov_raw_locator": "seg:93([6a*1*3])"
     },
     {
       "sent_idx": 93,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月暴風大水",
-      "char_len": 7,
+      "text": "稍有名稱者皆應之惟裴應斗以眼疾辝下齋學生李子構等數人隐不出而已",
+      "char_len": 31,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000094",
-      "prov_raw_locator": "seg:94([5b*9*14]+[6a*1*1])"
+      "prov_raw_locator": "seg:94([6a*5*10])"
     },
     {
       "sent_idx": 94,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明人以山林隐逸𢙇才抱德聰明正直挺身自拨明經能文博學有才練達吏事能曉書筭言語利便孝悌力田相貌魁偉脊力勇敢慣習海道磚巧香匠等科搜尋名人正身陸續送金陵授官回任府州縣",
-      "char_len": 79,
+      "text": "時有諺云欲活入隐林山欲死吳朝做官",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000095",
-      "prov_raw_locator": "seg:95([6a*1*3])"
+      "prov_raw_locator": "seg:95([6a*7*5])"
     },
     {
       "sent_idx": 95,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "稍有名稱者皆應之惟裴應斗以眼疾辝下齋學生李子構等數人隐不出而已",
-      "char_len": 31,
+      "text": "及我太祖髙皇帝除殘僞官有惡名者尽誅之果如其言〇",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000096",
-      "prov_raw_locator": "seg:96([6a*5*10])"
+      "prov_raw_locator": "seg:96([6a*8*3]+[6b*1*1])"
     },
     {
       "sent_idx": 96,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "時有諺云欲活入隐林山欲死吳朝做官",
-      "char_len": 16,
+      "text": "張輔以阮大擒一胡有功劄付交趾都指揮使",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000097",
-      "prov_raw_locator": "seg:97([6a*7*5])"
+      "prov_raw_locator": "seg:97([6b*1*3])"
     },
     {
       "sent_idx": 97,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "及我太祖髙皇帝除殘僞官有惡名者尽誅之果如其言〇",
-      "char_len": 23,
+      "text": "大驕矜有德色多為不法荒色縱酒譛𢙇叛志",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000098",
-      "prov_raw_locator": "seg:98([6a*8*3]+[6b*1*1])"
+      "prov_raw_locator": "seg:98([6b*2*3])"
     },
     {
       "sent_idx": 98,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "張輔以阮大擒一胡有功劄付交趾都指揮使",
-      "char_len": 18,
+      "text": "輔殺之",
+      "char_len": 3,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000099",
-      "prov_raw_locator": "seg:99([6b*1*3])"
+      "prov_raw_locator": "seg:99([6b*3*3])"
     },
     {
       "sent_idx": 99,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "大驕矜有德色多為不法荒色縱酒譛𢙇叛志",
-      "char_len": 18,
+      "text": "八月張輔沐晟班師留都司吕疑尙書黄福鎮守",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000100",
-      "prov_raw_locator": "seg:100([6b*2*3])"
+      "prov_raw_locator": "seg:100([6b*3*7])"
     },
     {
       "sent_idx": 100,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "輔殺之",
-      "char_len": 3,
+      "text": "福山東昌邑人初黄福督廣西土兵調運粮儲隨軍進征",
+      "char_len": 22,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000101",
-      "prov_raw_locator": "seg:101([6b*3*3])"
+      "prov_raw_locator": "seg:101([6b*4*8])"
     },
     {
       "sent_idx": 101,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "八月張輔沐晟班師留都司吕疑尙書黄福鎮守",
-      "char_len": 19,
+      "text": "至是留之福為人聰慧善應變有治民才人服其能",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000102",
-      "prov_raw_locator": "seg:102([6b*3*7])"
+      "prov_raw_locator": "seg:102([6b*5*9])"
     },
     {
       "sent_idx": 102,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "福山東昌邑人初黄福督廣西土兵調運粮儲隨軍進征",
-      "char_len": 22,
+      "text": "潘孚先曰胡氏亡國阮希周罵賊胡射杜人鑑人鑑杜子也满陣亡黎景琦至金陵不食",
+      "char_len": 34,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000103",
-      "prov_raw_locator": "seg:103([6b*4*8])"
+      "prov_raw_locator": "seg:103([6b*7*1])"
     },
     {
       "sent_idx": 103,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "至是留之福為人聰慧善應變有治民才人服其能",
-      "char_len": 20,
+      "text": "若此之類似可以死節稱然希周嘗勸胡氏殺陳族人鑑父子陳氏舊臣所謂司惡相濟者也",
+      "char_len": 36,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000104",
-      "prov_raw_locator": "seg:104([6b*5*9])"
+      "prov_raw_locator": "seg:104([6b*8*19]+[7a*1*1])"
     },
     {
       "sent_idx": 104,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "潘孚先曰胡氏亡國阮希周罵賊胡射杜人鑑人鑑杜子也满陣亡黎景琦至金陵不食",
-      "char_len": 34,
+      "text": "射之兄翁善被黨死射不以介𢙇又為敵愾所謂徒知食禄死難之為義而不知其人之不義也",
+      "char_len": 37,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000105",
-      "prov_raw_locator": "seg:105([6b*7*1])"
+      "prov_raw_locator": "seg:105([7a*2*1])"
     },
     {
       "sent_idx": 105,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "若此之類似可以死節稱然希周嘗勸胡氏殺陳族人鑑父子陳氏舊臣所謂司惡相濟者也",
-      "char_len": 36,
+      "text": "景琦為人適己自便窍取禄位不死於簒奪之時而死於䘮亡之日不足稱也",
+      "char_len": 30,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000106",
-      "prov_raw_locator": "seg:106([6b*8*19]+[7a*1*1])"
+      "prov_raw_locator": "seg:106([7a*4*4])"
     },
     {
       "sent_idx": 106,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "射之兄翁善被黨死射不以介𢙇又為敵愾所謂徒知食禄死難之為義而不知其人之不義也",
-      "char_len": 37,
+      "text": "他如吳免阮令喬表本是宦官之臣其死宜矣嗚呼楊䧺投閣非不忠且義而臣莽之罪難逃",
+      "char_len": 36,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000107",
-      "prov_raw_locator": "seg:107([7a*2*1])"
+      "prov_raw_locator": "seg:107([7a*5*17])"
     },
     {
       "sent_idx": 107,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "景琦為人適己自便窍取禄位不死於簒奪之時而死於䘮亡之日不足稱也",
-      "char_len": 30,
+      "text": "召忽之死不足以善其道然反側于寧不惕然爲之寒心也哉",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000108",
-      "prov_raw_locator": "seg:108([7a*4*4])"
+      "prov_raw_locator": "seg:108([7a*8*2])"
     },
     {
       "sent_idx": 108,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "他如吳免阮令喬表本是宦官之臣其死宜矣嗚呼楊䧺投閣非不忠且義而臣莽之罪難逃",
-      "char_len": 36,
+      "text": "史臣吳士連曰昔夏徵舒弑陳靈公中國不能討",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000109",
-      "prov_raw_locator": "seg:109([7a*5*17])"
+      "prov_raw_locator": "seg:109([7b*1*1])"
     },
     {
       "sent_idx": 109,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "召忽之死不足以善其道然反側于寧不惕然爲之寒心也哉",
-      "char_len": 24,
+      "text": "楚子入陳殺而轘諸粟門春秋與其討也",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000110",
-      "prov_raw_locator": "seg:110([7a*8*2])"
+      "prov_raw_locator": "seg:110([7b*2*3])"
     },
     {
       "sent_idx": 110,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "史臣吳士連曰昔夏徵舒弑陳靈公中國不能討",
-      "char_len": 19,
+      "text": "胡氏弑陳順宗而簒其國陳沆陳渴真諸人謀誅之而不能克身死之",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000111",
-      "prov_raw_locator": "seg:111([7b*1*1])"
+      "prov_raw_locator": "seg:111([7b*3*2])"
     },
     {
       "sent_idx": 111,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "楚子入陳殺而轘諸粟門春秋與其討也",
-      "char_len": 16,
+      "text": "後七八年間無有能再舉者自謂國人無敢誰何然乱臣賊子人人得而誅之而天討之在天下不容一日捨也",
+      "char_len": 43,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000112",
-      "prov_raw_locator": "seg:112([7b*2*3])"
+      "prov_raw_locator": "seg:112([7b*4*12])"
     },
     {
       "sent_idx": 112,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "胡氏弑陳順宗而簒其國陳沆陳渴真諸人謀誅之而不能克身死之",
-      "char_len": 27,
+      "text": "國人誅之不克鄰國人誅之可也",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000113",
-      "prov_raw_locator": "seg:113([7b*3*2])"
+      "prov_raw_locator": "seg:113([7b*7*4])"
     },
     {
       "sent_idx": 113,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "後七八年間無有能再舉者自謂國人無敢誰何然乱臣賊子人人得而誅之而天討之在天下不容一日捨也",
-      "char_len": 43,
+      "text": "鄰國人誅之不克夷狄誅之可也",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000114",
-      "prov_raw_locator": "seg:114([7b*4*12])"
+      "prov_raw_locator": "seg:114([7b*7*17])"
     },
     {
       "sent_idx": 114,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "國人誅之不克鄰國人誅之可也",
-      "char_len": 13,
+      "text": "故夫明人得以誅之也",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000115",
-      "prov_raw_locator": "seg:115([7b*7*4])"
+      "prov_raw_locator": "seg:115([7b*8*13])"
     },
     {
       "sent_idx": 115,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "鄰國人誅之不克夷狄誅之可也",
-      "char_len": 13,
+      "text": "至於假仁義茶毒生灵則是一殘賊爾",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000116",
-      "prov_raw_locator": "seg:116([7b*7*17])"
+      "prov_raw_locator": "seg:116([7b*9*5]+[8a*1*1])"
     },
     {
       "sent_idx": 116,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "故夫明人得以誅之也",
-      "char_len": 9,
+      "text": "故我太祖髙皇帝又得以誅之",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000117",
-      "prov_raw_locator": "seg:117([7b*8*13])"
+      "prov_raw_locator": "seg:117([8a*1*3])"
     },
     {
       "sent_idx": 117,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "至於假仁義茶毒生灵則是一殘賊爾",
-      "char_len": 15,
+      "text": "嗚呼大惡之罪𡸈能逃天討之誅哉天理昭昭如是吁可畏也",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000118",
-      "prov_raw_locator": "seg:118([7b*9*5]+[8a*1*1])"
+      "prov_raw_locator": "seg:118([8a*2*11])"
     },
     {
       "sent_idx": 118,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "故我太祖髙皇帝又得以誅之",
-      "char_len": 12,
+      "text": "冬十月初二日簡定帝即位于長安州謨渡建元興𲟏",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000119",
-      "prov_raw_locator": "seg:119([8a*1*3])"
+      "prov_raw_locator": "seg:119([8a*4*1])"
     },
     {
       "sent_idx": 119,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "嗚呼大惡之罪𡸈能逃天討之誅哉天理昭昭如是吁可畏也",
-      "char_len": 24,
+      "text": "先是張輔榜𠬧陳氏宗室及舊臣頭目以歸帝竄身潜行至謨渡",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000120",
-      "prov_raw_locator": "seg:120([8a*2*11])"
+      "prov_raw_locator": "seg:120([8a*5*4])"
     },
     {
       "sent_idx": 120,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月初二日簡定帝即位于長安州謨渡建元興𲟏",
-      "char_len": 21,
+      "text": "天長人陳肇基率眾立之以舊號稱",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000121",
-      "prov_raw_locator": "seg:121([8a*4*1])"
+      "prov_raw_locator": "seg:121([8a*6*11])"
     },
     {
       "sent_idx": 121,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "先是張輔榜𠬧陳氏宗室及舊臣頭目以歸帝竄身潜行至謨渡",
-      "char_len": 25,
+      "text": "四月明人犯行營新集之軍不戰而潰",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000122",
-      "prov_raw_locator": "seg:122([8a*5*4])"
+      "prov_raw_locator": "seg:122([8a*7*7])"
     },
     {
       "sent_idx": 122,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "天長人陳肇基率眾立之以舊號稱",
-      "char_len": 14,
+      "text": "遂西幸乂安暫駐焉",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000123",
-      "prov_raw_locator": "seg:123([8a*6*11])"
+      "prov_raw_locator": "seg:123([8a*8*4])"
     },
     {
       "sent_idx": 123,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "四月明人犯行營新集之軍不戰而潰",
-      "char_len": 15,
+      "text": "化州大知州鄧悉聞之殺明官領眾來會進其女充後宫",
+      "char_len": 22,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000124",
-      "prov_raw_locator": "seg:124([8a*7*7])"
+      "prov_raw_locator": "seg:124([8a*8*12])"
     },
     {
       "sent_idx": 124,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "遂西幸乂安暫駐焉",
-      "char_len": 8,
+      "text": "帝封悉為國公共圖恢復〇",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000125",
-      "prov_raw_locator": "seg:125([8a*8*4])"
+      "prov_raw_locator": "seg:125([8a*9*16]+[8b*1*1])"
     },
     {
       "sent_idx": 125,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "化州大知州鄧悉聞之殺明官領眾來會進其女充後宫",
-      "char_len": 22,
+      "text": "明人疑土官右參議裴伯耆𢙇異捕送金陵",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000126",
-      "prov_raw_locator": "seg:126([8a*8*12])"
+      "prov_raw_locator": "seg:126([8b*1*9])"
     },
     {
       "sent_idx": 126,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝封悉為國公共圖恢復〇",
-      "char_len": 11,
+      "text": "伯耆下洪扶内人本陳渴真黨稱南朝忠義臣出亡明國會見僞陳王添平先到",
+      "char_len": 31,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000127",
-      "prov_raw_locator": "seg:127([8a*9*16]+[8b*1*1])"
+      "prov_raw_locator": "seg:127([8b*2*8])"
     },
     {
       "sent_idx": 127,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明人疑土官右參議裴伯耆𢙇異捕送金陵",
-      "char_len": 17,
+      "text": "明人問識否",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000128",
-      "prov_raw_locator": "seg:128([8b*1*9])"
+      "prov_raw_locator": "seg:128([8b*4*1])"
     },
     {
       "sent_idx": 128,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "伯耆下洪扶内人本陳渴真黨稱南朝忠義臣出亡明國會見僞陳王添平先到",
-      "char_len": 31,
+      "text": "伯耆以不知對",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000129",
-      "prov_raw_locator": "seg:129([8b*2*8])"
+      "prov_raw_locator": "seg:129([8b*4*6])"
     },
     {
       "sent_idx": 129,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明人問識否",
-      "char_len": 5,
+      "text": "及明送添平還國問合用幾多人添平曰不過數千到彼則人自服",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000130",
-      "prov_raw_locator": "seg:130([8b*4*1])"
+      "prov_raw_locator": "seg:130([8b*4*12])"
     },
     {
       "sent_idx": 130,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "伯耆以不知對",
-      "char_len": 6,
+      "text": "伯耆曰不可",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000131",
-      "prov_raw_locator": "seg:131([8b*4*6])"
+      "prov_raw_locator": "seg:131([8b*6*2])"
     },
     {
       "sent_idx": 131,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "及明送添平還國問合用幾多人添平曰不過數千到彼則人自服",
-      "char_len": 26,
+      "text": "明帝怒廢伯耆陝西甘肅安置",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000132",
-      "prov_raw_locator": "seg:132([8b*4*12])"
+      "prov_raw_locator": "seg:132([8b*6*7])"
     },
     {
       "sent_idx": 132,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "伯耆曰不可",
-      "char_len": 5,
+      "text": "及添平敗召伯耆還勑賜諄諄以立陳氏",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000133",
-      "prov_raw_locator": "seg:133([8b*6*2])"
+      "prov_raw_locator": "seg:133([8b*7*1])"
     },
     {
       "sent_idx": 133,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明帝怒廢伯耆陝西甘肅安置",
-      "char_len": 12,
+      "text": "伯耆當作輔臣爲言使從軍以授是官伯耆不預同僚衙門但家居横驛多𠬧舊官之失所者",
+      "char_len": 36,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000134",
-      "prov_raw_locator": "seg:134([8b*6*7])"
+      "prov_raw_locator": "seg:134([8b*7*17])"
     },
     {
       "sent_idx": 134,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "及添平敗召伯耆還勑賜諄諄以立陳氏",
-      "char_len": 16,
+      "text": "時東潮土豪范振立陳月湖為王於平灘題招安旗曰忠義軍",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000135",
-      "prov_raw_locator": "seg:135([8b*7*1])"
+      "prov_raw_locator": "seg:135([8b*9*17]+[9a*1*1])"
     },
     {
       "sent_idx": 135,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "伯耆當作輔臣爲言使從軍以授是官伯耆不預同僚衙門但家居横驛多𠬧舊官之失所者",
-      "char_len": 36,
+      "text": "故明人疑之",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000136",
-      "prov_raw_locator": "seg:136([8b*7*17])"
+      "prov_raw_locator": "seg:136([9a*2*5])"
     },
     {
       "sent_idx": 136,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "時東潮土豪范振立陳月湖為王於平灘題招安旗曰忠義軍",
-      "char_len": 24,
+      "text": "陳月湖為明人所擒",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000137",
-      "prov_raw_locator": "seg:137([8b*9*17]+[9a*1*1])"
+      "prov_raw_locator": "seg:137([9a*2*10])"
     },
     {
       "sent_idx": 137,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "故明人疑之",
-      "char_len": 5,
+      "text": "范振遁",
+      "char_len": 3,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000138",
-      "prov_raw_locator": "seg:138([9a*2*5])"
+      "prov_raw_locator": "seg:138([9a*2*18])"
     },
     {
       "sent_idx": 138,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "陳月湖為明人所擒",
-      "char_len": 8,
+      "text": "十二月命陳元樽陳楊庭舊行遣陳彦昭復與范振𠬧兵於平灘",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000139",
-      "prov_raw_locator": "seg:139([9a*2*10])"
+      "prov_raw_locator": "seg:139([9a*3*4])"
     },
     {
       "sent_idx": 139,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "范振遁",
-      "char_len": 3,
+      "text": "未幾潰散奔乂安行在〇",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000140",
-      "prov_raw_locator": "seg:140([9a*2*18])"
+      "prov_raw_locator": "seg:140([9a*4*11])"
     },
     {
       "sent_idx": 140,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二月命陳元樽陳楊庭舊行遣陳彦昭復與范振𠬧兵於平灘",
-      "char_len": 25,
+      "text": "誅僞官陳叔瑤陳日昭及其下六百餘人",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000141",
-      "prov_raw_locator": "seg:141([9a*3*4])"
+      "prov_raw_locator": "seg:141([9a*5*3])"
     },
     {
       "sent_idx": 141,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "未幾潰散奔乂安行在〇",
-      "char_len": 10,
+      "text": "初明人以陳氏宗室陳叔瑤陳元旦子也守演州舊将軍陳日昭守乂安",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000142",
-      "prov_raw_locator": "seg:142([9a*4*11])"
+      "prov_raw_locator": "seg:142([9a*6*1])"
     },
     {
       "sent_idx": 142,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "誅僞官陳叔瑤陳日昭及其下六百餘人",
-      "char_len": 16,
+      "text": "至是帝即位以不先奉迎誅之",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000143",
-      "prov_raw_locator": "seg:143([9a*5*3])"
+      "prov_raw_locator": "seg:143([9a*7*9])"
     },
     {
       "sent_idx": 143,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "初明人以陳氏宗室陳叔瑤陳元旦子也守演州舊将軍陳日昭守乂安",
-      "char_len": 28,
+      "text": "史臣吳士連曰天下大乱乂演之人民未知真主",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000144",
-      "prov_raw_locator": "seg:144([9a*6*1])"
+      "prov_raw_locator": "seg:144([9a*9*1]+[9b*1*1])"
     },
     {
       "sent_idx": 144,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "至是帝即位以不先奉迎誅之",
-      "char_len": 12,
+      "text": "叔瑤宗室子日昭舊将軍授明官爵守其土統其民民能無從乎誅叔瑤日昭可也其?撫而用之無感恩乎乃多殺戮何以為仁義之師哉黎截黎元鼎潜兵於喝江謀襲重光帝",
+      "char_len": 69,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000145",
-      "prov_raw_locator": "seg:145([9a*7*9])"
+      "prov_raw_locator": "seg:145([9b*1*3])"
     },
     {
       "sent_idx": 145,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "史臣吳士連曰天下大乱乂演之人民未知真主",
-      "char_len": 19,
+      "text": "帝止誅截鼎餘皆赦之",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000146",
-      "prov_raw_locator": "seg:146([9a*9*1]+[9b*1*1])"
+      "prov_raw_locator": "seg:146([9b*5*4])"
     },
     {
       "sent_idx": 146,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "叔瑤宗室子日昭舊将軍授明官爵守其土統其民民能無從乎誅叔瑤日昭可也其?撫而用之無感恩乎乃多殺戮何以為仁義之師哉黎截黎元鼎潜兵於喝江謀襲重光帝",
-      "char_len": 69,
+      "text": "視簡定帝何如也是歲饑疫人民不得耕種死者相󰥺",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000147",
-      "prov_raw_locator": "seg:147([9b*1*3])"
+      "prov_raw_locator": "seg:147([9b*5*13])"
     },
     {
       "sent_idx": 147,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝止誅截鼎餘皆赦之",
-      "char_len": 9,
+      "text": "戊子二年明永樂六年春正月三十日明将張輔土官莫邃等范演州",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000148",
-      "prov_raw_locator": "seg:148([9b*5*4])"
+      "prov_raw_locator": "seg:148([9b*8*1])"
     },
     {
       "sent_idx": 148,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "視簡定帝何如也是歲饑疫人民不得耕種死者相󰥺",
-      "char_len": 21,
+      "text": "帝與鄧悉以眾寡不敵南行化州明人追之犯布政海口范世矜迎降",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000149",
-      "prov_raw_locator": "seg:149([9b*5*13])"
+      "prov_raw_locator": "seg:149([9b*9*7]+[10a*1*1])"
     },
     {
       "sent_idx": 149,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "戊子二年明永樂六年春正月三十日明将張輔土官莫邃等范演州",
-      "char_len": 27,
+      "text": "輔劄授新平知府及置流官分治",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000150",
-      "prov_raw_locator": "seg:150([9b*8*1])"
+      "prov_raw_locator": "seg:150([10a*1*16])"
     },
     {
       "sent_idx": 150,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝與鄧悉以眾寡不敵南行化州明人追之犯布政海口范世矜迎降",
-      "char_len": 27,
+      "text": "輔還東都",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000151",
-      "prov_raw_locator": "seg:151([9b*9*7]+[10a*1*1])"
+      "prov_raw_locator": "seg:151([10a*2*11])"
     },
     {
       "sent_idx": 151,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "輔劄授新平知府及置流官分治",
-      "char_len": 13,
+      "text": "夏四月鄧悉奉帝復幸乂安",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000152",
-      "prov_raw_locator": "seg:152([10a*1*16])"
+      "prov_raw_locator": "seg:152([10a*2*15])"
     },
     {
       "sent_idx": 152,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "輔還東都",
-      "char_len": 4,
+      "text": "明詔畧曰尙念餘?困本愚昧或廹饑󰠃或為强所驅或為姦所誘事非得己情有可矜槩而罪之朕實不忍",
+      "char_len": 42,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000153",
-      "prov_raw_locator": "seg:153([10a*2*11])"
+      "prov_raw_locator": "seg:153([10a*3*9])"
     },
     {
       "sent_idx": 153,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月鄧悉奉帝復幸乂安",
-      "char_len": 11,
+      "text": "詔書到日咸赦除之",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000154",
-      "prov_raw_locator": "seg:154([10a*2*15])"
+      "prov_raw_locator": "seg:154([10a*5*15])"
     },
     {
       "sent_idx": 154,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明詔畧曰尙念餘?困本愚昧或廹饑󰠃或為强所驅或為姦所誘事非得己情有可矜槩而罪之朕實不忍",
-      "char_len": 42,
+      "text": "交趾所属軍民衙門官吏體朕至仁務隆寬恤無爲嚴急無肆侵漁一切不急之務俱且亭罷〇",
+      "char_len": 37,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000155",
-      "prov_raw_locator": "seg:155([10a*3*9])"
+      "prov_raw_locator": "seg:155([10a*6*5])"
     },
     {
       "sent_idx": 155,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "詔書到日咸赦除之",
-      "char_len": 8,
+      "text": "六月十六日鄧悉大破叛臣范世矜於日麗海口獲之及其姪范棟髙送行在誅之",
+      "char_len": 32,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000156",
-      "prov_raw_locator": "seg:156([10a*5*15])"
+      "prov_raw_locator": "seg:156([10a*8*6]+[10b*1*1])"
     },
     {
       "sent_idx": 156,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "交趾所属軍民衙門官吏體朕至仁務隆寬恤無爲嚴急無肆侵漁一切不急之務俱且亭罷〇",
-      "char_len": 37,
+      "text": "先是世矜授明官作威福僣稱睿武大王",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000157",
-      "prov_raw_locator": "seg:157([10a*6*5])"
+      "prov_raw_locator": "seg:157([10b*1*2])"
     },
     {
       "sent_idx": 157,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "六月十六日鄧悉大破叛臣范世矜於日麗海口獲之及其姪范棟髙送行在誅之",
-      "char_len": 32,
+      "text": "至是集眾據安代山悉討平之〇",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000158",
-      "prov_raw_locator": "seg:158([10a*8*6]+[10b*1*1])"
+      "prov_raw_locator": "seg:158([10b*1*18])"
     },
     {
       "sent_idx": 158,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "先是世矜授明官作威福僣稱睿武大王",
-      "char_len": 16,
+      "text": "秋九月地震屋舍樹木如傾",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000159",
-      "prov_raw_locator": "seg:159([10b*1*2])"
+      "prov_raw_locator": "seg:159([10b*2*13])"
     },
     {
       "sent_idx": 159,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "至是集眾據安代山悉討平之〇",
-      "char_len": 13,
+      "text": "冬十月國公鄧悉調順化新平乂安演州清化等路軍進討東都師經長安福成等䖏舊官属及諸豪傑無不應從",
+      "char_len": 44,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000160",
-      "prov_raw_locator": "seg:160([10b*1*18])"
+      "prov_raw_locator": "seg:160([10b*3*7])"
     },
     {
       "sent_idx": 160,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋九月地震屋舍樹木如傾",
-      "char_len": 11,
+      "text": "悉擇其才各置以官〇",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000161",
-      "prov_raw_locator": "seg:161([10b*2*13])"
+      "prov_raw_locator": "seg:161([10b*5*15])"
     },
     {
       "sent_idx": 161,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月國公鄧悉調順化新平乂安演州清化等路軍進討東都師經長安福成等䖏舊官属及諸豪傑無不應從",
-      "char_len": 44,
+      "text": "十二月十四日國公鄧悉大破明師於逋姑桿",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000162",
-      "prov_raw_locator": "seg:162([10b*3*7])"
+      "prov_raw_locator": "seg:162([10b*6*6])"
     },
     {
       "sent_idx": 162,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "悉擇其才各置以官〇",
-      "char_len": 9,
+      "text": "時明遣總兵沐晟以黔國公掛征夷将軍印領兵五萬侵自雲南至逋姑會",
+      "char_len": 29,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000163",
-      "prov_raw_locator": "seg:163([10b*5*15])"
+      "prov_raw_locator": "seg:163([10b*7*6])"
     },
     {
       "sent_idx": 163,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二月十四日國公鄧悉大破明師於逋姑桿",
-      "char_len": 18,
+      "text": "帝亦目乂安至軍容整肅方潮强風勁令諸軍守樁及登两岸築壘",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000164",
-      "prov_raw_locator": "seg:164([10b*6*6])"
+      "prov_raw_locator": "seg:164([10b*8*17]+[11a*1*1])"
     },
     {
       "sent_idx": 164,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "時明遣總兵沐晟以黔國公掛征夷将軍印領兵五萬侵自雲南至逋姑會",
-      "char_len": 29,
+      "text": "晟亦分水步相持",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000165",
-      "prov_raw_locator": "seg:165([10b*7*6])"
+      "prov_raw_locator": "seg:165([11a*1*7])"
     },
     {
       "sent_idx": 165,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝亦目乂安至軍容整肅方潮强風勁令諸軍守樁及登两岸築壘",
-      "char_len": 26,
+      "text": "帝援桴鼓之令諸軍乘機縱擊自巳至申",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000166",
-      "prov_raw_locator": "seg:166([10b*8*17]+[11a*1*1])"
+      "prov_raw_locator": "seg:166([11a*1*14])"
     },
     {
       "sent_idx": 166,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "晟亦分水步相持",
-      "char_len": 7,
+      "text": "明人敗北斬兵步尙書劉檇都司吕毅及新舊軍十萬餘?獨沐晟走脱奔古弄城",
+      "char_len": 32,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000167",
-      "prov_raw_locator": "seg:167([11a*1*7])"
+      "prov_raw_locator": "seg:167([11a*2*12])"
     },
     {
       "sent_idx": 167,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝援桴鼓之令諸軍乘機縱擊自巳至申",
-      "char_len": 16,
+      "text": "帝謂諸軍曰乘破竹之勢席卷長驅疾雷不及掩耳進攻東関城破之必矣",
+      "char_len": 29,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000168",
-      "prov_raw_locator": "seg:168([11a*1*14])"
+      "prov_raw_locator": "seg:168([11a*4*8])"
     },
     {
       "sent_idx": 168,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明人敗北斬兵步尙書劉檇都司吕毅及新舊軍十萬餘?獨沐晟走脱奔古弄城",
-      "char_len": 32,
+      "text": "悉曰且收餘寇毋致後患",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000169",
-      "prov_raw_locator": "seg:169([11a*2*12])"
+      "prov_raw_locator": "seg:169([11a*6*1])"
     },
     {
       "sent_idx": 169,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝謂諸軍曰乘破竹之勢席卷長驅疾雷不及掩耳進攻東関城破之必矣",
-      "char_len": 29,
+      "text": "猶豫久不决",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000170",
-      "prov_raw_locator": "seg:170([11a*4*8])"
+      "prov_raw_locator": "seg:170([11a*6*11])"
     },
     {
       "sent_idx": 170,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "悉曰且收餘寇毋致後患",
-      "char_len": 10,
+      "text": "東関守兵赴援接沐晟回悉分軍圍各城檄諸路行軍討賊",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000171",
-      "prov_raw_locator": "seg:171([11a*6*1])"
+      "prov_raw_locator": "seg:171([11a*6*16])"
     },
     {
       "sent_idx": 171,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "猶豫久不决",
-      "char_len": 5,
+      "text": "潘孚先曰鄧悉但知行軍之爲急而不知救鶇都之尤急",
+      "char_len": 22,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000172",
-      "prov_raw_locator": "seg:172([11a*6*11])"
+      "prov_raw_locator": "seg:172([11a*9*1]+[11b*1*1])"
     },
     {
       "sent_idx": 172,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "東関守兵赴援接沐晟回悉分軍圍各城檄諸路行軍討賊",
+      "text": "東都國之形勢據東都則諸路無不應而中州豪傑皆在焉",
       "char_len": 23,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000173",
-      "prov_raw_locator": "seg:173([11a*6*16])"
+      "prov_raw_locator": "seg:173([11b*1*6])"
     },
     {
       "sent_idx": 173,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "潘孚先曰鄧悉但知行軍之爲急而不知救鶇都之尤急",
-      "char_len": 22,
+      "text": "舍此不圖分軍散處所以號令不一卒至傾襨宜哉史臣吳士連曰唐太宗之用兵多乘破竹之勢以取勝盖有英䧺之姿而将卒素所練習也",
+      "char_len": 55,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000174",
-      "prov_raw_locator": "seg:174([11a*9*1]+[11b*1*1])"
+      "prov_raw_locator": "seg:174([11b*2*12])"
     },
     {
       "sent_idx": 174,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "東都國之形勢據東都則諸路無不應而中州豪傑皆在焉",
-      "char_len": 23,
+      "text": "帝討决勝而悉不從固爲可惜然悉盖料帝非太宗之䧺而兵自遠來粮或不繼京路之兵未集寧守什圍伍攻之法也",
+      "char_len": 46,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000175",
-      "prov_raw_locator": "seg:175([11b*1*6])"
+      "prov_raw_locator": "seg:175([11b*6*2])"
     },
     {
       "sent_idx": 175,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "舍此不圖分軍散處所以號令不一卒至傾襨宜哉史臣吳士連曰唐太宗之用兵多乘破竹之勢以取勝盖有英䧺之姿而将卒素所練習也",
-      "char_len": 55,
+      "text": "不然古弄城距逋姑不過半日而尙不能乘破竹以進况東䦕乎討未為甚失矣",
+      "char_len": 31,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000176",
-      "prov_raw_locator": "seg:176([11b*2*12])"
+      "prov_raw_locator": "seg:176([11b*8*14]+[12a*1*1])"
     },
     {
       "sent_idx": 176,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝討决勝而悉不從固爲可惜然悉盖料帝非太宗之䧺而兵自遠來粮或不繼京路之兵未集寧守什圍伍攻之法也",
-      "char_len": 46,
+      "text": "在帝信讒而逮殺之耳",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000177",
-      "prov_raw_locator": "seg:177([11b*6*2])"
+      "prov_raw_locator": "seg:177([12a*1*11])"
     },
     {
       "sent_idx": 177,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "不然古弄城距逋姑不過半日而尙不能乘破竹以進况東䦕乎討未為甚失矣",
-      "char_len": 31,
+      "text": "嗚呼鄧悉破勍敵之後經營纔旬月間功未及半而死非其罪傾襨之禍𡸈悉之罪哉官軍至建昌府土官同知陳國傑竄林中饑死",
+      "char_len": 51,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000178",
-      "prov_raw_locator": "seg:178([11b*8*14]+[12a*1*1])"
+      "prov_raw_locator": "seg:178([12a*2*3])"
     },
     {
       "sent_idx": 178,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "在帝信讒而逮殺之耳",
-      "char_len": 9,
+      "text": "陳福聞之爲之立祠",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000179",
-      "prov_raw_locator": "seg:179([12a*1*11])"
+      "prov_raw_locator": "seg:179([12a*5*1])"
     },
     {
       "sent_idx": 179,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "嗚呼鄧悉破勍敵之後經營纔旬月間功未及半而死非其罪傾襨之禍𡸈悉之罪哉官軍至建昌府土官同知陳國傑竄林中饑死",
-      "char_len": 51,
+      "text": "史臣吳士連曰國傑之饑死非為明守節耻前日之受明官也",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000180",
-      "prov_raw_locator": "seg:180([12a*2*3])"
+      "prov_raw_locator": "seg:180([12a*6*1])"
     },
     {
       "sent_idx": 180,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "陳福聞之爲之立祠",
-      "char_len": 8,
+      "text": "此可見羞惡之心爲義之端惜乎國傑之不能耻於其初也",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000181",
-      "prov_raw_locator": "seg:181([12a*5*1])"
+      "prov_raw_locator": "seg:181([12a*7*8])"
     },
     {
       "sent_idx": 181,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "史臣吳士連曰國傑之饑死非為明守節耻前日之受明官也",
-      "char_len": 24,
+      "text": "己丑三年三月以後重光帝元年明永樂七年春二月殺國公鄧悉及同知樞密院事參謀軍事阮景真",
+      "char_len": 40,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000182",
-      "prov_raw_locator": "seg:182([12a*6*1])"
+      "prov_raw_locator": "seg:182([12a*9*1]+[12b*1*1])"
     },
     {
       "sent_idx": 182,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "此可見羞惡之心爲義之端惜乎國傑之不能耻於其初也",
-      "char_len": 23,
+      "text": "時帝次黃江内人阮蕢蕢或作蕢學生阮夢莊𡧸奏阮景真鄧悉專權予奪若不早圖恐後難制",
+      "char_len": 37,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000183",
-      "prov_raw_locator": "seg:183([12a*7*8])"
+      "prov_raw_locator": "seg:183([12b*1*15])"
     },
     {
       "sent_idx": 183,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "己丑三年三月以後重光帝元年明永樂七年春二月殺國公鄧悉及同知樞密院事參謀軍事阮景真",
-      "char_len": 40,
+      "text": "帝召二人至扼殺悉真奔上岸力士追斬之",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000184",
-      "prov_raw_locator": "seg:184([12a*9*1]+[12b*1*1])"
+      "prov_raw_locator": "seg:184([12b*3*14])"
     },
     {
       "sent_idx": 184,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "時帝次黃江内人阮蕢蕢或作蕢學生阮夢莊𡧸奏阮景真鄧悉專權予奪若不早圖恐後難制",
-      "char_len": 37,
+      "text": "史臣吳士連曰帝幸脱險陷之中求濟國家之難得悉父子将才景真父子謀畧足以興恢復之功成中興之業",
+      "char_len": 43,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000185",
-      "prov_raw_locator": "seg:185([12b*1*15])"
+      "prov_raw_locator": "seg:185([12b*5*1])"
     },
     {
       "sent_idx": 185,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝召二人至扼殺悉真奔上岸力士追斬之",
-      "char_len": 17,
+      "text": "逋姑之捷國勢復振乃聽竪子讒間之言一朝殺二輔臣自剪其股胘羽翼事何由濟故君德貴乎剛明",
+      "char_len": 40,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000186",
-      "prov_raw_locator": "seg:186([12b*3*14])"
+      "prov_raw_locator": "seg:186([12b*7*10])"
     },
     {
       "sent_idx": 186,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "史臣吳士連曰帝幸脱險陷之中求濟國家之難得悉父子将才景真父子謀畧足以興恢復之功成中興之業",
-      "char_len": 43,
+      "text": "剛則斷明則能察",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000187",
-      "prov_raw_locator": "seg:187([12b*5*1])"
+      "prov_raw_locator": "seg:187([12b*9*16]+[13a*1*1])"
     },
     {
       "sent_idx": 187,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "逋姑之捷國勢復振乃聽竪子讒間之言一朝殺二輔臣自剪其股胘羽翼事何由濟故君德貴乎剛明",
-      "char_len": 40,
+      "text": "于時帝召二臣至引二竪数以讒譛大臣之罪立斬之則威令行而悉等勇益奮感益深設有奪權之萌𡸈不畏威而自戢何患難制哉既不能然則淪胥以溺而死而已",
+      "char_len": 65,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000188",
-      "prov_raw_locator": "seg:188([12b*7*10])"
+      "prov_raw_locator": "seg:188([13a*1*6])"
     },
     {
       "sent_idx": 188,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "剛則斷明則能察",
-      "char_len": 7,
+      "text": "阮景真子景異鄧悉子容皆憤其父死非辜領順化軍回清化奉迎入内侍中陳季擴至乂安立爲帝〇",
+      "char_len": 40,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000189",
-      "prov_raw_locator": "seg:189([12b*9*16]+[13a*1*1])"
+      "prov_raw_locator": "seg:189([13a*6*1])"
     },
     {
       "sent_idx": 189,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "于時帝召二臣至引二竪数以讒譛大臣之罪立斬之則威令行而悉等勇益奮感益深設有奪權之萌𡸈不畏威而自戢何患難制哉既不能然則淪胥以溺而死而已",
-      "char_len": 65,
+      "text": "三月十七日帝御位於支羅改元重光以阮帥為太傅阮景異爲太保鄧容同平章事阮章爲司馬",
+      "char_len": 38,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000190",
-      "prov_raw_locator": "seg:190([13a*1*6])"
+      "prov_raw_locator": "seg:190([13a*8*5]+[13b*1*1])"
     },
     {
       "sent_idx": 190,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "阮景真子景異鄧悉子容皆憤其父死非辜領順化軍回清化奉迎入内侍中陳季擴至乂安立爲帝〇",
-      "char_len": 40,
+      "text": "簡定帝守御天城與明相拒",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000191",
-      "prov_raw_locator": "seg:191([13a*6*1])"
+      "prov_raw_locator": "seg:191([13b*1*7])"
     },
     {
       "sent_idx": 191,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "三月十七日帝御位於支羅改元重光以阮帥為太傅阮景異爲太保鄧容同平章事阮章爲司馬",
-      "char_len": 38,
+      "text": "帥等會軍潜襲獲之夏",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000192",
-      "prov_raw_locator": "seg:192([13a*8*5]+[13b*1*1])"
+      "prov_raw_locator": "seg:192([13b*1*18])"
     },
     {
       "sent_idx": 192,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "簡定帝守御天城與明相拒",
-      "char_len": 11,
+      "text": "夏四月七日興𲟏太后與行遣黎截黎元鼎潜起兵於渴江謀襲重光帝",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000193",
-      "prov_raw_locator": "seg:193([13b*1*7])"
+      "prov_raw_locator": "seg:193([13b*2*9])"
     },
     {
       "sent_idx": 193,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帥等會軍潜襲獲之夏",
-      "char_len": 9,
+      "text": "乂安人阮棹泄其事重光帝誅截元鼎等餘皆赦之",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000194",
-      "prov_raw_locator": "seg:194([13b*1*18])"
+      "prov_raw_locator": "seg:194([13b*4*1])"
     },
     {
       "sent_idx": 194,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月七日興𲟏太后與行遣黎截黎元鼎潜起兵於渴江謀襲重光帝",
-      "char_len": 28,
+      "text": "二十日阮帥等引興𲟏帝至乂安三制江",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000195",
-      "prov_raw_locator": "seg:195([13b*2*9])"
+      "prov_raw_locator": "seg:195([13b*5*3])"
     },
     {
       "sent_idx": 195,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "乂安人阮棹泄其事重光帝誅截元鼎等餘皆赦之",
-      "char_len": 20,
+      "text": "重光降服下船奉迎",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000196",
-      "prov_raw_locator": "seg:196([13b*4*1])"
+      "prov_raw_locator": "seg:196([13b*6*1])"
     },
     {
       "sent_idx": 196,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "二十日阮帥等引興𲟏帝至乂安三制江",
-      "char_len": 16,
+      "text": "時天地陰曀忽出彩色黄雲眾皆驚異乃尊興𲟏帝爲上皇同戮力擊賊",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000197",
-      "prov_raw_locator": "seg:197([13b*5*3])"
+      "prov_raw_locator": "seg:197([13b*6*9])"
     },
     {
       "sent_idx": 197,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "重光降服下船奉迎",
-      "char_len": 8,
+      "text": "五月重光妃殂〇",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000198",
-      "prov_raw_locator": "seg:198([13b*6*1])"
+      "prov_raw_locator": "seg:198([13b*8*1])"
     },
     {
       "sent_idx": 198,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "時天地陰曀忽出彩色黄雲眾皆驚異乃尊興𲟏帝爲上皇同戮力擊賊",
-      "char_len": 28,
+      "text": "六月興𲟏太后崩〇",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000199",
-      "prov_raw_locator": "seg:199([13b*6*9])"
+      "prov_raw_locator": "seg:199([13b*8*8])"
     },
     {
       "sent_idx": 199,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "五月重光妃殂〇",
-      "char_len": 7,
+      "text": "秋七月淫雨兼旬不止〇",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000200",
-      "prov_raw_locator": "seg:200([13b*8*1])"
+      "prov_raw_locator": "seg:200([13b*8*16])"
     },
     {
       "sent_idx": 200,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "六月興𲟏太后崩〇",
-      "char_len": 8,
+      "text": "明總兵沐晟遣黄羅來",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000201",
-      "prov_raw_locator": "seg:201([13b*8*8])"
+      "prov_raw_locator": "seg:201([13b*9*8])"
     },
     {
       "sent_idx": 201,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月淫雨兼旬不止〇",
+      "text": "帝令人接於清化弩江〇",
       "char_len": 10,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000202",
-      "prov_raw_locator": "seg:202([13b*8*16])"
+      "prov_raw_locator": "seg:202([13b*9*17]+[14a*1*1])"
     },
     {
       "sent_idx": 202,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明總兵沐晟遣黄羅來",
-      "char_len": 9,
+      "text": "二帝出師討賊",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000203",
-      "prov_raw_locator": "seg:203([13b*9*8])"
+      "prov_raw_locator": "seg:203([14a*1*9])"
     },
     {
       "sent_idx": 203,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝令人接於清化弩江〇",
-      "char_len": 10,
+      "text": "上皇進兵下洪帝師進平灘駐營",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000204",
-      "prov_raw_locator": "seg:204([13b*9*17]+[14a*1*1])"
+      "prov_raw_locator": "seg:204([14a*1*15])"
     },
     {
       "sent_idx": 204,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "二帝出師討賊",
+      "text": "明人閉城自守",
       "char_len": 6,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000205",
-      "prov_raw_locator": "seg:205([14a*1*9])"
+      "prov_raw_locator": "seg:205([14a*2*10])"
     },
     {
       "sent_idx": 205,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "上皇進兵下洪帝師進平灘駐營",
-      "char_len": 13,
+      "text": "帝令四五日一次出哨",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000206",
-      "prov_raw_locator": "seg:206([14a*1*15])"
+      "prov_raw_locator": "seg:206([14a*2*16])"
     },
     {
       "sent_idx": 206,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明人閉城自守",
-      "char_len": 6,
+      "text": "諸路豪傑皆響應惟三江知府杜維忠維忠洮江土豪保養明官不從而以",
+      "char_len": 29,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000207",
-      "prov_raw_locator": "seg:207([14a*2*10])"
+      "prov_raw_locator": "seg:207([14a*3*7])"
     },
     {
       "sent_idx": 207,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝令四五日一次出哨",
-      "char_len": 9,
+      "text": "會總兵張輔以英國公掛征夷将軍印來援",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000208",
-      "prov_raw_locator": "seg:208([14a*2*16])"
+      "prov_raw_locator": "seg:208([14a*4*18])"
     },
     {
       "sent_idx": 208,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "諸路豪傑皆響應惟三江知府杜維忠維忠洮江土豪保養明官不從而以",
-      "char_len": 29,
+      "text": "明人復振",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000209",
-      "prov_raw_locator": "seg:209([14a*3*7])"
+      "prov_raw_locator": "seg:209([14a*5*14])"
     },
     {
       "sent_idx": 209,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "會總兵張輔以英國公掛征夷将軍印來援",
-      "char_len": 17,
+      "text": "上皇乃棄船上岸如天䦕鎮",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000210",
-      "prov_raw_locator": "seg:210([14a*4*18])"
+      "prov_raw_locator": "seg:210([14a*5*18])"
     },
     {
       "sent_idx": 210,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明人復振",
-      "char_len": 4,
+      "text": "帝疑上皇有異志令阮帥追之不及",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000211",
-      "prov_raw_locator": "seg:211([14a*5*14])"
+      "prov_raw_locator": "seg:211([14a*6*11])"
     },
     {
       "sent_idx": 211,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "上皇乃棄船上岸如天䦕鎮",
-      "char_len": 11,
+      "text": "張輔分軍躡至併獲太保陳希葛及寶璽俘送金陵尋被害",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000212",
-      "prov_raw_locator": "seg:212([14a*5*18])"
+      "prov_raw_locator": "seg:212([14a*7*7])"
     },
     {
       "sent_idx": 212,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝疑上皇有異志令阮帥追之不及",
-      "char_len": 14,
+      "text": "八月重光帝與張輔拒持於平灘",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000213",
-      "prov_raw_locator": "seg:213([14a*6*11])"
+      "prov_raw_locator": "seg:213([14a*8*12])"
     },
     {
       "sent_idx": 213,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "張輔分軍躡至併獲太保陳希葛及寶璽俘送金陵尋被害",
-      "char_len": 23,
+      "text": "帝分命平章鄧容守鹹子䦕",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000214",
-      "prov_raw_locator": "seg:214([14a*7*7])"
+      "prov_raw_locator": "seg:214([14a*9*7])"
     },
     {
       "sent_idx": 214,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "八月重光帝與張輔拒持於平灘",
-      "char_len": 13,
+      "text": "時頗乏食容分兵收獲早稻以供軍食",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000215",
-      "prov_raw_locator": "seg:215([14a*8*12])"
+      "prov_raw_locator": "seg:215([14a*9*18]+[14b*1*1])"
     },
     {
       "sent_idx": 215,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝分命平章鄧容守鹹子䦕",
-      "char_len": 11,
+      "text": "明人覘知之以水軍犯鹹子䦕",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000216",
-      "prov_raw_locator": "seg:216([14a*9*7])"
+      "prov_raw_locator": "seg:216([14b*1*15])"
     },
     {
       "sent_idx": 216,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "時頗乏食容分兵收獲早稻以供軍食",
-      "char_len": 15,
+      "text": "容軍自潰",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000217",
-      "prov_raw_locator": "seg:217([14a*9*18]+[14b*1*1])"
+      "prov_raw_locator": "seg:217([14b*2*9])"
     },
     {
       "sent_idx": 217,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "明人覘知之以水軍犯鹹子䦕",
-      "char_len": 12,
+      "text": "帝聞失守自度不支乃引軍回乂安復圖進取",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000218",
-      "prov_raw_locator": "seg:218([14b*1*15])"
+      "prov_raw_locator": "seg:218([14b*2*13])"
     },
     {
       "sent_idx": 218,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "容軍自潰",
-      "char_len": 4,
+      "text": "輔所至多行殺戮或積尸爲山或抽腸繫樹成煎肉取䐧或炮烙爲戲至有剖胎為二馘以應令",
+      "char_len": 37,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000219",
-      "prov_raw_locator": "seg:219([14b*2*9])"
+      "prov_raw_locator": "seg:219([14b*3*13])"
     },
     {
       "sent_idx": 219,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝聞失守自度不支乃引軍回乂安復圖進取",
-      "char_len": 18,
+      "text": "諸京路以次受行",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000220",
-      "prov_raw_locator": "seg:220([14b*2*13])"
+      "prov_raw_locator": "seg:220([14b*5*14])"
     },
     {
       "sent_idx": 220,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "輔所至多行殺戮或積尸爲山或抽腸繫樹成煎肉取䐧或炮烙爲戲至有剖胎為二馘以應令",
-      "char_len": 37,
+      "text": "其遣民尽掠為奴婢及輔賣去而四散者矣",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000221",
-      "prov_raw_locator": "seg:221([14b*3*13])"
+      "prov_raw_locator": "seg:221([14b*6*3])"
     },
     {
       "sent_idx": 221,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "諸京路以次受行",
-      "char_len": 7,
+      "text": "尙書黄福復設官分任清化以北",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000222",
-      "prov_raw_locator": "seg:222([14b*5*14])"
+      "prov_raw_locator": "seg:222([14b*7*2])"
     },
     {
       "sent_idx": 222,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "其遣民尽掠為奴婢及輔賣去而四散者矣",
-      "char_len": 17,
+      "text": "諸府縣土人有能招安及殺掠有功者張輔並劄授官",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000223",
-      "prov_raw_locator": "seg:223([14b*6*3])"
+      "prov_raw_locator": "seg:223([14b*7*15])"
     },
     {
       "sent_idx": 223,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "尙書黄福復設官分任清化以北",
+      "text": "黄福請陞太原宣光二州爲府〇",
       "char_len": 13,
       "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000224",
-      "prov_raw_locator": "seg:224([14b*7*2])"
+      "prov_raw_locator": "seg:224([14b*8*18])"
     },
     {
       "sent_idx": 224,
       "doc_id": "dvsktt_54_ky_hau_tran",
       "lang": "lzh",
       "variant": "original",
-      "text": "諸府縣土人有能招安及殺掠有功者張輔並劄授官",
-      "char_len": 21,
-      "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000225",
-      "prov_raw_locator": "seg:225([14b*7*15])"
-    },
-    {
-      "sent_idx": 225,
-      "doc_id": "dvsktt_54_ky_hau_tran",
-      "lang": "lzh",
-      "variant": "original",
-      "text": "黄福請陞太原宣光二州爲府〇",
-      "char_len": 13,
-      "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000226",
-      "prov_raw_locator": "seg:226([14b*8*18])"
-    },
-    {
-      "sent_idx": 226,
-      "doc_id": "dvsktt_54_ky_hau_tran",
-      "lang": "lzh",
-      "variant": "original",
       "text": "是歲饑疫甚於",
       "char_len": 6,
-      "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000227",
-      "prov_raw_locator": "seg:227([14b*9*13])"
+      "parent_segment_id": "dvsktt_54_ky_hau_tran_lzh_original_000225",
+      "prov_raw_locator": "seg:225([14b*9*13])"
     }
   ],
   "target": [

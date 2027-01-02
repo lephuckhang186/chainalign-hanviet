@@ -18,20 +18,20 @@ Nguồn lưu ba lớp văn bản: Hán văn (`lzh/original`), phiên âm Hán–
 | Bộ | Độc nhất / mục lục | Số trang | N câu Hán | M câu dịch | Ký tự Hán | Ký tự dịch | r | Chú thích (vi) |
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: |
 | Quyển Thủ | 7/7 | 107 | 494 | 562 | 11.954 | 63.836 | 0,1873 | 112 |
-| Ngoại kỷ toàn thư | 14/14 | 178 | 1.591 | 1.664 | 28.585 | 152.385 | 0,1876 | 284 |
-| Bản kỷ toàn thư | 26/27 | 846 | 7.416 | 8.265 | 137.336 | 726.460 | 0,1890 | 1.644 |
-| Bản kỷ thực lục | 11/11 | 773 | 5.356 | 5.790 | 121.421 | 616.302 | 0,1970 | 856 |
-| Bản kỷ tục biên | 10/14 | 448 | 3.213 | 3.375 | 70.296 | 351.950 | 0,1997 | 558 |
-| **Toàn corpus** | **68/73** | **2.352** | **18.070** | **19.656** | **369.592** | **1.910.933** | **0,1934** | **3.454** |
+| Ngoại kỷ toàn thư | 14/14 | 178 | 1.590 | 1.664 | 28.585 | 152.385 | 0,1876 | 284 |
+| Bản kỷ toàn thư | 26/27 | 846 | 7.407 | 8.265 | 137.336 | 726.460 | 0,1890 | 1.644 |
+| Bản kỷ thực lục | 11/11 | 773 | 5.350 | 5.790 | 121.421 | 616.302 | 0,1970 | 856 |
+| Bản kỷ tục biên | 10/14 | 448 | 3.211 | 3.375 | 70.296 | 351.950 | 0,1997 | 558 |
+| **Toàn corpus** | **68/73** | **2.352** | **18.052** | **19.656** | **369.592** | **1.910.933** | **0,1934** | **3.454** |
 
 `r` là tổng số ký tự nguồn chia tổng số ký tự đích trên các câu đã xuất (`369592 / 1910933 ≈ 0.19340919`). Độ dài đo bằng `len(text)` trong Python sau khi cắt khoảng trắng hai đầu câu (tính cả dấu câu và khoảng trắng bên trong).
 
 | Luồng | Đoạn loader trả về | Rỗng sau làm sạch | Trùng phát hiện | Đoạn TSV xuất | Tổng `wc -l` TSV | Chú thích tách |
 | :-- | --: | --: | --: | --: | --: | --: |
-| Hán văn (`*_lzh.tsv`) | 18.070 | 0 | 0 | 18.070 | 18.138 | 0 |
+| Hán văn (`*_lzh.tsv`) | 18.052 | 0 | 0 | 18.052 | 18.120 | 0 |
 | Dịch nghĩa (`*_dich_nghia.tsv`) | 520 | 0 | 0 | 520 | 588 | 3.454 |
 
-Mọi tệp TSV (68 `lzh` + 68 `dich_nghia`) đều thỏa `wc -l == số bản ghi DictReader + 1` (0 ký tự xuống dòng ẩn trong ô). Con số `>21k dòng` từng được ghi nhận trước đây **không đến từ tệp TSV** (gộp cả 68 `*_lzh.tsv` chỉ có 18.138 dòng, 68 `*_dich_nghia.tsv` chỉ có 588 dòng), mà xuất phát từ **4 tệp `*_chainalign_input.json`** định dạng pretty-print `indent=2` có `wc -l >= 20000`: `57_thai_tong_cao_hoang_de` (24.411 dòng), `60_thanh_tong_thuan_hoang_de_thuong` (24.101 dòng), `79_the_tong_nghi_hoang_de` (22.271 dòng) và `61_thanh_tong_thuan_hoang_de_ha` (20.421 dòng).
+Mọi tệp TSV (68 `lzh` + 68 `dich_nghia`) đều thỏa `wc -l == số bản ghi DictReader + 1` (0 ký tự xuống dòng ẩn trong ô). Con số `>21k dòng` từng được ghi nhận trước đây **không đến từ tệp TSV** (gộp cả 68 `*_lzh.tsv` chỉ có 18.120 dòng, 68 `*_dich_nghia.tsv` chỉ có 588 dòng), mà xuất phát từ **4 tệp `*_chainalign_input.json`** định dạng pretty-print `indent=2` có `wc -l >= 20000`: `57_thai_tong_cao_hoang_de` (24.382 dòng), `60_thanh_tong_thuan_hoang_de_thuong` (24.102 dòng), `79_the_tong_nghi_hoang_de` (22.272 dòng) và `61_thanh_tong_thuan_hoang_de_ha` (20.422 dòng).
 
 ### CJK hiếm (gồm Plane 3 Ext J) và vùng sử dụng riêng (PUA)
 
@@ -51,6 +51,7 @@ Mọi tệp TSV (68 `lzh` + 68 `dich_nghia`) đều thỏa `wc -l == số bản 
 | Xử lý mục rỗng `51_thieu_de` | Văng `FileNotFoundError` vào `manifest["failed"]` | Phân loại riêng vào `manifest["empty_from_source"]`, vẫn sinh 2 report `0/0` không tạo TSV rỗng | `failed = []`, `empty_from_source = [dvsktt_51_thieu_de]` |
 | `\n` ẩn trong ô TSV | `85_huyen_tong_muc_hoang_de_lzh.tsv` dư `+8` dòng vật lý do `\n` trong `raw_text` (`row 364`) | `SegmentRecord.to_flat_dict()` thoát `\r\n`, `\r`, `\n` thành `\\n` trong `raw_text`/`clean_text`/`footnotes` | **0** lệch giữa `wc -l` và `DictReader + 1` trên toàn bộ 136 tệp TSV |
 | Nối câu Hán văn vắt trang (`..` / `…`) đồng nhất 72 mục | `merge_parsed_pages()` cũ chỉ bắt `...`/`…` trên phiên âm, bỏ sót 1.708 câu vắt trang dùng `..` (gồm `dvsktt_70 sent 5`) và tạo 543 mảnh Hán `<= 2` ký tự | Bổ sung luật nối `..` kèm 2 guard trong `crawler.py`: (1) chặn khi trước ký hiệu nối có dấu kết câu `[?!。！？]` hoặc `[.?!。！？]` trước ngoặc đóng (chặn 11 ca nối sai), (2) riêng `..` yêu cầu tọa độ đầu trang sau ở `*1*1` (chặn 16 ca nhảy cột/dòng); tái dựng offline 62 JSON thô (58 độc nhất + 4 trùng) từ `*_pages/*.html` | Đồng nhất 72/72 mục dùng 1 logic; `N` giảm `19.778 → 18.070` (`-1.708`), câu `lzh <= 2` ký tự giảm `543 → 206`, `0` câu nguồn kết thúc bằng `…`/`...` (`dvsktt_70 sent 5` đã nối sạch) |
+| Đảo thứ tự cột `folio_ref` trong cùng tờ mộc bản trên HTML gốc | 10/68 tài liệu độc nhất (11 trang HTML: `13` tờ `18b`, `26` tờ `21a`, `32` tờ `19a`, `34` tờ `6b`, `54` tờ `3a`, `57` tờ `29a` & `46b`, `59` tờ `63b`, `64` tờ `48a`, `66` tờ `49a`, `86` tờ `34b`) bị đảo cột ngay trên HTML gốc (VD `[48a*7*1]` đẩy lên trước `[48a*1*1]` ở bài `64`; `[34b*1*1]` đẩy xuống sau `[34b*7*11]` ở bài `86`), làm đứt 18 câu vắt trang và tách mảnh không liên tiếp | Bổ sung `normalize_intra_page_folio_order()` vào `merge_parsed_pages()` và `rebuild_raw_json_from_pages()` (`build_dataset.py --offline --rebuild-raw`): chỉ sắp xếp theo `(cột, dòng)` khi toàn trang dùng chung 1 nhãn tờ và có đảo cột nghiêm ngặt `col[i] > col[i+1]` (bảo vệ an toàn cho `104` nhiều tờ/trang và `105` gõ nhầm dòng cùng cột) | **0** lỗi đảo cột nội trang trên 68/68 tài liệu; khôi phục trọn 18/18 điểm nối vắt trang (`N`: `18.070 → 18.052`, `-18`; `lzh <= 2` ký tự: `206 → 202`; giữ nguyên `369.592` ký tự nguồn); `17/17` unit tests pass |
 | Tách câu tiếng Việt (`VI_SENT_SPLIT_RE`) | Sót 34 ca sau dấu đóng ngoặc/nháy (`?" Rùa vàng`), 31 ca thiếu khoảng trắng (`được.Có`, `1).Mùa`), 80 ca danh sách số (`2-Gây`) | Bổ sung 3 nhánh regex an toàn (bảo vệ `v.v...`, `2.622`, `... 30 người.`); giữ nguyên bảo thủ không tách trước chữ thường | `0` ca sót ở cả 3 nhóm đã sửa; `16/16` unit tests pass |
 | Report CJK hiếm & PUA | 3 report (`57`, `60`, `61`) bị cắt mẫu ở 50 mã; thiếu Ext J (`> U+323AF`) và chưa đếm PUA | Mở rộng `detect_rare_cjk` tới `U+3347F`, bỏ cắt 50 ký tự ở `unique_rare_cjk_sample`, thêm `pua_char_count`/`pua_unique_count`/`pua_unique_sample` | `0` report bị cắt; `311` mã hiếm khớp tuyệt đối giữa report và corpus; PUA `978` lượt / `82` mã |
 | Packaging, CLI & metadata manifest | `build_dataset.py` lỗi `No module named data.pipeline` nếu thiếu `PYTHONPATH`; `pyproject.toml` thiếu dep crawl; `manifest.json` thiếu license/date/preprocessing/splits/hash output | `build_dataset.py` tự truyền `PYTHONPATH=src` vào subprocess và hỗ trợ `--offline`; thêm `[project.optional-dependencies].crawl` vào `pyproject.toml`; bổ sung đầy đủ trường metadata & 6 SHA-256/mục vào `manifest.json` | Chạy trực tiếp `.venv/bin/python src/build_dataset.py --offline` không cần `PYTHONPATH` |
@@ -59,12 +60,12 @@ Mọi tệp TSV (68 `lzh` + 68 `dich_nghia`) đều thỏa `wc -l == số bản 
 
 | Module | Trách nhiệm |
 | :-- | :-- |
-| `src/data/crawler.py` | Duyệt DFS cây menu, GET trang đầu rồi POST `curPg` theo `GotoPage` và `[X trang]` trong `page_title`; chống lặp bằng `seen_hashes` và `max_pages_cap` (không dừng sớm theo `page_label`). Nối câu vắt trang qua `_should_merge_cross_page_segment()` cho `...`/`…` và `..` kèm guard dấu kết câu và tọa độ `*1*1`. |
+| `src/data/crawler.py` | Duyệt DFS cây menu, GET trang đầu rồi POST `curPg` theo `GotoPage` và `[X trang]` trong `page_title`; chống lặp bằng `seen_hashes` và `max_pages_cap` (không dừng sớm theo `page_label`). Chuẩn hóa thứ tự cột bị đảo nội trang theo `folio_ref` qua `normalize_intra_page_folio_order()`, nối câu vắt trang qua `_should_merge_cross_page_segment()` cho `...`/`…` và `..` kèm guard dấu kết câu và tọa độ `*1*1`, và hỗ trợ tái dựng JSON thô từ HTML qua `rebuild_raw_json_from_pages()`. |
 | `src/data/loaders.py` | Đọc `dvsktt_json`, `txt`, `tsv`, `xml` hoặc `nom_interleaved`; tính SHA-256 nguồn và gán `raw_locator` (`seg:i(folio)` / `para:i`). |
 | `src/data/schema.py`, `src/data/__init__.py` | Định nghĩa `Provenance`, `SegmentRecord`, thoát `\n` thành `\\n` trong `to_flat_dict()` khi xuất TSV. |
 | `src/data/cleaning.py`, `src/data/pipeline.py` | Chuẩn hóa NFC, xóa ký tự vô hình & `Cc` (gồm `\u009d`), tách chú thích bằng `FOOTNOTE_RE`, chuẩn hóa dấu câu Việt, dedup `adjacent`, audit CJK Ext A–J và PUA, ghi TSV + `*_report.json`. |
 | `src/data/segmentation.py` | Tách câu Hán sau `。！？；` và tách câu Việt theo `VI_SENT_SPLIT_RE` (gồm dấu đóng ngoặc/nháy, mục đánh số `N-`, thiếu khoảng trắng trước chữ hoa, gạch đầu dòng liệt kê `-`), giữ `parent_segment_id` và xuất JSON đầu vào ChainAlign. |
-| `src/build_dataset.py` | Điều phối dựng corpus (hỗ trợ `--offline`), tự kiểm tra tính đầy đủ trang của JSON thô, tự đặt `PYTHONPATH=src` cho subprocess, phân loại `empty_from_source` và `duplicates`, xuất `data/manifest.json` đầy đủ hash và thống kê tổng. |
+| `src/build_dataset.py` | Điều phối dựng corpus (hỗ trợ `--offline` và `--rebuild-raw`), tự kiểm tra tính đầy đủ trang của JSON thô, tự đặt `PYTHONPATH=src` cho subprocess, phân loại `empty_from_source` và `duplicates`, bảo toàn `splits`/`gold_dataset` hiện có và xuất `data/manifest.json` đầy đủ hash và thống kê tổng. |
 
 ## 5. Tái lập và kiểm thử
 
@@ -74,11 +75,14 @@ Yêu cầu Python `>= 3.12`. Phần tiền xử lý lõi không cần gói ngoà
 python3 -m venv .venv
 .venv/bin/python -m pip install "requests>=2.34.2" "beautifulsoup4>=4.15.0"
 
-# Chạy toàn bộ unit tests (16 tests)
+# Chạy toàn bộ unit tests (17 tests)
 PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -p "test_data.py" -v
 
 # Tái lập toàn bộ data/processed/ và data/manifest.json OFFLINE từ snapshot thô (không cần PYTHONPATH)
 .venv/bin/python src/build_dataset.py --offline
+
+# Tái dựng lại JSON thô từ *_pages/*.html (áp dụng chuẩn hóa đảo cột folio_ref + nối vắt trang) rồi dựng lại toàn bộ data/processed/
+.venv/bin/python src/build_dataset.py --offline --rebuild-raw
 
 # Cào bù những mục thiếu trang/chưa có trên đĩa rồi dựng lại (cần mạng)
 .venv/bin/python src/build_dataset.py
@@ -90,17 +94,18 @@ PYTHONPATH=src .venv/bin/python -m data.crawler --slug 14-Ky-nha-Ngo --page-dela
 Kết quả chạy `PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -p "test_data.py" -v`:
 
 ```text
-Ran 16 tests in 1.564s
+Ran 17 tests in 1.469s
 
 OK
 ```
 
 ## 6. Lưu ý bàn giao & hạn chế còn lại
 
-- **Cặp tài liệu, chưa phải cặp câu gold.** `source`/`target` chưa có liên kết căn chỉnh câu chuẩn và `manifest["splits"]` đang ở trạng thái `unassigned`. Không ghép 1:1 theo `sent_idx`.
+- **Trạng thái đồng bộ với tập Gold:** `manifest["splits"]` đã cố định (`2 dev` + `6 test`, `random_seed = 42`). Sau đợt sửa lỗi đảo cột `folio_ref`, hai tài liệu thuộc tập `test` là `dvsktt_64_uy_muc_de` (`N: 224 → 222`) và `dvsktt_86_gia_tong_my_hoang_de` (`N: 190 → 188`) đã được đồng bộ khớp hoàn toàn giữa `data/processed/`, `data/gold/*_gold.json`, `data/gold/annotation_audit.json`, `data/manifest.json` và `reports/gold_annotation.md`.
 - **Các ngoại lệ đặc thù cấu trúc:**
   - `dvsktt_104_toan_thu_pham_le` (`N=48, M=12`, `r=0.1938`) có `target[4]` dài 4.479 ký tự vì bản dịch trên nguồn viết liền nhiều điều Phàm lệ không có dấu chấm kết thúc câu.
-  - `dvsktt_105_ky_nien_muc_luc` (`N=121, M=196`, `r=0.1040` — thấp nhất corpus) là bảng mục lục niên biểu kèm nhiều năm dương lịch giải thích bằng tiếng Việt trong ngoặc vuông; trong đó chứa phần lớn các ca `. ` + chữ thường (`]. cộng ... năm].`).
+  - `dvsktt_105_ky_nien_muc_luc` (`N=121, M=196`, `r=0.1040` — thấp nhất corpus) là bảng mục lục niên biểu kèm nhiều năm dương lịch giải thích bằng tiếng Việt trong ngoặc vuông; trong đó chứa phần lớn các ca `. ` + chữ thường (`]. cộng ... năm].`) cùng 2 lỗi gõ nhầm nhãn tọa độ nguồn không phải đảo thứ tự nội dung (`[1b*02*02]` đứng trước `[1b*02*01]` trong cùng cột và `[5a*01*01]` gõ nhầm cho `[5b*01*01]` đầu trang `5b`).
   - `r` giữa các tài liệu dao động từ `0,1040` (`105_ky_nien_muc_luc`) tới `0,2225` (`61_thanh_tong_thuan_hoang_de_ha`, `N=1000, M=1041`).
 - **4 đoạn thô khuyết `lzh_raw` từ HTML nguồn:** `dvsktt_57_thai_tong_cao_hoang_de` (`seg:641`, `[39a*9*18]`), `dvsktt_62_hien_tong_due_hoang_de` (`seg:5` `[1a*4*31]` và `seg:12` `[1b*3*27]`), `dvsktt_64_uy_muc_de` (`seg:36`, `[41a*6*18]`) đều có thẻ `<span class=hnTextSpaced></span>` rỗng ngay trên HTML nguồn nên được loader bỏ qua. (Ca thứ 5 trước đây ở `14_ky_nha_ngo` đã tự nối vào trang tiếp theo khi cào lại đủ 14 trang.)
+- **Cắt cụt cột `Dịch Quốc Ngữ` ở cuối một số trang HTML trên `nomfoundation.org`:** Khi kiểm toán sâu các bài thuộc tập Gold, phát hiện một số trang HTML nguồn bị server cắt cụt phần cuối ô dịch nghĩa (VD: bài `14` `page_011→012`, bài `31` `page_004→005` & `page_007→008`, bài `43` tại 7 ranh giới trang); các chữ bị mất không tồn tại trong HTML gốc nên không thể khôi phục bằng tiền xử lý tự động.
 - **Điều khoản nguồn:** `manifest["license_or_terms"]` ghi rõ nguồn mang bản quyền *Hội Bảo Tồn Di Sản Chữ Nôm (1999–2026)*; cần xác minh điều khoản trước khi tái phân phối dữ liệu thô/sạch ra ngoài nội bộ dự án.

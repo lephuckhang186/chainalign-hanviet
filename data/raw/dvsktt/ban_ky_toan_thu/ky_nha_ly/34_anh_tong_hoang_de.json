@@ -657,26 +657,6 @@
       "phien_am_raw": "Xuân nhị nguyệt đế hạnh Li Nhân hành cung canh tịch điền."
     },
     {
-      "lzh_raw": "夏四月設仁王會于龍墀大赦罪人",
-      "folio_ref": "[6b*6*10]",
-      "phien_am_raw": "Hạ tứ nguyệt thiết nhân vương hội vu Long trì đại xá tội nhân."
-    },
-    {
-      "lzh_raw": "帝御龍墀觀捕像",
-      "folio_ref": "[6b*7*6]",
-      "phien_am_raw": "Đế ngự Long trì quan bổ tượng."
-    },
-    {
-      "lzh_raw": "冬十一月天成公主薨",
-      "folio_ref": "[6b*7*13]",
-      "phien_am_raw": "Đông thập nhất nguyệt, Thiên Thành công chúa hoăng."
-    },
-    {
-      "lzh_raw": "以守富良府中書火阮權爲中書舍人如文州南頭那䨙田會七原州朝奉郎農彦剛",
-      "folio_ref": "[6b*8*5]",
-      "phien_am_raw": "Dĩ thú Phú Lương phủ trung thư hoả Nguyễn Quyền vi Trung Thư xá nhân, như Văn châu nam đầu Na Dâm điền hội Thất Nguyên châu triều phụng lang Nông Ngạn Cương.."
-    },
-    {
       "lzh_raw": "遂幸應豊行宮",
       "folio_ref": "[6b*1*1]",
       "phien_am_raw": "toại hạnh Ứng Phong hành cung."
@@ -707,9 +687,24 @@
       "phien_am_raw": "Xuân nhị nguyệt Trảo Oa lộ Lạc Xiêm La tam quốc thương bạc nhập hải đông khất cư trụ phiến mại nãi ư hải đảo đẳng xứ lập trang các vân đồn mải mại bảo hoá thượng tiến phương vật."
     },
     {
-      "lzh_raw": "議事以廣原人虜七原廖伍故也",
-      "folio_ref": "[7a*1*1]",
-      "phien_am_raw": "nghị sự dĩ Quảng Nguyên nhân lỗ Thất Nguyên liêu Ngũ cố dã."
+      "lzh_raw": "夏四月設仁王會于龍墀大赦罪人",
+      "folio_ref": "[6b*6*10]",
+      "phien_am_raw": "Hạ tứ nguyệt thiết nhân vương hội vu Long trì đại xá tội nhân."
+    },
+    {
+      "lzh_raw": "帝御龍墀觀捕像",
+      "folio_ref": "[6b*7*6]",
+      "phien_am_raw": "Đế ngự Long trì quan bổ tượng."
+    },
+    {
+      "lzh_raw": "冬十一月天成公主薨",
+      "folio_ref": "[6b*7*13]",
+      "phien_am_raw": "Đông thập nhất nguyệt, Thiên Thành công chúa hoăng."
+    },
+    {
+      "lzh_raw": "以守富良府中書火阮權爲中書舍人如文州南頭那䨙田會七原州朝奉郎農彦剛議事以廣原人虜七原廖伍故也",
+      "folio_ref": "[6b*8*5]+[7a*1*1]",
+      "phien_am_raw": "Dĩ thú Phú Lương phủ trung thư hoả Nguyễn Quyền vi Trung Thư xá nhân, như Văn châu nam đầu Na Dâm điền hội Thất Nguyên châu triều phụng lang Nông Ngạn Cương nghị sự dĩ Quảng Nguyên nhân lỗ Thất Nguyên liêu Ngũ cố dã."
     },
     {
       "lzh_raw": "造莅仁行宫",

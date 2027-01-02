@@ -1,6 +1,6 @@
 {
   "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
-  "N_source_sentences": 387,
+  "N_source_sentences": 385,
   "M_target_sentences": 408,
   "total_src_chars": 8650,
   "total_tgt_chars": 44076,
@@ -2171,1710 +2171,1690 @@
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時直大雨咤屯于泥淤之地",
-      "char_len": 11,
+      "text": "時直大雨咤屯于泥淤之地自是眾心離沮無有鬪志軍遂潰",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000217",
-      "prov_raw_locator": "seg:217([48b*9*8])"
+      "prov_raw_locator": "seg:217([48b*9*8]+[49a*1*1])"
     },
     {
       "sent_idx": 217,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "九月二十日帝還京大赦賜覃恩陞一級封莫",
-      "char_len": 18,
+      "text": "秋七月大雨",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000218",
-      "prov_raw_locator": "seg:218([49a*9*1])"
+      "prov_raw_locator": "seg:218([49a*2*1])"
     },
     {
       "sent_idx": 218,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "自是眾心離沮無有鬪志軍遂潰",
-      "char_len": 13,
+      "text": "命莫登庸提統水步諸軍圍黎󰥣於慈廉因决水入黎󰥣軍",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000219",
-      "prov_raw_locator": "seg:219([49a*1*1])"
+      "prov_raw_locator": "seg:219([49a*2*6])"
     },
     {
       "sent_idx": 219,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月大雨",
-      "char_len": 5,
+      "text": "󰥣與阮瑡等走至寧山[即今之安山也]官軍獲之載㱕以徇瑡當徇時有詩云本欲𭁈周救萬民誰知天意不隋人",
+      "char_len": 46,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000220",
-      "prov_raw_locator": "seg:220([49a*2*1])"
+      "prov_raw_locator": "seg:220([49a*3*10])"
     },
     {
       "sent_idx": 220,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "命莫登庸提統水步諸軍圍黎󰥣於慈廉因决水入黎󰥣軍",
-      "char_len": 23,
+      "text": "烏江水闊難東度赤壁風髙易北焚",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000221",
-      "prov_raw_locator": "seg:221([49a*2*6])"
+      "prov_raw_locator": "seg:221([49a*5*15])"
     },
     {
       "sent_idx": 221,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "󰥣與阮瑡等走至寧山[即今之安山也]官軍獲之載㱕以徇瑡當徇時有詩云本欲𭁈周救萬民誰知天意不隋人",
-      "char_len": 46,
+      "text": "雲暗寧山龍去遠月明福地鶴來頻",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000222",
-      "prov_raw_locator": "seg:222([49a*3*10])"
+      "prov_raw_locator": "seg:222([49a*6*11])"
     },
     {
       "sent_idx": 222,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "烏江水闊難東度赤壁風髙易北焚",
-      "char_len": 14,
+      "text": "英䧺成敗古來有但恨平生志未伸[瑡安縣人]",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000223",
-      "prov_raw_locator": "seg:223([49a*5*15])"
+      "prov_raw_locator": "seg:223([49a*7*7])"
     },
     {
       "sent_idx": 223,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "雲暗寧山龍去遠月明福地鶴來頻",
-      "char_len": 14,
+      "text": "九月二十日帝還京大赦賜覃恩陞一級封莫登庸為明郡公",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000224",
-      "prov_raw_locator": "seg:224([49a*6*11])"
+      "prov_raw_locator": "seg:224([49a*9*1]+[49b*1*1])"
     },
     {
       "sent_idx": 224,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "英䧺成敗古來有但恨平生志未伸[瑡安縣人]",
-      "char_len": 20,
+      "text": "以東閣𭓇士阮貴雅為吏部左侍郎",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000225",
-      "prov_raw_locator": "seg:225([49a*7*7])"
+      "prov_raw_locator": "seg:225([49b*1*7])"
     },
     {
       "sent_idx": 225,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "登庸為明郡公",
-      "char_len": 6,
+      "text": "庚辰五年明正德十五年]",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000226",
-      "prov_raw_locator": "seg:226([49b*1*1])"
+      "prov_raw_locator": "seg:226([49b*3*1])"
     },
     {
       "sent_idx": 226,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以東閣𭓇士阮貴雅為吏部左侍郎",
-      "char_len": 14,
+      "text": "春正月命莫登庸節制各處水步諸營以范嘉謨賛理軍務",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000227",
-      "prov_raw_locator": "seg:227([49b*1*7])"
+      "prov_raw_locator": "seg:227([49b*3*11])"
     },
     {
       "sent_idx": 227,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "庚辰五年明正德十五年]",
-      "char_len": 11,
+      "text": "是時武嚴威起兵於场伸大同属宣光]帝命瓊溪侯武護領軍討之",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000228",
-      "prov_raw_locator": "seg:228([49b*3*1])"
+      "prov_raw_locator": "seg:228([49b*5*1])"
     },
     {
       "sent_idx": 228,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春正月命莫登庸節制各處水步諸營以范嘉謨賛理軍務",
-      "char_len": 23,
+      "text": "以范謙柄賛理軍務",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000229",
-      "prov_raw_locator": "seg:229([49b*3*11])"
+      "prov_raw_locator": "seg:229([49b*6*8])"
     },
     {
       "sent_idx": 229,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是時武嚴威起兵於场伸大同属宣光]帝命瓊溪侯武護領軍討之",
-      "char_len": 27,
+      "text": "以武睿為少保吏部尚書兼東閣大𭓇士入侍經筵",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000230",
-      "prov_raw_locator": "seg:230([49b*5*1])"
+      "prov_raw_locator": "seg:230([49b*6*16])"
     },
     {
       "sent_idx": 230,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以范謙柄賛理軍務",
-      "char_len": 8,
+      "text": "以吏部左侍郎阮貴雅為御史󰱑都御史",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000231",
-      "prov_raw_locator": "seg:231([49b*6*8])"
+      "prov_raw_locator": "seg:231([49b*8*1])"
     },
     {
       "sent_idx": 231,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以武睿為少保吏部尚書兼東閣大𭓇士入侍經筵",
-      "char_len": 20,
+      "text": "夏四月會試天下士人取阮弼等十四人弼[乂安人廷試同進士出身]",
+      "char_len": 29,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000232",
-      "prov_raw_locator": "seg:232([49b*6*16])"
+      "prov_raw_locator": "seg:232([49b*9*1]+[50a*1*1])"
     },
     {
       "sent_idx": 232,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以吏部左侍郎阮貴雅為御史󰱑都御史",
-      "char_len": 16,
+      "text": "及廷試上親策抆以人才賜阮泰拨第二甲進士出身泰拨錦江平浪社人有節義]鄧公瓚阮弼等十三名第三甲同進士出身",
+      "char_len": 50,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000233",
-      "prov_raw_locator": "seg:233([49b*8*1])"
+      "prov_raw_locator": "seg:233([50a*1*9])"
     },
     {
       "sent_idx": 233,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月會試天下士人取阮弼等十四人弼[乂安人廷試同進士出身]",
-      "char_len": 29,
+      "text": "命禮部尚書兼史官副總裁知昭文舘秀林局鄧鳴謙𢮪大越歷代史記鳴謙山圍圍自号脱軒先越鑑詠史詩集行于世",
+      "char_len": 47,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000234",
-      "prov_raw_locator": "seg:234([49b*9*1]+[50a*1*1])"
+      "prov_raw_locator": "seg:234([50a*3*13])"
     },
     {
       "sent_idx": 234,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "及廷試上親策抆以人才賜阮泰拨第二甲進士出身泰拨錦江平浪社人有節義]鄧公瓚阮弼等十三名第三甲同進士出身",
-      "char_len": 50,
+      "text": "生以阮有嚴掌翰林院事",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000235",
-      "prov_raw_locator": "seg:235([50a*1*9])"
+      "prov_raw_locator": "seg:235([50a*5*26])"
     },
     {
       "sent_idx": 235,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "命禮部尚書兼史官副總裁知昭文舘秀林局鄧鳴謙𢮪大越歷代史記鳴謙山圍圍自号脱軒先越鑑詠史詩集行于世",
-      "char_len": 47,
+      "text": "賜少保吏部尚書兼東閣大𭓇士入侍經筵武睿貞懿功臣",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000236",
-      "prov_raw_locator": "seg:236([50a*3*13])"
+      "prov_raw_locator": "seg:236([50a*6*9])"
     },
     {
       "sent_idx": 236,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "生以阮有嚴掌翰林院事",
-      "char_len": 10,
+      "text": "六月順化處土酋逐總兵使端良伯范文訓掠其妻子財物",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000237",
-      "prov_raw_locator": "seg:237([50a*5*26])"
+      "prov_raw_locator": "seg:237([50a*8*1])"
     },
     {
       "sent_idx": 237,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "賜少保吏部尚書兼東閣大𭓇士入侍經筵武睿貞懿功臣",
-      "char_len": 23,
+      "text": "時文訓多率子弟從行易置衛所官攬擾其民并私殺丹田縣武舍安傳等社土酋胡伯光等四人",
+      "char_len": 38,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000238",
-      "prov_raw_locator": "seg:238([50a*6*9])"
+      "prov_raw_locator": "seg:238([50a*9*6]+[50b*1*1])"
     },
     {
       "sent_idx": 238,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "六月順化處土酋逐總兵使端良伯范文訓掠其妻子財物",
-      "char_len": 23,
+      "text": "以故伯光子弟率本處四千餘人逼圍其城逐文訓",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000239",
-      "prov_raw_locator": "seg:239([50a*8*1])"
+      "prov_raw_locator": "seg:239([50b*2*8])"
     },
     {
       "sent_idx": 239,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時文訓多率子弟從行易置衛所官攬擾其民并私殺丹田縣武舍安傳等社土酋胡伯光等四人",
-      "char_len": 38,
+      "text": "文訓棄妻子迯出新平地方",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000240",
-      "prov_raw_locator": "seg:240([50a*9*6]+[50b*1*1])"
+      "prov_raw_locator": "seg:240([50b*3*10])"
     },
     {
       "sent_idx": 240,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以故伯光子弟率本處四千餘人逼圍其城逐文訓",
-      "char_len": 20,
+      "text": "行順化承宣使范謙柄憲察使吳光祖等𭁈文訓妻子俱承船遁被本處民盡掠取文訓船財物并妻子固要謙柄光祖船逼令還任",
+      "char_len": 51,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000241",
-      "prov_raw_locator": "seg:241([50b*2*8])"
+      "prov_raw_locator": "seg:241([50b*4*3])"
     },
     {
       "sent_idx": 241,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "文訓棄妻子迯出新平地方",
-      "char_len": 11,
+      "text": "後二月帝命蔡憼[音景]代謙柄為順化承政使",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000242",
-      "prov_raw_locator": "seg:242([50b*3*10])"
+      "prov_raw_locator": "seg:242([50b*6*18])"
     },
     {
       "sent_idx": 242,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "行順化承宣使范謙柄憲察使吳光祖等𭁈文訓妻子俱承船遁被本處民盡掠取文訓船財物并妻子固要謙柄光祖船逼令還任",
-      "char_len": 51,
+      "text": "謙柄等由是始得還",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000243",
-      "prov_raw_locator": "seg:243([50b*4*3])"
+      "prov_raw_locator": "seg:243([50b*7*18])"
     },
     {
       "sent_idx": 243,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "後二月帝命蔡憼[音景]代謙柄為順化承政使",
-      "char_len": 20,
+      "text": "秋閏八月二十三日贈杜岳為少保尚書御史󰱑都御史文貞伯謚文節",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000244",
-      "prov_raw_locator": "seg:244([50b*6*18])"
+      "prov_raw_locator": "seg:244([50b*9*1]+[51a*1*1])"
     },
     {
       "sent_idx": 244,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "謙柄等由是始得還",
-      "char_len": 8,
+      "text": "以御史󰱑僉都御史阮荗為副都御史阮貴雅為吏部尚書陪侍經筵",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000245",
-      "prov_raw_locator": "seg:245([50b*7*18])"
+      "prov_raw_locator": "seg:245([51a*1*11])"
     },
     {
       "sent_idx": 245,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋閏八月二十三日贈杜岳為少保尚書御史󰱑都御史文貞伯謚文節",
-      "char_len": 28,
+      "text": "辛卯六年[明政德十六年]",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000246",
-      "prov_raw_locator": "seg:246([50b*9*1]+[51a*1*1])"
+      "prov_raw_locator": "seg:246([51a*4*1])"
     },
     {
       "sent_idx": 246,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以御史󰱑僉都御史阮荗為副都御史阮貴雅為吏部尚書陪侍經筵",
-      "char_len": 27,
+      "text": "春封莫登庸為仁國公節制十三道水步諸營",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000247",
-      "prov_raw_locator": "seg:247([51a*1*11])"
+      "prov_raw_locator": "seg:247([51a*4*11])"
     },
     {
       "sent_idx": 247,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "辛卯六年[明政德十六年]",
-      "char_len": 12,
+      "text": "以范謙柄為禮部尚書參預朝政",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000248",
-      "prov_raw_locator": "seg:248([51a*4*1])"
+      "prov_raw_locator": "seg:248([51a*5*7])"
     },
     {
       "sent_idx": 248,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春封莫登庸為仁國公節制十三道水步諸營",
-      "char_len": 18,
+      "text": "三月十四日明武宗毅皇帝崩無嗣",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000249",
-      "prov_raw_locator": "seg:249([51a*4*11])"
+      "prov_raw_locator": "seg:249([51a*6*3])"
     },
     {
       "sent_idx": 249,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以范謙柄為禮部尚書參預朝政",
-      "char_len": 13,
+      "text": "慈壽皇太后定議遵祖訓兄終弟及之㫖為遺詔遣文武大臣迎廣嗣厚熄於興邸入繼大統以四月二十二日即皇帝位",
+      "char_len": 47,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000250",
-      "prov_raw_locator": "seg:250([51a*5*7])"
+      "prov_raw_locator": "seg:250([51a*6*17])"
     },
     {
       "sent_idx": 250,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "三月十四日明武宗毅皇帝崩無嗣",
-      "char_len": 14,
+      "text": "大赦",
+      "char_len": 2,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000251",
-      "prov_raw_locator": "seg:251([51a*6*3])"
+      "prov_raw_locator": "seg:251([51a*9*11])"
     },
     {
       "sent_idx": 251,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "慈壽皇太后定議遵祖訓兄終弟及之㫖為遺詔遣文武大臣迎廣嗣厚熄於興邸入繼大統以四月二十二日即皇帝位",
-      "char_len": 47,
+      "text": "以明年爲嘉靖元年",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000252",
-      "prov_raw_locator": "seg:252([51a*6*17])"
+      "prov_raw_locator": "seg:252([51a*9*13]+[51b*1*1])"
     },
     {
       "sent_idx": 252,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "大赦",
-      "char_len": 2,
+      "text": "夏四月十七日立洪順六年甲戌科進士碑",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000253",
-      "prov_raw_locator": "seg:253([51a*9*11])"
+      "prov_raw_locator": "seg:253([51b*2*1])"
     },
     {
       "sent_idx": 253,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以明年爲嘉靖元年",
-      "char_len": 8,
+      "text": "命少保賴部尚書東各大𭓇士入侍經筵武睿撰記中書監典書朱廷寶書金光門待詔范德貌篆",
+      "char_len": 38,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000254",
-      "prov_raw_locator": "seg:254([51a*9*13]+[51b*1*1])"
+      "prov_raw_locator": "seg:254([51b*2*18])"
     },
     {
       "sent_idx": 254,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月十七日立洪順六年甲戌科進士碑",
-      "char_len": 17,
+      "text": "按武睿記云洪順六年甲戌科進士其恩榮次第一遵明例春官請刻碑立于太𭓇以垂永久",
+      "char_len": 36,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000255",
-      "prov_raw_locator": "seg:255([51b*2*1])"
+      "prov_raw_locator": "seg:255([51b*5*1])"
     },
     {
       "sent_idx": 255,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "命少保賴部尚書東各大𭓇士入侍經筵武睿撰記中書監典書朱廷寶書金光門待詔范德貌篆",
-      "char_len": 38,
+      "text": "適属厄運兵戈倥偬題名之事未及竣集",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000256",
-      "prov_raw_locator": "seg:256([51b*2*18])"
+      "prov_raw_locator": "seg:256([51b*7*3])"
     },
     {
       "sent_idx": 256,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "按武睿記云洪順六年甲戌科進士其恩榮次第一遵明例春官請刻碑立于太𭓇以垂永久",
-      "char_len": 36,
+      "text": "陛下業荗中興功光前烈緝熙聖𭓇而涵泳道源皷舞化機而作新文治",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000257",
-      "prov_raw_locator": "seg:257([51b*5*1])"
+      "prov_raw_locator": "seg:257([51b*8*2])"
     },
     {
       "sent_idx": 257,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "適属厄運兵戈倥偬題名之事未及竣集",
-      "char_len": 16,
+      "text": "戊寅年春既臨軒而策士",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000258",
-      "prov_raw_locator": "seg:258([51b*7*3])"
+      "prov_raw_locator": "seg:258([51b*9*13]+[52a*1*1])"
     },
     {
       "sent_idx": 258,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "陛下業荗中興功光前烈緝熙聖𭓇而涵泳道源皷舞化機而作新文治",
-      "char_len": 28,
+      "text": "庚辰年夏又制𱑏而收賢",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000259",
-      "prov_raw_locator": "seg:259([51b*8*2])"
+      "prov_raw_locator": "seg:259([52a*1*6])"
     },
     {
       "sent_idx": 259,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "戊寅年春既臨軒而策士",
-      "char_len": 10,
+      "text": "迄于辛巳又立甲戌題名碑以僃缺典以昭激勸",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000260",
-      "prov_raw_locator": "seg:260([51b*9*13]+[52a*1*1])"
+      "prov_raw_locator": "seg:260([52a*1*16])"
     },
     {
       "sent_idx": 260,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "庚辰年夏又制𱑏而收賢",
-      "char_len": 10,
+      "text": "何莫非聖上隆儒盛意之所運用乎且是科進士素已隨其噐使咸在庶僚或奉羈勒於患難之秋或賛秘畫於治平之祭或脩政立事或視草演綸其操履才䏻亦可槩",
+      "char_len": 65,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000261",
-      "prov_raw_locator": "seg:261([52a*1*6])"
+      "prov_raw_locator": "seg:261([52a*3*1])"
     },
     {
       "sent_idx": 261,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "迄于辛巳又立甲戌題名碑以僃缺典以昭激勸",
-      "char_len": 19,
+      "text": "見迺今再蒙粉飭其感激之心",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000262",
-      "prov_raw_locator": "seg:262([52a*1*16])"
+      "prov_raw_locator": "seg:262([52a*6*15])"
     },
     {
       "sent_idx": 262,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "何莫非聖上隆儒盛意之所運用乎且是科進士素已隨其噐使咸在庶僚或奉羈勒於患難之秋或賛秘畫於治平之祭或脩政立事或視草演綸其操履才䏻亦可槩",
-      "char_len": 65,
+      "text": "當何如耶必精白承休必始終圖報",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000263",
-      "prov_raw_locator": "seg:263([52a*3*1])"
+      "prov_raw_locator": "seg:263([52a*7*10])"
     },
     {
       "sent_idx": 263,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "見迺今再蒙粉飭其感激之心",
-      "char_len": 12,
+      "text": "先噐職而後才藝先德行而後文章",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000264",
-      "prov_raw_locator": "seg:264([52a*6*15])"
+      "prov_raw_locator": "seg:264([52a*8*7])"
     },
     {
       "sent_idx": 264,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "當何如耶必精白承休必始終圖報",
-      "char_len": 14,
+      "text": "爲景星慶雲以瑞爲時為渾金璞玉以寶於世為干将鏌鎁以平僣亂為楩楠𣏌梓以壯棟梁為菽栗布帛以濟民生為參苓芝术以壽國脉使治躋熙暭而措天下於泰山磐石之安方為上不負聖德之所褒下不負平生之所𭓇",
+      "char_len": 88,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000265",
-      "prov_raw_locator": "seg:265([52a*7*10])"
+      "prov_raw_locator": "seg:265([52a*9*4]+[52b*1*1])"
     },
     {
       "sent_idx": 265,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "先噐職而後才藝先德行而後文章",
-      "char_len": 14,
+      "text": "斯功名事業垂堅珉於不朽矣",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000266",
-      "prov_raw_locator": "seg:266([52a*8*7])"
+      "prov_raw_locator": "seg:266([52b*5*7])"
     },
     {
       "sent_idx": 266,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "爲景星慶雲以瑞爲時為渾金璞玉以寶於世為干将鏌鎁以平僣亂為楩楠𣏌梓以壯棟梁為菽栗布帛以濟民生為參苓芝术以壽國脉使治躋熙暭而措天下於泰山磐石之安方為上不負聖德之所褒下不負平生之所𭓇",
-      "char_len": 88,
+      "text": "儻或不然則賢否忠邪之迹是非得失之分𡸈容揜哉",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000267",
-      "prov_raw_locator": "seg:267([52a*9*4]+[52b*1*1])"
+      "prov_raw_locator": "seg:267([52b*6*2])"
     },
     {
       "sent_idx": 267,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "斯功名事業垂堅珉於不朽矣",
-      "char_len": 12,
+      "text": "秋七月帝幸莫登庸邸加封太傅",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000268",
-      "prov_raw_locator": "seg:268([52b*5*7])"
+      "prov_raw_locator": "seg:268([52b*8*1])"
     },
     {
       "sent_idx": 268,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "儻或不然則賢否忠邪之迹是非得失之分𡸈容揜哉",
-      "char_len": 21,
+      "text": "八月帝幸瓊雲殿尉勞莫登庸及諸将士往京北諒源地方搜捕陳昇",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000269",
-      "prov_raw_locator": "seg:269([52b*6*2])"
+      "prov_raw_locator": "seg:269([52b*8*14]+[53a*1*1])"
     },
     {
       "sent_idx": 269,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月帝幸莫登庸邸加封太傅",
-      "char_len": 13,
+      "text": "九月勑諭莫登庸及諸營将士等朕聞為國除兇蹈危履險将軍之責也",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000270",
-      "prov_raw_locator": "seg:270([52b*8*1])"
+      "prov_raw_locator": "seg:270([53a*1*6])"
     },
     {
       "sent_idx": 270,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "八月帝幸瓊雲殿尉勞莫登庸及諸将士往京北諒源地方搜捕陳昇",
-      "char_len": 27,
+      "text": "故齊田單冐矢石而狄人下",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000271",
-      "prov_raw_locator": "seg:271([52b*8*14]+[53a*1*1])"
+      "prov_raw_locator": "seg:271([53a*2*17])"
     },
     {
       "sent_idx": 271,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "九月勑諭莫登庸及諸營将士等朕聞為國除兇蹈危履險将軍之責也",
-      "char_len": 28,
+      "text": "唐李愬衝風雪而淮蔡平是皆衛社稷有大勳勞於天下",
+      "char_len": 22,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000272",
-      "prov_raw_locator": "seg:272([53a*1*6])"
+      "prov_raw_locator": "seg:272([53a*3*10])"
     },
     {
       "sent_idx": 272,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "故齊田單冐矢石而狄人下",
-      "char_len": 11,
+      "text": "卿朕之所倚賴今逆昇啸俱餘黨窃據諒源地方朝廷命卿為都将節制天下水步諸營分道進討能跋涉山川衝冐風雨破逆賊於鳳眼保祿等縣燒毀賊營斬得賊馘生擒賊俘",
+      "char_len": 69,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000273",
-      "prov_raw_locator": "seg:273([53a*2*17])"
+      "prov_raw_locator": "seg:273([53a*4*14])"
     },
     {
       "sent_idx": 273,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "唐李愬衝風雪而淮蔡平是皆衛社稷有大勳勞於天下",
-      "char_len": 22,
+      "text": "凣所經過秋毫無犯各社居民並已首服捷書屢奏朕甚嘉焉",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000274",
-      "prov_raw_locator": "seg:274([53a*3*10])"
+      "prov_raw_locator": "seg:274([53a*8*11])"
     },
     {
       "sent_idx": 274,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "卿朕之所倚賴今逆昇啸俱餘黨窃據諒源地方朝廷命卿為都将節制天下水步諸營分道進討能跋涉山川衝冐風雨破逆賊於鳳眼保祿等縣燒毀賊營斬得賊馘生擒賊俘",
-      "char_len": 69,
+      "text": "特差少保兵部尚書錦山侯黎叔祐司禮監總太監兼村用庫事黎快左侍郎東各大學士阮綗賫勅諭慰勞卿及諸營将士并有銀子一百兩付卿隨宜賞賜有功",
+      "char_len": 63,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000275",
-      "prov_raw_locator": "seg:275([53a*4*14])"
+      "prov_raw_locator": "seg:275([53a*9*17]+[53b*1*1])"
     },
     {
       "sent_idx": 275,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "凣所經過秋毫無犯各社居民並已首服捷書屢奏朕甚嘉焉",
-      "char_len": 24,
+      "text": "勅至卿當體朕意以忠義激將士同心恊力議策搜捕要得逆昇正身脅從者一切不問",
+      "char_len": 34,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000276",
-      "prov_raw_locator": "seg:276([53a*8*11])"
+      "prov_raw_locator": "seg:276([53b*4*8])"
     },
     {
       "sent_idx": 276,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "特差少保兵部尚書錦山侯黎叔祐司禮監總太監兼村用庫事黎快左侍郎東各大學士阮綗賫勅諭慰勞卿及諸營将士并有銀子一百兩付卿隨宜賞賜有功",
-      "char_len": 63,
+      "text": "俾積年通迯之㓂巢穴掃空一方塗炭之民按堵如故以通侠道以則圖功則卿之勳名垂於宇宙山河帶礪之盟愛及苗裔永世無窮矣",
+      "char_len": 53,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000277",
-      "prov_raw_locator": "seg:277([53a*9*17]+[53b*1*1])"
+      "prov_raw_locator": "seg:277([53b*6*6])"
     },
     {
       "sent_idx": 277,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "勅至卿當體朕意以忠義激將士同心恊力議策搜捕要得逆昇正身脅從者一切不問",
-      "char_len": 34,
+      "text": "是時官軍進至諒原等地方昇等並走捕得昇妻𭁈女誅之",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000278",
-      "prov_raw_locator": "seg:278([53b*4*8])"
+      "prov_raw_locator": "seg:278([53b*9*5]+[54a*1*1])"
     },
     {
       "sent_idx": 278,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "俾積年通迯之㓂巢穴掃空一方塗炭之民按堵如故以通侠道以則圖功則卿之勳名垂於宇宙山河帶礪之盟愛及苗裔永世無窮矣",
-      "char_len": 53,
+      "text": "㫒走入七原州[一云㫒走亡入明國後檻送京師]",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000279",
-      "prov_raw_locator": "seg:279([53b*6*6])"
+      "prov_raw_locator": "seg:279([54a*1*10])"
     },
     {
       "sent_idx": 279,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是時官軍進至諒原等地方昇等並走捕得昇妻𭁈女誅之",
-      "char_len": 23,
+      "text": "壬午七年[八月以後附恭皇統元元年明世宗嘉靜元年]",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000280",
-      "prov_raw_locator": "seg:280([53b*9*5]+[54a*1*1])"
+      "prov_raw_locator": "seg:280([54a*3*1])"
     },
     {
       "sent_idx": 280,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "㫒走入七原州[一云㫒走亡入明國後檻送京師]",
-      "char_len": 21,
+      "text": "春正月明遣翰林院編脩孫承恩給事中俞󰦛來諭嘉靜皇帝即位",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000281",
-      "prov_raw_locator": "seg:281([54a*1*10])"
+      "prov_raw_locator": "seg:281([54a*3*23])"
     },
     {
       "sent_idx": 281,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "壬午七年[八月以後附恭皇統元元年明世宗嘉靜元年]",
-      "char_len": 24,
+      "text": "會國亂承恩等不得達至",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000282",
-      "prov_raw_locator": "seg:282([54a*3*1])"
+      "prov_raw_locator": "seg:282([54a*5*3])"
     },
     {
       "sent_idx": 282,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春正月明遣翰林院編脩孫承恩給事中俞󰦛來諭嘉靜皇帝即位",
-      "char_len": 26,
+      "text": "癸未年承恩還太平府󰦛道卒",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000283",
-      "prov_raw_locator": "seg:283([54a*3*23])"
+      "prov_raw_locator": "seg:283([54a*5*13])"
     },
     {
       "sent_idx": 283,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "會國亂承恩等不得達至",
-      "char_len": 10,
+      "text": "夏四月二十日京城盗𭛁燒燬畿内庯舍",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000284",
-      "prov_raw_locator": "seg:284([54a*5*3])"
+      "prov_raw_locator": "seg:284([54a*7*1])"
     },
     {
       "sent_idx": 284,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "癸未年承恩還太平府󰦛道卒",
-      "char_len": 12,
+      "text": "帝命東郡公莫橛廣郡公喬文琨𭁈諸将入侍宿衛",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000285",
-      "prov_raw_locator": "seg:285([54a*5*13])"
+      "prov_raw_locator": "seg:285([54a*7*17])"
     },
     {
       "sent_idx": 285,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月二十日京城盗𭛁燒燬畿内庯舍",
-      "char_len": 16,
+      "text": "橛文琨等奏請許弟子列奇在城外京畿乃得息",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000286",
-      "prov_raw_locator": "seg:286([54a*7*1])"
+      "prov_raw_locator": "seg:286([54a*9*1]+[54b*1*1])"
     },
     {
       "sent_idx": 286,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝命東郡公莫橛廣郡公喬文琨𭁈諸将入侍宿衛",
-      "char_len": 20,
+      "text": "寶川侯黎克綱良富侯黎伯孝等作乱稱兵於東岸嘉林地方",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000287",
-      "prov_raw_locator": "seg:287([54a*7*17])"
+      "prov_raw_locator": "seg:287([54b*1*2])"
     },
     {
       "sent_idx": 287,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "橛文琨等奏請許弟子列奇在城外京畿乃得息",
-      "char_len": 19,
+      "text": "莫登庸親率諸将討之不克",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000288",
-      "prov_raw_locator": "seg:288([54a*9*1]+[54b*1*1])"
+      "prov_raw_locator": "seg:288([54b*2*9])"
     },
     {
       "sent_idx": 288,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "寶川侯黎克綱良富侯黎伯孝等作乱稱兵於東岸嘉林地方",
-      "char_len": 24,
+      "text": "副提領四城軍務鄒山伯黎壽死于陣",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000289",
-      "prov_raw_locator": "seg:289([54b*1*2])"
+      "prov_raw_locator": "seg:289([54b*3*2])"
     },
     {
       "sent_idx": 289,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "莫登庸親率諸将討之不克",
-      "char_len": 11,
+      "text": "後伯孝兵敗竄于諒源被擒送京師",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000290",
-      "prov_raw_locator": "seg:290([54b*2*9])"
+      "prov_raw_locator": "seg:290([54b*3*17])"
     },
     {
       "sent_idx": 290,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "副提領四城軍務鄒山伯黎壽死于陣",
-      "char_len": 15,
+      "text": "初伯孝居鄕里人以為善及就擒鄕村老幼當五十餘人詣闕乞贖罪",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000291",
-      "prov_raw_locator": "seg:291([54b*3*2])"
+      "prov_raw_locator": "seg:291([54b*4*13])"
     },
     {
       "sent_idx": 291,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "後伯孝兵敗竄于諒源被擒送京師",
-      "char_len": 14,
+      "text": "不許殺於東市梟首三日",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000292",
-      "prov_raw_locator": "seg:292([54b*3*17])"
+      "prov_raw_locator": "seg:292([54b*6*4])"
     },
     {
       "sent_idx": 292,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "初伯孝居鄕里人以為善及就擒鄕村老幼當五十餘人詣闕乞贖罪",
-      "char_len": 27,
+      "text": "秋七月二十七日帝幸于山西明義縣",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000293",
-      "prov_raw_locator": "seg:293([54b*4*13])"
+      "prov_raw_locator": "seg:293([54b*6*14])"
     },
     {
       "sent_idx": 293,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "不許殺於東市梟首三日",
-      "char_len": 10,
+      "text": "時莫登庸威權日重眾心㱕向",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000294",
-      "prov_raw_locator": "seg:294([54b*6*4])"
+      "prov_raw_locator": "seg:294([54b*7*11])"
     },
     {
       "sent_idx": 294,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月二十七日帝幸于山西明義縣",
-      "char_len": 15,
+      "text": "以假女侍帝名雖進奉實則伺守",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000295",
-      "prov_raw_locator": "seg:295([54b*6*14])"
+      "prov_raw_locator": "seg:295([54b*8*5])"
     },
     {
       "sent_idx": 295,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時莫登庸威權日重眾心㱕向",
-      "char_len": 12,
+      "text": "又令長子登嬴為毓羙侯掌金光殿",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000296",
-      "prov_raw_locator": "seg:296([54b*7*11])"
+      "prov_raw_locator": "seg:296([54b*8*18])"
     },
     {
       "sent_idx": 296,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以假女侍帝名雖進奉實則伺守",
-      "char_len": 13,
+      "text": "登庸步行則鳳盖鎖金水行則龍舟引䌫出入宫禁無所忌惮",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000297",
-      "prov_raw_locator": "seg:297([54b*8*5])"
+      "prov_raw_locator": "seg:297([54b*9*14]+[55a*1*1])"
     },
     {
       "sent_idx": 297,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "又令長子登嬴為毓羙侯掌金光殿",
-      "char_len": 14,
+      "text": "并殺署衛阮構都力士明山伯阮壽及覃𱑏等",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000298",
-      "prov_raw_locator": "seg:298([54b*8*18])"
+      "prov_raw_locator": "seg:298([55a*2*2])"
     },
     {
       "sent_idx": 298,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "登庸步行則鳳盖鎖金水行則龍舟引䌫出入宫禁無所忌惮",
-      "char_len": 24,
+      "text": "帝陰𭁈范献范恕等謀命人賫密詔於西京使鄭綏迎援",
+      "char_len": 22,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000299",
-      "prov_raw_locator": "seg:299([54b*9*14]+[55a*1*1])"
+      "prov_raw_locator": "seg:299([55a*3*2])"
     },
     {
       "sent_idx": 299,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "并殺署衛阮構都力士明山伯阮壽及覃𱑏等",
-      "char_len": 18,
+      "text": "乃於二十七夜二更献恕等入侍宴奉帝出外皇太后𭁈弟椿不預知",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000300",
-      "prov_raw_locator": "seg:300([55a*2*2])"
+      "prov_raw_locator": "seg:300([55a*4*6])"
     },
     {
       "sent_idx": 300,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝陰𭁈范献范恕等謀命人賫密詔於西京使鄭綏迎援",
-      "char_len": 22,
+      "text": "帝幸山西明義縣夢山",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000301",
-      "prov_raw_locator": "seg:301([55a*3*2])"
+      "prov_raw_locator": "seg:301([55a*5*15])"
     },
     {
       "sent_idx": 301,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "乃於二十七夜二更献恕等入侍宴奉帝出外皇太后𭁈弟椿不預知",
-      "char_len": 27,
+      "text": "明日登庸知之以兵邀截要害各處",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000302",
-      "prov_raw_locator": "seg:302([55a*4*6])"
+      "prov_raw_locator": "seg:302([55a*6*6])"
     },
     {
       "sent_idx": 302,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝幸山西明義縣夢山",
-      "char_len": 9,
+      "text": "二十八日登庸張旗於京城令各坊庯舍無得驚疑",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000303",
-      "prov_raw_locator": "seg:303([55a*5*15])"
+      "prov_raw_locator": "seg:303([55a*7*2])"
     },
     {
       "sent_idx": 303,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "明日登庸知之以兵邀截要害各處",
-      "char_len": 14,
+      "text": "又使黄維岳等以兵馬追帝及於石室",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000304",
-      "prov_raw_locator": "seg:304([55a*6*6])"
+      "prov_raw_locator": "seg:304([55a*8*4])"
     },
     {
       "sent_idx": 304,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "二十八日登庸張旗於京城令各坊庯舍無得驚疑",
-      "char_len": 20,
+      "text": "帝以石室兵拒之捉得維岳",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000305",
-      "prov_raw_locator": "seg:305([55a*7*2])"
+      "prov_raw_locator": "seg:305([55a*9*1])"
     },
     {
       "sent_idx": 305,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "又使黄維岳等以兵馬追帝及於石室",
+      "text": "是日登庸入京釋程志森阮時雍之囚",
       "char_len": 15,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000306",
-      "prov_raw_locator": "seg:306([55a*8*4])"
+      "prov_raw_locator": "seg:306([55a*9*12]+[55b*1*1])"
     },
     {
       "sent_idx": 306,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝以石室兵拒之捉得維岳",
-      "char_len": 11,
+      "text": "初帝以二人附登庸繋之於瓊雲殿未及殺遂幸外故登庸釋之",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000307",
-      "prov_raw_locator": "seg:307([55a*9*1])"
+      "prov_raw_locator": "seg:307([55b*1*9])"
     },
     {
       "sent_idx": 307,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是日登庸入京釋程志森阮時雍之囚",
-      "char_len": 15,
+      "text": "時帝既幸外登庸乃𭁈太師諒國公黎輔羙郡公黎琱錦山侯黎叔祐宏禮侯范嘉謨端禮侯楊金鏕瓊溪侯武護楊川侯阮如桂共謀立帝弟椿",
+      "char_len": 56,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000308",
-      "prov_raw_locator": "seg:308([55a*9*12]+[55b*1*1])"
+      "prov_raw_locator": "seg:308([55b*2*16])"
     },
     {
       "sent_idx": 308,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "初帝以二人附登庸繋之於瓊雲殿未及殺遂幸外故登庸釋之",
-      "char_len": 25,
+      "text": "其勅諭曰予德宗建皇帝之孫明宗哲皇帝之第二子光紹皇帝之親弟",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000309",
-      "prov_raw_locator": "seg:309([55b*1*9])"
+      "prov_raw_locator": "seg:309([55b*5*18])"
     },
     {
       "sent_idx": 309,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時帝既幸外登庸乃𭁈太師諒國公黎輔羙郡公黎琱錦山侯黎叔祐宏禮侯范嘉謨端禮侯楊金鏕瓊溪侯武護楊川侯阮如桂共謀立帝弟椿",
-      "char_len": 56,
+      "text": "茲以光紹七年七月二十七日夜時光紹皇尚被奸人脅廷于外朝臣太師諒國公黎輔太傅仁國公莫登庸及公侯伯駙馬都尉文武臣僚同心推戴謂生民不可無主神噐不可久虚同請于予纂承大統",
+      "char_len": 79,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000310",
-      "prov_raw_locator": "seg:310([55b*2*16])"
+      "prov_raw_locator": "seg:310([55b*7*10]+[56a*1*1])"
     },
     {
       "sent_idx": 310,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "其勅諭曰予德宗建皇帝之孫明宗哲皇帝之第二子光紹皇帝之親弟",
-      "char_len": 28,
+      "text": "予以宗社生民之故義不容辭已權勾當宮中各務内外文武臣僚守職如故",
+      "char_len": 30,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000311",
-      "prov_raw_locator": "seg:311([55b*5*18])"
+      "prov_raw_locator": "seg:311([56a*2*17])"
     },
     {
       "sent_idx": 311,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "茲以光紹七年七月二十七日夜時光紹皇尚被奸人脅廷于外朝臣太師諒國公黎輔太傅仁國公莫登庸及公侯伯駙馬都尉文武臣僚同心推戴謂生民不可無主神噐不可久虚同請于予纂承大統",
-      "char_len": 79,
+      "text": "護衛及在京諸營将士嚴加宿直守僃如法",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000312",
-      "prov_raw_locator": "seg:312([55b*7*10]+[56a*1*1])"
+      "prov_raw_locator": "seg:312([56a*4*11])"
     },
     {
       "sent_idx": 312,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "予以宗社生民之故義不容辭已權勾當宮中各務内外文武臣僚守職如故",
-      "char_len": 30,
+      "text": "奉天府及各府縣社員人安居樂業以保生全之福",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000313",
-      "prov_raw_locator": "seg:313([56a*2*17])"
+      "prov_raw_locator": "seg:313([56a*5*10])"
     },
     {
       "sent_idx": 313,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "護衛及在京諸營将士嚴加宿直守僃如法",
-      "char_len": 17,
+      "text": "三十日黎琱阮如桂奉春幸嘉福洪市遂作行殿仍急在軍民築錦江壘以自守",
+      "char_len": 31,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000314",
-      "prov_raw_locator": "seg:314([56a*4*11])"
+      "prov_raw_locator": "seg:314([56a*6*12])"
     },
     {
       "sent_idx": 314,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "奉天府及各府縣社員人安居樂業以保生全之福",
-      "char_len": 20,
+      "text": "北江副都将福山伯何飛鶽平湖伯嚴伯驥福源伯阮熾扶興伯范在等先受光紹帝密詔并撫諭文乃出北江子弟各駐兵於東岸西橋江臨川伯譚慎徽掌翰林院阮有嚴楊楷皆在焉",
+      "char_len": 72,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000315",
-      "prov_raw_locator": "seg:315([56a*5*10])"
+      "prov_raw_locator": "seg:315([56a*8*7]+[56b*1*1])"
     },
     {
       "sent_idx": 315,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "三十日黎琱阮如桂奉春幸嘉福洪市遂作行殿仍急在軍民築錦江壘以自守",
-      "char_len": 31,
+      "text": "登庸督諸将𭁈飛鶽等相持",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000316",
-      "prov_raw_locator": "seg:316([56a*6*12])"
+      "prov_raw_locator": "seg:316([56b*3*6])"
     },
     {
       "sent_idx": 316,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "北江副都将福山伯何飛鶽平湖伯嚴伯驥福源伯阮熾扶興伯范在等先受光紹帝密詔并撫諭文乃出北江子弟各駐兵於東岸西橋江臨川伯譚慎徽掌翰林院阮有嚴楊楷皆在焉",
-      "char_len": 72,
+      "text": "登庸诱范在爲嚮道",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000317",
-      "prov_raw_locator": "seg:317([56a*8*7]+[56b*1*1])"
+      "prov_raw_locator": "seg:317([56b*3*17])"
     },
     {
       "sent_idx": 317,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "登庸督諸将𭁈飛鶽等相持",
-      "char_len": 11,
+      "text": "伯驥等並北走",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000318",
-      "prov_raw_locator": "seg:318([56b*3*6])"
+      "prov_raw_locator": "seg:318([56b*4*7])"
     },
     {
       "sent_idx": 318,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "登庸诱范在爲嚮道",
-      "char_len": 8,
+      "text": "時文臣阮秉和范正華阮拨萃褚師董共就桂陽縣覧山社𭁈范謙柄謀從光紹帝",
+      "char_len": 32,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000319",
-      "prov_raw_locator": "seg:319([56b*3*17])"
+      "prov_raw_locator": "seg:319([56b*4*13])"
     },
     {
       "sent_idx": 319,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "伯驥等並北走",
-      "char_len": 6,
+      "text": "見謙柄已在飛鶽營知事不成乃共來謁椿",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000320",
-      "prov_raw_locator": "seg:320([56b*4*7])"
+      "prov_raw_locator": "seg:320([56b*6*9])"
     },
     {
       "sent_idx": 320,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時文臣阮秉和范正華阮拨萃褚師董共就桂陽縣覧山社𭁈范謙柄謀從光紹帝",
-      "char_len": 32,
+      "text": "八月朔登庸𭁈黎輔等率群臣共奉皇弟椿即皇帝位",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000321",
-      "prov_raw_locator": "seg:321([56b*4*13])"
+      "prov_raw_locator": "seg:321([56b*8*1])"
     },
     {
       "sent_idx": 321,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "見謙柄已在飛鶽營知事不成乃共來謁椿",
-      "char_len": 17,
+      "text": "詔曰天之立君所以為民君之奉天所以惠民",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000322",
-      "prov_raw_locator": "seg:322([56b*6*9])"
+      "prov_raw_locator": "seg:322([56b*9*5]+[57a*1*1])"
     },
     {
       "sent_idx": 322,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "八月朔登庸𭁈黎輔等率群臣共奉皇弟椿即皇帝位",
-      "char_len": 21,
+      "text": "我大兄光紹皇上祗荷天休丕承祖烈󰈫亂反正布德安民七年于兹",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000323",
-      "prov_raw_locator": "seg:323([56b*8*1])"
+      "prov_raw_locator": "seg:323([57a*1*5])"
     },
     {
       "sent_idx": 323,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "詔曰天之立君所以為民君之奉天所以惠民",
-      "char_len": 18,
+      "text": "今年七月二十七日夜時被姦人脅迁于外",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000324",
-      "prov_raw_locator": "seg:324([56b*9*5]+[57a*1*1])"
+      "prov_raw_locator": "seg:324([57a*2*14])"
     },
     {
       "sent_idx": 324,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "我大兄光紹皇上祗荷天休丕承祖烈󰈫亂反正布德安民七年于兹",
-      "char_len": 27,
+      "text": "朝臣黎輔等以朕明宗哲皇帝之第二子光紹皇上之親弟同心推戴再三勸進",
+      "char_len": 31,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000325",
-      "prov_raw_locator": "seg:325([57a*1*5])"
+      "prov_raw_locator": "seg:325([57a*3*13])"
     },
     {
       "sent_idx": 325,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "今年七月二十七日夜時被姦人脅迁于外",
-      "char_len": 17,
+      "text": "朕以宗社生民之仲固辭弗獲乃祗告宗廟以今年撥月初一日即位",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000326",
-      "prov_raw_locator": "seg:326([57a*2*14])"
+      "prov_raw_locator": "seg:326([57a*5*8])"
     },
     {
       "sent_idx": 326,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "朝臣黎輔等以朕明宗哲皇帝之第二子光紹皇上之親弟同心推戴再三勸進",
-      "char_len": 31,
+      "text": "改元統元芫年大赦天下凣三十二條",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000327",
-      "prov_raw_locator": "seg:327([57a*3*13])"
+      "prov_raw_locator": "seg:327([57a*6*17])"
     },
     {
       "sent_idx": 327,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "朕以宗社生民之仲固辭弗獲乃祗告宗廟以今年撥月初一日即位",
-      "char_len": 27,
+      "text": "初十日統元帝幸海陽嘉福縣福延社檜廟又幸洪市遂作行殿于縣中裝載城中府庫金銀錢貨全㱕之",
+      "char_len": 41,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000328",
-      "prov_raw_locator": "seg:328([57a*5*8])"
+      "prov_raw_locator": "seg:328([57a*7*14]+[57b*1*1])"
     },
     {
       "sent_idx": 328,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "改元統元芫年大赦天下凣三十二條",
-      "char_len": 15,
+      "text": "十一日光紹帝自夢山行營𭛁還京城駐于芒山社",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000329",
-      "prov_raw_locator": "seg:329([57a*6*17])"
+      "prov_raw_locator": "seg:329([57b*1*2])"
     },
     {
       "sent_idx": 329,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "初十日統元帝幸海陽嘉福縣福延社檜廟又幸洪市遂作行殿于縣中裝載城中府庫金銀錢貨全㱕之",
-      "char_len": 41,
+      "text": "大風二日",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000330",
-      "prov_raw_locator": "seg:330([57a*7*14]+[57b*1*1])"
+      "prov_raw_locator": "seg:330([57b*2*5])"
     },
     {
       "sent_idx": 330,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十一日光紹帝自夢山行營𭛁還京城駐于芒山社",
-      "char_len": 20,
+      "text": "吏科給事中阮克綏入見",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000331",
-      "prov_raw_locator": "seg:331([57b*1*2])"
+      "prov_raw_locator": "seg:331([57b*2*9])"
     },
     {
       "sent_idx": 331,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "大風二日",
-      "char_len": 4,
+      "text": "帝命力士斬之",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000332",
-      "prov_raw_locator": "seg:332([57b*2*5])"
+      "prov_raw_locator": "seg:332([57b*3*1])"
     },
     {
       "sent_idx": 332,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "吏科給事中阮克綏入見",
-      "char_len": 10,
+      "text": "先是帝召克綏克綏見帝幸外不肯就有傲色",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000333",
-      "prov_raw_locator": "seg:333([57b*2*9])"
+      "prov_raw_locator": "seg:333([57b*3*7])"
     },
     {
       "sent_idx": 333,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝命力士斬之",
-      "char_len": 6,
+      "text": "至是入見故斬之",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000334",
-      "prov_raw_locator": "seg:334([57b*3*1])"
+      "prov_raw_locator": "seg:334([57b*4*7])"
     },
     {
       "sent_idx": 334,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "先是帝召克綏克綏見帝幸外不肯就有傲色",
+      "text": "因𤼵行過恭儉江橋折陷江中黄袍乘󰲛並湿",
       "char_len": 18,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000335",
-      "prov_raw_locator": "seg:335([57b*3*7])"
+      "prov_raw_locator": "seg:335([57b*4*14])"
     },
     {
       "sent_idx": 335,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "至是入見故斬之",
-      "char_len": 7,
+      "text": "命拿國威府楊廷秀等責以假作橋梁之故後又放之",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000336",
-      "prov_raw_locator": "seg:336([57b*4*7])"
+      "prov_raw_locator": "seg:336([57b*5*14])"
     },
     {
       "sent_idx": 336,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "因𤼵行過恭儉江橋折陷江中黄袍乘󰲛並湿",
-      "char_len": 18,
+      "text": "十六日御瑞光行殿臨朝百官四方響應",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000337",
-      "prov_raw_locator": "seg:337([57b*4*14])"
+      "prov_raw_locator": "seg:337([57b*6*17])"
     },
     {
       "sent_idx": 337,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "命拿國威府楊廷秀等責以假作橋梁之故後又放之",
-      "char_len": 21,
+      "text": "臨川伯譚慎徽副都將福山侯何飛鶽等受密詔㱕北江起兵",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000338",
-      "prov_raw_locator": "seg:338([57b*5*14])"
+      "prov_raw_locator": "seg:338([57b*7*14])"
     },
     {
       "sent_idx": 338,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十六日御瑞光行殿臨朝百官四方響應",
-      "char_len": 16,
+      "text": "又有王潭侯黎永何里侯黎廣等來見",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000339",
-      "prov_raw_locator": "seg:339([57b*6*17])"
+      "prov_raw_locator": "seg:339([57b*9*2])"
     },
     {
       "sent_idx": 339,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "臨川伯譚慎徽副都將福山侯何飛鶽等受密詔㱕北江起兵",
-      "char_len": 24,
+      "text": "寧川侯黎廷秀在山南下伴亦應之",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000340",
-      "prov_raw_locator": "seg:340([57b*7*14])"
+      "prov_raw_locator": "seg:340([57b*9*17]+[58a*1*1])"
     },
     {
       "sent_idx": 340,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "又有王潭侯黎永何里侯黎廣等來見",
-      "char_len": 15,
+      "text": "復令廷秀湊本縣并所属諸營分兵鎮守於𣾴渡寧江義禮等社要害處",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000341",
-      "prov_raw_locator": "seg:341([57b*9*2])"
+      "prov_raw_locator": "seg:341([58a*1*13])"
     },
     {
       "sent_idx": 341,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "寧川侯黎廷秀在山南下伴亦應之",
-      "char_len": 14,
+      "text": "後為登庸所破廷秀為子弟所捉到登庸營仍解送回洪市在行殿",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000342",
-      "prov_raw_locator": "seg:342([57b*9*17]+[58a*1*1])"
+      "prov_raw_locator": "seg:342([58a*3*5])"
     },
     {
       "sent_idx": 342,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "復令廷秀湊本縣并所属諸營分兵鎮守於𣾴渡寧江義禮等社要害處",
-      "char_len": 28,
+      "text": "統元帝以廷秀有𦾔勳勞止令絞死",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000343",
-      "prov_raw_locator": "seg:343([58a*1*13])"
+      "prov_raw_locator": "seg:343([58a*4*13])"
     },
     {
       "sent_idx": 343,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "後為登庸所破廷秀為子弟所捉到登庸營仍解送回洪市在行殿",
-      "char_len": 26,
+      "text": "光紹帝遣阮敬黎永嚴伯驥喬伯謙阮熾等分道進討於嘉林文江唐豪錦江良才嘉定等縣相持閲月勝負未决",
+      "char_len": 44,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000344",
-      "prov_raw_locator": "seg:344([58a*3*5])"
+      "prov_raw_locator": "seg:344([58a*5*9])"
     },
     {
       "sent_idx": 344,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "統元帝以廷秀有𦾔勳勞止令絞死",
-      "char_len": 14,
+      "text": "時光紹帝在瑞光行殿使中史召鄭綏於清華往返凣三四輩",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000345",
-      "prov_raw_locator": "seg:345([58a*4*13])"
+      "prov_raw_locator": "seg:345([58a*7*17])"
     },
     {
       "sent_idx": 345,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "光紹帝遣阮敬黎永嚴伯驥喬伯謙阮熾等分道進討於嘉林文江唐豪錦江良才嘉定等縣相持閲月勝負未决",
-      "char_len": 44,
+      "text": "綏見帝在瑞光不信諸將信任群小稽遲不赴",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000346",
-      "prov_raw_locator": "seg:346([58a*5*9])"
+      "prov_raw_locator": "seg:346([58a*9*5]+[58b*1*1])"
     },
     {
       "sent_idx": 346,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時光紹帝在瑞光行殿使中史召鄭綏於清華往返凣三四輩",
-      "char_len": 24,
+      "text": "時西南北等處光紹帝以有之",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000347",
-      "prov_raw_locator": "seg:347([58a*7*17])"
+      "prov_raw_locator": "seg:347([58b*1*5])"
     },
     {
       "sent_idx": 347,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "綏見帝在瑞光不信諸將信任群小稽遲不赴",
-      "char_len": 18,
+      "text": "莫登庸分水步諸營犯東河津各處光紹帝命賴叔懋阮餘歡阮定譚克讓等列營鎮守相持為登庸所破叔懋餘歡等兵稍却",
+      "char_len": 49,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000348",
-      "prov_raw_locator": "seg:348([58a*9*5]+[58b*1*1])"
+      "prov_raw_locator": "seg:348([58b*1*17])"
     },
     {
       "sent_idx": 348,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時西南北等處光紹帝以有之",
-      "char_len": 12,
+      "text": "興賢等四人擁盾持鎗由復古坊直入瑞光殿",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000349",
-      "prov_raw_locator": "seg:349([58b*1*5])"
+      "prov_raw_locator": "seg:349([58b*4*12])"
     },
     {
       "sent_idx": 349,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "莫登庸分水步諸營犯東河津各處光紹帝命賴叔懋阮餘歡阮定譚克讓等列營鎮守相持為登庸所破叔懋餘歡等兵稍却",
-      "char_len": 49,
+      "text": "時光紹帝當視朝總知鄭恩奏曰兵已逼矣帝乃移出",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000350",
-      "prov_raw_locator": "seg:350([58b*1*17])"
+      "prov_raw_locator": "seg:350([58b*5*12])"
     },
     {
       "sent_idx": 350,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "興賢等四人擁盾持鎗由復古坊直入瑞光殿",
-      "char_len": 18,
+      "text": "󰟸見興賢等突入殿庭護衛人拒之",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000351",
-      "prov_raw_locator": "seg:351([58b*4*12])"
+      "prov_raw_locator": "seg:351([58b*6*15])"
     },
     {
       "sent_idx": 351,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時光紹帝當視朝總知鄭恩奏曰兵已逼矣帝乃移出",
-      "char_len": 21,
+      "text": "帝乃避出駐于仁睦𦾔亭民間争以米粥進百官倉卒潰乱水集是",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000352",
-      "prov_raw_locator": "seg:352([58b*5*12])"
+      "prov_raw_locator": "seg:352([58b*7*11])"
     },
     {
       "sent_idx": 352,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "󰟸見興賢等突入殿庭護衛人拒之",
-      "char_len": 14,
+      "text": "日申時幸慈廉縣天姥重光寺",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000353",
-      "prov_raw_locator": "seg:353([58b*6*15])"
+      "prov_raw_locator": "seg:353([58b*9*1])"
     },
     {
       "sent_idx": 353,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝乃避出駐于仁睦𦾔亭民間争以米粥進百官倉卒潰乱水集是",
-      "char_len": 26,
+      "text": "九月二十日光紹帝再引兵還京師駐于京城之西[即慈廉縣上安决]作行殿以視朝立太廟於城之東",
+      "char_len": 42,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000354",
-      "prov_raw_locator": "seg:354([58b*7*11])"
+      "prov_raw_locator": "seg:354([58b*9*13]+[59a*1*1])"
     },
     {
       "sent_idx": 354,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "日申時幸慈廉縣天姥重光寺",
-      "char_len": 12,
+      "text": "冬十月初三日遇宣慈皇太后忌辰",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000355",
-      "prov_raw_locator": "seg:355([58b*9*1])"
+      "prov_raw_locator": "seg:355([59a*3*1])"
     },
     {
       "sent_idx": 355,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "九月二十日光紹帝再引兵還京師駐于京城之西[即慈廉縣上安决]作行殿以視朝立太廟於城之東",
-      "char_len": 42,
+      "text": "光紹帝詣太廟行禮過安决橋侍侯人侍扇失脚陷于江中",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000356",
-      "prov_raw_locator": "seg:356([58b*9*13]+[59a*1*1])"
+      "prov_raw_locator": "seg:356([59a*3*15])"
     },
     {
       "sent_idx": 356,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月初三日遇宣慈皇太后忌辰",
-      "char_len": 14,
+      "text": "四日過儀天聖節百官進慶賀",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000357",
-      "prov_raw_locator": "seg:357([59a*3*1])"
+      "prov_raw_locator": "seg:357([59a*5*2])"
     },
     {
       "sent_idx": 357,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "光紹帝詣太廟行禮過安决橋侍侯人侍扇失脚陷于江中",
-      "char_len": 23,
+      "text": "表文經數旬鄭綏将清華三府并各處将士萬餘人來護駕再回本營",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000358",
-      "prov_raw_locator": "seg:358([59a*3*15])"
+      "prov_raw_locator": "seg:358([59a*5*14])"
     },
     {
       "sent_idx": 358,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "四日過儀天聖節百官進慶賀",
-      "char_len": 12,
+      "text": "綏属将阮伯紀入侍",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000359",
-      "prov_raw_locator": "seg:359([59a*5*2])"
+      "prov_raw_locator": "seg:359([59a*7*5])"
     },
     {
       "sent_idx": 359,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "表文經數旬鄭綏将清華三府并各處将士萬餘人來護駕再回本營",
-      "char_len": 27,
+      "text": "范田恐其爭權因奏斬之以首詣營門",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000360",
-      "prov_raw_locator": "seg:360([59a*5*14])"
+      "prov_raw_locator": "seg:360([59a*7*13])"
     },
     {
       "sent_idx": 360,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "綏属将阮伯紀入侍",
+      "text": "綏以是念始有異志",
       "char_len": 8,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000361",
-      "prov_raw_locator": "seg:361([59a*7*5])"
+      "prov_raw_locator": "seg:361([59a*8*10])"
     },
     {
       "sent_idx": 361,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "范田恐其爭權因奏斬之以首詣營門",
-      "char_len": 15,
+      "text": "初十日天雨蝗䖝",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000362",
-      "prov_raw_locator": "seg:362([59a*7*13])"
+      "prov_raw_locator": "seg:362([59a*9*1])"
     },
     {
       "sent_idx": 362,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "綏以是念始有異志",
-      "char_len": 8,
+      "text": "十三日光紹帝親祈于天其奏告文曰茲以國步遭屯天災示警",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000363",
-      "prov_raw_locator": "seg:363([59a*8*10])"
+      "prov_raw_locator": "seg:363([59a*9*8]+[59b*1*1])"
     },
     {
       "sent_idx": 363,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "初十日天雨蝗䖝",
-      "char_len": 7,
+      "text": "秋禾就熟適被蝗䖝夏務興功又遭旱熯",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000364",
-      "prov_raw_locator": "seg:364([59a*9*1])"
+      "prov_raw_locator": "seg:364([59b*1*15])"
     },
     {
       "sent_idx": 364,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十三日光紹帝親祈于天其奏告文曰茲以國步遭屯天災示警",
-      "char_len": 25,
+      "text": "既失三農之望恐貽兆姓之憂",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000365",
-      "prov_raw_locator": "seg:365([59a*9*8]+[59b*1*1])"
+      "prov_raw_locator": "seg:365([59b*2*13])"
     },
     {
       "sent_idx": 365,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋禾就熟適被蝗䖝夏務興功又遭旱熯",
-      "char_len": 16,
+      "text": "臣久在播迁第深勤恤念休徵之未應由疵正之未除",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000366",
-      "prov_raw_locator": "seg:366([59b*1*15])"
+      "prov_raw_locator": "seg:366([59b*3*7])"
     },
     {
       "sent_idx": 366,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "既失三農之望恐貽兆姓之憂",
-      "char_len": 12,
+      "text": "或忠邪並進而未知用舍之方或刑罸不中而猶多僣濫之失或人命横罹於鋒鏑或民財重困於征徭以至秉國正者或乖調爕之宜董師閫者或肆貪殘之態所以陰陽失序災沴屡生焦勞",
+      "char_len": 74,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000367",
-      "prov_raw_locator": "seg:367([59b*2*13])"
+      "prov_raw_locator": "seg:367([59b*4*9])"
     },
     {
       "sent_idx": 367,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "臣久在播迁第深勤恤念休徵之未應由疵正之未除",
-      "char_len": 21,
+      "text": "深切於疾心寅畏󰱩申於懇禱",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000368",
-      "prov_raw_locator": "seg:368([59b*3*7])"
+      "prov_raw_locator": "seg:368([59b*8*11])"
     },
     {
       "sent_idx": 368,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "或忠邪並進而未知用舍之方或刑罸不中而猶多僣濫之失或人命横罹於鋒鏑或民財重困於征徭以至秉國正者或乖調爕之宜董師閫者或肆貪殘之態所以陰陽失序災沴屡生焦勞",
-      "char_len": 74,
+      "text": "伏望曲從民欲妙轉化機俾",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000369",
-      "prov_raw_locator": "seg:369([59b*4*9])"
+      "prov_raw_locator": "seg:369([59b*9*5])"
     },
     {
       "sent_idx": 369,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "深切於疾心寅畏󰱩申於懇禱",
-      "char_len": 12,
+      "text": "甘雨旁施惡虫盡去四野載芟載柞不愆播種之時百穀實好實堅咸遂登豊之願盗劫適聞屏息󰘊家聿底謐寧",
+      "char_len": 44,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000370",
-      "prov_raw_locator": "seg:370([59b*8*11])"
+      "prov_raw_locator": "seg:370([59b*9*16]+[60a*1*1])"
     },
     {
       "sent_idx": 370,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "伏望曲從民欲妙轉化機俾",
-      "char_len": 11,
+      "text": "臣不勝懇禱拜祝之至",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000371",
-      "prov_raw_locator": "seg:371([59b*9*5])"
+      "prov_raw_locator": "seg:371([60a*3*6])"
     },
     {
       "sent_idx": 371,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "甘雨旁施惡虫盡去四野載芟載柞不愆播種之時百穀實好實堅咸遂登豊之願盗劫適聞屏息󰘊家聿底謐寧",
-      "char_len": 44,
+      "text": "十七日有黄赤氣又有散彩黄色蔽天在東方",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000372",
-      "prov_raw_locator": "seg:372([59b*9*16]+[60a*1*1])"
+      "prov_raw_locator": "seg:372([60a*4*1])"
     },
     {
       "sent_idx": 372,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "臣不勝懇禱拜祝之至",
-      "char_len": 9,
+      "text": "十八日申時鄭綏鄭惟悛等陽言勘平地處二營鎮守於驛望社",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000373",
-      "prov_raw_locator": "seg:373([60a*3*6])"
+      "prov_raw_locator": "seg:373([60a*5*1])"
     },
     {
       "sent_idx": 373,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十七日有黄赤氣又有散彩黄色蔽天在東方",
-      "char_len": 18,
+      "text": "至暮駐營明日侵晨綏𭁈惟悛等伏兵驛望𭛁砲三聲率眾大噪",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000374",
-      "prov_raw_locator": "seg:374([60a*4*1])"
+      "prov_raw_locator": "seg:374([60a*6*8])"
     },
     {
       "sent_idx": 374,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十八日申時鄭綏鄭惟悛等陽言勘平地處二營鎮守於驛望社",
-      "char_len": 25,
+      "text": "光紹帝倉卒不䏻制乃退入宫",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000375",
-      "prov_raw_locator": "seg:375([60a*5*1])"
+      "prov_raw_locator": "seg:375([60a*7*15])"
     },
     {
       "sent_idx": 375,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "至暮駐營明日侵晨綏𭁈惟悛等伏兵驛望𭛁砲三聲率眾大噪",
-      "char_len": 25,
+      "text": "綏等因脅帝回清華",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000376",
-      "prov_raw_locator": "seg:376([60a*6*8])"
+      "prov_raw_locator": "seg:376([60a*8*9])"
     },
     {
       "sent_idx": 376,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "光紹帝倉卒不䏻制乃退入宫",
-      "char_len": 12,
+      "text": "國子監司業黎孝忠死之",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000377",
-      "prov_raw_locator": "seg:377([60a*7*15])"
+      "prov_raw_locator": "seg:377([60a*8*17])"
     },
     {
       "sent_idx": 377,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "綏等因脅帝回清華",
-      "char_len": 8,
+      "text": "於是天下失望",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000378",
-      "prov_raw_locator": "seg:378([60a*8*9])"
+      "prov_raw_locator": "seg:378([60a*9*9])"
     },
     {
       "sent_idx": 378,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "國子監司業黎孝忠死之",
-      "char_len": 10,
+      "text": "十一月十二日定山侯江文裕起兵于清威山明懷安彰德等縣",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000379",
-      "prov_raw_locator": "seg:379([60a*8*17])"
+      "prov_raw_locator": "seg:379([60a*9*15]+[60b*1*1])"
     },
     {
       "sent_idx": 379,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "於是天下失望",
-      "char_len": 6,
+      "text": "清譚上福富原諸縣人民皆應之",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000380",
-      "prov_raw_locator": "seg:380([60a*9*9])"
+      "prov_raw_locator": "seg:380([60b*2*5])"
     },
     {
       "sent_idx": 380,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十一月十二日定山侯江文裕起兵于清威山明懷安彰德等縣",
-      "char_len": 25,
+      "text": "蓮湖伯黎文福告急于莫登庸",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000381",
-      "prov_raw_locator": "seg:381([60a*9*15]+[60b*1*1])"
+      "prov_raw_locator": "seg:381([60b*2*18])"
     },
     {
       "sent_idx": 381,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "清譚上福富原諸縣人民皆應之",
-      "char_len": 13,
+      "text": "登庸猶畧定京北差禪将討之喬文琨由富原進入清威梅川侯黎伯驪由清譚進入彰德東山侯莫橛由清威進入彰德四靣夾攻大破之長驅一夜至山麓而還",
+      "char_len": 63,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000382",
-      "prov_raw_locator": "seg:382([60b*2*5])"
+      "prov_raw_locator": "seg:382([60b*3*12])"
     },
     {
       "sent_idx": 382,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "蓮湖伯黎文福告急于莫登庸",
-      "char_len": 12,
+      "text": "十二月十八日統元帝自洪市行殿進𭛁還京師",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000383",
-      "prov_raw_locator": "seg:383([60b*2*18])"
+      "prov_raw_locator": "seg:383([60b*7*3])"
     },
     {
       "sent_idx": 383,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "登庸猶畧定京北差禪将討之喬文琨由富原進入清威梅川侯黎伯驪由清譚進入彰德東山侯莫橛由清威進入彰德四靣夾攻大破之長驅一夜至山麓而還",
-      "char_len": 63,
+      "text": "二十二日就菩提行在朝百官",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000384",
-      "prov_raw_locator": "seg:384([60b*3*12])"
+      "prov_raw_locator": "seg:384([60b*8*5])"
     },
     {
       "sent_idx": 384,
       "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二月十八日統元帝自洪市行殿進𭛁還京師",
-      "char_len": 19,
-      "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000385",
-      "prov_raw_locator": "seg:385([60b*7*3])"
-    },
-    {
-      "sent_idx": 385,
-      "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
-      "lang": "lzh",
-      "variant": "original",
-      "text": "二十二日就菩提行在朝百官",
-      "char_len": 12,
-      "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000386",
-      "prov_raw_locator": "seg:386([60b*8*5])"
-    },
-    {
-      "sent_idx": 386,
-      "doc_id": "dvsktt_66_chieu_tong_than_hoang_de",
-      "lang": "lzh",
-      "variant": "original",
       "text": "恭皇帝諱椿又諱慮聖宗之曾孫建王鑌之孫江王漴之次子也在位五年壽二十一錦",
       "char_len": 34,
-      "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000387",
-      "prov_raw_locator": "seg:387([60b*9*1])"
+      "parent_segment_id": "dvsktt_66_chieu_tong_than_hoang_de_lzh_original_000385",
+      "prov_raw_locator": "seg:385([60b*9*1])"
     }
   ],
   "target": [

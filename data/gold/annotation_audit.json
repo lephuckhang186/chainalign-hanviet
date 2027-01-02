@@ -105,11 +105,11 @@
     "dvsktt_64_uy_muc_de": {
       "doc_id": "dvsktt_64_uy_muc_de",
       "gold_path": "/media/btud/New Volume/cntt_hcmus/NhapMonNLP/chainalign-hanviet/data/gold/dvsktt_64_uy_muc_de_gold.json",
-      "gold_sha256": "060cd98463f51f3d3df66b69bee8e62e9a69d9f37240899ef6b54602bc81f621",
-      "N_source_sentences": 224,
+      "gold_sha256": "6d14a693fbebccc14af7962336ccedb4c676dbfb57caf425094bc3031ee2c8a7",
+      "N_source_sentences": 222,
       "M_target_sentences": 221,
       "total_aligned_pairs": 211,
-      "unaligned_source_count": 5,
+      "unaligned_source_count": 3,
       "unaligned_target_count": 0,
       "human_review_count": 25,
       "spot_check_count": 28,
@@ -117,16 +117,16 @@
       "part_a_overrides": 0,
       "part_b_overrides": 0,
       "spot_check_accuracy": 1.0,
-      "exported_at": "2026-12-31T06:50:03+00:00"
+      "exported_at": "2027-01-02T04:28:30+00:00"
     },
     "dvsktt_86_gia_tong_my_hoang_de": {
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "gold_path": "/media/btud/New Volume/cntt_hcmus/NhapMonNLP/chainalign-hanviet/data/gold/dvsktt_86_gia_tong_my_hoang_de_gold.json",
-      "gold_sha256": "b3eb27f6b2fd474d84b8d05fc655b5d38bcbcf74975f0329956f9d1b0c747d0b",
-      "N_source_sentences": 190,
+      "gold_sha256": "40e34e456dac56a2b2850966f5734a2ef91e801b9dd69ce9e08e6994d60dc5c0",
+      "N_source_sentences": 188,
       "M_target_sentences": 216,
-      "total_aligned_pairs": 163,
-      "unaligned_source_count": 2,
+      "total_aligned_pairs": 162,
+      "unaligned_source_count": 1,
       "unaligned_target_count": 2,
       "human_review_count": 30,
       "spot_check_count": 17,
@@ -134,8 +134,8 @@
       "part_a_overrides": 0,
       "part_b_overrides": 0,
       "spot_check_accuracy": 1.0,
-      "exported_at": "2026-12-31T06:50:03+00:00"
+      "exported_at": "2027-01-02T04:28:30+00:00"
     }
   },
-  "updated_at": "2026-12-31T06:50:03+00:00"
+  "updated_at": "2027-01-02T04:28:30+00:00"
 }

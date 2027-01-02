@@ -873,24 +873,9 @@
       "phien_am_raw": "Phong hoàng đệ thập tử Mang vi nam Quốc Vương, cư Vũ Lung châu."
     },
     {
-      "lzh_raw": "遣牙校費崇德如宋",
-      "folio_ref": "[20b*9*11]",
-      "phien_am_raw": "Khiển Nha hiệu Phí Sùng Đức như Tống.."
-    },
-    {
-      "lzh_raw": "史臣吳士連曰國君奉宗廟守社稷不幸無嗣則擇宗室子育爲以子將以傳之無窮則有之矣未聞有義兒也",
-      "folio_ref": "[21a*5*1]",
-      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Quốc quân phụng tông miếu, thủ xã tắc, bất hạnh vô tự tắc trạch tông thất tử dục vi dĩ tử, tương dĩ truyền chi vô cùng, tắc hữu chi hĩ, vị văn hữu nghĩa nhi dã."
-    },
-    {
-      "lzh_raw": "且帝有本支蕃矣又所謂義兒者不過育遂其寵愛之私於其人爾盍慮夫將啓篡奪之萌乎",
-      "folio_ref": "[21a*7*8]",
-      "phien_am_raw": "Thả đế hữu bản chi phiên hĩ, hựu sở vị nghĩa nhi giả, bất quá dục toại kì sủng ái chi tư ư kì nhân nhĩ, hạp lự phù tương khải soán đoạt chi manh hồ?."
-    },
-    {
-      "lzh_raw": "報聘",
-      "folio_ref": "[21a*1*1]",
-      "phien_am_raw": "báo sính."
+      "lzh_raw": "遣牙校費崇德如宋報聘",
+      "folio_ref": "[20b*9*11]+[21a*1*1]",
+      "phien_am_raw": "Khiển Nha hiệu Phí Sùng Đức như Tống báo sính."
     },
     {
       "lzh_raw": "占城國王孫制荄入朝",
@@ -916,6 +901,16 @@
       "lzh_raw": "封皇第十一子鍉即明提爲行軍王居北岸古覽州義兒爲扶帶王居扶󰅾鄕",
       "folio_ref": "[21a*3*10]",
       "phien_am_raw": "Phong hoàng đệ thập nhất tử Đề [Tức Minh Đề] vi Hành quân Vương, cư Bắc Ngạn Cổ Lãm châu; nghĩa nhi vi Phù Đái Vương, cư Phù Đái hương."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰國君奉宗廟守社稷不幸無嗣則擇宗室子育爲以子將以傳之無窮則有之矣未聞有義兒也",
+      "folio_ref": "[21a*5*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Quốc quân phụng tông miếu, thủ xã tắc, bất hạnh vô tự tắc trạch tông thất tử dục vi dĩ tử, tương dĩ truyền chi vô cùng, tắc hữu chi hĩ, vị văn hữu nghĩa nhi dã."
+    },
+    {
+      "lzh_raw": "且帝有本支蕃矣又所謂義兒者不過育遂其寵愛之私於其人爾盍慮夫將啓篡奪之萌乎",
+      "folio_ref": "[21a*7*8]",
+      "phien_am_raw": "Thả đế hữu bản chi phiên hĩ, hựu sở vị nghĩa nhi giả, bất quá dục toại kì sủng ái chi tư ư kì nhân nhĩ, hạp lự phù tương khải soán đoạt chi manh hồ?."
     },
     {
       "lzh_raw": "遣杜亨如宋報聘",

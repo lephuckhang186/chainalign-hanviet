@@ -24,6 +24,7 @@ from data.crawler import (
     crawl_chapter_all_pages,
     merge_parsed_pages,
     parse_menu_tree,
+    rebuild_raw_json_from_pages,
 )
 from data.segmentation import VI_SENT_SPLIT_RE, LZH_SENT_SPLIT_RE, export_chainalign_input
 
@@ -224,13 +225,20 @@ def _load_offline_items() -> List[Dict[str, Any]]:
     return items
 
 
-def build_dataset(offline: bool = False) -> Dict[str, Any]:
+def build_dataset(offline: bool = False, rebuild_raw: bool = False) -> Dict[str, Any]:
     PROC_ROOT.mkdir(parents=True, exist_ok=True)
     session: Optional[requests.Session] = None
+    existing_manifest: Dict[str, Any] = {}
+    if MANIFEST_PATH.exists():
+        try:
+            existing_manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            existing_manifest = {}
 
     if offline:
         items = _load_offline_items()
-        print(f"[OFFLINE] Tìm thấy {len(items)} tệp JSON thô dưới {RAW_ROOT}. Bắt đầu xử lý...")
+        mode_note = " + tái dựng JSON thô từ HTML" if rebuild_raw else ""
+        print(f"[OFFLINE{mode_note}] Tìm thấy {len(items)} tệp JSON thô dưới {RAW_ROOT}. Bắt đầu xử lý...")
     else:
         session = requests.Session()
         idx_resp = session.get(BASE_INDEX_URL, headers=HEADERS, timeout=30)
@@ -305,7 +313,15 @@ def build_dataset(offline: bool = False) -> Dict[str, Any]:
                 json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
                 time.sleep(0.8)
             else:
-                payload = json.loads(json_path.read_text(encoding="utf-8"))
+                if rebuild_raw:
+                    payload, reordered_pages, raw_changed = rebuild_raw_json_from_pages(json_path)
+                    if raw_changed:
+                        print(
+                            f"[{idx:02d}/{len(items)}] FIX-RAW {doc_id}: "
+                            f"sắp xếp lại {reordered_pages} trang bị đảo cột folio_ref"
+                        )
+                else:
+                    payload = json.loads(json_path.read_text(encoding="utf-8"))
 
             all_raw_paths.append(json_path)
             raw_sha = sha256_file(json_path)
@@ -429,6 +445,10 @@ def build_dataset(offline: bool = False) -> Dict[str, Any]:
         ),
         "retrieved_at": _collect_retrieved_dates(all_raw_paths),
         "preprocessing_choices": {
+            "intra_page_folio_ordering": (
+                "Chuẩn hóa thứ tự đoạn Hán văn theo (cột, dòng) trong cùng một tờ mộc bản khi phát hiện "
+                "đảo cột nghiêm ngặt (col[i] > col[i+1] trên cùng nhãn folio) trước bước nối câu vắt trang"
+            ),
             "unicode_normalization": "NFC",
             "invisible_and_control_chars": "Xóa BOM/ZWSP/soft-hyphen/bidi và toàn bộ category Cc (bao gồm C1 như \\u009d)",
             "footnotes": "Tách bằng FOOTNOTE_RE lưu riêng vào cột footnotes của TSV",
@@ -465,6 +485,12 @@ def build_dataset(offline: bool = False) -> Dict[str, Any]:
         "duplicates": duplicates,
         "documents": manifest_docs,
     }
+    preserved_splits = existing_manifest.get("splits")
+    if isinstance(preserved_splits, dict) and preserved_splits.get("status") == "assigned":
+        manifest_payload["splits"] = preserved_splits
+    if "gold_dataset" in existing_manifest:
+        manifest_payload["gold_dataset"] = existing_manifest["gold_dataset"]
+
     MANIFEST_PATH.write_text(
         json.dumps(manifest_payload, ensure_ascii=False, indent=2),
         encoding="utf-8",
@@ -484,8 +510,13 @@ def main() -> None:
         action="store_true",
         help="Chỉ chạy lại pipeline/segmentation/manifest trên JSON thô hiện có, không gọi mạng.",
     )
+    parser.add_argument(
+        "--rebuild-raw",
+        action="store_true",
+        help="Tái dựng các tệp JSON thô từ *_pages/*.html (áp dụng chuẩn hóa thứ tự cột folio_ref và nối vắt trang) trước khi clean.",
+    )
     args = parser.parse_args()
-    build_dataset(offline=args.offline)
+    build_dataset(offline=args.offline, rebuild_raw=args.rebuild_raw)
 
 
 if __name__ == "__main__":

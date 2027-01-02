@@ -432,9 +432,9 @@
       "phien_am_raw": "Phàm phù hoạch tặc nhân nam nữ lão thiếu giai cấp tiền mễ phát hồi ."
     },
     {
-      "lzh_raw": "命副将少尉豪郡公黎時憲鎮守乂安處兼鎮布政州陪從兵部左侍郎桂海侯黎仕澈爲督視陪從兵部右侍郎海山男阮名實爲副督視",
-      "folio_ref": "[34a*7*1]",
-      "phien_am_raw": "Mệnh Phó tướng Thiếu uý Hào quận công Lê Thời Hiến trấn thủ Nghệ An xứ kiêm trấn Bố Chính châu, Bồi tụng Binh bộ Tả thị lang Quế Hải hầu Lê Sĩ Triệt vi Đốc thị, Bồi tụng Binh bộ Hữu thị lang Hải Sơn nam Nguyễn Danh Thực vi Phó đốc thị,.."
+      "lzh_raw": "命副将少尉豪郡公黎時憲鎮守乂安處兼鎮布政州陪從兵部左侍郎桂海侯黎仕澈爲督視陪從兵部右侍郎海山男阮名實爲副督視控御邊陲保安方民〇",
+      "folio_ref": "[34a*7*1]+[34b*1*1]",
+      "phien_am_raw": "Mệnh Phó tướng Thiếu uý Hào quận công Lê Thời Hiến trấn thủ Nghệ An xứ kiêm trấn Bố Chính châu, Bồi tụng Binh bộ Tả thị lang Quế Hải hầu Lê Sĩ Triệt vi Đốc thị, Bồi tụng Binh bộ Hữu thị lang Hải Sơn nam Nguyễn Danh Thực vi Phó đốc thị, khống ngự biên thuỳ bảo an phương dân ."
     },
     {
       "lzh_raw": "追贈南征陣亡将士職爵田禄有差",
@@ -462,19 +462,9 @@
       "phien_am_raw": "Tứ Tham đốc Giao Toàn hầu Đào Đăng Dụng quận công tước ."
     },
     {
-      "lzh_raw": "以潘兼全爲史部左侍郎阮國櫆爲户部左侍郎范質爲副都御史申全爲史部右侍郎黎榮爲户部右侍郎阮廷",
-      "folio_ref": "[34b*7*11]",
-      "phien_am_raw": "Dĩ Phan Kiêm Toàn vi Sử bộ Tả thị lang, Nguyễn Quốc khôi vi Hộ bộ Tả thị lang, Phạm Chất vi Phó đô ngự sử, Thân Toàn vi Sử bộ hữu thị lang, Lê Vinh vi Hộ bộ Hữu thị lang, Nguyễn Đình.."
-    },
-    {
-      "lzh_raw": "控御邊陲保安方民〇",
-      "folio_ref": "[34b*1*1]",
-      "phien_am_raw": "khống ngự biên thuỳ bảo an phương dân ."
-    },
-    {
-      "lzh_raw": "正爲禮部右侍郎武良爲刑部右侍郎裴廷員爲工部右侍郎〇",
-      "folio_ref": "[35a*1*1]",
-      "phien_am_raw": "Chính vi Lễ bộ Hữu thị lang, Vũ Lương vi Hình bộ Hữu thị lang, Bùi Đình Viên vi Công bộ Hữu thị lang ."
+      "lzh_raw": "以潘兼全爲史部左侍郎阮國櫆爲户部左侍郎范質爲副都御史申全爲史部右侍郎黎榮爲户部右侍郎阮廷正爲禮部右侍郎武良爲刑部右侍郎裴廷員爲工部右侍郎〇",
+      "folio_ref": "[34b*7*11]+[35a*1*1]",
+      "phien_am_raw": "Dĩ Phan Kiêm Toàn vi Sử bộ Tả thị lang, Nguyễn Quốc khôi vi Hộ bộ Tả thị lang, Phạm Chất vi Phó đô ngự sử, Thân Toàn vi Sử bộ hữu thị lang, Lê Vinh vi Hộ bộ Hữu thị lang, Nguyễn Đình Chính vi Lễ bộ Hữu thị lang, Vũ Lương vi Hình bộ Hữu thị lang, Bùi Đình Viên vi Công bộ Hữu thị lang ."
     },
     {
       "lzh_raw": "以同存澤爲兵部左侍郎",

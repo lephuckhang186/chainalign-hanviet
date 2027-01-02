@@ -6,10 +6,10 @@ Tập dữ liệu Gold được xây dựng nhằm cung cấp bộ chuẩn đán
 
 ### Thiết kế chọn mẫu phân tầng 5/5 bộ và tách `dev` / `test`
 
-Nhóm tuyển chọn **8 tài liệu** phủ trọn **5/5 bộ** của ĐVSKTT (bao gồm cả hai triều đại lớn *Kỷ nhà Lý* và *Kỷ nhà Trần* trong *Bản kỷ toàn thư*), trải dài từ văn bản ngắn (`42/39` câu) đến trung bình–dài (`224/221` câu), với độ phức tạp cấu trúc đa dạng (tỷ lệ `non-1:1` trải rộng từ `0,00%` tới `44,59%`):
+Nhóm tuyển chọn **8 tài liệu** phủ trọn **5/5 bộ** của ĐVSKTT (bao gồm cả hai triều đại lớn *Kỷ nhà Lý* và *Kỷ nhà Trần* trong *Bản kỷ toàn thư*), trải dài từ văn bản ngắn (`42/39` câu) đến trung bình–dài (`222/221` câu), với độ phức tạp cấu trúc đa dạng (tỷ lệ `non-1:1` trải rộng từ `0,00%` tới `44,59%`):
 
 - **Tập `dev` (2 tài liệu — `151` câu Hán / `149` câu Việt, `113` cặp `scored`):** dùng để tinh chỉnh siêu tham số, lựa chọn bộ mã hóa (encoder) và phân tích lỗi trong quá trình phát triển. Bao gồm 1 bài dễ (`dvsktt_100_tuc_bien_tu`, `0%` `non-1:1`) và 1 bài khó (`dvsktt_70_trang_tong_du_hoang_de`, `44,59%` `non-1:1`).
-- **Tập `test` (6 tài liệu — `871` câu Hán / `959` câu Việt, `787` cặp `scored`):** khóa cứng (`random_seed = 42` trong `data/manifest.json["splits"]`), chỉ dùng cho đánh giá cuối giữa các mô hình/baseline; tuyệt đối không tinh chỉnh trên tập này.
+- **Tập `test` (6 tài liệu — `867` câu Hán / `959` câu Việt, `786` cặp `scored`):** khóa cứng (`random_seed = 42` trong `data/manifest.json["splits"]`), chỉ dùng cho đánh giá cuối giữa các mô hình/baseline; tuyệt đối không tinh chỉnh trên tập này.
 
 | `doc_id` | Tiêu đề | Bộ / Kỷ | `split` | `N` (`lzh`) | `M` (`vi`) | `r` |
 | :-- | :-- | :-- | :-: | --: | --: | --: |
@@ -19,9 +19,9 @@ Nhóm tuyển chọn **8 tài liệu** phủ trọn **5/5 bộ** của ĐVSKTT (
 | `dvsktt_14_ky_nha_ngo` | Kỷ Nhà Ngô | Ngoại kỷ toàn thư | `test` | 100 | 116 | 0,1898 |
 | `dvsktt_31_thanh_tong_hoang_de` | Thánh Tông Hoàng Đế | Bản kỷ toàn thư / Kỷ nhà Lý | `test` | 103 | 109 | 0,1907 |
 | `dvsktt_43_hien_tong_hoang_de` | Hiến Tông Hoàng Đế | Bản kỷ toàn thư / Kỷ nhà Trần | `test` | 178 | 215 | 0,1869 |
-| `dvsktt_64_uy_muc_de` | Uy Mục Đế | Bản kỷ thực lục | `test` | 224 | 221 | 0,1969 |
-| `dvsktt_86_gia_tong_my_hoang_de` | Gia Tông Mỹ Hoàng Đế | Bản kỷ tục biên | `test` | 190 | 216 | 0,1987 |
-| **Tổng cộng (8 bài)** | **5/5 bộ ĐVSKTT** | **2 `dev` + 6 `test`** | — | **1.022** | **1.108** | **0,1934\*** |
+| `dvsktt_64_uy_muc_de` | Uy Mục Đế | Bản kỷ thực lục | `test` | 222 | 221 | 0,1969 |
+| `dvsktt_86_gia_tong_my_hoang_de` | Gia Tông Mỹ Hoàng Đế | Bản kỷ tục biên | `test` | 188 | 216 | 0,1987 |
+| **Tổng cộng (8 bài)** | **5/5 bộ ĐVSKTT** | **2 `dev` + 6 `test`** | — | **1.018** | **1.108** | **0,1934\*** |
 
 *\*`0,1934` là `global_r` toàn corpus 68 tài liệu; `r` từng bài trích từ `data/manifest.json["documents"]`.*
 
@@ -29,11 +29,11 @@ Nhóm tuyển chọn **8 tài liệu** phủ trọn **5/5 bộ** của ĐVSKTT (
 
 | Tập đánh giá | Số tài liệu | Câu nguồn (`N`) | Câu đích (`M`) | Cặp `scored` | Câu/cặp `null` | Tỷ lệ `non-1:1` |
 | :-- | --: | --: | --: | --: | --: | --: |
-| **ĐVSKTT Gold (nội bộ)** | **8** | **1.022** | **1.108** | **900** | **18 câu** (17 mục: 16 `1:0`, 1 `0:2`) | **19,56%** (`dev`: 29,20%; `test`: 18,17%) |
+| **ĐVSKTT Gold (nội bộ)** | **8** | **1.018** | **1.108** | **899** | **15 câu** (14 mục: 13 `1:0`, 1 `0:2`) | **19,58%** (`dev`: 29,20%; `test`: 18,19%) |
 | ChainAlign — Text+Berg | 7 | 991 | 1.011 | 916 | 58 cặp | 21,0% |
 | ChainAlign — MAC | — | — | — | — | — | 39,5% |
 
-Quy mô tập Gold ĐVSKTT (**8 bài**, **1.022 / 1.108 câu**, **900 cặp `scored`**, **19,56% `non-1:1`**) tương đương trực tiếp với benchmark **Text+Berg** của bài báo gốc về cả số tài liệu, tổng số câu lẫn mức độ khó cấu trúc `non-1:1`; đồng thời có các bài độ khó tiệm cận **MAC** như `dvsktt_70_trang_tong_du_hoang_de` (`44,59%`) và `dvsktt_43_hien_tong_hoang_de` (`35,57%`).
+Quy mô tập Gold ĐVSKTT (**8 bài**, **1.018 / 1.108 câu**, **899 cặp `scored`**, **19,58% `non-1:1`**) tương đương trực tiếp với benchmark **Text+Berg** của bài báo gốc về cả số tài liệu, tổng số câu lẫn mức độ khó cấu trúc `non-1:1`; đồng thời có các bài độ khó tiệm cận **MAC** như `dvsktt_70_trang_tong_du_hoang_de` (`44,59%`) và `dvsktt_43_hien_tong_hoang_de` (`35,57%`).
 
 ### Lý do loại trừ các văn bản ngoại lệ khỏi tập Gold
 
@@ -78,28 +78,28 @@ Hai văn bản thuộc *Quyển Thủ* không phải văn xuôi sử biên niên
 | `dvsktt_14_ky_nha_ngo` | Ngoại kỷ toàn thư | `test` | 100 | 116 | 94 | 1 | 0 | 81,91% | 18,09% | 1 |
 | `dvsktt_31_thanh_tong_hoang_de` | Bản kỷ toàn thư (Lý) | `test` | 103 | 109 | 95 | 4 | 0 | 90,53% | 9,47% | 1 |
 | `dvsktt_43_hien_tong_hoang_de` | Bản kỷ toàn thư (Trần) | `test` | 178 | 215 | 149 | 1 | 0 | 64,43% | 35,57% | 4 |
-| `dvsktt_64_uy_muc_de` | Bản kỷ thực lục | `test` | 224 | 221 | 211 | 5 | 0 | 93,84% | 6,16% | 0 |
-| `dvsktt_86_gia_tong_my_hoang_de` | Bản kỷ tục biên | `test` | 190 | 216 | 163 | 2 | 2 | 72,39% | 27,61% | 3 |
-| *Tổng `test` (6 bài)* | — | *`test`* | *871* | *959* | *787* | *13* | *2* | *81,83%* | *18,17%* | *9* |
-| **Toàn tập Gold (8 bài)** | **5/5 bộ** | — | **1.022** | **1.108** | **900** | **16** | **2** | **80,44%** | **19,56%** | **12** |
+| `dvsktt_64_uy_muc_de` | Bản kỷ thực lục | `test` | 222 | 221 | 211 | 3 | 0 | 93,84% | 6,16% | 0 |
+| `dvsktt_86_gia_tong_my_hoang_de` | Bản kỷ tục biên | `test` | 188 | 216 | 162 | 1 | 2 | 72,22% | 27,78% | 3 |
+| *Tổng `test` (6 bài)* | — | *`test`* | *867* | *959* | *786* | *10* | *2* | *81,81%* | *18,19%* | *9* |
+| **Toàn tập Gold (8 bài)** | **5/5 bộ** | — | **1.018** | **1.108** | **899** | **13** | **2** | **80,42%** | **19,58%** | **12** |
 
 ### Phân bố chi tiết theo loại độ phân giải (`k:l`, tương tự Bảng 6 Phụ lục B của ChainAlign)
 
-Tính trên toàn bộ **900 cặp `scored`** (không tính 18 câu unaligned: 16 nguồn và 2 đích):
+Tính trên toàn bộ **899 cặp `scored`** (không tính 15 câu unaligned: 13 nguồn và 2 đích):
 
 | Loại (`k:l`) | `k + l` | `dev` | `test` | Tổng cộng | Tỷ lệ trên `scored` |
 | :-- | --: | --: | --: | --: | --: |
-| `1:1` | 2 | 80 | 644 | 724 | 80,44% |
-| `1:2` | 3 | 3 | 67 | 70 | 7,78% |
+| `1:1` | 2 | 80 | 643 | 723 | 80,42% |
+| `1:2` | 3 | 3 | 66 | 69 | 7,68% |
 | `2:1` | 3 | 6 | 26 | 32 | 3,56% |
-| `1:3` | 4 | 3 | 13 | 16 | 1,78% |
+| `1:3` | 4 | 3 | 14 | 17 | 1,89% |
 | `3:1` | 4 | 2 | 4 | 6 | 0,67% |
 | `2:2` | 4 | 9 | 7 | 16 | 1,78% |
 | `2:3` | 5 | 3 | 9 | 12 | 1,33% |
 | `3:2` | 5 | 4 | 3 | 7 | 0,78% |
 | `1:4` | 5 | 0 | 5 | 5 | 0,56% |
 | `4:1` | 5 | 0 | 0 | 0 | 0,00% |
-| **Cộng nhóm `k + l <= 5`** | **≤ 5** | **110** | **778** | **888** | **98,67%** |
+| **Cộng nhóm `k + l <= 5`** | **≤ 5** | **110** | **777** | **887** | **98,67%** |
 | *Nhóm `other (k + l > 5)`* | *> 5* | *3* | *9* | *12* | *1,33%* |
 | — `3:3` | 6 | 2 | 1 | 3 | 0,33% |
 | — `2:4` | 6 | 0 | 1 | 1 | 0,11% |
@@ -109,12 +109,12 @@ Tính trên toàn bộ **900 cặp `scored`** (không tính 18 câu unaligned: 1
 | — `5:3` | 8 | 0 | 2 | 2 | 0,22% |
 | — `2:6` | 8 | 0 | 1 | 1 | 0,11% |
 | — `4:4` | 8 | 0 | 1 | 1 | 0,11% |
-| **Tổng cộng (`scored`)** | — | **113** | **787** | **900** | **100,00%** |
+| **Tổng cộng (`scored`)** | — | **113** | **786** | **899** | **100,00%** |
 
 **Nhận xét về giả định `k + l <= 5` của ChainAlign trên ĐVSKTT:**
-- Không gian mở rộng chuẩn `k + l <= 5` bao phủ tới **888 / 900 = 98,67%** số cặp `scored` (`97,35%` trên `dev`, `98,86%` trên `test`).
-- Trong nhóm `non-1:1` (176 cặp), các mẫu phổ biến nhất là `1:2` (`70`), `2:1` (`32`), `1:3` (`16`) và `2:2` (`16`), phản ánh đặc trưng dịch Hán cổ cô đọng sang Việt ngữ diễn giải nhiều câu hơn (`M/N = 1,084` trên tập Gold).
-- Chỉ **12 / 900 = 1,33%** số cặp vượt ngưỡng `k + l > 5` (xuất hiện ở 5/8 bài: `70`, `14`, `31`, `43`, `86`), chủ yếu là các đoạn lời bàn sử thần hoặc câu Hán liền mạch không dấu chấm câu dài được tách thành 6–7 câu Việt. Do đó, giữ giới hạn `k + l <= 5` theo bài báo gốc là hợp lý: trần tổn thất lý thuyết chỉ `1,33%` trên Strict Recall và các cặp chia nhỏ bên trong vẫn được ghi nhận phần lớn dưới Lax F1.
+- Không gian mở rộng chuẩn `k + l <= 5` bao phủ tới **887 / 899 = 98,67%** số cặp `scored` (`97,35%` trên `dev`, `98,85%` trên `test`).
+- Trong nhóm `non-1:1` (176 cặp), các mẫu phổ biến nhất là `1:2` (`69`), `2:1` (`32`), `1:3` (`17`) và `2:2` (`16`), phản ánh đặc trưng dịch Hán cổ cô đọng sang Việt ngữ diễn giải nhiều câu hơn (`M/N = 1,088` trên tập Gold).
+- Chỉ **12 / 899 = 1,33%** số cặp vượt ngưỡng `k + l > 5` (xuất hiện ở 5/8 bài: `70`, `14`, `31`, `43`, `86`), chủ yếu là các đoạn lời bàn sử thần hoặc câu Hán liền mạch không dấu chấm câu dài được tách thành 6–7 câu Việt. Do đó, giữ giới hạn `k + l <= 5` theo bài báo gốc là hợp lý: trần tổn thất lý thuyết chỉ `1,33%` trên Strict Recall và các cặp chia nhỏ bên trong vẫn được ghi nhận phần lớn dưới Lax F1.
 
 ## 4. Kiểm toán chất lượng & Độ tin cậy nhãn (Annotation Audit)
 
@@ -138,6 +138,9 @@ Chi tiết các chỉ số kiểm toán chính:
 - **Tác động của Critic:** Critic phát hiện và **sửa cấu trúc chỉ số tại 1 cụm** (`dvsktt_14_ky_nha_ngo / chunk_001_fg_007`, tách khối `2:2` thành 2 cặp `1:1` cắt chéo) và **điều chỉnh độ tin cậy tại 1 cụm** (`dvsktt_14_ky_nha_ngo / chunk_001_fg_013`, nâng từ `low` lên `medium` sau khi xác minh tính bất khả tách của khối `2:6` bọc quanh dòng phụ chép).
 - **Duyệt tay Phần A:** Người duyệt kiểm tra toàn bộ **134 / 134** ca nghi vấn (`14,6%` trên tổng 917 mục trong `final_candidate.json`); tất cả **134 ca đều ACCEPT** (`0 OVERRIDE`), xác nhận bản đề xuất sau pha Critic khớp với phán đoán của người duyệt.
 - **Spot-check Phần B (`15%`, `seed = 42`):** Kiểm tra ngẫu nhiên **107 ca** trong tập `high` không thuộc Phần A; đạt **107 / 107 đúng (`100,00%`, `0 OVERRIDE`)**, cho thấy độ chính xác nền của phần `high` chưa duyệt tay ở mức rất cao.
+- **Hậu kiểm & đồng bộ sau khi sửa lỗi đảo cột `folio_ref` trên HTML nguồn (`dvsktt_64`, `dvsktt_86`):** Ở đợt kiểm toán dữ liệu gốc sau xuất Gold, phát hiện 2 bài thuộc tập `test` (`dvsktt_64_uy_muc_de` tờ `48a` và `dvsktt_86_gia_tong_my_hoang_de` tờ `34b`) bị đảo thứ tự cột ngay trên HTML gốc, trước đó từng làm phát sinh 3 mảnh Hán `unaligned` giả (`src[134]`, `src[140]` ở bài `64`; `src[56]` ở bài `86`) và vùng cắt chéo giả ở bài `64`. Sau khi tích hợp `normalize_intra_page_folio_order()` vào `crawler.py` và tái dựng `data/processed/`, hai tệp Gold đã được đồng bộ chỉ số nguồn tương ứng:
+  - `dvsktt_64_uy_muc_de` (`N: 224 → 222`, `scored = 211`, `unaligned_source_ids: [59, 61, 221]`): hai cặp vắt trang `[47b*9*11]+[48a*1*1]` (`src[132] → tgt[129]`) và `[48a*7*1]+[48b*1*1]` (`src[138] → tgt[135]`) nối trọn, xóa hoàn toàn vùng cắt chéo `src[132..138] → tgt[129..135]` thành 7 cặp `1:1` đơn điệu.
+  - `dvsktt_86_gia_tong_my_hoang_de` (`N: 190 → 188`, `scored: 163 → 162`, `unaligned_source_ids: [187]`): mảnh `控御邊陲保安方民〇` nối lại vào cuối `src[49] → tgt[59]`, và đoạn bổ nhiệm bị cắt đôi `阮廷 / 正` nối thành `src[55] → tgt[66, 67, 68]` (`1:3`), xóa hoàn toàn câu `unaligned` giả `src[56]`.
 
 ## 5. Phân tích các ca khó thực tế trên ĐVSKTT
 
@@ -172,13 +175,13 @@ Các ví dụ dưới đây trích nguyên văn từ `data/gold_work/*/input_wit
   - `src[45]`: `時帝春秋鼎盛行年四十未有嗣命祇候内人阮𱽐求嗣于聖主寺……惟一女󰇼桑倚立蘭草中……事覺斬𱽐于寺門前後人入其處日𱽐原……`
   - *Phiên âm:* `Thời đế xuân thu đỉnh thịnh, hành niên tứ thập vị hữu tự, mệnh Chi hậu nội nhân Nguyễn Bông cầu tự vu Thánh Chủ tự…… duy nhất nữ thái tang ỷ lập lan thảo trung…… Sự giác, trảm Bông vu tự môn tiền. Hậu nhân nhập kì xứ nhật Bông nguyên……`
   - `tgt[47..53]`: Tách thành 7 câu liên tiếp kể trọn sự tích cầu tự, gặp Ỷ Lan phu nhân và án chém Nguyễn Bông tại *Đồng Bông*.
-- **Đặc điểm kỹ thuật:** Toàn bộ 8 bài Gold chứa **69 mã CJK hiếm duy nhất** (Ext A–J) và **34 lượt / 17 mã PUA duy nhất** (trích từ `data/processed/*_lzh_report.json`). Riêng `src[45]` ở trên xuất hiện cả chữ hiếm `𱽐` (`U+31F50`, đọc *Bông*) lẫn ký tự PUA `󰇼` (`U+F01FC`, đọc *thái*); các ví dụ PUA/CJK hiếm khác trong tập Gold gồm `󰘊` (`U+F060A`, *bang* ở `dvsktt_14 src[52]`) và `𱼫` (`U+31F2B`, *đài* ở `dvsktt_86 src[188]`). Nhờ kẹp lớp `phien_am`, người duyệt và Critic vẫn xác minh chính xác tên riêng và từ vựng mà không bị mù ký tự OOV.
+- **Đặc điểm kỹ thuật:** Toàn bộ 8 bài Gold chứa **69 mã CJK hiếm duy nhất** (Ext A–J) và **34 lượt / 17 mã PUA duy nhất** (trích từ `data/processed/*_lzh_report.json`). Riêng `src[45]` ở trên xuất hiện cả chữ hiếm `𱽐` (`U+31F50`, đọc *Bông*) lẫn ký tự PUA `󰇼` (`U+F01FC`, đọc *thái*); các ví dụ PUA/CJK hiếm khác trong tập Gold gồm `󰘊` (`U+F060A`, *bang* ở `dvsktt_14 src[52]`) và `𱼫` (`U+31F2B`, *đài* ở `dvsktt_86 src[186]`). Nhờ kẹp lớp `phien_am`, người duyệt và Critic vẫn xác minh chính xác tên riêng và từ vựng mà không bị mù ký tự OOV.
 - **Quyết định chốt:** Giữ cặp `1:7` (`[45] → [47..53]`).
 
 ### 5.4. Ca câu nguồn không có bản dịch `1:0` (`dvsktt_100_tuc_bien_tu` & `dvsktt_86_gia_tong_my_hoang_de`)
 
 - `dvsktt_100_tuc_bien_tu`, `src[0]`: `大越史記續編序` (*Đại Việt sử kí tục biên tự.*) — tiêu đề bài tựa có trong Hán văn nhưng bản dịch mở thẳng vào nội dung → chốt `unaligned_source_ids` (cùng `src[31, 32]` là hai dòng lạc khoản quan chức giám san ở cuối bài).
-- `dvsktt_86_gia_tong_my_hoang_de`, `src[189]`: `大越史記本紀續編卷之十九終` (*Hết quyển 19 bộ Đại Việt sử ký bản kỷ tục biên*) — dòng kết quyển không có câu tương ứng trong bản dịch → chốt `unaligned_source_ids`. Đáng chú ý, tại cuối `dvsktt_86`, cột phiên âm từ nguồn HTML bị lệch xuống 1 dòng (khiến `phien_am` gắn vào `src[189]` thực chất là phiên âm của `src[188]`); pha Critic đã phát hiện và cảnh báo rõ nhờ đối chiếu trực tiếp Hán văn `lzh` với `literal_vi`.
+- `dvsktt_86_gia_tong_my_hoang_de`, `src[187]`: `大越史記本紀續編卷之十九終` (*Hết quyển 19 bộ Đại Việt sử ký bản kỷ tục biên*) — dòng kết quyển không có câu tương ứng trong bản dịch → chốt `unaligned_source_ids`. Đáng chú ý, tại cuối `dvsktt_86`, cột phiên âm từ nguồn HTML bị lệch xuống 1 dòng (khiến `phien_am` gắn vào `src[187]` thực chất là phiên âm của `src[186]`); pha Critic đã phát hiện và cảnh báo rõ nhờ đối chiếu trực tiếp Hán văn `lzh` với `literal_vi`.
 
 ### 5.5. Ca cước chú chèn lạc phía đích `0:2` (`dvsktt_86_gia_tong_my_hoang_de`)
 
@@ -219,9 +222,9 @@ Cả 8 tệp đã được kiểm chứng trực tiếp với `src/evaluation/` 
 | `data/gold/dvsktt_14_ky_nha_ngo_gold.json` | `test` | 100 / 116 | 94 | 1 / 0 | `2d10b2a1ed48` |
 | `data/gold/dvsktt_31_thanh_tong_hoang_de_gold.json` | `test` | 103 / 109 | 95 | 4 / 0 | `a1973f2f8b2a` |
 | `data/gold/dvsktt_43_hien_tong_hoang_de_gold.json` | `test` | 178 / 215 | 149 | 1 / 0 | `7fee8f6b6bc5` |
-| `data/gold/dvsktt_64_uy_muc_de_gold.json` | `test` | 224 / 221 | 211 | 5 / 0 | `060cd98463f5` |
-| `data/gold/dvsktt_86_gia_tong_my_hoang_de_gold.json` | `test` | 190 / 216 | 163 | 2 / 2 | `b3eb27f6b2fd` |
-| `data/gold/annotation_audit.json` | *audit* | 8 bài | 900 | 16 / 2 | `002b35dcf29c` |
+| `data/gold/dvsktt_64_uy_muc_de_gold.json` | `test` | 222 / 221 | 211 | 3 / 0 | `6d14a693fbeb` |
+| `data/gold/dvsktt_86_gia_tong_my_hoang_de_gold.json` | `test` | 188 / 216 | 162 | 1 / 2 | `40e34e456dac` |
+| `data/gold/annotation_audit.json` | *audit* | 8 bài | 899 | 13 / 2 | `77ca9afc1e98` |
 
 ### Lệnh kiểm tra nhanh sau khi `git pull`
 
@@ -255,4 +258,4 @@ print("OK: 8/8 gold files verified.")
 - **Năng lực chuyên môn duyệt tay:** Quá trình xác minh thủ công dựa trên ba lớp `phien_am + literal_vi + dich_nghia` kết hợp kiểm chứng ngữ cảnh và neo sự kiện, chứ chưa có chuyên gia Hán Nôm độc lập đọc trực tiếp nguyên bản khắc in; vẫn tồn tại rủi ro sót sắc thái dịch tinh vi trong những đoạn văn ngôn phức tạp.
 - **Một người duyệt duy nhất:** Toàn bộ 134 ca Phần A và 107 ca Spot-check Phần B do một thành viên duyệt, nên chưa tính được hệ số đồng thuận liên người gán nhãn (Cohen's κ) giữa hai người duyệt độc lập.
 - **Phạm vi kiểm tra mẫu phần `high`:** 85% số cặp `high` không rơi vào Phần A hay mẫu Spot-check 15% chưa được duyệt tay từng cặp; độ tin cậy của phần này được ước lượng thông qua tỷ lệ chính xác `107/107 = 100,00%` trên mẫu ngẫu nhiên cố định hạt giống (`seed = 42`).
-- **Độ mờ ranh giới tự nhiên của văn ngôn cổ & nhiễu nguồn số hóa:** Văn bản sử biên niên có nhiều đoạn không chấm câu kéo dài (sinh các khối `1:6`, `1:7`, `3:3`), đồng thời bản số hóa gốc tồn tại vài lỗi cục bộ như lệch dòng phiên âm ở cuối `dvsktt_86` hoặc cước chú chèn lạc vào thân văn dịch (`dvsktt_86 tgt[202, 203]`). Các hiện tượng này được giữ nguyên trung thực để phản ánh đúng độ khó thực tế khi đánh giá ChainAlign.
+- **Độ mờ ranh giới tự nhiên của văn ngôn cổ & nhiễu nguồn số hóa:** Văn bản sử biên niên có nhiều đoạn không chấm câu kéo dài (sinh các khối `1:6`, `1:7`, `3:3`), đồng thời bản số hóa gốc trên `nomfoundation.org` tồn tại các nhiễu cục bộ không thể khôi phục tự động như cắt cụt cuối trang ở cột `Dịch Quốc Ngữ` (`dvsktt_14` `tgt[105]`, `dvsktt_31` `tgt[54, 78]`, `dvsktt_43` tại 7 ranh giới trang), lệch dòng phiên âm ở cuối `dvsktt_86`, hoặc cước chú chèn lạc vào thân văn dịch (`dvsktt_86 tgt[202, 203]`). Các hiện tượng này được giữ nguyên trung thực để phản ánh đúng độ khó thực tế khi đánh giá ChainAlign.

@@ -16,7 +16,11 @@ from pathlib import Path
 from unittest.mock import MagicMock
 
 from data import clean_text, mark_duplicates, split_into_sentences
-from data.crawler import crawl_chapter_all_pages, merge_parsed_pages
+from data.crawler import (
+    crawl_chapter_all_pages,
+    merge_parsed_pages,
+    normalize_intra_page_folio_order,
+)
 from data.pipeline import run_pipeline
 
 class TestDataCleaning(unittest.TestCase):
@@ -264,6 +268,84 @@ class TestDataCleaning(unittest.TestCase):
         ])
         self.assertEqual(len(segs_70), 1)
         self.assertEqual(segs_70[0]["lzh_raw"], "帝即位于哀牢建元元和")
+
+    def test_intra_page_folio_reordering_and_guards(self) -> None:
+        # 1. Mẫu bài 64 (48a*7*1 đẩy lên đầu trang trước 48a*1*1) -> sắp lại và nối vắt trang 2 đầu
+        segs_64, _ = merge_parsed_pages([
+            {
+                "segments": [
+                    {"lzh_raw": "武耿驛奏言作乱者", "folio_ref": "[47b*9*11]", "phien_am_raw": "Vũ Cảnh dịch tấu ngôn, tác loạn giả,.."},
+                ],
+                "dich_nghia_paragraphs": [],
+            },
+            {
+                "segments": [
+                    {"lzh_raw": "九月崇文舘秀林", "folio_ref": "[48a*7*1]", "phien_am_raw": "Cửu nguyệt, Sùng Văn quán, Tú Lâm.."},
+                    {"lzh_raw": "占人", "folio_ref": "[48a*1*1]", "phien_am_raw": "Chiêm nhân."},
+                    {"lzh_raw": "秋八月盡殺之", "folio_ref": "[48a*6*1]", "phien_am_raw": "Thu bát nguyệt tận sát chi."},
+                ],
+                "dich_nghia_paragraphs": [],
+            },
+            {
+                "segments": [
+                    {"lzh_raw": "局儒生並得除用", "folio_ref": "[48b*1*1]", "phien_am_raw": "cục nho sinh tịnh đắc trừ dụng."},
+                ],
+                "dich_nghia_paragraphs": [],
+            },
+        ])
+        self.assertEqual(len(segs_64), 3)
+        self.assertEqual(segs_64[0]["lzh_raw"], "武耿驛奏言作乱者占人")
+        self.assertEqual(segs_64[0]["folio_ref"], "[47b*9*11]+[48a*1*1]")
+        self.assertEqual(segs_64[1]["folio_ref"], "[48a*6*1]")
+        self.assertEqual(segs_64[2]["lzh_raw"], "九月崇文舘秀林局儒生並得除用")
+        self.assertEqual(segs_64[2]["folio_ref"], "[48a*7*1]+[48b*1*1]")
+
+        # 2. Mẫu bài 86 (34b*1*1 bị đẩy xuống cuối trang sau 34b*7*11) -> đưa lên đầu và nối 2 đầu
+        segs_86, _ = merge_parsed_pages([
+            {
+                "segments": [
+                    {"lzh_raw": "阮名實爲副督視", "folio_ref": "[34a*7*1]", "phien_am_raw": "Nguyễn Danh Thực vi Phó đốc thị,.."},
+                ],
+                "dich_nghia_paragraphs": [],
+            },
+            {
+                "segments": [
+                    {"lzh_raw": "追贈南征陣亡", "folio_ref": "[34b*1*10]", "phien_am_raw": "Truy tặng Nam chinh trận vong."},
+                    {"lzh_raw": "黎榮爲户部右侍郎阮廷", "folio_ref": "[34b*7*11]", "phien_am_raw": "Lê Vinh vi Hộ bộ Hữu thị lang, Nguyễn Đình.."},
+                    {"lzh_raw": "控御邊陲保安方民〇", "folio_ref": "[34b*1*1]", "phien_am_raw": "khống ngự biên thuỳ bảo an phương dân ."},
+                ],
+                "dich_nghia_paragraphs": [],
+            },
+            {
+                "segments": [
+                    {"lzh_raw": "正爲禮部右侍郎", "folio_ref": "[35a*1*1]", "phien_am_raw": "Chính vi Lễ bộ Hữu thị lang."},
+                ],
+                "dich_nghia_paragraphs": [],
+            },
+        ])
+        self.assertEqual(len(segs_86), 3)
+        self.assertEqual(segs_86[0]["lzh_raw"], "阮名實爲副督視控御邊陲保安方民〇")
+        self.assertEqual(segs_86[0]["folio_ref"], "[34a*7*1]+[34b*1*1]")
+        self.assertEqual(segs_86[2]["lzh_raw"], "黎榮爲户部右侍郎阮廷正爲禮部右侍郎")
+        self.assertEqual(segs_86[2]["folio_ref"], "[34b*7*11]+[35a*1*1]")
+
+        # 3. Guard bài 105: cùng cột chỉ lệch dòng (02*02 -> 02*01) -> KHÔNG đảo
+        same_col = [
+            {"lzh_raw": "〇卷之二", "folio_ref": "[1b*02*02]", "phien_am_raw": "Quyển chi nhị"},
+            {"lzh_raw": "趙氏紀", "folio_ref": "[1b*02*01]", "phien_am_raw": "Triệu thị kỷ"},
+        ]
+        ordered_sc, changed_sc = normalize_intra_page_folio_order(same_col)
+        self.assertFalse(changed_sc)
+        self.assertEqual([s["folio_ref"] for s in ordered_sc], ["[1b*02*02]", "[1b*02*01]"])
+
+        # 4. Guard bài 104: hai tờ khác nhau trên cùng 1 trang HTML (1a -> 1b) -> KHÔNG đảo
+        multi_folio = [
+            {"lzh_raw": "句甲", "folio_ref": "[1a*07*01]", "phien_am_raw": "Câu giáp."},
+            {"lzh_raw": "句乙", "folio_ref": "[1b*01*01]", "phien_am_raw": "Câu ất."},
+        ]
+        ordered_mf, changed_mf = normalize_intra_page_folio_order(multi_folio)
+        self.assertFalse(changed_mf)
+        self.assertEqual([s["folio_ref"] for s in ordered_mf], ["[1a*07*01]", "[1b*01*01]"])
 
 
 class TestDataPipelineEndToEnd(unittest.TestCase):

@@ -1417,19 +1417,9 @@
       "phien_am_raw": "Hạ, ngũ nguyệt, trá tặc chúng hội."
     },
     {
-      "lzh_raw": "時直大雨咤屯于泥淤之地",
-      "folio_ref": "[48b*9*8]",
-      "phien_am_raw": "Thời trực đại vũ, trá đồn vu nê ứ chi địa,.."
-    },
-    {
-      "lzh_raw": "九月二十日帝還京大赦賜覃恩陞一級封莫",
-      "folio_ref": "[49a*9*1]",
-      "phien_am_raw": "Cửu nguyệt, nhị thập nhật, đế hoàn kinh, đại xá, tứ đàm ân, thăng nhất cấp, phong Mạc.."
-    },
-    {
-      "lzh_raw": "自是眾心離沮無有鬪志軍遂潰",
-      "folio_ref": "[49a*1*1]",
-      "phien_am_raw": "tự thị chúng tâm li tự vô hữu đấu, chí quân toại hội."
+      "lzh_raw": "時直大雨咤屯于泥淤之地自是眾心離沮無有鬪志軍遂潰",
+      "folio_ref": "[48b*9*8]+[49a*1*1]",
+      "phien_am_raw": "Thời trực đại vũ, trá đồn vu nê ứ chi địa, tự thị chúng tâm li tự vô hữu đấu, chí quân toại hội."
     },
     {
       "lzh_raw": "秋七月大雨",
@@ -1462,9 +1452,9 @@
       "phien_am_raw": "Anh hùng thành bại cổ lai hữu, Đán hận bình sinh chí vị thân [Sư Yên huyện nhân]."
     },
     {
-      "lzh_raw": "登庸為明郡公",
-      "folio_ref": "[49b*1*1]",
-      "phien_am_raw": "Đăng Dung vi Minh Quận công."
+      "lzh_raw": "九月二十日帝還京大赦賜覃恩陞一級封莫登庸為明郡公",
+      "folio_ref": "[49a*9*1]+[49b*1*1]",
+      "phien_am_raw": "Cửu nguyệt, nhị thập nhật, đế hoàn kinh, đại xá, tứ đàm ân, thăng nhất cấp, phong Mạc Đăng Dung vi Minh Quận công."
     },
     {
       "lzh_raw": "以東閣𭓇士阮貴雅為吏部左侍郎",

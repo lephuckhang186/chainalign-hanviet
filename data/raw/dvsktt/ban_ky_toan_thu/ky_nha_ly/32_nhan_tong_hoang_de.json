@@ -1637,19 +1637,9 @@
       "phien_am_raw": "Hạn, kì đảo đắc vũ."
     },
     {
-      "lzh_raw": "秋七",
-      "folio_ref": "[18b*9*16]",
-      "phien_am_raw": "Thu thất.."
-    },
-    {
-      "lzh_raw": "夏",
-      "folio_ref": "[19a*9*21]",
-      "phien_am_raw": "Hạ,.."
-    },
-    {
-      "lzh_raw": "月中元節罷執卓以遇靈仁太后盂蘭盆日故也",
-      "folio_ref": "[19a*1*1]",
-      "phien_am_raw": "nguyệt, Trung Nguyên tiết bãi chấp trác, dĩ ngộ Linh Nhân thái hậu Vu Lan bồn nhật cố dã."
+      "lzh_raw": "秋七月中元節罷執卓以遇靈仁太后盂蘭盆日故也",
+      "folio_ref": "[18b*9*16]+[19a*1*1]",
+      "phien_am_raw": "Thu thất nguyệt, Trung Nguyên tiết bãi chấp trác, dĩ ngộ Linh Nhân thái hậu Vu Lan bồn nhật cố dã."
     },
     {
       "lzh_raw": "占城來貢",
@@ -1692,9 +1682,9 @@
       "phien_am_raw": "Xuân, chính nguyệt, đế hạnh Khoái Trường bổ bạch tượng."
     },
     {
-      "lzh_raw": "四月都曹潘田献白鹿",
-      "folio_ref": "[19b*1*1]",
-      "phien_am_raw": "tứ nguyệt, Đô tào Phan Điền hiến bạch lộc."
+      "lzh_raw": "夏四月都曹潘田献白鹿",
+      "folio_ref": "[19a*9*21]+[19b*1*1]",
+      "phien_am_raw": "Hạ, tứ nguyệt, Đô tào Phan Điền hiến bạch lộc."
     },
     {
       "lzh_raw": "五月設慶成浄慮寺會",

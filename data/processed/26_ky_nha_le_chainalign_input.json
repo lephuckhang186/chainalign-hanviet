@@ -1,6 +1,6 @@
 {
   "doc_id": "dvsktt_26_ky_nha_le",
-  "N_source_sentences": 229,
+  "N_source_sentences": 228,
   "M_target_sentences": 248,
   "total_src_chars": 4125,
   "total_tgt_chars": 21417,
@@ -1431,870 +1431,860 @@
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "遣牙校費崇德如宋",
-      "char_len": 8,
+      "text": "遣牙校費崇德如宋報聘",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000143",
-      "prov_raw_locator": "seg:143([20b*9*11])"
+      "prov_raw_locator": "seg:143([20b*9*11]+[21a*1*1])"
     },
     {
       "sent_idx": 143,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "史臣吳士連曰國君奉宗廟守社稷不幸無嗣則擇宗室子育爲以子將以傳之無窮則有之矣未聞有義兒也",
-      "char_len": 43,
+      "text": "占城國王孫制荄入朝",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000144",
-      "prov_raw_locator": "seg:144([21a*5*1])"
+      "prov_raw_locator": "seg:144([21a*1*3])"
     },
     {
       "sent_idx": 144,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "且帝有本支蕃矣又所謂義兒者不過育遂其寵愛之私於其人爾盍慮夫將啓篡奪之萌乎",
-      "char_len": 36,
+      "text": "先是占城國使制冬献方物帝責其違禮拒之",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000145",
-      "prov_raw_locator": "seg:145([21a*7*8])"
+      "prov_raw_locator": "seg:145([21a*1*12])"
     },
     {
       "sent_idx": 145,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "報聘",
-      "char_len": 2,
+      "text": "國王惧遣制荄入朝",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000146",
-      "prov_raw_locator": "seg:146([21a*1*1])"
+      "prov_raw_locator": "seg:146([21a*2*12])"
     },
     {
       "sent_idx": 146,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "占城國王孫制荄入朝",
+      "text": "乙未二年宋至道元年",
       "char_len": 9,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000147",
-      "prov_raw_locator": "seg:147([21a*1*3])"
+      "prov_raw_locator": "seg:147([21a*3*1])"
     },
     {
       "sent_idx": 147,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "先是占城國使制冬献方物帝責其違禮拒之",
-      "char_len": 18,
+      "text": "封皇第十一子鍉即明提爲行軍王居北岸古覽州義兒爲扶帶王居扶󰅾鄕",
+      "char_len": 30,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000148",
-      "prov_raw_locator": "seg:148([21a*1*12])"
+      "prov_raw_locator": "seg:148([21a*3*10])"
     },
     {
       "sent_idx": 148,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "國王惧遣制荄入朝",
-      "char_len": 8,
+      "text": "史臣吳士連曰國君奉宗廟守社稷不幸無嗣則擇宗室子育爲以子將以傳之無窮則有之矣未聞有義兒也",
+      "char_len": 43,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000149",
-      "prov_raw_locator": "seg:149([21a*2*12])"
+      "prov_raw_locator": "seg:149([21a*5*1])"
     },
     {
       "sent_idx": 149,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "乙未二年宋至道元年",
-      "char_len": 9,
+      "text": "且帝有本支蕃矣又所謂義兒者不過育遂其寵愛之私於其人爾盍慮夫將啓篡奪之萌乎",
+      "char_len": 36,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000150",
-      "prov_raw_locator": "seg:150([21a*3*1])"
+      "prov_raw_locator": "seg:150([21a*7*8])"
     },
     {
       "sent_idx": 150,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "封皇第十一子鍉即明提爲行軍王居北岸古覽州義兒爲扶帶王居扶󰅾鄕",
-      "char_len": 30,
+      "text": "遣杜亨如宋報聘",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000151",
-      "prov_raw_locator": "seg:151([21a*3*10])"
+      "prov_raw_locator": "seg:151([21b*1*1])"
     },
     {
       "sent_idx": 151,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "遣杜亨如宋報聘",
-      "char_len": 7,
+      "text": "時宋憚於征役帝負山海險固稍縱邊民侵掠宋境",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000152",
-      "prov_raw_locator": "seg:152([21b*1*1])"
+      "prov_raw_locator": "seg:152([21b*1*8])"
     },
     {
       "sent_idx": 152,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "時宋憚於征役帝負山海險固稍縱邊民侵掠宋境",
-      "char_len": 20,
+      "text": "是年春宋廣西路轉運使張觀欽州如洪鎮兵馬監押衛昭美皆上言交趾戰船百餘艘寇如洪鎮掠居民刼廪食而去",
+      "char_len": 46,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000153",
-      "prov_raw_locator": "seg:153([21b*1*8])"
+      "prov_raw_locator": "seg:153([21b*2*10])"
     },
     {
       "sent_idx": 153,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "是年春宋廣西路轉運使張觀欽州如洪鎮兵馬監押衛昭美皆上言交趾戰船百餘艘寇如洪鎮掠居民刼廪食而去",
-      "char_len": 46,
+      "text": "是夏我蘇茂州又以鄕兵五千侵宋邕州爲都巡檢楊文傑所擊而還",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000154",
-      "prov_raw_locator": "seg:154([21b*2*10])"
+      "prov_raw_locator": "seg:154([21b*4*18])"
     },
     {
       "sent_idx": 154,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "是夏我蘇茂州又以鄕兵五千侵宋邕州爲都巡檢楊文傑所擊而還",
-      "char_len": 27,
+      "text": "宋帝意在撫寕不欲用兵置之不問",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000155",
-      "prov_raw_locator": "seg:155([21b*4*18])"
+      "prov_raw_locator": "seg:155([21b*6*7])"
     },
     {
       "sent_idx": 155,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "宋帝意在撫寕不欲用兵置之不問",
-      "char_len": 14,
+      "text": "觀又詐言帝爲丁氏所逐擁餘眾居海島間寇鈔自級今已没觀等上表賀",
+      "char_len": 29,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000156",
-      "prov_raw_locator": "seg:156([21b*6*7])"
+      "prov_raw_locator": "seg:156([21b*7*2])"
     },
     {
       "sent_idx": 156,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "觀又詐言帝爲丁氏所逐擁餘眾居海島間寇鈔自級今已没觀等上表賀",
-      "char_len": 29,
+      "text": "宋帝命太常丞陳士龍爲󰇼訪使覘虚實知帝之無恙也",
+      "char_len": 22,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000157",
-      "prov_raw_locator": "seg:157([21b*7*2])"
+      "prov_raw_locator": "seg:157([21b*8*12])"
     },
     {
       "sent_idx": 157,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "宋帝命太常丞陳士龍爲󰇼訪使覘虚實知帝之無恙也",
-      "char_len": 22,
+      "text": "丙申三年宋至道二年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000158",
-      "prov_raw_locator": "seg:158([21b*8*12])"
+      "prov_raw_locator": "seg:158([22a*1*1])"
     },
     {
       "sent_idx": 158,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "丙申三年宋至道二年",
-      "char_len": 9,
+      "text": "春二月帝親征麻皇大發丹波四洞拨之",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000159",
-      "prov_raw_locator": "seg:159([22a*1*1])"
+      "prov_raw_locator": "seg:159([22a*1*10])"
     },
     {
       "sent_idx": 159,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "春二月帝親征麻皇大發丹波四洞拨之",
-      "char_len": 16,
+      "text": "宋議張觀等罪觀病死斬衛昭美於如洪鎮以陳堯叟充廣西轉運使乃遣海康尉李建中賫昭來賜",
+      "char_len": 39,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000160",
-      "prov_raw_locator": "seg:160([22a*1*10])"
+      "prov_raw_locator": "seg:160([22a*2*5])"
     },
     {
       "sent_idx": 160,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "宋議張觀等罪觀病死斬衛昭美於如洪鎮以陳堯叟充廣西轉運使乃遣海康尉李建中賫昭來賜",
-      "char_len": 39,
+      "text": "先是我潮陽民文勇等爲亂殺人出亡宋欽州如昔鎮如昔與如洪相鄰鎮將皇令德匿之",
+      "char_len": 35,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000161",
-      "prov_raw_locator": "seg:161([22a*2*5])"
+      "prov_raw_locator": "seg:161([22a*4*7])"
     },
     {
       "sent_idx": 161,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "先是我潮陽民文勇等爲亂殺人出亡宋欽州如昔鎮如昔與如洪相鄰鎮將皇令德匿之",
-      "char_len": 35,
+      "text": "帝命潮陽鎮將皇成雅追捕",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000162",
-      "prov_raw_locator": "seg:162([22a*4*7])"
+      "prov_raw_locator": "seg:162([22a*6*1])"
     },
     {
       "sent_idx": 162,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝命潮陽鎮將皇成雅追捕",
-      "char_len": 11,
+      "text": "令德不還",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000163",
-      "prov_raw_locator": "seg:163([22a*6*1])"
+      "prov_raw_locator": "seg:163([22a*6*12])"
     },
     {
       "sent_idx": 163,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "令德不還",
-      "char_len": 4,
+      "text": "堯叟至如昔詰得藏匿之由盡以所匿南女老少百十三口召成雅交付還之",
+      "char_len": 30,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000164",
-      "prov_raw_locator": "seg:164([22a*6*12])"
+      "prov_raw_locator": "seg:164([22a*6*16])"
     },
     {
       "sent_idx": 164,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "堯叟至如昔詰得藏匿之由盡以所匿南女老少百十三口召成雅交付還之",
+      "text": "帝義宋遣使謝恩且言以執海賊二十七人宋轉運使約勒溪峝不復騷動矣",
       "char_len": 30,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000165",
-      "prov_raw_locator": "seg:165([22a*6*16])"
+      "prov_raw_locator": "seg:165([22a*8*8])"
     },
     {
       "sent_idx": 165,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝義宋遣使謝恩且言以執海賊二十七人宋轉運使約勒溪峝不復騷動矣",
-      "char_len": 30,
+      "text": "宋復遣李若拙賫詔書及玉帶來賜",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000166",
-      "prov_raw_locator": "seg:166([22a*8*8])"
+      "prov_raw_locator": "seg:166([22a*9*19]+[22b*1*1])"
     },
     {
       "sent_idx": 166,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "宋復遣李若拙賫詔書及玉帶來賜",
-      "char_len": 14,
+      "text": "既至帝郊迎慢不爲禮以示高異謂若拙曰刧如洪鎮乃外境海賊也皇帝知此非交州兵否若使交州叛命當首擊蕃禺次擊閩越𡸈止如洪鎮而已言訖頓首謝",
+      "char_len": 63,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000167",
-      "prov_raw_locator": "seg:167([22a*9*19]+[22b*1*1])"
+      "prov_raw_locator": "seg:167([22b*1*14])"
     },
     {
       "sent_idx": 167,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "既至帝郊迎慢不爲禮以示高異謂若拙曰刧如洪鎮乃外境海賊也皇帝知此非交州兵否若使交州叛命當首擊蕃禺次擊閩越𡸈止如洪鎮而已言訖頓首謝",
-      "char_len": 63,
+      "text": "丁酉四年宋至道三年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000168",
-      "prov_raw_locator": "seg:168([22b*1*14])"
+      "prov_raw_locator": "seg:168([22b*5*1])"
     },
     {
       "sent_idx": 168,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "丁酉四年宋至道三年",
-      "char_len": 9,
+      "text": "春三月宋帝崩",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000169",
-      "prov_raw_locator": "seg:169([22b*5*1])"
+      "prov_raw_locator": "seg:169([22b*5*10])"
     },
     {
       "sent_idx": 169,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "春三月宋帝崩",
-      "char_len": 6,
+      "text": "夏四月宋封帝爲南平王",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000170",
-      "prov_raw_locator": "seg:170([22b*5*10])"
+      "prov_raw_locator": "seg:170([22b*5*17])"
     },
     {
       "sent_idx": 170,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月宋封帝爲南平王",
-      "char_len": 10,
+      "text": "帝遣使如宋報聘",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000171",
-      "prov_raw_locator": "seg:171([22b*5*17])"
+      "prov_raw_locator": "seg:171([22b*6*6])"
     },
     {
       "sent_idx": 171,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝遣使如宋報聘",
+      "text": "宋帝賜詔書褒奬",
       "char_len": 7,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000172",
-      "prov_raw_locator": "seg:172([22b*6*6])"
+      "prov_raw_locator": "seg:172([22b*6*13])"
     },
     {
       "sent_idx": 172,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "宋帝賜詔書褒奬",
-      "char_len": 7,
+      "text": "先是宋使至常以貢鹹爲辭因縁賦歛",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000173",
-      "prov_raw_locator": "seg:173([22b*6*13])"
+      "prov_raw_locator": "seg:173([22b*7*1])"
     },
     {
       "sent_idx": 173,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "先是宋使至常以貢鹹爲辭因縁賦歛",
-      "char_len": 15,
+      "text": "至是宋真宗即位聞之只令疆吏召受綸命而不復專使者",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000174",
-      "prov_raw_locator": "seg:174([22b*7*1])"
+      "prov_raw_locator": "seg:174([22b*7*16])"
     },
     {
       "sent_idx": 174,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "至是宋真宗即位聞之只令疆吏召受綸命而不復專使者",
-      "char_len": 23,
+      "text": "秋七月帝親征杜洞江賊執其徒歸京師",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000175",
-      "prov_raw_locator": "seg:175([22b*7*16])"
+      "prov_raw_locator": "seg:175([22b*9*1])"
     },
     {
       "sent_idx": 175,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月帝親征杜洞江賊執其徒歸京師",
-      "char_len": 16,
+      "text": "占城以兵窺我邊境",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000176",
-      "prov_raw_locator": "seg:176([22b*9*1])"
+      "prov_raw_locator": "seg:176([22b*9*17]+[23a*1*1])"
     },
     {
       "sent_idx": 176,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "占城以兵窺我邊境",
-      "char_len": 8,
+      "text": "大水",
+      "char_len": 2,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000177",
-      "prov_raw_locator": "seg:177([22b*9*17]+[23a*1*1])"
+      "prov_raw_locator": "seg:177([23a*1*8])"
     },
     {
       "sent_idx": 177,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "大水",
-      "char_len": 2,
+      "text": "戊戌五年宋真宗恒咸平元年",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000178",
-      "prov_raw_locator": "seg:178([23a*1*8])"
+      "prov_raw_locator": "seg:178([23a*2*1])"
     },
     {
       "sent_idx": 178,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "戊戌五年宋真宗恒咸平元年",
-      "char_len": 12,
+      "text": "春三月地震三日",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000179",
-      "prov_raw_locator": "seg:179([23a*2*1])"
+      "prov_raw_locator": "seg:179([23a*2*13])"
     },
     {
       "sent_idx": 179,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "春三月地震三日",
-      "char_len": 7,
+      "text": "夏五月戊午朔日食",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000180",
-      "prov_raw_locator": "seg:180([23a*2*13])"
+      "prov_raw_locator": "seg:180([23a*2*20])"
     },
     {
       "sent_idx": 180,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏五月戊午朔日食",
-      "char_len": 8,
+      "text": "是月不雨",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000181",
-      "prov_raw_locator": "seg:181([23a*2*20])"
+      "prov_raw_locator": "seg:181([23a*3*6])"
     },
     {
       "sent_idx": 181,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "是月不雨",
+      "text": "六月不雨",
       "char_len": 4,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000182",
-      "prov_raw_locator": "seg:182([23a*3*6])"
+      "prov_raw_locator": "seg:182([23a*3*10])"
     },
     {
       "sent_idx": 182,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "六月不雨",
-      "char_len": 4,
+      "text": "民人病咳牛馬多子",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000183",
-      "prov_raw_locator": "seg:183([23a*3*10])"
+      "prov_raw_locator": "seg:183([23a*3*14])"
     },
     {
       "sent_idx": 183,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "民人病咳牛馬多子",
+      "text": "冬十月丙戌朔日食",
       "char_len": 8,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000184",
-      "prov_raw_locator": "seg:184([23a*3*14])"
+      "prov_raw_locator": "seg:184([23a*4*3])"
     },
     {
       "sent_idx": 184,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月丙戌朔日食",
-      "char_len": 8,
+      "text": "己亥六年宋咸平二年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000185",
-      "prov_raw_locator": "seg:185([23a*4*3])"
+      "prov_raw_locator": "seg:185([23a*5*1])"
     },
     {
       "sent_idx": 185,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "己亥六年宋咸平二年",
-      "char_len": 9,
+      "text": "帝親征何洞等四十九洞及破日則定邊州等處",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000186",
-      "prov_raw_locator": "seg:186([23a*5*1])"
+      "prov_raw_locator": "seg:186([23a*5*10])"
     },
     {
       "sent_idx": 186,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝親征何洞等四十九洞及破日則定邊州等處",
-      "char_len": 19,
+      "text": "自是諸州洞皆率服",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000187",
-      "prov_raw_locator": "seg:187([23a*5*10])"
+      "prov_raw_locator": "seg:187([23a*6*8])"
     },
     {
       "sent_idx": 187,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "自是諸州洞皆率服",
-      "char_len": 8,
+      "text": "更子七年宋咸平三年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000188",
-      "prov_raw_locator": "seg:188([23a*6*8])"
+      "prov_raw_locator": "seg:188([23a*7*1])"
     },
     {
       "sent_idx": 188,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "更子七年宋咸平三年",
-      "char_len": 9,
+      "text": "詔討峯州鄭航陳麗丹長温賊航等奔傘圓",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000189",
-      "prov_raw_locator": "seg:189([23a*7*1])"
+      "prov_raw_locator": "seg:189([23a*7*10])"
     },
     {
       "sent_idx": 189,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "詔討峯州鄭航陳麗丹長温賊航等奔傘圓",
-      "char_len": 17,
+      "text": "大勝明皇后亡",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000190",
-      "prov_raw_locator": "seg:190([23a*7*10])"
+      "prov_raw_locator": "seg:190([23a*8*6])"
     },
     {
       "sent_idx": 190,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "大勝明皇后亡",
-      "char_len": 6,
+      "text": "擎天王薨",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000191",
-      "prov_raw_locator": "seg:191([23a*8*6])"
+      "prov_raw_locator": "seg:191([23a*8*12])"
     },
     {
       "sent_idx": 191,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "擎天王薨",
-      "char_len": 4,
+      "text": "命統將徐穆巡海西境吳子安巡北境覘邊情",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000192",
-      "prov_raw_locator": "seg:192([23a*8*12])"
+      "prov_raw_locator": "seg:192([23a*8*16])"
     },
     {
       "sent_idx": 192,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "命統將徐穆巡海西境吳子安巡北境覘邊情",
-      "char_len": 18,
+      "text": "辛丑八年宋咸平四年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000193",
-      "prov_raw_locator": "seg:193([23a*8*16])"
+      "prov_raw_locator": "seg:193([23b*1*1])"
     },
     {
       "sent_idx": 193,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "辛丑八年宋咸平四年",
-      "char_len": 9,
+      "text": "帝親征筥隆賊眾見帝張弓注矢將發矢隋再舉絃又斷自惧而退",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000194",
-      "prov_raw_locator": "seg:194([23b*1*1])"
+      "prov_raw_locator": "seg:194([23b*1*10])"
     },
     {
       "sent_idx": 194,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝親征筥隆賊眾見帝張弓注矢將發矢隋再舉絃又斷自惧而退",
-      "char_len": 26,
+      "text": "帝遂御舟入窮江逐之",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000195",
-      "prov_raw_locator": "seg:195([23b*1*10])"
+      "prov_raw_locator": "seg:195([23b*2*15])"
     },
     {
       "sent_idx": 195,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝遂御舟入窮江逐之",
-      "char_len": 9,
+      "text": "賊陳于两岸拒戰官軍陷于江故主衛王璿爲流矢所中殂于陣",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000196",
-      "prov_raw_locator": "seg:196([23b*2*15])"
+      "prov_raw_locator": "seg:196([23b*3*5])"
     },
     {
       "sent_idx": 196,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "賊陳于两岸拒戰官軍陷于江故主衛王璿爲流矢所中殂于陣",
-      "char_len": 25,
+      "text": "帝呼天三聲督戰賊自敗",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000197",
-      "prov_raw_locator": "seg:197([23b*3*5])"
+      "prov_raw_locator": "seg:197([23b*4*11])"
     },
     {
       "sent_idx": 197,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝呼天三聲督戰賊自敗",
-      "char_len": 10,
+      "text": "壬寅九年宋咸平五年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000198",
-      "prov_raw_locator": "seg:198([23b*4*11])"
+      "prov_raw_locator": "seg:198([23b*6*1])"
     },
     {
       "sent_idx": 198,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "壬寅九年宋咸平五年",
-      "char_len": 9,
+      "text": "春三月定律令選軍伍分將校爲两𤤻改十道爲路府州",
+      "char_len": 22,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000199",
-      "prov_raw_locator": "seg:199([23b*6*1])"
+      "prov_raw_locator": "seg:199([23b*6*10])"
     },
     {
       "sent_idx": 199,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "春三月定律令選軍伍分將校爲两𤤻改十道爲路府州",
-      "char_len": 22,
+      "text": "詔造兠鍪數千頂頒賜六軍",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000200",
-      "prov_raw_locator": "seg:200([23b*6*10])"
+      "prov_raw_locator": "seg:200([23b*7*11])"
     },
     {
       "sent_idx": 200,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "詔造兠鍪數千頂頒賜六軍",
-      "char_len": 11,
+      "text": "癸卯十年宋咸平六年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000201",
-      "prov_raw_locator": "seg:201([23b*7*11])"
+      "prov_raw_locator": "seg:201([23b*9*1])"
     },
     {
       "sent_idx": 201,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "癸卯十年宋咸平六年",
-      "char_len": 9,
+      "text": "帝幸驩州浚多盖港今華盖是直抵暗州思拱場",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000202",
-      "prov_raw_locator": "seg:202([23b*9*1])"
+      "prov_raw_locator": "seg:202([23b*9*10]+[24a*1*1])"
     },
     {
       "sent_idx": 202,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝幸驩州浚多盖港今華盖是直抵暗州思拱場",
-      "char_len": 19,
+      "text": "多盖人叛斬首以徇",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000203",
-      "prov_raw_locator": "seg:203([23b*9*10]+[24a*1*1])"
+      "prov_raw_locator": "seg:203([24a*1*6])"
     },
     {
       "sent_idx": 203,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "多盖人叛斬首以徇",
-      "char_len": 8,
+      "text": "日効城民人及頭目皇慶集等挈家四百五十餘口率亡宋欽州塢",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000204",
-      "prov_raw_locator": "seg:204([24a*1*6])"
+      "prov_raw_locator": "seg:204([24a*1*14])"
     },
     {
       "sent_idx": 204,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "日効城民人及頭目皇慶集等挈家四百五十餘口率亡宋欽州塢",
-      "char_len": 26,
+      "text": "宋遣使慰撫令還",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000205",
-      "prov_raw_locator": "seg:205([24a*1*14])"
+      "prov_raw_locator": "seg:205([24a*3*2])"
     },
     {
       "sent_idx": 205,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "宋遣使慰撫令還",
-      "char_len": 7,
+      "text": "慶集等惧不還遂於海岸居之",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000206",
-      "prov_raw_locator": "seg:206([24a*3*2])"
+      "prov_raw_locator": "seg:206([24a*3*9])"
     },
     {
       "sent_idx": 206,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "慶集等惧不還遂於海岸居之",
-      "char_len": 12,
+      "text": "秋八月帝有疾九月瘳",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000207",
-      "prov_raw_locator": "seg:207([24a*3*9])"
+      "prov_raw_locator": "seg:207([24a*4*2])"
     },
     {
       "sent_idx": 207,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋八月帝有疾九月瘳",
-      "char_len": 9,
+      "text": "甲辰十一年宋景德元年",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000208",
-      "prov_raw_locator": "seg:208([24a*4*2])"
+      "prov_raw_locator": "seg:208([24a*5*1])"
     },
     {
       "sent_idx": 208,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "甲辰十一年宋景德元年",
-      "char_len": 10,
+      "text": "春正月立南封王龍鉞爲皇太子加封龍鋌爲開明大王龍錫爲東城大王",
+      "char_len": 29,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000209",
-      "prov_raw_locator": "seg:209([24a*5*1])"
+      "prov_raw_locator": "seg:209([24a*5*11])"
     },
     {
       "sent_idx": 209,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "春正月立南封王龍鉞爲皇太子加封龍鋌爲開明大王龍錫爲東城大王",
-      "char_len": 29,
+      "text": "先是龍鋌求爲太子帝欲許之",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000210",
-      "prov_raw_locator": "seg:210([24a*5*11])"
+      "prov_raw_locator": "seg:210([24a*6*19])"
     },
     {
       "sent_idx": 210,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "先是龍鋌求爲太子帝欲許之",
-      "char_len": 12,
+      "text": "廷臣議以爲不立長而立次非禮也",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000211",
-      "prov_raw_locator": "seg:211([24a*6*19])"
+      "prov_raw_locator": "seg:211([24a*7*12])"
     },
     {
       "sent_idx": 211,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "廷臣議以爲不立長而立次非禮也",
-      "char_len": 14,
+      "text": "乃止",
+      "char_len": 2,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000212",
-      "prov_raw_locator": "seg:212([24a*7*12])"
+      "prov_raw_locator": "seg:212([24a*8*7])"
     },
     {
       "sent_idx": 212,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "乃止",
-      "char_len": 2,
+      "text": "至是立龍鉞爲皇太子而加龍鋌龍錫大王",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000213",
-      "prov_raw_locator": "seg:213([24a*8*7])"
+      "prov_raw_locator": "seg:213([24a*8*9])"
     },
     {
       "sent_idx": 213,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "至是立龍鉞爲皇太子而加龍鋌龍錫大王",
-      "char_len": 17,
+      "text": "遣行軍王明提稱攝驩州刺史聘于宋",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000214",
-      "prov_raw_locator": "seg:214([24a*8*9])"
+      "prov_raw_locator": "seg:214([24a*9*7]+[24b*1*1])"
     },
     {
       "sent_idx": 214,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "遣行軍王明提稱攝驩州刺史聘于宋",
-      "char_len": 15,
+      "text": "明提至汴懇求恩使宣撫遐裔",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000215",
-      "prov_raw_locator": "seg:215([24a*9*7]+[24b*1*1])"
+      "prov_raw_locator": "seg:215([24b*1*4])"
     },
     {
       "sent_idx": 215,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "明提至汴懇求恩使宣撫遐裔",
-      "char_len": 12,
+      "text": "宋帝許之召入使殿勞問賜賞甚厚授明提金紫榮祿大夫檢校太尉驩州刺史",
+      "char_len": 31,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000216",
-      "prov_raw_locator": "seg:216([24b*1*4])"
+      "prov_raw_locator": "seg:216([24b*1*16])"
     },
     {
       "sent_idx": 216,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "宋帝許之召入使殿勞問賜賞甚厚授明提金紫榮祿大夫檢校太尉驩州刺史",
-      "char_len": 31,
+      "text": "帝於大皇江觀曳曾有大蛇蟠其中漁人以聞",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000217",
-      "prov_raw_locator": "seg:217([24b*1*16])"
+      "prov_raw_locator": "seg:217([24b*3*9])"
     },
     {
       "sent_idx": 217,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝於大皇江觀曳曾有大蛇蟠其中漁人以聞",
-      "char_len": 18,
+      "text": "帝停舟江中欲觀之",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000218",
-      "prov_raw_locator": "seg:218([24b*3*9])"
+      "prov_raw_locator": "seg:218([24b*4*9])"
     },
     {
       "sent_idx": 218,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝停舟江中欲觀之",
-      "char_len": 8,
+      "text": "蛇󰑎然逆流而去",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000219",
-      "prov_raw_locator": "seg:219([24b*4*9])"
+      "prov_raw_locator": "seg:219([24b*4*17])"
     },
     {
       "sent_idx": 219,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "蛇󰑎然逆流而去",
-      "char_len": 7,
+      "text": "遣人乘小舟挽之不還後復回于本處",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000220",
-      "prov_raw_locator": "seg:220([24b*4*17])"
+      "prov_raw_locator": "seg:220([24b*5*5])"
     },
     {
       "sent_idx": 220,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "遣人乘小舟挽之不還後復回于本處",
-      "char_len": 15,
+      "text": "乙巳十二年宋景德二年",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000221",
-      "prov_raw_locator": "seg:221([24b*5*5])"
+      "prov_raw_locator": "seg:221([24b*6*1])"
     },
     {
       "sent_idx": 221,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "乙巳十二年宋景德二年",
-      "char_len": 10,
+      "text": "春三月帝崩于長春殿號大行皇帝因爲廟號而不改塟長安州山陵按舊本地志記帝崩在丙午年乃黎卧朝請命之時而言非實也",
+      "char_len": 52,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000222",
-      "prov_raw_locator": "seg:222([24b*6*1])"
+      "prov_raw_locator": "seg:222([24b*6*11])"
     },
     {
       "sent_idx": 222,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "春三月帝崩于長春殿號大行皇帝因爲廟號而不改塟長安州山陵按舊本地志記帝崩在丙午年乃黎卧朝請命之時而言非實也",
-      "char_len": 52,
+      "text": "今從黎文休爲是",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000223",
-      "prov_raw_locator": "seg:223([24b*6*11])"
+      "prov_raw_locator": "seg:223([24b*8*20])"
     },
     {
       "sent_idx": 223,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "今從黎文休爲是",
-      "char_len": 7,
+      "text": "黎文休曰天子與皇后初崩殂未歸山陵則號大行皇帝大行皇后",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000224",
-      "prov_raw_locator": "seg:224([24b*8*20])"
+      "prov_raw_locator": "seg:224([24b*9*1]+[25a*1*1])"
     },
     {
       "sent_idx": 224,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "黎文休曰天子與皇后初崩殂未歸山陵則號大行皇帝大行皇后",
-      "char_len": 26,
+      "text": "及寢陵既安則會羣臣議其德行之賢否以爲諡曰某皇帝某皇后不復以大行稱之",
+      "char_len": 33,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000225",
-      "prov_raw_locator": "seg:225([24b*9*1]+[25a*1*1])"
+      "prov_raw_locator": "seg:225([25a*1*9])"
     },
     {
       "sent_idx": 225,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "及寢陵既安則會羣臣議其德行之賢否以爲諡曰某皇帝某皇后不復以大行稱之",
-      "char_len": 33,
+      "text": "黎大行乃以大行爲諡號相傳至今何哉盖以不肖之卧朝爲子又無儒臣弼亮之以議其諡法故也",
+      "char_len": 39,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000226",
-      "prov_raw_locator": "seg:226([25a*1*9])"
+      "prov_raw_locator": "seg:226([25a*3*6])"
     },
     {
       "sent_idx": 226,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "黎大行乃以大行爲諡號相傳至今何哉盖以不肖之卧朝爲子又無儒臣弼亮之以議其諡法故也",
-      "char_len": 39,
+      "text": "史臣吳士連曰帝之戰勝攻取斬占城主以雪藩夷執使之耻摧趙宋軍以挫軍臣必勝之謀可謂盖世英雄矣",
+      "char_len": 43,
       "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000227",
-      "prov_raw_locator": "seg:227([25a*3*6])"
+      "prov_raw_locator": "seg:227([25a*6*1])"
     },
     {
       "sent_idx": 227,
       "doc_id": "dvsktt_26_ky_nha_le",
       "lang": "lzh",
       "variant": "original",
-      "text": "史臣吳士連曰帝之戰勝攻取斬占城主以雪藩夷執使之耻摧趙宋軍以挫軍臣必勝之謀可謂盖世英雄矣",
-      "char_len": 43,
-      "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000228",
-      "prov_raw_locator": "seg:228([25a*6*1])"
-    },
-    {
-      "sent_idx": 228,
-      "doc_id": "dvsktt_26_ky_nha_le",
-      "lang": "lzh",
-      "variant": "original",
       "text": "然居攝之時自稱副王至佃匐之起兵其即帝位也出於巨俩輩脅之以兵",
       "char_len": 29,
-      "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000229",
-      "prov_raw_locator": "seg:229([25a*8*8])"
+      "parent_segment_id": "dvsktt_26_ky_nha_le_lzh_original_000228",
+      "prov_raw_locator": "seg:228([25a*8*8])"
     }
   ],
   "target": [

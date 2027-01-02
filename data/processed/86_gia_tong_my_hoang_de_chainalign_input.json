@@ -1,6 +1,6 @@
 {
   "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
-  "N_source_sentences": 190,
+  "N_source_sentences": 188,
   "M_target_sentences": 216,
   "total_src_chars": 4618,
   "total_tgt_chars": 23245,
@@ -501,10 +501,10 @@
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "命副将少尉豪郡公黎時憲鎮守乂安處兼鎮布政州陪從兵部左侍郎桂海侯黎仕澈爲督視陪從兵部右侍郎海山男阮名實爲副督視",
-      "char_len": 54,
+      "text": "命副将少尉豪郡公黎時憲鎮守乂安處兼鎮布政州陪從兵部左侍郎桂海侯黎仕澈爲督視陪從兵部右侍郎海山男阮名實爲副督視控御邊陲保安方民〇",
+      "char_len": 63,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000050",
-      "prov_raw_locator": "seg:50([34a*7*1])"
+      "prov_raw_locator": "seg:50([34a*7*1]+[34b*1*1])"
     },
     {
       "sent_idx": 50,
@@ -561,1350 +561,1330 @@
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以潘兼全爲史部左侍郎阮國櫆爲户部左侍郎范質爲副都御史申全爲史部右侍郎黎榮爲户部右侍郎阮廷",
-      "char_len": 44,
+      "text": "以潘兼全爲史部左侍郎阮國櫆爲户部左侍郎范質爲副都御史申全爲史部右侍郎黎榮爲户部右侍郎阮廷正爲禮部右侍郎武良爲刑部右侍郎裴廷員爲工部右侍郎〇",
+      "char_len": 69,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000056",
-      "prov_raw_locator": "seg:56([34b*7*11])"
+      "prov_raw_locator": "seg:56([34b*7*11]+[35a*1*1])"
     },
     {
       "sent_idx": 56,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "控御邊陲保安方民〇",
-      "char_len": 9,
+      "text": "以同存澤爲兵部左侍郎",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000057",
-      "prov_raw_locator": "seg:57([34b*1*1])"
+      "prov_raw_locator": "seg:57([35a*2*8])"
     },
     {
       "sent_idx": 57,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "正爲禮部右侍郎武良爲刑部右侍郎裴廷員爲工部右侍郎〇",
-      "char_len": 25,
+      "text": "先是存澤任御史𱼫勘訟逾期罷職至是復用之〇",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000058",
-      "prov_raw_locator": "seg:58([35a*1*1])"
+      "prov_raw_locator": "seg:58([35a*2*18])"
     },
     {
       "sent_idx": 58,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以同存澤爲兵部左侍郎",
-      "char_len": 10,
+      "text": "秋七月起復參從史部尙書兼東閣大學士國老參預朝政太保燕郡公致仕范公著入朝掌六部事參賛機務〇",
+      "char_len": 44,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000059",
-      "prov_raw_locator": "seg:59([35a*2*8])"
+      "prov_raw_locator": "seg:59([35a*4*2])"
     },
     {
       "sent_idx": 59,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "先是存澤任御史𱼫勘訟逾期罷職至是復用之〇",
-      "char_len": 20,
+      "text": "令文官入王府内閣議事奉侍内閣自是始〇",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000060",
-      "prov_raw_locator": "seg:60([35a*2*18])"
+      "prov_raw_locator": "seg:60([35a*6*10])"
     },
     {
       "sent_idx": 60,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月起復參從史部尙書兼東閣大學士國老參預朝政太保燕郡公致仕范公著入朝掌六部事參賛機務〇",
-      "char_len": 44,
+      "text": "九月陶光輝有罪伏誅",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000061",
-      "prov_raw_locator": "seg:61([35a*4*2])"
+      "prov_raw_locator": "seg:61([35a*7*10])"
     },
     {
       "sent_idx": 61,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "令文官入王府内閣議事奉侍内閣自是始〇",
-      "char_len": 18,
+      "text": "光輝乃光饒之子籍父功隂蒙加職爵權禄配以郡主而乃驕弄自恣多行悖逆不道又隂營居禁地",
+      "char_len": 39,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000062",
-      "prov_raw_locator": "seg:62([35a*6*10])"
+      "prov_raw_locator": "seg:62([35a*8*1]+[35b*1*1])"
     },
     {
       "sent_idx": 62,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "九月陶光輝有罪伏誅",
-      "char_len": 9,
+      "text": "有訴告事𤼵付廷臣議盡得情状論梟首以正條律",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000063",
-      "prov_raw_locator": "seg:63([35a*7*10])"
+      "prov_raw_locator": "seg:63([35b*1*4])"
     },
     {
       "sent_idx": 63,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "光輝乃光饒之子籍父功隂蒙加職爵權禄配以郡主而乃驕弄自恣多行悖逆不道又隂營居禁地",
-      "char_len": 39,
+      "text": "王念彼父多有功勞於國降賜絞死併誅其黨兼禄侯鄭楏〇",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000064",
-      "prov_raw_locator": "seg:64([35a*8*1]+[35b*1*1])"
+      "prov_raw_locator": "seg:64([35b*2*6])"
     },
     {
       "sent_idx": 64,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "有訴告事𤼵付廷臣議盡得情状論梟首以正條律",
-      "char_len": 20,
+      "text": "鄕試各處士人",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000065",
-      "prov_raw_locator": "seg:65([35b*1*4])"
+      "prov_raw_locator": "seg:65([35b*3*12])"
     },
     {
       "sent_idx": 65,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "王念彼父多有功勞於國降賜絞死併誅其黨兼禄侯鄭楏〇",
-      "char_len": 24,
+      "text": "是時清華處參政武求誨多受銀錢寄托士人爲肆塲奉天府尹吳策論應務試塲潜将文書入塲私使家〇大寫試卷混送入考取中䂓取錢財",
+      "char_len": 56,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000066",
-      "prov_raw_locator": "seg:66([35b*2*6])"
+      "prov_raw_locator": "seg:66([35b*3*18])"
     },
     {
       "sent_idx": 66,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "鄕試各處士人",
+      "text": "事覺並加徒刑",
       "char_len": 6,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000067",
-      "prov_raw_locator": "seg:67([35b*3*12])"
+      "prov_raw_locator": "seg:67([35b*7*2])"
     },
     {
       "sent_idx": 67,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是時清華處參政武求誨多受銀錢寄托士人爲肆塲奉天府尹吳策論應務試塲潜将文書入塲私使家〇大寫試卷混送入考取中䂓取錢財",
-      "char_len": 56,
+      "text": "山西處參政黎志道私考士人失實又於塲中以無中卷標名中榜及多寄托士人爲肆塲論罷職",
+      "char_len": 38,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000068",
-      "prov_raw_locator": "seg:68([35b*3*18])"
+      "prov_raw_locator": "seg:68([35b*7*8])"
     },
     {
       "sent_idx": 68,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "事覺並加徒刑",
-      "char_len": 6,
+      "text": "其各府縣校僃類士人得實者奬賞失實者貶罰各有差〇",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000069",
-      "prov_raw_locator": "seg:69([35b*7*2])"
+      "prov_raw_locator": "seg:69([35b*9*10]+[36a*1*1])"
     },
     {
       "sent_idx": 69,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "山西處參政黎志道私考士人失實又於塲中以無中卷標名中榜及多寄托士人爲肆塲論罷職",
-      "char_len": 38,
+      "text": "冬十一月會試天下貢士",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000070",
-      "prov_raw_locator": "seg:70([35b*7*8])"
+      "prov_raw_locator": "seg:70([36a*1*15])"
     },
     {
       "sent_idx": 70,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "其各府縣校僃類士人得實者奬賞失實者貶罰各有差〇",
-      "char_len": 23,
+      "text": "取合格阮公望等五名",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000071",
-      "prov_raw_locator": "seg:71([35b*9*10]+[36a*1*1])"
+      "prov_raw_locator": "seg:71([36a*2*7])"
     },
     {
       "sent_idx": 71,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十一月會試天下貢士",
-      "char_len": 10,
+      "text": "及殿試賜裴光運等並同進士出身〇",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000072",
-      "prov_raw_locator": "seg:72([36a*1*15])"
+      "prov_raw_locator": "seg:72([36a*2*16])"
     },
     {
       "sent_idx": 72,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "取合格阮公望等五名",
-      "char_len": 9,
+      "text": "十二月考天下士望",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000073",
-      "prov_raw_locator": "seg:73([36a*2*7])"
+      "prov_raw_locator": "seg:73([36a*3*13])"
     },
     {
       "sent_idx": 73,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "及殿試賜裴光運等並同進士出身〇",
-      "char_len": 15,
+      "text": "取阮洐等三十名除内外任名職〇",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000074",
-      "prov_raw_locator": "seg:74([36a*2*16])"
+      "prov_raw_locator": "seg:74([36a*4*3])"
     },
     {
       "sent_idx": 74,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二月考天下士望",
-      "char_len": 8,
+      "text": "罷參從宰相刑部尙書芳桂侯黎斅東閣校書梅林子張論道等職爵",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000075",
-      "prov_raw_locator": "seg:75([36a*3*13])"
+      "prov_raw_locator": "seg:75([36a*4*17])"
     },
     {
       "sent_idx": 75,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "取阮洐等三十名除内外任名職〇",
-      "char_len": 14,
+      "text": "貶吏部左侍郎瑞郡公潘兼全爲太常寺卿侯爵兵部左侍郎桂海侯黎仕澈爲諒山處憲察使職伯爵以其便許勑旨并憑批各衙門吏應務間有多少故也〇",
+      "char_len": 62,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000076",
-      "prov_raw_locator": "seg:76([36a*4*3])"
+      "prov_raw_locator": "seg:76([36a*6*8])"
     },
     {
       "sent_idx": 76,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "罷參從宰相刑部尙書芳桂侯黎斅東閣校書梅林子張論道等職爵",
-      "char_len": 27,
+      "text": "以阮國櫆爲吏部左侍郎阮曰庶爲吏科都給事中〇",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000077",
-      "prov_raw_locator": "seg:77([36a*4*17])"
+      "prov_raw_locator": "seg:77([36a*9*16]+[36b*1*1])"
     },
     {
       "sent_idx": 77,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "貶吏部左侍郎瑞郡公潘兼全爲太常寺卿侯爵兵部左侍郎桂海侯黎仕澈爲諒山處憲察使職伯爵以其便許勑旨并憑批各衙門吏應務間有多少故也〇",
-      "char_len": 62,
+      "text": "參從宰相兵部尙書川郡公陳登選卒",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000078",
-      "prov_raw_locator": "seg:78([36a*6*8])"
+      "prov_raw_locator": "seg:78([36b*2*1])"
     },
     {
       "sent_idx": 78,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以阮國櫆爲吏部左侍郎阮曰庶爲吏科都給事中〇",
-      "char_len": 21,
+      "text": "登選爲人沉毅端正學識該搏南征之舉參賛軍務籌畫有功",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000079",
-      "prov_raw_locator": "seg:79([36a*9*16]+[36b*1*1])"
+      "prov_raw_locator": "seg:79([36b*2*16])"
     },
     {
       "sent_idx": 79,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "參從宰相兵部尙書川郡公陳登選卒",
-      "char_len": 15,
+      "text": "至是卒贈户部尙書少保賜謚雅量",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000080",
-      "prov_raw_locator": "seg:80([36b*2*1])"
+      "prov_raw_locator": "seg:80([36b*4*4])"
     },
     {
       "sent_idx": 80,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "登選爲人沉毅端正學識該搏南征之舉參賛軍務籌畫有功",
-      "char_len": 24,
+      "text": "登選安勇黄梅人",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000081",
-      "prov_raw_locator": "seg:81([36b*2*16])"
+      "prov_raw_locator": "seg:81([36b*4*18])"
     },
     {
       "sent_idx": 81,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "至是卒贈户部尙書少保賜謚雅量",
-      "char_len": 14,
+      "text": "陪從兵部尙書少保頴郡公致仕阮悌卒",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000082",
-      "prov_raw_locator": "seg:82([36b*4*4])"
+      "prov_raw_locator": "seg:82([36b*5*8])"
     },
     {
       "sent_idx": 82,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "登選安勇黄梅人",
+      "text": "贈户部尙書少傅",
       "char_len": 7,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000083",
-      "prov_raw_locator": "seg:83([36b*4*18])"
+      "prov_raw_locator": "seg:83([36b*6*3])"
     },
     {
       "sent_idx": 83,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "陪從兵部尙書少保頴郡公致仕阮悌卒",
-      "char_len": 16,
+      "text": "賜謚惠󰔄",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000084",
-      "prov_raw_locator": "seg:84([36b*5*8])"
+      "prov_raw_locator": "seg:84([36b*6*10])"
     },
     {
       "sent_idx": 84,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "贈户部尙書少傅",
-      "char_len": 7,
+      "text": "悌玉山禾塲人甲寅三年十月以後改德元元年清康熙十三年春二月令旨訓戒各職司",
+      "char_len": 35,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000085",
-      "prov_raw_locator": "seg:85([36b*6*3])"
+      "prov_raw_locator": "seg:85([36b*6*14])"
     },
     {
       "sent_idx": 85,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "賜謚惠󰔄",
-      "char_len": 4,
+      "text": "大畧以爲宰相之職在乎進賢退不肖當量才授官度德定立使卿大夫各當其任不得以私心自用",
+      "char_len": 39,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000086",
-      "prov_raw_locator": "seg:86([36b*6*10])"
+      "prov_raw_locator": "seg:86([36b*8*4]+[37a*1*1])"
     },
     {
       "sent_idx": 86,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "悌玉山禾塲人甲寅三年十月以後改德元元年清康熙十三年春二月令旨訓戒各職司",
-      "char_len": 35,
+      "text": "吏部之職在乎權衡人物當察言行觀噐識可爲京官者除京官堪爲守令者銓守令不可徇私取舍",
+      "char_len": 39,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000087",
-      "prov_raw_locator": "seg:87([36b*6*14])"
+      "prov_raw_locator": "seg:87([37a*1*7])"
     },
     {
       "sent_idx": 87,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "大畧以爲宰相之職在乎進賢退不肖當量才授官度德定立使卿大夫各當其任不得以私心自用",
-      "char_len": 39,
+      "text": "刑部襨視之官如見重囚付下襨議合公同審讞務以得情爲本不得󰏲滯逾期",
+      "char_len": 31,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000088",
-      "prov_raw_locator": "seg:88([36b*8*4]+[37a*1*1])"
+      "prov_raw_locator": "seg:88([37a*3*10])"
     },
     {
       "sent_idx": 88,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "吏部之職在乎權衡人物當察言行觀噐識可爲京官者除京官堪爲守令者銓守令不可徇私取舍",
-      "char_len": 39,
+      "text": "御史耳目之任所以振紀綱而警風采",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000089",
-      "prov_raw_locator": "seg:89([37a*1*7])"
+      "prov_raw_locator": "seg:89([37a*5*5])"
     },
     {
       "sent_idx": 89,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "刑部襨視之官如見重囚付下襨議合公同審讞務以得情爲本不得󰏲滯逾期",
-      "char_len": 31,
+      "text": "凣宰執有過将臣有失百司違法時政有闕並許糾劾陳言",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000090",
-      "prov_raw_locator": "seg:90([37a*3*10])"
+      "prov_raw_locator": "seg:90([37a*6*2])"
     },
     {
       "sent_idx": 90,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "御史耳目之任所以振紀綱而警風采",
-      "char_len": 15,
+      "text": "提刑監察御史職專諍論審讞案問糾劾察録照刷等事",
+      "char_len": 22,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000091",
-      "prov_raw_locator": "seg:91([37a*5*5])"
+      "prov_raw_locator": "seg:91([37a*7*7])"
     },
     {
       "sent_idx": 91,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "凣宰執有過将臣有失百司違法時政有闕並許糾劾陳言",
+      "text": "監察御史彈劾之責如見時政有闕百官有過當陳言糾劾",
       "char_len": 23,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000092",
-      "prov_raw_locator": "seg:92([37a*6*2])"
+      "prov_raw_locator": "seg:92([37a*8*11])"
     },
     {
       "sent_idx": 92,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "提刑監察御史職專諍論審讞案問糾劾察録照刷等事",
-      "char_len": 22,
+      "text": "吏科繳駁之任如見吏部銓序非才則論駁封還",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000093",
-      "prov_raw_locator": "seg:93([37a*7*7])"
+      "prov_raw_locator": "seg:93([37a*9*16]+[37b*1*1])"
     },
     {
       "sent_idx": 93,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "監察御史彈劾之責如見時政有闕百官有過當陳言糾劾",
-      "char_len": 23,
+      "text": "刑部亦繳駁之任如見刑部審讞不公亦論駁封還",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000094",
-      "prov_raw_locator": "seg:94([37a*8*11])"
+      "prov_raw_locator": "seg:94([37b*1*17])"
     },
     {
       "sent_idx": 94,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "吏科繳駁之任如見吏部銓序非才則論駁封還",
-      "char_len": 19,
+      "text": "提領職掌整理畿内橋梁道路開渠决水救火防姦",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000095",
-      "prov_raw_locator": "seg:95([37a*9*16]+[37b*1*1])"
+      "prov_raw_locator": "seg:95([37b*3*1])"
     },
     {
       "sent_idx": 95,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "刑部亦繳駁之任如見刑部審讞不公亦論駁封還",
-      "char_len": 20,
+      "text": "府尹彈壓之官如見權貴勢家不等員人驕從游俠弗遵法制許得彈糾懲治",
+      "char_len": 30,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000096",
-      "prov_raw_locator": "seg:96([37b*1*17])"
+      "prov_raw_locator": "seg:96([37b*4*3])"
     },
     {
       "sent_idx": 96,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "提領職掌整理畿内橋梁道路開渠决水救火防姦",
-      "char_len": 20,
+      "text": "鎮守留守職專擒制盗刼防禦姦非當保安方民不得擅置非例職名肆爲民擾",
+      "char_len": 31,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000097",
-      "prov_raw_locator": "seg:97([37b*3*1])"
+      "prov_raw_locator": "seg:97([37b*5*15])"
     },
     {
       "sent_idx": 97,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "府尹彈壓之官如見權貴勢家不等員人驕從游俠弗遵法制許得彈糾懲治",
-      "char_len": 30,
+      "text": "憲司職掌如見本處災異水旱一體陳言",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000098",
-      "prov_raw_locator": "seg:98([37b*4*3])"
+      "prov_raw_locator": "seg:98([37b*7*10])"
     },
     {
       "sent_idx": 98,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "鎮守留守職專擒制盗刼防禦姦非當保安方民不得擅置非例職名肆爲民擾",
-      "char_len": 31,
+      "text": "承司府縣肆行違法鎮守留守不禁姦非並許彈劾糾奏又巡行属内兼訪疾苦查勘權勢脅捉諸訟",
+      "char_len": 39,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000099",
-      "prov_raw_locator": "seg:99([37b*5*15])"
+      "prov_raw_locator": "seg:99([37b*8*8]+[38a*1*1])"
     },
     {
       "sent_idx": 99,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "憲司職掌如見本處災異水旱一體陳言",
-      "char_len": 16,
+      "text": "承司膺方面之重寄如見所属官司政治均平應保舉有不如法者糾舉",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000100",
-      "prov_raw_locator": "seg:100([37b*7*10])"
+      "prov_raw_locator": "seg:100([38a*1*11])"
     },
     {
       "sent_idx": 100,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "承司府縣肆行違法鎮守留守不禁姦非並許彈劾糾奏又巡行属内兼訪疾苦查勘權勢脅捉諸訟",
-      "char_len": 39,
+      "text": "郡守民之師帥如見属内縣官有政績稱職者保舉不稱職者糾舉",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000101",
-      "prov_raw_locator": "seg:101([37b*8*8]+[38a*1*1])"
+      "prov_raw_locator": "seg:101([38a*3*3])"
     },
     {
       "sent_idx": 101,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "承司膺方面之重寄如見所属官司政治均平應保舉有不如法者糾舉",
-      "char_len": 28,
+      "text": "縣令親民之官當存心撫字勸課農桑興便除害留意敎化使仁讓風行告訐俗易其義婦孝子亦當輔達旌表以厚風俗",
+      "char_len": 47,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000102",
-      "prov_raw_locator": "seg:102([38a*1*11])"
+      "prov_raw_locator": "seg:102([38a*4*11])"
     },
     {
       "sent_idx": 102,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "郡守民之師帥如見属内縣官有政績稱職者保舉不稱職者糾舉",
-      "char_len": 26,
+      "text": "凣内外各衙門官如見本吏某人奉公守法廉勤練達年月積累無有過犯者保舉之某人恣行貪冗志在䂓財怠慢廢事有過犯者即糾𮞏斥去〇",
+      "char_len": 57,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000103",
-      "prov_raw_locator": "seg:103([38a*3*3])"
+      "prov_raw_locator": "seg:103([38a*7*4]+[38b*1*1])"
     },
     {
       "sent_idx": 103,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "縣令親民之官當存心撫字勸課農桑興便除害留意敎化使仁讓風行告訐俗易其義婦孝子亦當輔達旌表以厚風俗",
-      "char_len": 47,
+      "text": "三月以王嫡孫副将鄭栐爲左都督〇",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000104",
-      "prov_raw_locator": "seg:104([38a*4*11])"
+      "prov_raw_locator": "seg:104([38b*1*7])"
     },
     {
       "sent_idx": 104,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "凣内外各衙門官如見本吏某人奉公守法廉勤練達年月積累無有過犯者保舉之某人恣行貪冗志在䂓財怠慢廢事有過犯者即糾𮞏斥去〇",
-      "char_len": 57,
+      "text": "夏五月初九日陪從吏部左侍郎蓮池子阮國櫆卒",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000105",
-      "prov_raw_locator": "seg:105([38a*7*4]+[38b*1*1])"
+      "prov_raw_locator": "seg:105([38b*2*4])"
     },
     {
       "sent_idx": 105,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "三月以王嫡孫副将鄭栐爲左都督〇",
-      "char_len": 15,
+      "text": "國櫆爲人慷慨敢言",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000106",
-      "prov_raw_locator": "seg:106([38b*1*7])"
+      "prov_raw_locator": "seg:106([38b*3*6])"
     },
     {
       "sent_idx": 106,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏五月初九日陪從吏部左侍郎蓮池子阮國櫆卒",
-      "char_len": 20,
+      "text": "訃聞上深爲哀悼贈兵部尙書池郡公賜謚剛忠",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000107",
-      "prov_raw_locator": "seg:107([38b*2*4])"
+      "prov_raw_locator": "seg:107([38b*3*14])"
     },
     {
       "sent_idx": 107,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "國櫆爲人慷慨敢言",
+      "text": "國櫆青池月盎人〇",
       "char_len": 8,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000108",
-      "prov_raw_locator": "seg:108([38b*3*6])"
+      "prov_raw_locator": "seg:108([38b*4*15])"
     },
     {
       "sent_idx": 108,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "訃聞上深爲哀悼贈兵部尙書池郡公賜謚剛忠",
-      "char_len": 19,
+      "text": "以黎斅爲兵部左侍郎潘兼全爲刑部左侍郎黎仕澈爲工部左侍郎",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000109",
-      "prov_raw_locator": "seg:109([38b*3*14])"
+      "prov_raw_locator": "seg:109([38b*5*2])"
     },
     {
       "sent_idx": 109,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "國櫆青池月盎人〇",
-      "char_len": 8,
+      "text": "先是斅等綠事既罷貶",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000110",
-      "prov_raw_locator": "seg:110([38b*4*15])"
+      "prov_raw_locator": "seg:110([38b*6*11])"
     },
     {
       "sent_idx": 110,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以黎斅爲兵部左侍郎潘兼全爲刑部左侍郎黎仕澈爲工部左侍郎",
-      "char_len": 27,
+      "text": "至是復用之〇",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000111",
-      "prov_raw_locator": "seg:111([38b*5*2])"
+      "prov_raw_locator": "seg:111([38b*7*2])"
     },
     {
       "sent_idx": 111,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "先是斅等綠事既罷貶",
-      "char_len": 9,
+      "text": "六月六日太白畫見與日爭光〇",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000112",
-      "prov_raw_locator": "seg:112([38b*6*11])"
+      "prov_raw_locator": "seg:112([38b*7*8])"
     },
     {
       "sent_idx": 112,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "至是復用之〇",
-      "char_len": 6,
+      "text": "賜碩忠侯黎時海郡公爵〇",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000113",
-      "prov_raw_locator": "seg:113([38b*7*2])"
+      "prov_raw_locator": "seg:113([38b*8*3])"
     },
     {
       "sent_idx": 113,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "六月六日太白畫見與日爭光〇",
-      "char_len": 13,
+      "text": "秋七月十八日帝以王世子節制太尉宜國公鄭根功望隆重晉封爲元帥典國政定南王",
+      "char_len": 35,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000114",
-      "prov_raw_locator": "seg:114([38b*7*8])"
+      "prov_raw_locator": "seg:114([38b*8*14]+[39a*1*1])"
     },
     {
       "sent_idx": 114,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "賜碩忠侯黎時海郡公爵〇",
-      "char_len": 11,
+      "text": "其𱏺文曰皇天生賢聖之才所以壽至治人君優尊貴之禮所以表殊勳亶協榖辰載敭華𱏺",
+      "char_len": 36,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000115",
-      "prov_raw_locator": "seg:115([38b*8*3])"
+      "prov_raw_locator": "seg:115([39a*1*13])"
     },
     {
       "sent_idx": 115,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月十八日帝以王世子節制太尉宜國公鄭根功望隆重晉封爲元帥典國政定南王",
-      "char_len": 35,
+      "text": "特進開府欽差節制各處水部諸營兼總政柄太尉宜國公鄭根英䧺盖世氣象過人",
+      "char_len": 33,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000116",
-      "prov_raw_locator": "seg:116([38b*8*14]+[39a*1*1])"
+      "prov_raw_locator": "seg:116([39a*3*13])"
     },
     {
       "sent_idx": 116,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "其𱏺文曰皇天生賢聖之才所以壽至治人君優尊貴之禮所以表殊勳亶協榖辰載敭華𱏺",
-      "char_len": 36,
+      "text": "昔先君恢復舊疆多頼前王經綸屯亨之力暨朕躬光膺景命全資師父造就𲬥養之功保國永奠鴻圖傳家深貽燕翼睠",
+      "char_len": 47,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000117",
-      "prov_raw_locator": "seg:117([39a*1*13])"
+      "prov_raw_locator": "seg:117([39a*5*9])"
     },
     {
       "sent_idx": 117,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "特進開府欽差節制各處水部諸營兼總政柄太尉宜國公鄭根英䧺盖世氣象過人",
-      "char_len": 33,
+      "text": "惟王嗣克暢皇猷任征伐則南鋤阮孽北掃莫徒功特髙宇宙總政柄則内安中國外服遠裔德彌暎乾坤",
+      "char_len": 41,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000118",
-      "prov_raw_locator": "seg:118([39a*3*13])"
+      "prov_raw_locator": "seg:118([39a*8*2]+[39b*1*1])"
     },
     {
       "sent_idx": 118,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "昔先君恢復舊疆多頼前王經綸屯亨之力暨朕躬光膺景命全資師父造就𲬥養之功保國永奠鴻圖傳家深貽燕翼睠",
-      "char_len": 47,
+      "text": "望久孚四海之心位當冠百僚之首",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000119",
-      "prov_raw_locator": "seg:119([39a*5*9])"
+      "prov_raw_locator": "seg:119([39b*1*7])"
     },
     {
       "sent_idx": 119,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "惟王嗣克暢皇猷任征伐則南鋤阮孽北掃莫徒功特髙宇宙總政柄則内安中國外服遠裔德彌暎乾坤",
-      "char_len": 41,
+      "text": "特遣特進金紫榮祿大夫參從吏部尙書兼東閣大學士國老參預朝政掌六部事太保燕郡公范公著捧賫金𱏺玉章普封元帥典國政定南王榮如圭瓚用啓宇田尙其受命承休乘彛慎位政詳典章法度悋守成䂓德得位禄壽名誕膺申眷賛皇家緒綿於有永衍王室業保於無疆",
+      "char_len": 110,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000120",
-      "prov_raw_locator": "seg:120([39a*8*2]+[39b*1*1])"
+      "prov_raw_locator": "seg:120([39b*2*3])"
     },
     {
       "sent_idx": 120,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "望久孚四海之心位當冠百僚之首",
-      "char_len": 14,
+      "text": "王其欽哉〇",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000121",
-      "prov_raw_locator": "seg:121([39b*1*7])"
+      "prov_raw_locator": "seg:121([39b*8*5])"
     },
     {
       "sent_idx": 121,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "特遣特進金紫榮祿大夫參從吏部尙書兼東閣大學士國老參預朝政掌六部事太保燕郡公范公著捧賫金𱏺玉章普封元帥典國政定南王榮如圭瓚用啓宇田尙其受命承休乘彛慎位政詳典章法度悋守成䂓德得位禄壽名誕膺申眷賛皇家緒綿於有永衍王室業保於無疆",
-      "char_len": 110,
+      "text": "旨准目今王府領布命令曰令諭臣民進啓者曰謹啓聞",
+      "char_len": 22,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000122",
-      "prov_raw_locator": "seg:122([39b*2*3])"
+      "prov_raw_locator": "seg:122([39b*8*10])"
     },
     {
       "sent_idx": 122,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "王其欽哉〇",
-      "char_len": 5,
+      "text": "副王府布令曰令旨進啓者曰謹啓〇",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000123",
-      "prov_raw_locator": "seg:123([39b*8*5])"
+      "prov_raw_locator": "seg:123([39b*9*14]+[40a*1*1])"
     },
     {
       "sent_idx": 123,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "旨准目今王府領布命令曰令諭臣民進啓者曰謹啓聞",
-      "char_len": 22,
+      "text": "八月王諭定南王曰王者創業垂統必貽厥嘉猷世嫡繼體守成當遵其善法",
+      "char_len": 30,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000124",
-      "prov_raw_locator": "seg:124([39b*8*10])"
+      "prov_raw_locator": "seg:124([40a*1*11])"
     },
     {
       "sent_idx": 124,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "副王府布令曰令旨進啓者曰謹啓〇",
-      "char_len": 15,
+      "text": "兹我承家丕緒攬國大權修王業紹先王積累之基興起治功討安天下賛聖皇承列聖繼傳之統謐寧海宇磐奠國家泰山安保鴻圖豊𲃵謀深燕翼",
+      "char_len": 58,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000125",
-      "prov_raw_locator": "seg:125([39b*9*14]+[40a*1*1])"
+      "prov_raw_locator": "seg:125([40a*3*5])"
     },
     {
       "sent_idx": 125,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "八月王諭定南王曰王者創業垂統必貽厥嘉猷世嫡繼體守成當遵其善法",
-      "char_len": 30,
+      "text": "於庚子年已奉加開府位委總政",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000126",
-      "prov_raw_locator": "seg:126([40a*1*11])"
+      "prov_raw_locator": "seg:126([40a*6*9])"
     },
     {
       "sent_idx": 126,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "兹我承家丕緒攬國大權修王業紹先王積累之基興起治功討安天下賛聖皇承列聖繼傳之統謐寧海宇磐奠國家泰山安保鴻圖豊𲃵謀深燕翼",
-      "char_len": 58,
+      "text": "機乃能志愛君親明習機務典司庶政令簡肅中外悅徒經營四方威震耀藩侯賓服",
+      "char_len": 33,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000127",
-      "prov_raw_locator": "seg:127([40a*3*5])"
+      "prov_raw_locator": "seg:127([40a*7*4])"
     },
     {
       "sent_idx": 127,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "於庚子年已奉加開府位委總政",
-      "char_len": 13,
+      "text": "功寔多社稷寄堪任生民",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000128",
-      "prov_raw_locator": "seg:128([40a*6*9])"
+      "prov_raw_locator": "seg:128([40a*9*1])"
     },
     {
       "sent_idx": 128,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "機乃能志愛君親明習機務典司庶政令簡肅中外悅徒經營四方威震耀藩侯賓服",
-      "char_len": 33,
+      "text": "我仍奏知皇上欽遵勑旨",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000129",
-      "prov_raw_locator": "seg:129([40a*7*4])"
+      "prov_raw_locator": "seg:129([40a*9*11]+[40b*1*1])"
     },
     {
       "sent_idx": 129,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "功寔多社稷寄堪任生民",
-      "char_len": 10,
+      "text": "晉封王爵授以統裁國家庶務内統百官外均四海",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000130",
-      "prov_raw_locator": "seg:130([40a*9*1])"
+      "prov_raw_locator": "seg:130([40b*1*3])"
     },
     {
       "sent_idx": 130,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "我仍奏知皇上欽遵勑旨",
+      "text": "位至隆至重謀是訓是行",
       "char_len": 10,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000131",
-      "prov_raw_locator": "seg:131([40a*9*11]+[40b*1*1])"
+      "prov_raw_locator": "seg:131([40b*2*5])"
     },
     {
       "sent_idx": 131,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "晉封王爵授以統裁國家庶務内統百官外均四海",
-      "char_len": 20,
+      "text": "今其知業保以成幾圖不忽防非室𲃾正心脩身一言一行祖宗之懿德",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000132",
-      "prov_raw_locator": "seg:132([40b*1*3])"
+      "prov_raw_locator": "seg:132([40b*2*15])"
     },
     {
       "sent_idx": 132,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "位至隆至重謀是訓是行",
-      "char_len": 10,
+      "text": "是遵一政一令祖宗之成䂓是述",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000133",
-      "prov_raw_locator": "seg:133([40b*2*5])"
+      "prov_raw_locator": "seg:133([40b*4*7])"
     },
     {
       "sent_idx": 133,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "今其知業保以成幾圖不忽防非室𲃾正心脩身一言一行祖宗之懿德",
-      "char_len": 28,
+      "text": "日與親勳大臣文武百官協同心德共求治理區處世務以興太平",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000134",
-      "prov_raw_locator": "seg:134([40b*2*15])"
+      "prov_raw_locator": "seg:134([40b*5*2])"
     },
     {
       "sent_idx": 134,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是遵一政一令祖宗之成䂓是述",
-      "char_len": 13,
+      "text": "官人則量才能課功狀使官皆稱其職求賢則察言行試政事使賢咸登于朝任",
+      "char_len": 31,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000135",
-      "prov_raw_locator": "seg:135([40b*4*7])"
+      "prov_raw_locator": "seg:135([40b*6*10])"
     },
     {
       "sent_idx": 135,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "日與親勳大臣文武百官協同心德共求治理區處世務以興太平",
-      "char_len": 26,
+      "text": "将則御以恩威使将咸樂爲用愛民則省其征役使民皆遂有生",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000136",
-      "prov_raw_locator": "seg:136([40b*5*2])"
+      "prov_raw_locator": "seg:136([40b*8*5])"
     },
     {
       "sent_idx": 136,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "官人則量才能課功狀使官皆稱其職求賢則察言行試政事使賢咸登于朝任",
-      "char_len": 31,
+      "text": "爵賞刑罰之權公操信必禮樂教化之本加務詳明",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000137",
-      "prov_raw_locator": "seg:137([40b*6*10])"
+      "prov_raw_locator": "seg:137([40b*9*12]+[41a*1*1])"
     },
     {
       "sent_idx": 137,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "将則御以恩威使将咸樂爲用愛民則省其征役使民皆遂有生",
-      "char_len": 25,
+      "text": "如是則政事得以脩紀綱得以振文德洽而武功成中國安而外夷服",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000138",
-      "prov_raw_locator": "seg:138([40b*8*5])"
+      "prov_raw_locator": "seg:138([41a*1*14])"
     },
     {
       "sent_idx": 138,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "爵賞刑罰之權公操信必禮樂教化之本加務詳明",
-      "char_len": 20,
+      "text": "䂓模混一宗社久長以衍意萬年惟王之業尙其敬之以副我委任傳授之意",
+      "char_len": 30,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000139",
-      "prov_raw_locator": "seg:139([40b*9*12]+[41a*1*1])"
+      "prov_raw_locator": "seg:139([41a*3*5])"
     },
     {
       "sent_idx": 139,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "如是則政事得以脩紀綱得以振文德洽而武功成中國安而外夷服",
-      "char_len": 27,
+      "text": "兹論",
+      "char_len": 2,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000140",
-      "prov_raw_locator": "seg:140([41a*1*14])"
+      "prov_raw_locator": "seg:140([41a*4*17])"
     },
     {
       "sent_idx": 140,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "䂓模混一宗社久長以衍意萬年惟王之業尙其敬之以副我委任傳授之意",
-      "char_len": 30,
+      "text": "帝尊封親生母黎氏玉環爲昭儀〇",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000141",
-      "prov_raw_locator": "seg:141([41a*3*5])"
+      "prov_raw_locator": "seg:141([41a*5*2])"
     },
     {
       "sent_idx": 141,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "兹論",
-      "char_len": 2,
+      "text": "冬十月改元德元",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000142",
-      "prov_raw_locator": "seg:142([41a*4*17])"
+      "prov_raw_locator": "seg:142([41a*5*16])"
     },
     {
       "sent_idx": 142,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝尊封親生母黎氏玉環爲昭儀〇",
-      "char_len": 14,
+      "text": "大赦〇",
+      "char_len": 3,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000143",
-      "prov_raw_locator": "seg:143([41a*5*2])"
+      "prov_raw_locator": "seg:143([41a*6*5])"
     },
     {
       "sent_idx": 143,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月改元德元",
-      "char_len": 7,
+      "text": "旨准推恩武班陞次",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000144",
-      "prov_raw_locator": "seg:144([41a*5*16])"
+      "prov_raw_locator": "seg:144([41a*6*8])"
     },
     {
       "sent_idx": 144,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "大赦〇",
-      "char_len": 3,
+      "text": "太傅溪郡公鄭杖秉郡公鄭󱴛莅郡公鄭棟等並爲太宰少尉廉郡公鄭榩豪郡公黎時憲等並爲太傅少尉安郡公鄭橏兼郡公鄭樹少傅奠郡公鄭楃等並爲太保恩郡公鄭棉爲少尉左都督副将良郡公鄭栐爲少傅濯郡公鄭槏禄郡公丁文左等並爲少保詠郡公譚景堅纘郡公鄭𣛧燕郡公鄭柳等並爲右都督副将派澤侯鄭榆爲都督同知郡公爵副将謙郡公鄭椽爲都督僉事",
+      "char_len": 150,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000145",
-      "prov_raw_locator": "seg:145([41a*6*5])"
+      "prov_raw_locator": "seg:145([41a*6*16]+[41b*1*1])"
     },
     {
       "sent_idx": 145,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "旨准推恩武班陞次",
-      "char_len": 8,
+      "text": "其餘各陞職爵有差〇",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000146",
-      "prov_raw_locator": "seg:146([41a*6*8])"
+      "prov_raw_locator": "seg:146([41b*6*4])"
     },
     {
       "sent_idx": 146,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "太傅溪郡公鄭杖秉郡公鄭󱴛莅郡公鄭棟等並爲太宰少尉廉郡公鄭榩豪郡公黎時憲等並爲太傅少尉安郡公鄭橏兼郡公鄭樹少傅奠郡公鄭楃等並爲太保恩郡公鄭棉爲少尉左都督副将良郡公鄭栐爲少傅濯郡公鄭槏禄郡公丁文左等並爲少保詠郡公譚景堅纘郡公鄭𣛧燕郡公鄭柳等並爲右都督副将派澤侯鄭榆爲都督同知郡公爵副将謙郡公鄭椽爲都督僉事",
-      "char_len": 150,
+      "text": "廢潘兼全爲庶人送歸清華鎮居住以其累行事犯故也",
+      "char_len": 22,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000147",
-      "prov_raw_locator": "seg:147([41a*6*16]+[41b*1*1])"
+      "prov_raw_locator": "seg:147([41b*6*13])"
     },
     {
       "sent_idx": 147,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "其餘各陞職爵有差〇",
-      "char_len": 9,
+      "text": "又以黎斅黎仕澈等黨與兼全貶",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000148",
-      "prov_raw_locator": "seg:148([41b*6*4])"
+      "prov_raw_locator": "seg:148([41b*7*17])"
     },
     {
       "sent_idx": 148,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "廢潘兼全爲庶人送歸清華鎮居住以其累行事犯故也",
-      "char_len": 22,
+      "text": "斅爲興化處參政仕澈爲太原處憲察使〇",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000149",
-      "prov_raw_locator": "seg:149([41b*6*13])"
+      "prov_raw_locator": "seg:149([41b*8*12])"
     },
     {
       "sent_idx": 149,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "又以黎斅黎仕澈等黨與兼全貶",
-      "char_len": 13,
+      "text": "十二月吏部右侍郎申全等除内外任各職一千二百三十九員名〇",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000150",
-      "prov_raw_locator": "seg:150([41b*7*17])"
+      "prov_raw_locator": "seg:150([41b*9*11]+[42a*1*1])"
     },
     {
       "sent_idx": 150,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "斅爲興化處參政仕澈爲太原處憲察使〇",
-      "char_len": 17,
+      "text": "貶乂安處參政梁實爲東閣校書以其抑取士人銀錢故也",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000151",
-      "prov_raw_locator": "seg:151([41b*8*12])"
+      "prov_raw_locator": "seg:151([42a*2*2])"
     },
     {
       "sent_idx": 151,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二月吏部右侍郎申全等除内外任各職一千二百三十九員名〇",
+      "text": "乙卯德元二年清康熙十四年春三月使臣阮荗材胡士揚等回國〇",
       "char_len": 27,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000152",
-      "prov_raw_locator": "seg:152([41b*9*11]+[42a*1*1])"
+      "prov_raw_locator": "seg:152([42a*4*1])"
     },
     {
       "sent_idx": 152,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "貶乂安處參政梁實爲東閣校書以其抑取士人銀錢故也",
-      "char_len": 23,
+      "text": "夏四月三日帝崩",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000153",
-      "prov_raw_locator": "seg:153([42a*2*2])"
+      "prov_raw_locator": "seg:153([42a*5*9])"
     },
     {
       "sent_idx": 153,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "乙卯德元二年清康熙十四年春三月使臣阮荗材胡士揚等回國〇",
-      "char_len": 27,
+      "text": "群臣上尊號曰寬明敏達英果徽柔克仁篤義羙皇帝廟號嘉宗〇",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000154",
-      "prov_raw_locator": "seg:154([42a*4*1])"
+      "prov_raw_locator": "seg:154([42a*5*16])"
     },
     {
       "sent_idx": 154,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月三日帝崩",
-      "char_len": 7,
+      "text": "論奉使功以阮荗材爲刑部尙書子爵胡士揚爲工部尙書郡公爵陶公正爲刑部右侍郎武公道爲工部右侍郎並男爵武惟諧爲東閣大學士子爵〇",
+      "char_len": 59,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000155",
-      "prov_raw_locator": "seg:155([42a*5*9])"
+      "prov_raw_locator": "seg:155([42a*7*6]+[42b*1*1])"
     },
     {
       "sent_idx": 155,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "群臣上尊號曰寬明敏達英果徽柔克仁篤義羙皇帝廟號嘉宗〇",
-      "char_len": 26,
+      "text": "六月奉嘉宗羙皇帝梓宫回塟于福安陵立天寧殿奉事從生母昭儀故鄕也",
+      "char_len": 30,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000156",
-      "prov_raw_locator": "seg:156([42a*5*16])"
+      "prov_raw_locator": "seg:156([42b*1*11])"
     },
     {
       "sent_idx": 156,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "論奉使功以阮荗材爲刑部尙書子爵胡士揚爲工部尙書郡公爵陶公正爲刑部右侍郎武公道爲工部右侍郎並男爵武惟諧爲東閣大學士子爵〇",
-      "char_len": 59,
+      "text": "是時王與正妃親行拜哭禮極其哀慟",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000157",
-      "prov_raw_locator": "seg:157([42a*7*6]+[42b*1*1])"
+      "prov_raw_locator": "seg:157([42b*3*5])"
     },
     {
       "sent_idx": 157,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "六月奉嘉宗羙皇帝梓宫回塟于福安陵立天寧殿奉事從生母昭儀故鄕也",
-      "char_len": 30,
+      "text": "定南王亦親送至江津行禮曲盡哀敬",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000158",
-      "prov_raw_locator": "seg:158([42b*1*11])"
+      "prov_raw_locator": "seg:158([42b*4*2])"
     },
     {
       "sent_idx": 158,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是時王與正妃親行拜哭禮極其哀慟",
-      "char_len": 15,
+      "text": "文武臣僚見者流涕〇",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000159",
-      "prov_raw_locator": "seg:159([42b*3*5])"
+      "prov_raw_locator": "seg:159([42b*4*17])"
     },
     {
       "sent_idx": 159,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "定南王亦親送至江津行禮曲盡哀敬",
-      "char_len": 15,
+      "text": "十二日皇弟維祫即皇帝位",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000160",
-      "prov_raw_locator": "seg:160([42b*4*2])"
+      "prov_raw_locator": "seg:160([42b*5*8])"
     },
     {
       "sent_idx": 160,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "文武臣僚見者流涕〇",
-      "char_len": 9,
+      "text": "初神宗臨崩嘱與王曰宮人鄭氏玉𲃵懷妊方四月間未卜男女尙頼王其保護之",
+      "char_len": 32,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000161",
-      "prov_raw_locator": "seg:161([42b*4*17])"
+      "prov_raw_locator": "seg:161([42b*6*1])"
     },
     {
       "sent_idx": 161,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二日皇弟維祫即皇帝位",
-      "char_len": 11,
+      "text": "及生而體貌奇偉年九歲王育之于府中",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000162",
-      "prov_raw_locator": "seg:162([42b*5*8])"
+      "prov_raw_locator": "seg:162([42b*7*15])"
     },
     {
       "sent_idx": 162,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "初神宗臨崩嘱與王曰宮人鄭氏玉𲃵懷妊方四月間未卜男女尙頼王其保護之",
-      "char_len": 32,
+      "text": "至是王親扶登殿即皇帝位改元以明年正月爲永治元年",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000163",
-      "prov_raw_locator": "seg:163([42b*6*1])"
+      "prov_raw_locator": "seg:163([42b*8*13])"
     },
     {
       "sent_idx": 163,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "及生而體貌奇偉年九歲王育之于府中",
-      "char_len": 16,
+      "text": "大",
+      "char_len": 1,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000164",
-      "prov_raw_locator": "seg:164([42b*7*15])"
+      "prov_raw_locator": "seg:164([42b*9*18])"
     },
     {
       "sent_idx": 164,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "至是王親扶登殿即皇帝位改元以明年正月爲永治元年",
-      "char_len": 23,
+      "text": "赦〇",
+      "char_len": 2,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000165",
-      "prov_raw_locator": "seg:165([42b*8*13])"
+      "prov_raw_locator": "seg:165([43a*1*1])"
     },
     {
       "sent_idx": 165,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "大",
-      "char_len": 1,
+      "text": "定六部職掌事例",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000166",
-      "prov_raw_locator": "seg:166([42b*9*18])"
+      "prov_raw_locator": "seg:166([43a*1*3])"
     },
     {
       "sent_idx": 166,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "赦〇",
-      "char_len": 2,
+      "text": "吏部掌官爵封賜銓選考課黜陟之政填充補給之事",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000167",
-      "prov_raw_locator": "seg:167([43a*1*1])"
+      "prov_raw_locator": "seg:167([43a*1*10])"
     },
     {
       "sent_idx": 167,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "定六部職掌事例",
-      "char_len": 7,
+      "text": "户部掌土地人民倉庫錢糧調𤼵之政禄食貢賦盐鐵之事",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000168",
-      "prov_raw_locator": "seg:168([43a*1*3])"
+      "prov_raw_locator": "seg:168([43a*2*13])"
     },
     {
       "sent_idx": 168,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "吏部掌官爵封賜銓選考課黜陟之政填充補給之事",
-      "char_len": 21,
+      "text": "禮部掌禮儀祠祭𲟏宴學校科舉之政衣冠印符章表貢使朝覲之節兼總司天醫卜及僧道教坊同文雅樂之属",
+      "char_len": 44,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000169",
-      "prov_raw_locator": "seg:169([43a*1*10])"
+      "prov_raw_locator": "seg:169([43a*3*18])"
     },
     {
       "sent_idx": 169,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "户部掌土地人民倉庫錢糧調𤼵之政禄食貢賦盐鐵之事",
-      "char_len": 23,
+      "text": "兵部掌兵戒禁衛車馬儀仗噐械之政邊夷鎮戎驛庯險要緊急之事",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000170",
-      "prov_raw_locator": "seg:170([43a*2*13])"
+      "prov_raw_locator": "seg:170([43a*6*8])"
     },
     {
       "sent_idx": 170,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "禮部掌禮儀祠祭𲟏宴學校科舉之政衣冠印符章表貢使朝覲之節兼總司天醫卜及僧道教坊同文雅樂之属",
-      "char_len": 44,
+      "text": "刑部掌律令刑法按襨獄訟之政治五刑之罪",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000171",
-      "prov_raw_locator": "seg:171([43a*3*18])"
+      "prov_raw_locator": "seg:171([43a*7*17])"
     },
     {
       "sent_idx": 171,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "兵部掌兵戒禁衛車馬儀仗噐械之政邊夷鎮戎驛庯險要緊急之事",
-      "char_len": 27,
+      "text": "工部掌城池橋梁道路土木工匠之政繕修營造之事山林園苑川澤之禁〇",
+      "char_len": 30,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000172",
-      "prov_raw_locator": "seg:172([43a*6*8])"
+      "prov_raw_locator": "seg:172([43a*8*17]+[43b*1*1])"
     },
     {
       "sent_idx": 172,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "刑部掌律令刑法按襨獄訟之政治五刑之罪",
-      "char_len": 18,
+      "text": "秋七月以武惟志爲户部尙書阮荗材爲兵部尙書申全為御史𱼫都御史鄧公瓆爲吏部左侍郎黎榮爲户部左侍郎阮公璧爲禮部左侍郎同存澤爲工部左侍郎阮名實爲吏部右侍郎武惟諧爲兵部右侍郎裴廷員爲刑部右侍郎〇",
+      "char_len": 92,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000173",
-      "prov_raw_locator": "seg:173([43a*7*17])"
+      "prov_raw_locator": "seg:173([43b*1*11])"
     },
     {
       "sent_idx": 173,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "工部掌城池橋梁道路土木工匠之政繕修營造之事山林園苑川澤之禁〇",
+      "text": "九月鎮守乂安處兼鎮布政州統率官左中軍營副将太尉豪郡公黎時憲卒",
       "char_len": 30,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000174",
-      "prov_raw_locator": "seg:174([43a*8*17]+[43b*1*1])"
+      "prov_raw_locator": "seg:174([43b*6*13])"
     },
     {
       "sent_idx": 174,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月以武惟志爲户部尙書阮荗材爲兵部尙書申全為御史𱼫都御史鄧公瓆爲吏部左侍郎黎榮爲户部左侍郎阮公璧爲禮部左侍郎同存澤爲工部左侍郎阮名實爲吏部右侍郎武惟諧爲兵部右侍郎裴廷員爲刑部右侍郎〇",
-      "char_len": 92,
+      "text": "時憲爲人智畧勇敢有機變才治軍號令嚴肃每出征伐數立奇功年六十有六卒",
+      "char_len": 32,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000175",
-      "prov_raw_locator": "seg:175([43b*1*11])"
+      "prov_raw_locator": "seg:175([43b*8*7]+[44a*1*1])"
     },
     {
       "sent_idx": 175,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "九月鎮守乂安處兼鎮布政州統率官左中軍營副将太尉豪郡公黎時憲卒",
-      "char_len": 30,
+      "text": "于鎮贈太宰賜謚嚴智褒封爲福神立祠祭祀",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000176",
-      "prov_raw_locator": "seg:176([43b*6*13])"
+      "prov_raw_locator": "seg:176([44a*1*3])"
     },
     {
       "sent_idx": 176,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時憲爲人智畧勇敢有機變才治軍號令嚴肃每出征伐數立奇功年六十有六卒",
-      "char_len": 32,
+      "text": "時憲雷陽福豪人〇",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000177",
-      "prov_raw_locator": "seg:177([43b*8*7]+[44a*1*1])"
+      "prov_raw_locator": "seg:177([44a*2*3])"
     },
     {
       "sent_idx": 177,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "于鎮贈太宰賜謚嚴智褒封爲福神立祠祭祀",
-      "char_len": 18,
+      "text": "命右都督燕郡公鄭柳鎮守乂安處兼鎮布政州〇",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000178",
-      "prov_raw_locator": "seg:178([44a*1*3])"
+      "prov_raw_locator": "seg:178([44a*2*12])"
     },
     {
       "sent_idx": 178,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時憲雷陽福豪人〇",
-      "char_len": 8,
+      "text": "命阮公璧陶公正入侍經筵〇",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000179",
-      "prov_raw_locator": "seg:179([44a*2*3])"
+      "prov_raw_locator": "seg:179([44a*3*10])"
     },
     {
       "sent_idx": 179,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "命右都督燕郡公鄭柳鎮守乂安處兼鎮布政州〇",
-      "char_len": 20,
+      "text": "貶僉都御史杜善政爲户科都給事中以其勘訟失當故也〇",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000180",
-      "prov_raw_locator": "seg:180([44a*2*12])"
+      "prov_raw_locator": "seg:180([44a*4*4])"
     },
     {
       "sent_idx": 180,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "命阮公璧陶公正入侍經筵〇",
-      "char_len": 12,
+      "text": "冬十月吏部尙書兼東閣大學士國老參預朝政掌六部事太保燕郡公范公著卒",
+      "char_len": 32,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000181",
-      "prov_raw_locator": "seg:181([44a*3*10])"
+      "prov_raw_locator": "seg:181([44a*5*10])"
     },
     {
       "sent_idx": 181,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "貶僉都御史杜善政爲户科都給事中以其勘訟失當故也〇",
-      "char_len": 24,
+      "text": "公著爲人深沉簡重行有操術輔王於潜邸日籌畫居多當國日久法度屢有建明年七十有六卒",
+      "char_len": 38,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000182",
-      "prov_raw_locator": "seg:182([44a*4*4])"
+      "prov_raw_locator": "seg:182([44a*7*6])"
     },
     {
       "sent_idx": 182,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月吏部尙書兼東閣大學士國老參預朝政掌六部事太保燕郡公范公著卒",
-      "char_len": 32,
+      "text": "贈太宰賜謚忠勤",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000183",
-      "prov_raw_locator": "seg:183([44a*5*10])"
+      "prov_raw_locator": "seg:183([44a*9*8])"
     },
     {
       "sent_idx": 183,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "公著爲人深沉簡重行有操術輔王於潜邸日籌畫居多當國日久法度屢有建明年七十有六卒",
-      "char_len": 38,
+      "text": "公著唐豪遼川人",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000184",
-      "prov_raw_locator": "seg:184([44a*7*6])"
+      "prov_raw_locator": "seg:184([44a*9*15])"
     },
     {
       "sent_idx": 184,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "贈太宰賜謚忠勤",
-      "char_len": 7,
+      "text": "十一月鄕試各處士人〇",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000185",
-      "prov_raw_locator": "seg:185([44a*9*8])"
+      "prov_raw_locator": "seg:185([44b*1*2])"
     },
     {
       "sent_idx": 185,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "公著唐豪遼川人",
-      "char_len": 7,
+      "text": "十二月旱〇",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000186",
-      "prov_raw_locator": "seg:186([44a*9*15])"
+      "prov_raw_locator": "seg:186([44b*1*12])"
     },
     {
       "sent_idx": 186,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十一月鄕試各處士人〇",
-      "char_len": 10,
+      "text": "以范質爲刑部左侍郎武惟諧爲御史𱼫副都御史阮曰庶爲僉都御史韶仕琳爲吏科都給事中",
+      "char_len": 38,
       "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000187",
-      "prov_raw_locator": "seg:187([44b*1*2])"
+      "prov_raw_locator": "seg:187([44b*1*17])"
     },
     {
       "sent_idx": 187,
       "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二月旱〇",
-      "char_len": 5,
-      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000188",
-      "prov_raw_locator": "seg:188([44b*1*12])"
-    },
-    {
-      "sent_idx": 188,
-      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
-      "lang": "lzh",
-      "variant": "original",
-      "text": "以范質爲刑部左侍郎武惟諧爲御史𱼫副都御史阮曰庶爲僉都御史韶仕琳爲吏科都給事中",
-      "char_len": 38,
-      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000189",
-      "prov_raw_locator": "seg:189([44b*1*17])"
-    },
-    {
-      "sent_idx": 189,
-      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
-      "lang": "lzh",
-      "variant": "original",
       "text": "大越史記本紀續編卷之十九終",
       "char_len": 13,
-      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000190",
-      "prov_raw_locator": "seg:190([44b*9*1])"
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000188",
+      "prov_raw_locator": "seg:188([44b*9*1])"
     }
   ],
   "target": [

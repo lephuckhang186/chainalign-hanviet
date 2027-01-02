@@ -3,10 +3,10 @@
   "lang": "lzh",
   "variant": "original",
   "input_path": "data/raw/dvsktt/ban_ky_tuc_bien/86_gia_tong_my_hoang_de.json",
-  "total_loaded": 190,
+  "total_loaded": 188,
   "dropped_empty_after_clean": 0,
   "duplicates_detected": 0,
-  "total_exported": 190,
+  "total_exported": 188,
   "total_footnotes_extracted": 0,
   "unique_rare_cjk_count": 13,
   "unique_rare_cjk_sample": [

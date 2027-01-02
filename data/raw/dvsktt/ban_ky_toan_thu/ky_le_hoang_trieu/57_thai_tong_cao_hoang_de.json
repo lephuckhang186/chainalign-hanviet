@@ -3351,11 +3351,6 @@
       "phien_am_raw": "Chiếụ."
     },
     {
-      "lzh_raw": "先是三江城人從明總兵官所調攻帝於清化敗還土軍有出謀慢語者清輙駡曰蠻子無禮是乃你每[你每",
-      "folio_ref": "[29a*7*14]",
-      "phien_am_raw": "Tiên thị Tam Giang thành nhân tòng Minh tổng binh quan sở điều công đế ư Thanh Hoá bại hoàn, thổ quân hữu xuất mưu mạn ngữ giả, Thanh triếp mựa viết: \"Man tử vô lễ thị nãi nhĩ mỗi [nhĩ mỗi.."
-    },
-    {
       "lzh_raw": "先朝陵廟爲賊所廢壞者復之給奉事人有差",
       "folio_ref": "[29a*1*1]",
       "phien_am_raw": "tiên triều lăng miếu vị tặc sở phế hoại giả phục chi, cấp phụng sự nhân hữu sai."
@@ -3386,9 +3381,9 @@
       "phien_am_raw": "Lục nguyệt, Tam Giang thành chỉ huy sứ Lưu Thanh đẳng xuất hàng."
     },
     {
-      "lzh_raw": "猶言與等者也]之皇帝也",
-      "folio_ref": "[29b*1*1]",
-      "phien_am_raw": "do ngôn dữ đẳng giả dã] chi hoàng đế dã."
+      "lzh_raw": "先是三江城人從明總兵官所調攻帝於清化敗還土軍有出謀慢語者清輙駡曰蠻子無禮是乃你每[你每猶言與等者也]之皇帝也",
+      "folio_ref": "[29a*7*14]+[29b*1*1]",
+      "phien_am_raw": "Tiên thị Tam Giang thành nhân tòng Minh tổng binh quan sở điều công đế ư Thanh Hoá bại hoàn, thổ quân hữu xuất mưu mạn ngữ giả, Thanh triếp mựa viết: \"Man tử vô lễ thị nãi nhĩ mỗi [nhĩ mỗi do ngôn dữ đẳng giả dã] chi hoàng đế dã."
     },
     {
       "lzh_raw": "至是降",
@@ -4676,24 +4671,9 @@
       "phien_am_raw": "đồng Vương Thông sở sai hoàn, khuyết chỉ huy đẳng tịnh khởi tống hoàn kinh."
     },
     {
-      "lzh_raw": "總兵官安遠侯原領征虜副将軍雙虎符兩󰱑銀印一顆官軍人等一萬三千五百八十七員官軍官二百八十員民官吏典一百三十七員旗軍一萬三千一百八十名馬一千二百疋同就到",
-      "folio_ref": "[46a*5*18]",
-      "phien_am_raw": "Tổng binh quan An viễn hầu, nguyên lĩnh Chinh Lỗ phó tướng quân song hổ phù lưỡng đài ngân ấn nhất khoả, quan quân nhân đẳng nhất vạn tam thiên ngũ bách bát thập thất viên quan, quân quan nhị bách bát thập viên dân quan lại, điển nhất bách tam thập thất viên kì quân, nhất vạn tam thiên nhất bách bát thập danh mã, nhất thiên nhị bách sất đồng tựu đáo.."
-    },
-    {
-      "lzh_raw": "且人已降而殺之不祥莫大焉",
-      "folio_ref": "[46b*7*7]",
-      "phien_am_raw": "Thả nhân dĩ hàng nhi sát chi bất tường mạc đại yên."
-    },
-    {
-      "lzh_raw": "與其快一朝之憤以受萬世殺降之名孰若活億萬人眾之命以息後世戰争之端青史所載",
-      "folio_ref": "[46b*8*1]",
-      "phien_am_raw": "Dữ kì khoái nhất triều chi phẫn, dĩ thụ vạn thế sát hàng chi danh, thục nhược hoạt ức vạn nhân chúng chi mệnh, dĩ tức hậu thế chiến tranh chi đoan, thanh sử sở tải.."
-    },
-    {
-      "lzh_raw": "僃細文𱏺一本徃燕京陳情求封陳暠爲國王",
-      "folio_ref": "[46b*1*1]",
-      "phien_am_raw": "bị tế văn sách, nhất bản vãng Yên Kinh trần tình cầu phong Trần Cảo vi Quốc vương."
+      "lzh_raw": "總兵官安遠侯原領征虜副将軍雙虎符兩󰱑銀印一顆官軍人等一萬三千五百八十七員官軍官二百八十員民官吏典一百三十七員旗軍一萬三千一百八十名馬一千二百疋同就到僃細文𱏺一本徃燕京陳情求封陳暠爲國王",
+      "folio_ref": "[46a*5*18]+[46b*1*1]",
+      "phien_am_raw": "Tổng binh quan An viễn hầu, nguyên lĩnh Chinh Lỗ phó tướng quân song hổ phù lưỡng đài ngân ấn nhất khoả, quan quân nhân đẳng nhất vạn tam thiên ngũ bách bát thập thất viên quan, quân quan nhị bách bát thập viên dân quan lại, điển nhất bách tam thập thất viên kì quân, nhất vạn tam thiên nhất bách bát thập danh mã, nhất thiên nhị bách sất đồng tựu đáo bị tế văn sách, nhất bản vãng Yên Kinh trần tình cầu phong Trần Cảo vi Quốc vương."
     },
     {
       "lzh_raw": "帝既遣黎少頴等求封凣東關城僞官及良民被脅者悉令送還",
@@ -4716,9 +4696,14 @@
       "phien_am_raw": "Đế dụ chi viết: \"Phục thù báo oán giả chúng nhân chi thường tình, bất giả sát nhân giả nhân nhân chi bản tâm."
     },
     {
-      "lzh_raw": "千古流芳𡸈不偉歟",
-      "folio_ref": "[47a*1*1]",
-      "phien_am_raw": "thiên cổ lưu phương, khởi bất vĩ dư?\"."
+      "lzh_raw": "且人已降而殺之不祥莫大焉",
+      "folio_ref": "[46b*7*7]",
+      "phien_am_raw": "Thả nhân dĩ hàng nhi sát chi bất tường mạc đại yên."
+    },
+    {
+      "lzh_raw": "與其快一朝之憤以受萬世殺降之名孰若活億萬人眾之命以息後世戰争之端青史所載千古流芳𡸈不偉歟",
+      "folio_ref": "[46b*8*1]+[47a*1*1]",
+      "phien_am_raw": "Dữ kì khoái nhất triều chi phẫn, dĩ thụ vạn thế sát hàng chi danh, thục nhược hoạt ức vạn nhân chúng chi mệnh, dĩ tức hậu thế chiến tranh chi đoan, thanh sử sở tải thiên cổ lưu phương, khởi bất vĩ dư?\"."
     },
     {
       "lzh_raw": "乃命水路給船五百艘方政馬騏領之",

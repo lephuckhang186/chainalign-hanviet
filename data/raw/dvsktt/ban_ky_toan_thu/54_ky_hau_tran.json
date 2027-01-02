@@ -371,9 +371,14 @@
       "phien_am_raw": "Những cấm sai phát cập đình trưng chư thuế tam niên ."
     },
     {
-      "lzh_raw": "季犛漢蒼率将佐官屬",
-      "folio_ref": "[2b*9*10]",
-      "phien_am_raw": "Quý Li, Hán Thương suất tướng tá quan thuộc.."
+      "lzh_raw": "季犛漢蒼率将佐官屬過海回清化",
+      "folio_ref": "[2b*9*10]+[3a*1*1]",
+      "phien_am_raw": "Quý Li, Hán Thương suất tướng tá quan thuộc quá hải hồi Thanh Hoá."
+    },
+    {
+      "lzh_raw": "二十三日明人犯𤂬江",
+      "folio_ref": "[3a*1*6]",
+      "phien_am_raw": "Nhị thập tam nhật, Minh nhân phạm Lỗi Giang."
     },
     {
       "lzh_raw": "胡軍不戰而潰",
@@ -431,24 +436,9 @@
       "phien_am_raw": "Giao Châu Hữu vệ quân Quý Bảo đẳng thập nhân hoạch Tả tướng quốc Trừng ư kì La hải khẩu."
     },
     {
-      "lzh_raw": "十二日莫邃下頭目",
-      "folio_ref": "[3a*9*11]",
-      "phien_am_raw": "Thập nhị nhật, Mạc Thuý hạ đầu mục.."
-    },
-    {
-      "lzh_raw": "過海回清化",
-      "folio_ref": "[3a*1*1]",
-      "phien_am_raw": "quá hải hồi Thanh Hoá."
-    },
-    {
-      "lzh_raw": "二十三日明人犯𤂬江",
-      "folio_ref": "[3a*1*6]",
-      "phien_am_raw": "Nhị thập tam nhật, Minh nhân phạm Lỗi Giang."
-    },
-    {
-      "lzh_raw": "阮如卿等獲漢倉及其太子芮於髙望山中",
-      "folio_ref": "[3b*1*1]",
-      "phien_am_raw": "Nguyễn Như Khanh đẳng hoạch Hán Thương cập kì Thái tử Nhuệ ư Cao Vọng sơn trung."
+      "lzh_raw": "十二日莫邃下頭目阮如卿等獲漢倉及其太子芮於髙望山中",
+      "folio_ref": "[3a*9*11]+[3b*1*1]",
+      "phien_am_raw": "Thập nhị nhật, Mạc Thuý hạ đầu mục Nguyễn Như Khanh đẳng hoạch Hán Thương cập kì Thái tử Nhuệ ư Cao Vọng sơn trung."
     },
     {
       "lzh_raw": "胡杜范六材阮彦光段󰲧󰲧音蓬皆被擒",

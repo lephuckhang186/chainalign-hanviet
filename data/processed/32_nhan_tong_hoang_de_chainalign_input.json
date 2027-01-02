@@ -1,6 +1,6 @@
 {
   "doc_id": "dvsktt_32_nhan_tong_hoang_de",
-  "N_source_sentences": 471,
+  "N_source_sentences": 469,
   "M_target_sentences": 473,
   "total_src_chars": 6901,
   "total_tgt_chars": 36840,
@@ -2741,1980 +2741,1960 @@
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七",
-      "char_len": 2,
+      "text": "秋七月中元節罷執卓以遇靈仁太后盂蘭盆日故也",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000274",
-      "prov_raw_locator": "seg:274([18b*9*16])"
+      "prov_raw_locator": "seg:274([18b*9*16]+[19a*1*1])"
     },
     {
       "sent_idx": 274,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏",
-      "char_len": 1,
+      "text": "占城來貢",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000275",
-      "prov_raw_locator": "seg:275([19a*9*21])"
+      "prov_raw_locator": "seg:275([19a*2*1])"
     },
     {
       "sent_idx": 275,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "月中元節罷執卓以遇靈仁太后盂蘭盆日故也",
-      "char_len": 19,
+      "text": "九月辛巳設慶成勝嚴聖壽寺千佛會使占城使觀之",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000276",
-      "prov_raw_locator": "seg:276([19a*1*1])"
+      "prov_raw_locator": "seg:276([19a*2*5])"
     },
     {
       "sent_idx": 276,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "占城來貢",
-      "char_len": 4,
+      "text": "丙戌帝御靈光殿觀覧舟設秋筵宴禮",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000277",
-      "prov_raw_locator": "seg:277([19a*2*1])"
+      "prov_raw_locator": "seg:277([19a*3*8])"
     },
     {
       "sent_idx": 277,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "九月辛巳設慶成勝嚴聖壽寺千佛會使占城使觀之",
-      "char_len": 21,
+      "text": "冬十一月遣員外郎阮伯度李寳臣遺白黒犀二及馴象三于宋",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000278",
-      "prov_raw_locator": "seg:278([19a*2*5])"
+      "prov_raw_locator": "seg:278([19a*4*5])"
     },
     {
       "sent_idx": 278,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "丙戌帝御靈光殿觀覧舟設秋筵宴禮",
-      "char_len": 15,
+      "text": "是歲甘露降帝手書天下太平聖躬萬歲八字于碑命工𢹂之",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000279",
-      "prov_raw_locator": "seg:279([19a*3*8])"
+      "prov_raw_locator": "seg:279([19a*5*12])"
     },
     {
       "sent_idx": 279,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十一月遣員外郎阮伯度李寳臣遺白黒犀二及馴象三于宋",
-      "char_len": 25,
+      "text": "禁京城内外諸人家奴僕不得刺墨胷脚如禁軍樣及刺龍文於申上犯者沒官",
+      "char_len": 31,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000280",
-      "prov_raw_locator": "seg:280([19a*4*5])"
+      "prov_raw_locator": "seg:280([19a*6*18])"
     },
     {
       "sent_idx": 280,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是歲甘露降帝手書天下太平聖躬萬歲八字于碑命工𢹂之",
-      "char_len": 24,
+      "text": "己亥十年宋宣和元年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000281",
-      "prov_raw_locator": "seg:281([19a*5*12])"
+      "prov_raw_locator": "seg:281([19a*9*1])"
     },
     {
       "sent_idx": 281,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "禁京城内外諸人家奴僕不得刺墨胷脚如禁軍樣及刺龍文於申上犯者沒官",
-      "char_len": 31,
+      "text": "春正月帝幸快場捕白象",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000282",
-      "prov_raw_locator": "seg:282([19a*6*18])"
+      "prov_raw_locator": "seg:282([19a*9*10])"
     },
     {
       "sent_idx": 282,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "己亥十年宋宣和元年",
-      "char_len": 9,
+      "text": "夏四月都曹潘田献白鹿",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000283",
-      "prov_raw_locator": "seg:283([19a*9*1])"
+      "prov_raw_locator": "seg:283([19a*9*21]+[19b*1*1])"
     },
     {
       "sent_idx": 283,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春正月帝幸快場捕白象",
-      "char_len": 10,
+      "text": "五月設慶成浄慮寺會",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000284",
-      "prov_raw_locator": "seg:284([19a*9*10])"
+      "prov_raw_locator": "seg:284([19b*1*10])"
     },
     {
       "sent_idx": 284,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "四月都曹潘田献白鹿",
-      "char_len": 9,
+      "text": "龍見于京師茶肆",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000285",
-      "prov_raw_locator": "seg:285([19b*1*1])"
+      "prov_raw_locator": "seg:285([19b*2*1])"
     },
     {
       "sent_idx": 285,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "五月設慶成浄慮寺會",
-      "char_len": 9,
+      "text": "秋七月造景興清闌二舟",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000286",
-      "prov_raw_locator": "seg:286([19b*1*10])"
+      "prov_raw_locator": "seg:286([19b*2*8])"
     },
     {
       "sent_idx": 286,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "龍見于京師茶肆",
-      "char_len": 7,
+      "text": "詔諸軍造戰艦治兵甲欲親征麻沙洞也",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000287",
-      "prov_raw_locator": "seg:287([19b*2*1])"
+      "prov_raw_locator": "seg:287([19b*3*1])"
     },
     {
       "sent_idx": 287,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月造景興清闌二舟",
-      "char_len": 10,
+      "text": "八月甲申帝御靈光殿觀競舟",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000288",
-      "prov_raw_locator": "seg:288([19b*2*8])"
+      "prov_raw_locator": "seg:288([19b*3*17])"
     },
     {
       "sent_idx": 288,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "詔諸軍造戰艦治兵甲欲親征麻沙洞也",
-      "char_len": 16,
+      "text": "設秋筵宴禮",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000289",
-      "prov_raw_locator": "seg:289([19b*3*1])"
+      "prov_raw_locator": "seg:289([19b*4*11])"
     },
     {
       "sent_idx": 289,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "八月甲申帝御靈光殿觀競舟",
-      "char_len": 12,
+      "text": "此後每歲八月競舟設宴以爲常",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000290",
-      "prov_raw_locator": "seg:290([19b*3*17])"
+      "prov_raw_locator": "seg:290([19b*4*16])"
     },
     {
       "sent_idx": 290,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "設秋筵宴禮",
-      "char_len": 5,
+      "text": "冬十月閲武捷羽林等六兵曹之壮勇者爲玉階興聖捧日廣成武都火頭其下等爲玉階興聖捧日廣城武都御龍兵",
+      "char_len": 46,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000291",
-      "prov_raw_locator": "seg:291([19b*4*11])"
+      "prov_raw_locator": "seg:291([19b*5*10])"
     },
     {
       "sent_idx": 291,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "此後每歲八月競舟設宴以爲常",
-      "char_len": 13,
+      "text": "會天下軍人盟于龍墀",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000292",
-      "prov_raw_locator": "seg:292([19b*4*16])"
+      "prov_raw_locator": "seg:292([19b*8*1])"
     },
     {
       "sent_idx": 292,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月閲武捷羽林等六兵曹之壮勇者爲玉階興聖捧日廣成武都火頭其下等爲玉階興聖捧日廣城武都御龍兵",
-      "char_len": 46,
+      "text": "詔曰朕膺一祖二宗之業奄有蒼生是四海兆姓之民均如赤子𦤶異域懷仁而欵附殊方慕義以來賔",
+      "char_len": 40,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000293",
-      "prov_raw_locator": "seg:293([19b*5*10])"
+      "prov_raw_locator": "seg:293([19b*8*10]+[20a*1*1])"
     },
     {
       "sent_idx": 293,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "會天下軍人盟于龍墀",
-      "char_len": 9,
+      "text": "且麻沙洞丁生於吾之境土而麻沙洞長世作子之藩臣",
+      "char_len": 22,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000294",
-      "prov_raw_locator": "seg:294([19b*8*1])"
+      "prov_raw_locator": "seg:294([20a*1*12])"
     },
     {
       "sent_idx": 294,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "詔曰朕膺一祖二宗之業奄有蒼生是四海兆姓之民均如赤子𦤶異域懷仁而欵附殊方慕義以來賔",
-      "char_len": 40,
+      "text": "蠢爾庸酋忽負先臣之約忘其歲貢乃鈌故典之常",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000295",
-      "prov_raw_locator": "seg:295([19b*8*10]+[20a*1*1])"
+      "prov_raw_locator": "seg:295([20a*2*15])"
     },
     {
       "sent_idx": 295,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "且麻沙洞丁生於吾之境土而麻沙洞長世作子之藩臣",
-      "char_len": 22,
+      "text": "朕每思之事非得已其以金日朕自将討之",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000296",
-      "prov_raw_locator": "seg:296([20a*1*12])"
+      "prov_raw_locator": "seg:296([20a*3*16])"
     },
     {
       "sent_idx": 296,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "蠢爾庸酋忽負先臣之約忘其歲貢乃鈌故典之常",
-      "char_len": 20,
+      "text": "咨爾将師六軍各盡汝心咸聽朕命",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000297",
-      "prov_raw_locator": "seg:297([20a*2*15])"
+      "prov_raw_locator": "seg:297([20a*4*14])"
     },
     {
       "sent_idx": 297,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "朕每思之事非得已其以金日朕自将討之",
-      "char_len": 17,
+      "text": "乃頒噐械授将士帝御景興舟𭛁自千秋步旌旗󰰿日劎㦸攅霜虎賁皷譟士氣百倍",
+      "char_len": 33,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000298",
-      "prov_raw_locator": "seg:298([20a*3*16])"
+      "prov_raw_locator": "seg:298([20a*5*9])"
     },
     {
       "sent_idx": 298,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "咨爾将師六軍各盡汝心咸聽朕命",
-      "char_len": 14,
+      "text": "是日黃龍見飛逐舟",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000299",
-      "prov_raw_locator": "seg:299([20a*4*14])"
+      "prov_raw_locator": "seg:299([20a*7*4])"
     },
     {
       "sent_idx": 299,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "乃頒噐械授将士帝御景興舟𭛁自千秋步旌旗󰰿日劎㦸攅霜虎賁皷譟士氣百倍",
-      "char_len": 33,
+      "text": "行次龍水峽成慶侯献六眸龜胷上有王字",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000300",
-      "prov_raw_locator": "seg:300([20a*5*9])"
+      "prov_raw_locator": "seg:300([20a*7*12])"
     },
     {
       "sent_idx": 300,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是日黃龍見飛逐舟",
-      "char_len": 8,
+      "text": "花浪又漲",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000301",
-      "prov_raw_locator": "seg:301([20a*7*4])"
+      "prov_raw_locator": "seg:301([20a*8*10])"
     },
     {
       "sent_idx": 301,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "行次龍水峽成慶侯献六眸龜胷上有王字",
-      "char_len": 17,
+      "text": "帝自将擊麻沙洞破之俘其洞長魏滂等數百人獲金幣牛羊不可勝數",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000302",
-      "prov_raw_locator": "seg:302([20a*7*12])"
+      "prov_raw_locator": "seg:302([20a*8*14]+[20b*1*1])"
     },
     {
       "sent_idx": 302,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "花浪又漲",
-      "char_len": 4,
+      "text": "命偏将入沿邊諸洞招諭逃亡使各㱕業",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000303",
-      "prov_raw_locator": "seg:303([20a*8*10])"
+      "prov_raw_locator": "seg:303([20b*1*4])"
     },
     {
       "sent_idx": 303,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝自将擊麻沙洞破之俘其洞長魏滂等數百人獲金幣牛羊不可勝數",
-      "char_len": 28,
+      "text": "十二月朔㱕自麻沙洞献魏滂于太廟",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000304",
-      "prov_raw_locator": "seg:304([20a*8*14]+[20b*1*1])"
+      "prov_raw_locator": "seg:304([20b*2*1])"
     },
     {
       "sent_idx": 304,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "命偏将入沿邊諸洞招諭逃亡使各㱕業",
-      "char_len": 16,
+      "text": "大饗将士頒四錢帛有差",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000305",
-      "prov_raw_locator": "seg:305([20b*1*4])"
+      "prov_raw_locator": "seg:305([20b*2*16])"
     },
     {
       "sent_idx": 305,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二月朔㱕自麻沙洞献魏滂于太廟",
-      "char_len": 15,
+      "text": "庚子天符睿武元年宋宣和二年",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000306",
-      "prov_raw_locator": "seg:306([20b*2*1])"
+      "prov_raw_locator": "seg:306([20b*4*1])"
     },
     {
       "sent_idx": 306,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "大饗将士頒四錢帛有差",
-      "char_len": 10,
+      "text": "春正月朔群臣上表勸加上尊號仍請改元",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000307",
-      "prov_raw_locator": "seg:307([20b*2*16])"
+      "prov_raw_locator": "seg:307([20b*4*14])"
     },
     {
       "sent_idx": 307,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "庚子天符睿武元年宋宣和二年",
-      "char_len": 13,
+      "text": "𠃔之",
+      "char_len": 2,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000308",
-      "prov_raw_locator": "seg:308([20b*4*1])"
+      "prov_raw_locator": "seg:308([20b*5*10])"
     },
     {
       "sent_idx": 308,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春正月朔群臣上表勸加上尊號仍請改元",
-      "char_len": 17,
+      "text": "二月設廣照燈會",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000309",
-      "prov_raw_locator": "seg:309([20b*4*14])"
+      "prov_raw_locator": "seg:309([20b*5*12])"
     },
     {
       "sent_idx": 309,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "𠃔之",
-      "char_len": 2,
+      "text": "三月真臘國來貢",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000310",
-      "prov_raw_locator": "seg:310([20b*5*10])"
+      "prov_raw_locator": "seg:310([20b*6*1])"
     },
     {
       "sent_idx": 310,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "二月設廣照燈會",
-      "char_len": 7,
+      "text": "夏六月漆作甲主都鄧安献白雀",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000311",
-      "prov_raw_locator": "seg:311([20b*5*12])"
+      "prov_raw_locator": "seg:311([20b*6*8])"
     },
     {
       "sent_idx": 311,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "三月真臘國來貢",
-      "char_len": 7,
+      "text": "秋九月皇龍見",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000312",
-      "prov_raw_locator": "seg:312([20b*6*1])"
+      "prov_raw_locator": "seg:312([20b*7*4])"
     },
     {
       "sent_idx": 312,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏六月漆作甲主都鄧安献白雀",
-      "char_len": 13,
+      "text": "占城來貢",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000313",
-      "prov_raw_locator": "seg:313([20b*6*8])"
+      "prov_raw_locator": "seg:313([20b*7*10])"
     },
     {
       "sent_idx": 313,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋九月皇龍見",
-      "char_len": 6,
+      "text": "大熟",
+      "char_len": 2,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000314",
-      "prov_raw_locator": "seg:314([20b*7*4])"
+      "prov_raw_locator": "seg:314([20b*7*14])"
     },
     {
       "sent_idx": 314,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "占城來貢",
-      "char_len": 4,
+      "text": "冬十月築眾僊臺",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000315",
-      "prov_raw_locator": "seg:315([20b*7*10])"
+      "prov_raw_locator": "seg:315([20b*8*1])"
     },
     {
       "sent_idx": 315,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "大熟",
-      "char_len": 2,
+      "text": "十二月以内人書家潘景牟俞都爲内常侍",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000316",
-      "prov_raw_locator": "seg:316([20b*7*14])"
+      "prov_raw_locator": "seg:316([20b*8*8])"
     },
     {
       "sent_idx": 316,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月築眾僊臺",
-      "char_len": 7,
+      "text": "辛丑二年宋宣和三年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000317",
-      "prov_raw_locator": "seg:317([20b*8*1])"
+      "prov_raw_locator": "seg:317([21a*1*1])"
     },
     {
       "sent_idx": 317,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二月以内人書家潘景牟俞都爲内常侍",
-      "char_len": 17,
+      "text": "春三月僧王愛献檳榔一本七莖",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000318",
-      "prov_raw_locator": "seg:318([20b*8*8])"
+      "prov_raw_locator": "seg:318([21a*1*10])"
     },
     {
       "sent_idx": 318,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "辛丑二年宋宣和三年",
-      "char_len": 9,
+      "text": "太師陳度上言此物不足爲瑞",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000319",
-      "prov_raw_locator": "seg:319([21a*1*1])"
+      "prov_raw_locator": "seg:319([21a*2*2])"
     },
     {
       "sent_idx": 319,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春三月僧王愛献檳榔一本七莖",
-      "char_len": 13,
+      "text": "罷之",
+      "char_len": 2,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000320",
-      "prov_raw_locator": "seg:320([21a*1*10])"
+      "prov_raw_locator": "seg:320([21a*2*14])"
     },
     {
       "sent_idx": 320,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "太師陳度上言此物不足爲瑞",
-      "char_len": 12,
+      "text": "設慶成寳天寺重明殿會",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000321",
-      "prov_raw_locator": "seg:321([21a*2*2])"
+      "prov_raw_locator": "seg:321([21a*2*16])"
     },
     {
       "sent_idx": 321,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "罷之",
-      "char_len": 2,
+      "text": "夏五月大水溢大興門外",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000322",
-      "prov_raw_locator": "seg:322([21a*2*14])"
+      "prov_raw_locator": "seg:322([21a*3*7])"
     },
     {
       "sent_idx": 322,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "設慶成寳天寺重明殿會",
-      "char_len": 10,
+      "text": "秋七月紫草番人何午献白麞",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000323",
-      "prov_raw_locator": "seg:323([21a*2*16])"
+      "prov_raw_locator": "seg:323([21a*3*17])"
     },
     {
       "sent_idx": 323,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏五月大水溢大興門外",
-      "char_len": 10,
+      "text": "造廣教寺",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000324",
-      "prov_raw_locator": "seg:324([21a*3*7])"
+      "prov_raw_locator": "seg:324([21a*4*12])"
     },
     {
       "sent_idx": 324,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月紫草番人何午献白麞",
-      "char_len": 12,
+      "text": "大蝗",
+      "char_len": 2,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000325",
-      "prov_raw_locator": "seg:325([21a*3*17])"
+      "prov_raw_locator": "seg:325([21a*4*16])"
     },
     {
       "sent_idx": 325,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "造廣教寺",
-      "char_len": 4,
+      "text": "冬十月復以黎伯玉爲内常侍",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000326",
-      "prov_raw_locator": "seg:326([21a*4*12])"
+      "prov_raw_locator": "seg:326([21a*5*1])"
     },
     {
       "sent_idx": 326,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "大蝗",
-      "char_len": 2,
+      "text": "壬寅三年宋宣和四年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000327",
-      "prov_raw_locator": "seg:327([21a*4*16])"
+      "prov_raw_locator": "seg:327([21a*6*1])"
     },
     {
       "sent_idx": 327,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月復以黎伯玉爲内常侍",
-      "char_len": 12,
+      "text": "春二月僧楊須献白碧玉一玨雙玉",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000328",
-      "prov_raw_locator": "seg:328([21a*5*1])"
+      "prov_raw_locator": "seg:328([21a*6*10])"
     },
     {
       "sent_idx": 328,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "壬寅三年宋宣和四年",
-      "char_len": 9,
+      "text": "日玨三月戊寅設慶成隊山崇善延齡寳㙮會",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000329",
-      "prov_raw_locator": "seg:329([21a*6*1])"
+      "prov_raw_locator": "seg:329([21a*7*3])"
     },
     {
       "sent_idx": 329,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春二月僧楊須献白碧玉一玨雙玉",
+      "text": "禁諸人不得以竹木杖及利噐相毆",
       "char_len": 14,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000330",
-      "prov_raw_locator": "seg:330([21a*6*10])"
+      "prov_raw_locator": "seg:330([21a*8*1])"
     },
     {
       "sent_idx": 330,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "日玨三月戊寅設慶成隊山崇善延齡寳㙮會",
+      "text": "夏四月以李奉等二十人爲獄吏按民間詞訟",
       "char_len": 18,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000331",
-      "prov_raw_locator": "seg:331([21a*7*3])"
+      "prov_raw_locator": "seg:331([21a*8*15])"
     },
     {
       "sent_idx": 331,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "禁諸人不得以竹木杖及利噐相毆",
-      "char_len": 14,
+      "text": "五月交甲管范波司献白鹿",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000332",
-      "prov_raw_locator": "seg:332([21a*8*1])"
+      "prov_raw_locator": "seg:332([21a*9*16]+[21b*1*1])"
     },
     {
       "sent_idx": 332,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月以李奉等二十人爲獄吏按民間詞訟",
-      "char_len": 18,
+      "text": "秋八月己亥帝御靈光殿觀競州",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000333",
-      "prov_raw_locator": "seg:333([21a*8*15])"
+      "prov_raw_locator": "seg:333([21b*1*9])"
     },
     {
       "sent_idx": 333,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "五月交甲管范波司献白鹿",
-      "char_len": 11,
+      "text": "初制銀纓引鹵簿",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000334",
-      "prov_raw_locator": "seg:334([21a*9*16]+[21b*1*1])"
+      "prov_raw_locator": "seg:334([21b*2*4])"
     },
     {
       "sent_idx": 334,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋八月己亥帝御靈光殿觀競州",
+      "text": "丁未員外郎李元献檳榔珠一顆",
       "char_len": 13,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000335",
-      "prov_raw_locator": "seg:335([21b*1*9])"
+      "prov_raw_locator": "seg:335([21b*2*11])"
     },
     {
       "sent_idx": 335,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "初制銀纓引鹵簿",
-      "char_len": 7,
+      "text": "詔却之",
+      "char_len": 3,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000336",
-      "prov_raw_locator": "seg:336([21b*2*4])"
+      "prov_raw_locator": "seg:336([21b*3*7])"
     },
     {
       "sent_idx": 336,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "丁未員外郎李元献檳榔珠一顆",
-      "char_len": 13,
+      "text": "冬十二月遣員外郎丁慶安袁士明遺馴象于宋",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000337",
-      "prov_raw_locator": "seg:337([21b*2*11])"
+      "prov_raw_locator": "seg:337([21b*3*10])"
     },
     {
       "sent_idx": 337,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "詔却之",
-      "char_len": 3,
+      "text": "時袁士明有故不僊宫賜其子崇爲奉信郎",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000338",
-      "prov_raw_locator": "seg:338([21b*3*7])"
+      "prov_raw_locator": "seg:338([21b*4*11])"
     },
     {
       "sent_idx": 338,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十二月遣員外郎丁慶安袁士明遺馴象于宋",
-      "char_len": 19,
+      "text": "是歲詔諸收捕盗賊外亡而爲世家所奪者世家與迯亡同罪",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000339",
-      "prov_raw_locator": "seg:339([21b*3*10])"
+      "prov_raw_locator": "seg:339([21b*5*9])"
     },
     {
       "sent_idx": 339,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時袁士明有故不僊宫賜其子崇爲奉信郎",
-      "char_len": 17,
+      "text": "收捕吏輙停留在家不經官者扙八十",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000340",
-      "prov_raw_locator": "seg:340([21b*4*11])"
+      "prov_raw_locator": "seg:340([21b*6*14])"
     },
     {
       "sent_idx": 340,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是歲詔諸收捕盗賊外亡而爲世家所奪者世家與迯亡同罪",
-      "char_len": 24,
+      "text": "癸卯四年宋宣和五年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000341",
-      "prov_raw_locator": "seg:341([21b*5*9])"
+      "prov_raw_locator": "seg:341([21b*8*1])"
     },
     {
       "sent_idx": 341,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "收捕吏輙停留在家不經官者扙八十",
-      "char_len": 15,
+      "text": "春正月二十五日誕聖節",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000342",
-      "prov_raw_locator": "seg:342([21b*6*14])"
+      "prov_raw_locator": "seg:342([21b*8*10])"
     },
     {
       "sent_idx": 342,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "癸卯四年宋宣和五年",
-      "char_len": 9,
+      "text": "初造推輪舞舍令宫女舞其上以献觴",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000343",
-      "prov_raw_locator": "seg:343([21b*8*1])"
+      "prov_raw_locator": "seg:343([21b*8*21])"
     },
     {
       "sent_idx": 343,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春正月二十五日誕聖節",
-      "char_len": 10,
+      "text": "二月設春筵宴禮于崇淵殿",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000344",
-      "prov_raw_locator": "seg:344([21b*8*10])"
+      "prov_raw_locator": "seg:344([21b*9*14]+[22a*1*1])"
     },
     {
       "sent_idx": 344,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "初造推輪舞舍令宫女舞其上以献觴",
-      "char_len": 15,
+      "text": "𥘉作曲柄雨盖",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000345",
-      "prov_raw_locator": "seg:345([21b*8*21])"
+      "prov_raw_locator": "seg:345([22a*1*7])"
     },
     {
       "sent_idx": 345,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "二月設春筵宴禮于崇淵殿",
-      "char_len": 11,
+      "text": "壬寅帝幸龍水海捕象",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000346",
-      "prov_raw_locator": "seg:346([21b*9*14]+[22a*1*1])"
+      "prov_raw_locator": "seg:346([22a*1*13])"
     },
     {
       "sent_idx": 346,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "𥘉作曲柄雨盖",
-      "char_len": 6,
+      "text": "丁未設慶成奉慈寺會",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000347",
-      "prov_raw_locator": "seg:347([22a*1*7])"
+      "prov_raw_locator": "seg:347([22a*2*5])"
     },
     {
       "sent_idx": 347,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "壬寅帝幸龍水海捕象",
-      "char_len": 9,
+      "text": "丙辰還京師",
+      "char_len": 5,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000348",
-      "prov_raw_locator": "seg:348([22a*1*13])"
+      "prov_raw_locator": "seg:348([22a*2*14])"
     },
     {
       "sent_idx": 348,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "丁未設慶成奉慈寺會",
-      "char_len": 9,
+      "text": "三月辛巳設慶成僊逰廣孝寺會",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000349",
-      "prov_raw_locator": "seg:349([22a*2*5])"
+      "prov_raw_locator": "seg:349([22a*3*1])"
     },
     {
       "sent_idx": 349,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "丙辰還京師",
-      "char_len": 5,
+      "text": "追進聖宗及上陽皇太后",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000350",
-      "prov_raw_locator": "seg:350([22a*2*14])"
+      "prov_raw_locator": "seg:350([22a*3*14])"
     },
     {
       "sent_idx": 350,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "三月辛巳設慶成僊逰廣孝寺會",
-      "char_len": 13,
+      "text": "夏四月甲申真臘國五人來附",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000351",
-      "prov_raw_locator": "seg:351([22a*3*1])"
+      "prov_raw_locator": "seg:351([22a*4*6])"
     },
     {
       "sent_idx": 351,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "追進聖宗及上陽皇太后",
-      "char_len": 10,
+      "text": "禁宰牛",
+      "char_len": 3,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000352",
-      "prov_raw_locator": "seg:352([22a*3*14])"
+      "prov_raw_locator": "seg:352([22a*5*1])"
     },
     {
       "sent_idx": 352,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月甲申真臘國五人來附",
-      "char_len": 12,
+      "text": "詔曰牛者稼穡之所重利人不少",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000353",
-      "prov_raw_locator": "seg:353([22a*4*6])"
+      "prov_raw_locator": "seg:353([22a*5*4])"
     },
     {
       "sent_idx": 353,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "禁宰牛",
-      "char_len": 3,
+      "text": "今後三家爲一保不得殺而食之違者寘之刑憲",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000354",
-      "prov_raw_locator": "seg:354([22a*5*1])"
+      "prov_raw_locator": "seg:354([22a*5*17])"
     },
     {
       "sent_idx": 354,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "詔曰牛者稼穡之所重利人不少",
-      "char_len": 13,
+      "text": "秋七月真臘國來貢",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000355",
-      "prov_raw_locator": "seg:355([22a*5*4])"
+      "prov_raw_locator": "seg:355([22a*6*17])"
     },
     {
       "sent_idx": 355,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "今後三家爲一保不得殺而食之違者寘之刑憲",
-      "char_len": 19,
+      "text": "八月朔帝御天安殿頒賜群臣秋夜",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000356",
-      "prov_raw_locator": "seg:356([22a*5*17])"
+      "prov_raw_locator": "seg:356([22a*7*7])"
     },
     {
       "sent_idx": 356,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月真臘國來貢",
+      "text": "帝御彾光殿觀兢舟",
       "char_len": 8,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000357",
-      "prov_raw_locator": "seg:357([22a*6*17])"
+      "prov_raw_locator": "seg:357([22a*8*3])"
     },
     {
       "sent_idx": 357,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "八月朔帝御天安殿頒賜群臣秋夜",
-      "char_len": 14,
+      "text": "是夜帝御崇淵殿設金盖宴禮",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000358",
-      "prov_raw_locator": "seg:358([22a*7*7])"
+      "prov_raw_locator": "seg:358([22a*8*11])"
     },
     {
       "sent_idx": 358,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝御彾光殿觀兢舟",
-      "char_len": 8,
+      "text": "冬十月帝幸應豊行宫省歛",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000359",
-      "prov_raw_locator": "seg:359([22a*8*3])"
+      "prov_raw_locator": "seg:359([22a*9*5])"
     },
     {
       "sent_idx": 359,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是夜帝御崇淵殿設金盖宴禮",
-      "char_len": 12,
+      "text": "是行造𢒎橋過波剌江",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000360",
-      "prov_raw_locator": "seg:360([22a*8*11])"
+      "prov_raw_locator": "seg:360([22a*9*16]+[22b*1*1])"
     },
     {
       "sent_idx": 360,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月帝幸應豊行宫省歛",
-      "char_len": 11,
+      "text": "十一月還京師",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000361",
-      "prov_raw_locator": "seg:361([22a*9*5])"
+      "prov_raw_locator": "seg:361([22b*1*7])"
     },
     {
       "sent_idx": 361,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是行造𢒎橋過波剌江",
-      "char_len": 9,
+      "text": "儒道釋並献賀詩",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000362",
-      "prov_raw_locator": "seg:362([22a*9*16]+[22b*1*1])"
+      "prov_raw_locator": "seg:362([22b*1*13])"
     },
     {
       "sent_idx": 362,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十一月還京師",
-      "char_len": 6,
+      "text": "築紫霄臺",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000363",
-      "prov_raw_locator": "seg:363([22b*1*7])"
+      "prov_raw_locator": "seg:363([22b*2*2])"
     },
     {
       "sent_idx": 363,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "儒道釋並献賀詩",
-      "char_len": 7,
+      "text": "是歲大熟",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000364",
-      "prov_raw_locator": "seg:364([22b*1*13])"
+      "prov_raw_locator": "seg:364([22b*2*6])"
     },
     {
       "sent_idx": 364,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "築紫霄臺",
-      "char_len": 4,
+      "text": "甲辰五年宋宣和六年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000365",
-      "prov_raw_locator": "seg:365([22b*2*2])"
+      "prov_raw_locator": "seg:365([22b*3*1])"
     },
     {
       "sent_idx": 365,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是歲大熟",
-      "char_len": 4,
+      "text": "春正月姚索献白雀",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000366",
-      "prov_raw_locator": "seg:366([22b*2*6])"
+      "prov_raw_locator": "seg:366([22b*3*10])"
     },
     {
       "sent_idx": 366,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "甲辰五年宋宣和六年",
-      "char_len": 9,
+      "text": "閏月造祥光舟其制两腹",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000367",
-      "prov_raw_locator": "seg:367([22b*3*1])"
+      "prov_raw_locator": "seg:367([22b*3*19])"
     },
     {
       "sent_idx": 367,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春正月姚索献白雀",
+      "text": "帝幸應豊行宮省耕",
       "char_len": 8,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000368",
-      "prov_raw_locator": "seg:368([22b*3*10])"
+      "prov_raw_locator": "seg:368([22b*4*8])"
     },
     {
       "sent_idx": 368,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "閏月造祥光舟其制两腹",
-      "char_len": 10,
+      "text": "帝御行宫占城國人具翁及其從弟三人來朝",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000369",
-      "prov_raw_locator": "seg:369([22b*3*19])"
+      "prov_raw_locator": "seg:369([22b*4*16])"
     },
     {
       "sent_idx": 369,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝幸應豊行宮省耕",
-      "char_len": 8,
+      "text": "二月帝還京師",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000370",
-      "prov_raw_locator": "seg:370([22b*4*8])"
+      "prov_raw_locator": "seg:370([22b*5*16])"
     },
     {
       "sent_idx": 370,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝御行宫占城國人具翁及其從弟三人來朝",
-      "char_len": 18,
+      "text": "夏四月真臘國金丁阿傳及家僮四人來附",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000371",
-      "prov_raw_locator": "seg:371([22b*4*16])"
+      "prov_raw_locator": "seg:371([22b*6*4])"
     },
     {
       "sent_idx": 371,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "二月帝還京師",
-      "char_len": 6,
+      "text": "廣原首領楊嗣興献白鹿",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000372",
-      "prov_raw_locator": "seg:372([22b*5*16])"
+      "prov_raw_locator": "seg:372([22b*7*3])"
     },
     {
       "sent_idx": 372,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月真臘國金丁阿傳及家僮四人來附",
-      "char_len": 17,
+      "text": "造護聖寺",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000373",
-      "prov_raw_locator": "seg:373([22b*6*4])"
+      "prov_raw_locator": "seg:373([22b*7*13])"
     },
     {
       "sent_idx": 373,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "廣原首領楊嗣興献白鹿",
-      "char_len": 10,
+      "text": "五月占城國人波司蒲陀羅等三十人來附",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000374",
-      "prov_raw_locator": "seg:374([22b*7*3])"
+      "prov_raw_locator": "seg:374([22b*8*1])"
     },
     {
       "sent_idx": 374,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "造護聖寺",
-      "char_len": 4,
+      "text": "秋七月旱祈雨",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000375",
-      "prov_raw_locator": "seg:375([22b*7*13])"
+      "prov_raw_locator": "seg:375([22b*8*18])"
     },
     {
       "sent_idx": 375,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "五月占城國人波司蒲陀羅等三十人來附",
-      "char_len": 17,
+      "text": "内作監甲主都蘇翁献六眸龜胷上有善帝二字",
+      "char_len": 19,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000376",
-      "prov_raw_locator": "seg:376([22b*8*1])"
+      "prov_raw_locator": "seg:376([22b*9*6]+[23a*1*1])"
     },
     {
       "sent_idx": 376,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月旱祈雨",
-      "char_len": 6,
+      "text": "九月成慶侯鈌名卒",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000377",
-      "prov_raw_locator": "seg:377([22b*8*18])"
+      "prov_raw_locator": "seg:377([23a*1*6])"
     },
     {
       "sent_idx": 377,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "内作監甲主都蘇翁献六眸龜胷上有善帝二字",
-      "char_len": 19,
+      "text": "冬十月築鬱羅臺",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000378",
-      "prov_raw_locator": "seg:378([22b*9*6]+[23a*1*1])"
+      "prov_raw_locator": "seg:378([23a*1*14])"
     },
     {
       "sent_idx": 378,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "九月成慶侯鈌名卒",
-      "char_len": 8,
+      "text": "十一月玉階都李號献金䱓魚",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000379",
-      "prov_raw_locator": "seg:379([23a*1*6])"
+      "prov_raw_locator": "seg:379([23a*2*3])"
     },
     {
       "sent_idx": 379,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月築鬱羅臺",
-      "char_len": 7,
+      "text": "十二月成慶侯夫人何是欽酖殉死",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000380",
-      "prov_raw_locator": "seg:380([23a*1*14])"
+      "prov_raw_locator": "seg:380([23a*2*15])"
     },
     {
       "sent_idx": 380,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十一月玉階都李號献金䱓魚",
-      "char_len": 12,
+      "text": "史臣吳士連曰婦人從一而終非謂殉也",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000381",
-      "prov_raw_locator": "seg:381([23a*2*3])"
+      "prov_raw_locator": "seg:381([23a*4*1])"
     },
     {
       "sent_idx": 381,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二月成慶侯夫人何是欽酖殉死",
-      "char_len": 14,
+      "text": "何氏徑情直行至欽酖殉死雖云過矣然於人所難而易之亦難能也",
+      "char_len": 27,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000382",
-      "prov_raw_locator": "seg:382([23a*2*15])"
+      "prov_raw_locator": "seg:382([23a*4*17])"
     },
     {
       "sent_idx": 382,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "史臣吳士連曰婦人從一而終非謂殉也",
-      "char_len": 16,
+      "text": "抑成慶侯至是水塟而殉之耶",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000383",
-      "prov_raw_locator": "seg:383([23a*4*1])"
+      "prov_raw_locator": "seg:383([23a*6*8])"
     },
     {
       "sent_idx": 383,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "何氏徑情直行至欽酖殉死雖云過矣然於人所難而易之亦難能也",
-      "char_len": 27,
+      "text": "復以内常侍黎伯玉爲禮部侍郎",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000384",
-      "prov_raw_locator": "seg:384([23a*4*17])"
+      "prov_raw_locator": "seg:384([23a*8*1])"
     },
     {
       "sent_idx": 384,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "抑成慶侯至是水塟而殉之耶",
-      "char_len": 12,
+      "text": "廣元州小首領莫賢及其部黨出亡宋邕州界貢洞",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000385",
-      "prov_raw_locator": "seg:385([23a*6*8])"
+      "prov_raw_locator": "seg:385([23a*8*14])"
     },
     {
       "sent_idx": 385,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "復以内常侍黎伯玉爲禮部侍郎",
-      "char_len": 13,
+      "text": "乙巳六年宋宣和七年",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000386",
-      "prov_raw_locator": "seg:386([23a*8*1])"
+      "prov_raw_locator": "seg:386([23b*1*1])"
     },
     {
       "sent_idx": 386,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "廣元州小首領莫賢及其部黨出亡宋邕州界貢洞",
-      "char_len": 20,
+      "text": "春正月以内常侍牟俞都爲中書丞",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000387",
-      "prov_raw_locator": "seg:387([23a*8*14])"
+      "prov_raw_locator": "seg:387([23b*1*10])"
     },
     {
       "sent_idx": 387,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "乙巳六年宋宣和七年",
-      "char_len": 9,
+      "text": "邕州執莫賢等請差人就江南交付",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000388",
-      "prov_raw_locator": "seg:388([23b*1*1])"
+      "prov_raw_locator": "seg:388([23b*2*3])"
     },
     {
       "sent_idx": 388,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春正月以内常侍牟俞都爲中書丞",
-      "char_len": 14,
+      "text": "帝遣守富良府中書李献徃江南領還京師",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000389",
-      "prov_raw_locator": "seg:389([23b*1*10])"
+      "prov_raw_locator": "seg:389([23b*2*17])"
     },
     {
       "sent_idx": 389,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "邕州執莫賢等請差人就江南交付",
-      "char_len": 14,
+      "text": "流莫賢于乂安州妻子並沒官",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000390",
-      "prov_raw_locator": "seg:390([23b*2*3])"
+      "prov_raw_locator": "seg:390([23b*3*16])"
     },
     {
       "sent_idx": 390,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝遣守富良府中書李献徃江南領還京師",
-      "char_len": 17,
+      "text": "紙作藩上献檳鋃珠詔却之",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000391",
-      "prov_raw_locator": "seg:391([23b*2*17])"
+      "prov_raw_locator": "seg:391([23b*4*9])"
     },
     {
       "sent_idx": 391,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "流莫賢于乂安州妻子並沒官",
-      "char_len": 12,
+      "text": "慶成崇陽殿設宴三日夜",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000392",
-      "prov_raw_locator": "seg:392([23b*3*16])"
+      "prov_raw_locator": "seg:392([23b*5*2])"
     },
     {
       "sent_idx": 392,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "紙作藩上献檳鋃珠詔却之",
+      "text": "夏四月帝幸應豊行宫省耕",
       "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000393",
-      "prov_raw_locator": "seg:393([23b*4*9])"
+      "prov_raw_locator": "seg:393([23b*5*12])"
     },
     {
       "sent_idx": 393,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "慶成崇陽殿設宴三日夜",
-      "char_len": 10,
+      "text": "六月帝自應豊行宫幸蒞仁行宫入内常侍中丞牟俞都奉㫖宣示内外臣僚曰黄龍見于行宫之秘殿惟宫女宦官見之",
+      "char_len": 47,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000394",
-      "prov_raw_locator": "seg:394([23b*5*2])"
+      "prov_raw_locator": "seg:394([23b*6*6])"
     },
     {
       "sent_idx": 394,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月帝幸應豊行宫省耕",
+      "text": "冬十月帝御應豊行宫省歛",
       "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000395",
-      "prov_raw_locator": "seg:395([23b*5*12])"
+      "prov_raw_locator": "seg:395([23b*8*16])"
     },
     {
       "sent_idx": 395,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "六月帝自應豊行宫幸蒞仁行宫入内常侍中丞牟俞都奉㫖宣示内外臣僚曰黄龍見于行宫之秘殿惟宫女宦官見之",
-      "char_len": 47,
+      "text": "十一月遣入内禮部侍郎黎伯玉討廣原州儂瓊莫七人等",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000396",
-      "prov_raw_locator": "seg:396([23b*6*6])"
+      "prov_raw_locator": "seg:396([23b*9*9]+[24a*1*1])"
     },
     {
       "sent_idx": 396,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十月帝御應豊行宫省歛",
-      "char_len": 11,
+      "text": "将行伯玉會軍盟于大興門外宣軍令",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000397",
-      "prov_raw_locator": "seg:397([23b*8*16])"
+      "prov_raw_locator": "seg:397([24a*1*14])"
     },
     {
       "sent_idx": 397,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十一月遣入内禮部侍郎黎伯玉討廣原州儂瓊莫七人等",
-      "char_len": 23,
+      "text": "黄龍見于洞雲祈壽寳臺",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000398",
-      "prov_raw_locator": "seg:398([23b*9*9]+[24a*1*1])"
+      "prov_raw_locator": "seg:398([24a*2*10])"
     },
     {
       "sent_idx": 398,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "将行伯玉會軍盟于大興門外宣軍令",
-      "char_len": 15,
+      "text": "詔凣敺人死者杖一百刺靣五十字徒󰍁甲",
+      "char_len": 17,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000399",
-      "prov_raw_locator": "seg:399([24a*1*14])"
+      "prov_raw_locator": "seg:399([24a*3*2])"
     },
     {
       "sent_idx": 399,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "黄龍見于洞雲祈壽寳臺",
-      "char_len": 10,
+      "text": "丙午七年宋欽宗恒靖康元年",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000400",
-      "prov_raw_locator": "seg:400([24a*2*10])"
+      "prov_raw_locator": "seg:400([24a*4*1])"
     },
     {
       "sent_idx": 400,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "詔凣敺人死者杖一百刺靣五十字徒󰍁甲",
-      "char_len": 17,
+      "text": "春正月設廣照燈會七日夜",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000401",
-      "prov_raw_locator": "seg:401([24a*3*2])"
+      "prov_raw_locator": "seg:401([24a*4*13])"
     },
     {
       "sent_idx": 401,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "丙午七年宋欽宗恒靖康元年",
-      "char_len": 12,
+      "text": "赦都護府罪人",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000402",
-      "prov_raw_locator": "seg:402([24a*4*1])"
+      "prov_raw_locator": "seg:402([24a*5*1])"
     },
     {
       "sent_idx": 402,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春正月設廣照燈會七日夜",
-      "char_len": 11,
+      "text": "禁百姓春不得伐木",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000403",
-      "prov_raw_locator": "seg:403([24a*4*13])"
+      "prov_raw_locator": "seg:403([24a*5*7])"
     },
     {
       "sent_idx": 403,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "赦都護府罪人",
-      "char_len": 6,
+      "text": "二月朔帝御天安殿觀王侯蹴毬",
+      "char_len": 13,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000404",
-      "prov_raw_locator": "seg:404([24a*5*1])"
+      "prov_raw_locator": "seg:404([24a*5*15])"
     },
     {
       "sent_idx": 404,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "禁百姓春不得伐木",
-      "char_len": 8,
+      "text": "三月設慶賀五經禮于壽聖寺",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000405",
-      "prov_raw_locator": "seg:405([24a*5*7])"
+      "prov_raw_locator": "seg:405([24a*6*11])"
     },
     {
       "sent_idx": 405,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "二月朔帝御天安殿觀王侯蹴毬",
-      "char_len": 13,
+      "text": "复五月壬戌設仁王會于龍墀",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000406",
-      "prov_raw_locator": "seg:406([24a*5*15])"
+      "prov_raw_locator": "seg:406([24a*7*5])"
     },
     {
       "sent_idx": 406,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "三月設慶賀五經禮于壽聖寺",
-      "char_len": 12,
+      "text": "是日黃龍見于永光殿",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000407",
-      "prov_raw_locator": "seg:407([24a*6*11])"
+      "prov_raw_locator": "seg:407([24a*7*17])"
     },
     {
       "sent_idx": 407,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "复五月壬戌設仁王會于龍墀",
-      "char_len": 12,
+      "text": "秋七月旱自六月至是尤甚",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000408",
-      "prov_raw_locator": "seg:408([24a*7*5])"
+      "prov_raw_locator": "seg:408([24a*8*8])"
     },
     {
       "sent_idx": 408,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是日黃龍見于永光殿",
-      "char_len": 9,
+      "text": "六眸龜哯",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000409",
-      "prov_raw_locator": "seg:409([24a*7*17])"
+      "prov_raw_locator": "seg:409([24a*9*1])"
     },
     {
       "sent_idx": 409,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月旱自六月至是尤甚",
-      "char_len": 11,
+      "text": "滛雨祈晴",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000410",
-      "prov_raw_locator": "seg:410([24a*8*8])"
+      "prov_raw_locator": "seg:410([24a*9*5])"
     },
     {
       "sent_idx": 410,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "六眸龜哯",
-      "char_len": 4,
+      "text": "九月占城來貢",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000411",
-      "prov_raw_locator": "seg:411([24a*9*1])"
+      "prov_raw_locator": "seg:411([24a*9*9])"
     },
     {
       "sent_idx": 411,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "滛雨祈晴",
-      "char_len": 4,
+      "text": "設廣照燈會于龍墀詔占城使臣觀之",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000412",
-      "prov_raw_locator": "seg:412([24a*9*5])"
+      "prov_raw_locator": "seg:412([24a*9*15]+[24b*1*1])"
     },
     {
       "sent_idx": 412,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "九月占城來貢",
-      "char_len": 6,
+      "text": "冬十一月帝幸應豊行宫省歛",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000413",
-      "prov_raw_locator": "seg:413([24a*9*9])"
+      "prov_raw_locator": "seg:413([24b*1*15])"
     },
     {
       "sent_idx": 413,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "設廣照燈會于龍墀詔占城使臣觀之",
-      "char_len": 15,
+      "text": "閏月遣令書家嚴常御庫書家徐延遺馴象十及金銀犀兕于宋謝擒莫賢也",
+      "char_len": 30,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000414",
-      "prov_raw_locator": "seg:414([24a*9*15]+[24b*1*1])"
+      "prov_raw_locator": "seg:414([24b*2*9])"
     },
     {
       "sent_idx": 414,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十一月帝幸應豊行宫省歛",
-      "char_len": 12,
+      "text": "常延至桂府見經畧司",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000415",
-      "prov_raw_locator": "seg:415([24b*1*15])"
+      "prov_raw_locator": "seg:415([24b*4*2])"
     },
     {
       "sent_idx": 415,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "閏月遣令書家嚴常御庫書家徐延遺馴象十及金銀犀兕于宋謝擒莫賢也",
+      "text": "謂常延曰金年東京及湖南鼎澧等處並已調𭛁兵馬討金人未審㱕期何日",
       "char_len": 30,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000416",
-      "prov_raw_locator": "seg:416([24b*2*9])"
+      "prov_raw_locator": "seg:416([24b*4*11])"
     },
     {
       "sent_idx": 416,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "常延至桂府見經畧司",
-      "char_len": 9,
+      "text": "此間路地上傳馬鋪丁在在更少請使者領還禮物",
+      "char_len": 20,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000417",
-      "prov_raw_locator": "seg:417([24b*4*2])"
+      "prov_raw_locator": "seg:417([24b*6*3])"
     },
     {
       "sent_idx": 417,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "謂常延曰金年東京及湖南鼎澧等處並已調𭛁兵馬討金人未審㱕期何日",
-      "char_len": 30,
+      "text": "常延乃還",
+      "char_len": 4,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000418",
-      "prov_raw_locator": "seg:418([24b*4*11])"
+      "prov_raw_locator": "seg:418([24b*7*4])"
     },
     {
       "sent_idx": 418,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "此間路地上傳馬鋪丁在在更少請使者領還禮物",
-      "char_len": 20,
+      "text": "其年金人粘罕幹離不率眾圍宋汴京虜宋帝徽宗欽宗北㱕",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000419",
-      "prov_raw_locator": "seg:419([24b*6*3])"
+      "prov_raw_locator": "seg:419([24b*7*8])"
     },
     {
       "sent_idx": 419,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "常延乃還",
+      "text": "宋國大亂",
       "char_len": 4,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000420",
-      "prov_raw_locator": "seg:420([24b*7*4])"
+      "prov_raw_locator": "seg:420([24b*8*13])"
     },
     {
       "sent_idx": 420,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "其年金人粘罕幹離不率眾圍宋汴京虜宋帝徽宗欽宗北㱕",
-      "char_len": 24,
+      "text": "時金主窝闊台建國於漠北建元天會",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000421",
-      "prov_raw_locator": "seg:421([24b*7*8])"
+      "prov_raw_locator": "seg:421([24b*8*17])"
     },
     {
       "sent_idx": 421,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "宋國大亂",
-      "char_len": 4,
+      "text": "丁未天符慶壽原年宋靖康二年五月以後高宗構建炎元年",
+      "char_len": 24,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000422",
-      "prov_raw_locator": "seg:422([24b*8*13])"
+      "prov_raw_locator": "seg:422([25a*1*1])"
     },
     {
       "sent_idx": 422,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "時金主窝闊台建國於漠北建元天會",
+      "text": "春正月以御庫書家范信判清化府事",
       "char_len": 15,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000423",
-      "prov_raw_locator": "seg:423([24b*8*17])"
+      "prov_raw_locator": "seg:423([25a*1*25])"
     },
     {
       "sent_idx": 423,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "丁未天符慶壽原年宋靖康二年五月以後高宗構建炎元年",
-      "char_len": 24,
+      "text": "二月群臣上尊號加寬慈聖壽四字",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000424",
-      "prov_raw_locator": "seg:424([25a*1*1])"
+      "prov_raw_locator": "seg:424([25a*2*13])"
     },
     {
       "sent_idx": 424,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "春正月以御庫書家范信判清化府事",
-      "char_len": 15,
+      "text": "自正月至二月滛雨命官祈晴",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000425",
-      "prov_raw_locator": "seg:425([25a*1*25])"
+      "prov_raw_locator": "seg:425([25a*3*9])"
     },
     {
       "sent_idx": 425,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "二月群臣上尊號加寬慈聖壽四字",
-      "char_len": 14,
+      "text": "員外郎阮義長献三足六眸龜",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000426",
-      "prov_raw_locator": "seg:426([25a*2*13])"
+      "prov_raw_locator": "seg:426([25a*4*2])"
     },
     {
       "sent_idx": 426,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "自正月至二月滛雨命官祈晴",
-      "char_len": 12,
+      "text": "三月農州首領楊彗進長壽生金二塊",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000427",
-      "prov_raw_locator": "seg:427([25a*3*9])"
+      "prov_raw_locator": "seg:427([25a*4*14])"
     },
     {
       "sent_idx": 427,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "員外郎阮義長献三足六眸龜",
-      "char_len": 12,
+      "text": "夏四月帝幸應豊行宫省歛",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000428",
-      "prov_raw_locator": "seg:428([25a*4*2])"
+      "prov_raw_locator": "seg:428([25a*5*12])"
     },
     {
       "sent_idx": 428,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "三月農州首領楊彗進長壽生金二塊",
-      "char_len": 15,
+      "text": "雨榖",
+      "char_len": 2,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000429",
-      "prov_raw_locator": "seg:429([25a*4*14])"
+      "prov_raw_locator": "seg:429([25a*6*5])"
     },
     {
       "sent_idx": 429,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "夏四月帝幸應豊行宫省歛",
-      "char_len": 11,
+      "text": "五月僧高亭献白雀",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000430",
-      "prov_raw_locator": "seg:430([25a*5*12])"
+      "prov_raw_locator": "seg:430([25a*6*7])"
     },
     {
       "sent_idx": 430,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "雨榖",
-      "char_len": 2,
+      "text": "秋七月丁巳慶成重興延壽寺",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000431",
-      "prov_raw_locator": "seg:431([25a*6*5])"
+      "prov_raw_locator": "seg:431([25a*6*15])"
     },
     {
       "sent_idx": 431,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "五月僧高亭献白雀",
-      "char_len": 8,
+      "text": "冬十一月宋欽州送還廣原州叛黨莫七人等",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000432",
-      "prov_raw_locator": "seg:432([25a*6*7])"
+      "prov_raw_locator": "seg:432([25a*7*11])"
     },
     {
       "sent_idx": 432,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "秋七月丁巳慶成重興延壽寺",
-      "char_len": 12,
+      "text": "十二月天狗星隕有聲如雷",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000433",
-      "prov_raw_locator": "seg:433([25a*6*15])"
+      "prov_raw_locator": "seg:433([25a*8*11])"
     },
     {
       "sent_idx": 433,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "冬十一月宋欽州送還廣原州叛黨莫七人等",
-      "char_len": 18,
+      "text": "以延平公主嫁富良府首領楊嗣明",
+      "char_len": 14,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000434",
-      "prov_raw_locator": "seg:434([25a*7*11])"
+      "prov_raw_locator": "seg:434([25a*9*4])"
     },
     {
       "sent_idx": 434,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "十二月天狗星隕有聲如雷",
-      "char_len": 11,
+      "text": "帝弗豫召太尉劉慶覃受遺詔曰朕聞生物之動無有不死",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000435",
-      "prov_raw_locator": "seg:435([25a*8*11])"
+      "prov_raw_locator": "seg:435([25b*1*1])"
     },
     {
       "sent_idx": 435,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "以延平公主嫁富良府首領楊嗣明",
-      "char_len": 14,
+      "text": "死者天地之大數物理當然",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000436",
-      "prov_raw_locator": "seg:436([25a*9*4])"
+      "prov_raw_locator": "seg:436([25b*2*5])"
     },
     {
       "sent_idx": 436,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "帝弗豫召太尉劉慶覃受遺詔曰朕聞生物之動無有不死",
-      "char_len": 23,
+      "text": "而舉世之人莫不榮生而恶死",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000437",
-      "prov_raw_locator": "seg:437([25b*1*1])"
+      "prov_raw_locator": "seg:437([25b*2*16])"
     },
     {
       "sent_idx": 437,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "死者天地之大數物理當然",
-      "char_len": 11,
+      "text": "厚塟以棄業重服以損性朕甚不取焉",
+      "char_len": 15,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000438",
-      "prov_raw_locator": "seg:438([25b*2*5])"
+      "prov_raw_locator": "seg:438([25b*3*9])"
     },
     {
       "sent_idx": 438,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "而舉世之人莫不榮生而恶死",
-      "char_len": 12,
+      "text": "予既寡德無以安百性及至殂落又使元元衰麻在身晨昏臨哭减其飲食絶其祭自以重予過天下其謂予何朕悼早歲而嗣膺大寳居王侯上嚴恭寅畏",
+      "char_len": 60,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000439",
-      "prov_raw_locator": "seg:439([25b*2*16])"
+      "prov_raw_locator": "seg:439([25b*4*5])"
     },
     {
       "sent_idx": 439,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "厚塟以棄業重服以損性朕甚不取焉",
-      "char_len": 15,
+      "text": "五十有六年賴祖宗之靈皇天孚佑四海無󰔄邊陲微警死得列于先君之後幸矣何可興哀",
+      "char_len": 36,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000440",
-      "prov_raw_locator": "seg:440([25b*3*9])"
+      "prov_raw_locator": "seg:440([25b*7*8])"
     },
     {
       "sent_idx": 440,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "予既寡德無以安百性及至殂落又使元元衰麻在身晨昏臨哭减其飲食絶其祭自以重予過天下其謂予何朕悼早歲而嗣膺大寳居王侯上嚴恭寅畏",
-      "char_len": 60,
+      "text": "朕自省歛以來忽嬰弗豫病既彌留恐不及警誓言嗣",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000441",
-      "prov_raw_locator": "seg:441([25b*4*5])"
+      "prov_raw_locator": "seg:441([25b*9*6]+[26a*1*1])"
     },
     {
       "sent_idx": 441,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "五十有六年賴祖宗之靈皇天孚佑四海無󰔄邊陲微警死得列于先君之後幸矣何可興哀",
-      "char_len": 36,
+      "text": "而太死陽焕年已周紀多有大度明𠃔篤誠忠庸恭懿可依朕之舊典即皇帝位",
+      "char_len": 31,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000442",
-      "prov_raw_locator": "seg:442([25b*7*8])"
+      "prov_raw_locator": "seg:442([26a*1*8])"
     },
     {
       "sent_idx": 442,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "朕自省歛以來忽嬰弗豫病既彌留恐不及警誓言嗣",
-      "char_len": 21,
+      "text": "肆爾童孺誕受厥命繼體傳業多大前功",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000443",
-      "prov_raw_locator": "seg:443([25b*9*6]+[26a*1*1])"
+      "prov_raw_locator": "seg:443([26a*3*2])"
     },
     {
       "sent_idx": 443,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "而太死陽焕年已周紀多有大度明𠃔篤誠忠庸恭懿可依朕之舊典即皇帝位",
-      "char_len": 31,
+      "text": "仍仰爾臣𱝅一心弼亮",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000444",
-      "prov_raw_locator": "seg:444([26a*1*8])"
+      "prov_raw_locator": "seg:444([26a*3*18])"
     },
     {
       "sent_idx": 444,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "肆爾童孺誕受厥命繼體傳業多大前功",
-      "char_len": 16,
+      "text": "咨爾伯玉實丈人噐飭爾戈矛預僃不󰔄每替厥命朕之瞑日無遺恨矣",
+      "char_len": 28,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000445",
-      "prov_raw_locator": "seg:445([26a*3*2])"
+      "prov_raw_locator": "seg:445([26a*4*9])"
     },
     {
       "sent_idx": 445,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "仍仰爾臣𱝅一心弼亮",
-      "char_len": 9,
+      "text": "丧則三日釋服宜止哀傷塟則依漢文儉約爲務無别起墳陵宜侍先帝之側",
+      "char_len": 30,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000446",
-      "prov_raw_locator": "seg:446([26a*3*18])"
+      "prov_raw_locator": "seg:446([26a*5*18])"
     },
     {
       "sent_idx": 446,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "咨爾伯玉實丈人噐飭爾戈矛預僃不󰔄每替厥命朕之瞑日無遺恨矣",
-      "char_len": 28,
+      "text": "嗚呼桑榆欲逝寸晷難停盖世噐辭千年永訣",
+      "char_len": 18,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000447",
-      "prov_raw_locator": "seg:447([26a*4*9])"
+      "prov_raw_locator": "seg:447([26a*7*10])"
     },
     {
       "sent_idx": 447,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "丧則三日釋服宜止哀傷塟則依漢文儉約爲務無别起墳陵宜侍先帝之側",
-      "char_len": 30,
+      "text": "爾宜誠意祗聽朕言明吿王公敷陳中外",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000448",
-      "prov_raw_locator": "seg:448([26a*5*18])"
+      "prov_raw_locator": "seg:448([26a*8*10])"
     },
     {
       "sent_idx": 448,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "嗚呼桑榆欲逝寸晷難停盖世噐辭千年永訣",
-      "char_len": 18,
+      "text": "丁卯帝崩于永光殿",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000449",
-      "prov_raw_locator": "seg:449([26a*7*10])"
+      "prov_raw_locator": "seg:449([26a*9*8])"
     },
     {
       "sent_idx": 449,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "爾宜誠意祗聽朕言明吿王公敷陳中外",
-      "char_len": 16,
+      "text": "史臣吳士連曰古大順之世人居䏻體信達順以𦤶中和於是天不愛道地不愛寳降甘露出體泉產芝草而龍鳯龜麟諸福之物莫不畢至",
+      "char_len": 54,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000450",
-      "prov_raw_locator": "seg:450([26a*8*10])"
+      "prov_raw_locator": "seg:450([26b*1*1])"
     },
     {
       "sent_idx": 450,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "丁卯帝崩于永光殿",
-      "char_len": 8,
+      "text": "人宗之世祥瑞一何多耶盖由人君所好故人臣妄献之也",
+      "char_len": 23,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000451",
-      "prov_raw_locator": "seg:451([26a*9*8])"
+      "prov_raw_locator": "seg:451([26b*4*1])"
     },
     {
       "sent_idx": 451,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "史臣吳士連曰古大順之世人居䏻體信達順以𦤶中和於是天不愛道地不愛寳降甘露出體泉產芝草而龍鳯龜麟諸福之物莫不畢至",
-      "char_len": 54,
+      "text": "皇太子即位于柩前",
+      "char_len": 8,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000452",
-      "prov_raw_locator": "seg:452([26b*1*1])"
+      "prov_raw_locator": "seg:452([26b*6*1])"
     },
     {
       "sent_idx": 452,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "人宗之世祥瑞一何多耶盖由人君所好故人臣妄献之也",
-      "char_len": 23,
+      "text": "令武衛黎伯玉宣是王侯及文武臣僚退于大興門外使諸城吏閉门謹守毋得徃來出入",
+      "char_len": 35,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000453",
-      "prov_raw_locator": "seg:453([26b*4*1])"
+      "prov_raw_locator": "seg:453([26b*6*9])"
     },
     {
       "sent_idx": 453,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "皇太子即位于柩前",
-      "char_len": 8,
+      "text": "仍命禁軍介之以兵立天安殿下既而令開右掖門召群臣入于龍墀使伯玉論王侯及文武臣僚曰不幸先帝奄棄群臣天位弗可久虚",
+      "char_len": 53,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000454",
-      "prov_raw_locator": "seg:454([26b*6*1])"
+      "prov_raw_locator": "seg:454([26b*8*9]+[27a*1*1])"
     },
     {
       "sent_idx": 454,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "令武衛黎伯玉宣是王侯及文武臣僚退于大興門外使諸城吏閉门謹守毋得徃來出入",
-      "char_len": 35,
+      "text": "惟予冲人黾勉嗣之卿等宜永肩乃心夾輔王室非特不輔先帝注望之意亦使世世子孫享其禄位",
+      "char_len": 39,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000455",
-      "prov_raw_locator": "seg:455([26b*6*9])"
+      "prov_raw_locator": "seg:455([27a*2*6])"
     },
     {
       "sent_idx": 455,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "仍命禁軍介之以兵立天安殿下既而令開右掖門召群臣入于龍墀使伯玉論王侯及文武臣僚曰不幸先帝奄棄群臣天位弗可久虚",
-      "char_len": 53,
+      "text": "群臣皆拜賀慟哭",
+      "char_len": 7,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000456",
-      "prov_raw_locator": "seg:456([26b*8*9]+[27a*1*1])"
+      "prov_raw_locator": "seg:456([27a*4*7])"
     },
     {
       "sent_idx": 456,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "惟予冲人黾勉嗣之卿等宜永肩乃心夾輔王室非特不輔先帝注望之意亦使世世子孫享其禄位",
-      "char_len": 39,
+      "text": "使内人杜善舍人蒲崇以其事告崇賢侯",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000457",
-      "prov_raw_locator": "seg:457([27a*2*6])"
+      "prov_raw_locator": "seg:457([27a*4*14])"
     },
     {
       "sent_idx": 457,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "群臣皆拜賀慟哭",
-      "char_len": 7,
+      "text": "詔天夏諸鄕邑各依本業如故毋得藏匿迯亡盗賊及鬪敺殺人者",
+      "char_len": 26,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000458",
-      "prov_raw_locator": "seg:458([27a*4*7])"
+      "prov_raw_locator": "seg:458([27a*5*11])"
     },
     {
       "sent_idx": 458,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "使内人杜善舍人蒲崇以其事告崇賢侯",
-      "char_len": 16,
+      "text": "壬午群臣上表殯于壼天殿",
+      "char_len": 11,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000459",
-      "prov_raw_locator": "seg:459([27a*4*14])"
+      "prov_raw_locator": "seg:459([27a*6*18])"
     },
     {
       "sent_idx": 459,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "詔天夏諸鄕邑各依本業如故毋得藏匿迯亡盗賊及鬪敺殺人者",
-      "char_len": 26,
+      "text": "癸未群臣受䘮服于永平各外",
+      "char_len": 12,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000460",
-      "prov_raw_locator": "seg:460([27a*5*11])"
+      "prov_raw_locator": "seg:460([27a*7*11])"
     },
     {
       "sent_idx": 460,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "壬午群臣上表殯于壼天殿",
-      "char_len": 11,
+      "text": "甲申群臣上表請御正殿",
+      "char_len": 10,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000461",
-      "prov_raw_locator": "seg:461([27a*6*18])"
+      "prov_raw_locator": "seg:461([27a*8*4])"
     },
     {
       "sent_idx": 461,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "癸未群臣受䘮服于永平各外",
-      "char_len": 12,
+      "text": "乙酉始御天安殿視朝",
+      "char_len": 9,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000462",
-      "prov_raw_locator": "seg:462([27a*7*11])"
+      "prov_raw_locator": "seg:462([27a*8*14])"
     },
     {
       "sent_idx": 462,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "甲申群臣上表請御正殿",
-      "char_len": 10,
+      "text": "詔群臣除䘮服",
+      "char_len": 6,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000463",
-      "prov_raw_locator": "seg:463([27a*8*4])"
+      "prov_raw_locator": "seg:463([27a*9*4])"
     },
     {
       "sent_idx": 463,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "乙酉始御天安殿視朝",
-      "char_len": 9,
+      "text": "是日幸那岸觀宫女上火壇殉大行皇帝",
+      "char_len": 16,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000464",
-      "prov_raw_locator": "seg:464([27a*8*14])"
+      "prov_raw_locator": "seg:464([27a*9*10]+[27b*1*1])"
     },
     {
       "sent_idx": 464,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "詔群臣除䘮服",
-      "char_len": 6,
+      "text": "黎文休曰人子生三年然後出於𢙇抱而免於父母故自天子至於𱝅人雖貴賎不同而三年哀慕之情則一盖所以報其劬勞也",
+      "char_len": 50,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000465",
-      "prov_raw_locator": "seg:465([27a*9*4])"
+      "prov_raw_locator": "seg:465([27b*2*1])"
     },
     {
       "sent_idx": 465,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "是日幸那岸觀宫女上火壇殉大行皇帝",
-      "char_len": 16,
+      "text": "矧神宗之於仁宗鞠在宫中恩莫厚矣義當慎終追遠其報可也",
+      "char_len": 25,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000466",
-      "prov_raw_locator": "seg:466([27a*9*10]+[27b*1*1])"
+      "prov_raw_locator": "seg:466([27b*4*15])"
     },
     {
       "sent_idx": 466,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "黎文休曰人子生三年然後出於𢙇抱而免於父母故自天子至於𱝅人雖貴賎不同而三年哀慕之情則一盖所以報其劬勞也",
-      "char_len": 50,
+      "text": "今未閲月而遽命群臣除服未卒哭而迎两妃后入宫不知當時将何以儀刑四海表率百官哉",
+      "char_len": 37,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000467",
-      "prov_raw_locator": "seg:467([27b*2*1])"
+      "prov_raw_locator": "seg:467([27b*6*4])"
     },
     {
       "sent_idx": 467,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "矧神宗之於仁宗鞠在宫中恩莫厚矣義當慎終追遠其報可也",
-      "char_len": 25,
+      "text": "神宗雖幼弱而在朝之臣亦幸其短䘮無一言及之者",
+      "char_len": 21,
       "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000468",
-      "prov_raw_locator": "seg:468([27b*4*15])"
+      "prov_raw_locator": "seg:468([27b*8*5])"
     },
     {
       "sent_idx": 468,
       "doc_id": "dvsktt_32_nhan_tong_hoang_de",
       "lang": "lzh",
       "variant": "original",
-      "text": "今未閲月而遽命群臣除服未卒哭而迎两妃后入宫不知當時将何以儀刑四海表率百官哉",
-      "char_len": 37,
-      "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000469",
-      "prov_raw_locator": "seg:469([27b*6*4])"
-    },
-    {
-      "sent_idx": 469,
-      "doc_id": "dvsktt_32_nhan_tong_hoang_de",
-      "lang": "lzh",
-      "variant": "original",
-      "text": "神宗雖幼弱而在朝之臣亦幸其短䘮無一言及之者",
-      "char_len": 21,
-      "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000470",
-      "prov_raw_locator": "seg:470([27b*8*5])"
-    },
-    {
-      "sent_idx": 470,
-      "doc_id": "dvsktt_32_nhan_tong_hoang_de",
-      "lang": "lzh",
-      "variant": "original",
       "text": "可謂朝無人矣",
       "char_len": 6,
-      "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000471",
-      "prov_raw_locator": "seg:471([27b*9*8])"
+      "parent_segment_id": "dvsktt_32_nhan_tong_hoang_de_lzh_original_000469",
+      "prov_raw_locator": "seg:469([27b*9*8])"
     }
   ],
   "target": [
