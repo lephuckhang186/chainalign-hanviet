@@ -1,0 +1,4202 @@
+{
+  "doc_id": "dvsktt_106_khao_tong_luan",
+  "N_source_sentences": 194,
+  "M_target_sentences": 225,
+  "total_src_chars": 6533,
+  "total_tgt_chars": 32248,
+  "corpus_char_ratio_r": 0.2026,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "越鑑通考總論",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000001",
+      "prov_raw_locator": "seg:1([1a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "臣聞󰔄典即󰔄書自孔子刪尙書以為典謨而帝王脩齊治平之道益彰",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000002",
+      "prov_raw_locator": "seg:2([1a*2*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春秋本魯史自孔子脩春秋以定褒貶而天子與禮命討之權益重",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000003",
+      "prov_raw_locator": "seg:3([1a*3*11])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是以聖帝明王之治天下有志於任君師之責不可不究帝王之學有志於究帝王之學不可不明古今之理",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000004",
+      "prov_raw_locator": "seg:4([1a*5*1])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然則諸史有作所以為歷大人君之黾鑑意在矣",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000005",
+      "prov_raw_locator": "seg:5([1a*7*7])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "欽惟皇上陛下聖學髙明道心純粹紹祖功宗德之休應天與人㱕之會大業既成治功已定乃銳意太平留心墳典有志於帝王之學洞究乎聖賢之書",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000006",
+      "prov_raw_locator": "seg:6([1a*8*8]+[1b*1*1])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "覧聖宗淳皇帝天南餘暇諸集而監夫聖謨典則之詳",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000007",
+      "prov_raw_locator": "seg:7([1b*3*3])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "懌德宗建皇帝樂宛餘閑各編而會夫帝範渊原之意",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000008",
+      "prov_raw_locator": "seg:8([1b*5*2])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "燕暇則隨事詩賦",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000009",
+      "prov_raw_locator": "seg:9([1b*7*2])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "言形警戒即󰔄舜勑天之𰙔也噐皿則寓理制銘心存脩省即殷湯盤銘之戒也",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000010",
+      "prov_raw_locator": "seg:10([1b*7*9])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "凡其經天緯地之文治國齊家之道靡不貫通",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000011",
+      "prov_raw_locator": "seg:11([1b*9*4]+[2a*1*1])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "日啟經筵講求治理",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000012",
+      "prov_raw_locator": "seg:12([2a*1*4])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃命兵部尙書國子監司業兼史舘都總裁臣武瓊𪮙越鑑通考述自洪庞氏至十二使君列為外紀自丁先皇至國朝太祖髙皇帝大定之初年着為本紀凡二十六卷",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000013",
+      "prov_raw_locator": "seg:13([2a*1*12])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大而三綱五常之道以至事物細微之理莫不該載",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000014",
+      "prov_raw_locator": "seg:14([2a*7*1])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又命秘書監黄樞等寫為列本以垂永久",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000015",
+      "prov_raw_locator": "seg:15([2a*8*3])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "於是皇上陛下以宸心淵廣而包括乎乾坤以天智光明而洞燭乎日月欲撮其大要使一覧之間而天地綱常之道益著常王治平之道益明如大綱既舉而󰕛目畢張如明鏡既懸而萬象皆照其有關於世教者大矣",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000016",
+      "prov_raw_locator": "seg:16([2a*9*1]+[2b*1*1])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃命臣黎嵩為之總論",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000017",
+      "prov_raw_locator": "seg:17([2b*5*10])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "顧臣學識迂踈見聞淺薄奚足以商確古今𭛁揮至理",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000018",
+      "prov_raw_locator": "seg:18([2b*6*1])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然既叨奉明詔敢不對揚聖天子之休命乎臣謹拜手󰏲首而献論曰臣聞周易曰有天地然後有萬物有萬物然後有夫婦有夫婦然後有父子有父子然後有君臣",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000019",
+      "prov_raw_locator": "seg:19([2b*7*4]+[3a*1*1])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "此綱常之道所由著也",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000020",
+      "prov_raw_locator": "seg:20([3a*2*18])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大學曰心正而后身脩身脩而后家齊家齊而后國治國治而后天下平",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000021",
+      "prov_raw_locator": "seg:21([3a*3*9])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "此治平之道所由行也",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000022",
+      "prov_raw_locator": "seg:22([3a*5*1])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然則天地之道不能外綱常以立極帝王之道𡸈䏻外綱常以為治㢤粤自洪庞氏經陽王繼神農之後娶洞庭君女明夫婦之道正風化之原",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000023",
+      "prov_raw_locator": "seg:23([3a*5*10])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "君焉則以德化民垂衣掑手民焉則耕田𮢶井出作入息其炎帝太古之風𲧭貉龍君繼鴻庞之世娶甌貉氏女而生有百男之祥百粤之祖實始於此享國歷年最為久長富壽多男自古以來未之有也",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000024",
+      "prov_raw_locator": "seg:24([3a*8*11]+[3b*1*1])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "䧺王嗣貉龍之統務施德惠而撫綏其民專事農桑之業靡有兵戈之警繼世子孫並以䧺王為號祚凡十八世𡻕經二千餘年結䋲為政民無詐偽可見淳厖樸野之俗矣",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000025",
+      "prov_raw_locator": "seg:25([3b*3*17])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後王德衰怠於政事廢武僃而不脩󰱏酒色以為樂蜀兵一至而國綂遂亡",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000026",
+      "prov_raw_locator": "seg:26([3b*7*11])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "安陽王西徒巴蜀南烕䧺王都于螺城保有甌貉得龟爪之弩却秦人之兵狃於戰勝安樂而驕趙兵來攻而邊疆失守",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000027",
+      "prov_raw_locator": "seg:27([3b*9*4]+[4a*1*1])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "趙武帝承秦之亂奄有領表都于番禺與漢髙祖各帝一方有爱民之仁有保󰘊之智",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000028",
+      "prov_raw_locator": "seg:28([4a*2*14])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "武功懾乎蠶叢文教振乎象郡以詩書而化訓國俗以仁義而固結人心教民耕種國富兵強至於遣使一節詞極謙遜南北交歡天下無事享國百有餘年真英雄才畧之主也",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000029",
+      "prov_raw_locator": "seg:29([4a*4*11])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "文王以武帝之嫡孫纘承𦾔業凡其制度典章一遵先王成憲感鄰以義却敵安邊",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000030",
+      "prov_raw_locator": "seg:30([4a*8*7]+[4b*1*1])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "亦繼體守成之君也",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000031",
+      "prov_raw_locator": "seg:31([4b*1*3])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明王嗣德之初安於縱弛",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000032",
+      "prov_raw_locator": "seg:32([4b*1*11])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "樛后得寵越姬見󰲝國中不睦紀綱大亂",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000033",
+      "prov_raw_locator": "seg:33([4b*2*3])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "哀王以童稚之年昧經國之理母后驕滛權臣執政而趙家基業卒至陵夷",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000034",
+      "prov_raw_locator": "seg:34([4b*3*1])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "術陽王以哀王之兄建立於權臣之守智力短淺強虜來侵而趙氏基圖從茲覆没",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000035",
+      "prov_raw_locator": "seg:35([4b*4*12])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "迹其哀王之禍雖出於吕嘉而實由明王寵嬖樛后以啟之也",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000036",
+      "prov_raw_locator": "seg:36([4b*6*8])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "女色之傾人國家如此深可為戒",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000037",
+      "prov_raw_locator": "seg:37([4b*7*14])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "逮夫徵王胃出雄王之後姊妹俱以勇畧聞念蘇定苛政紏率諸部奮𱑏雄師大振威名郡縣響應故䏻畧定嶺外六十五成盡復南越故境亦女中之豪傑也",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000038",
+      "prov_raw_locator": "seg:38([4b*8*9]+[5a*1*1])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然天不祚貉漢兵來侵向使當時有英雄才畧之主則漢𡸈敢窺於梅嶺㢤士王習魯國之風流學問博洽謙虚下士化國俗以詩書淑人心以禮樂治國踰四十年境内無事",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000039",
+      "prov_raw_locator": "seg:39([5a*2*16])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然而子徽輕信士匡之言不設兵僃遂為吕岱所害",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000040",
+      "prov_raw_locator": "seg:40([5a*6*11])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "趙嫗以九真之女聚徒山中攻破城邑諸部景從易於反掌",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000041",
+      "prov_raw_locator": "seg:41([5a*7*13])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "雖未㨿嶺表如徵王故事亦女中之雄才也",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000042",
+      "prov_raw_locator": "seg:42([5a*8*18])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "前南帝有聰明之至性僃文武之奇才北逐蕭諮南平林邑建國號正尊稱置百官紀年號有帝王䂓畫之大畧",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000043",
+      "prov_raw_locator": "seg:43([5a*9*17]+[5b*1*1])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "奈何澈湖之師已潰覇先之寇方張白牛之書盖有天數也",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000044",
+      "prov_raw_locator": "seg:44([5b*3*6])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "桃郎王以南帝之兄收餘烬之卒一戦而敗退保野䏻盖其威力不足也",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000045",
+      "prov_raw_locator": "seg:45([5b*4*11])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "趙越王接前南帝之統保有朱鳶之地初與桃郎乘時而稱王卒與後李分國而共治",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000046",
+      "prov_raw_locator": "seg:46([5b*6*3])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "幸得龍爪之瑞大破全梁之兵",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000047",
+      "prov_raw_locator": "seg:47([5b*7*18])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "奈何螺城之築未乾鴉海之師隨溺鵝毛之禍是誰𠧨也後南帝業承二兄治踰四紀",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000048",
+      "prov_raw_locator": "seg:48([5b*8*12]+[6a*1*1])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然背義而滅趙望風而降隋遂成北狩之辱由其自取也",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000049",
+      "prov_raw_locator": "seg:49([6a*1*9])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "嗚呼天命靡常人心難信",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000050",
+      "prov_raw_locator": "seg:50([6a*2*13])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "前乎安陽王恃有龜爪之瑞怠心一形而國隨以滅後乎趙𧻗王恃有龍爪之祥驕心一生而國隨以亡",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000051",
+      "prov_raw_locator": "seg:51([6a*3*5])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "祥瑞之事果何益㢤趙武帝使仲始托婚於安陽王之女乃窃其龜爪以伐安陽王而取其國則趙武帝之計險矣而趙氏尋滅於漢後南帝使雅郎托娶於趙𧻗王之女乃窃其龍爪以伐趙𧻗王而移其祚則後南帝之術深矣而李氏卒陷於隋",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000052",
+      "prov_raw_locator": "seg:52([6a*5*9]+[6b*1*1])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "噫滅人之國人亦滅其國天道昭昭足為明戒",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000053",
+      "prov_raw_locator": "seg:53([6b*1*13])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "梅黒帝起自驩州忿楚客之虐政𱑏兵攻之南㨿海嶺北距李唐可謂豪傑之主也",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000054",
+      "prov_raw_locator": "seg:54([6b*2*13])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "惜其禦㓂非才人心寡助而不䏻遏楊思朂之乱也",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000055",
+      "prov_raw_locator": "seg:55([6b*4*9])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "馮布盖以唐林之英豪惡正平之苛虐兄弟乘時屈起拯民󰰻乱布德立功可謂仁厚之主也",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000056",
+      "prov_raw_locator": "seg:56([6b*5*11])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "惜其子安不䏻嗣守見立於破𣂷迎降於趙昌雖有杜英翰謀國之臣亦無救乎馮氏之亡也",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000057",
+      "prov_raw_locator": "seg:57([6b*7*11])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "曲先主世爲巨族䧺睿智畧因唐之亡群心爱戴共推為主都于羅城民安國治功德永垂享年弗久",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000058",
+      "prov_raw_locator": "seg:58([6b*9*11]+[7a*1*1])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "曲中主克承先業綽有祖風運籌决勝出人意表𭁈北朝諸國而抗衡為我𧻗之令主定府籍𬋩甲之職制度稍立中道崩殂",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000059",
+      "prov_raw_locator": "seg:59([7a*2*14])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至於後主瀆於干戈賦繁役重百姓怨嗟尋為南漢所滅",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000060",
+      "prov_raw_locator": "seg:60([7a*5*8])"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "楊正公念我𧻗土宇久為南漢所併收用豪傑大興𱻊旅两敗賊将尽復轝圖",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000061",
+      "prov_raw_locator": "seg:61([7a*6*12])"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然僃患無謀更為𱻊兒所弑",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000062",
+      "prov_raw_locator": "seg:62([7a*8*6])"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳先主誅公羡之賊臣破弘操之勍敵置文武百官之階定律令衣服之制真𦙟世之奇才也",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000063",
+      "prov_raw_locator": "seg:63([7a*8*17]+[7b*1*1])"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然顧托非人禍及後嗣",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000064",
+      "prov_raw_locator": "seg:64([7b*1*17])"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "楊三哥以外戚之親受托孤之寄然廢主自立難迯簒弑之誅",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000065",
+      "prov_raw_locator": "seg:65([7b*2*8])"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳後主克復祖宗之業保安境内之民足爲承平之主",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000066",
+      "prov_raw_locator": "seg:66([7b*3*14])"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然政尚姑息黷於武功禍及其身",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000067",
+      "prov_raw_locator": "seg:67([7b*4*17])"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天策王以主之嫡嗣始爲奸臣所簒而不䏻正其罪終以南晋所逼而不䏻讓其功𢫔作威福之權竟失友于之義",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000068",
+      "prov_raw_locator": "seg:68([7b*5*12])"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "皆庸才之主也",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000069",
+      "prov_raw_locator": "seg:69([7b*8*3])"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "嗟夫自有天地即有綱常父為子綱君為臣綱萬古截然而不可紊",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000070",
+      "prov_raw_locator": "seg:70([7b*8*9])"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "彼矯公羡乃楊正公之𱻊兒忘其豢養之恩率其黨而殺正公是以子而殺其父竟為先主所誅",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000071",
+      "prov_raw_locator": "seg:71([7b*9*17]+[8a*1*1])"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三哥乃吳昌岌之舊臣背其顧托之言逐其君而自立是以臣而叛其君又為後主所戮",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000072",
+      "prov_raw_locator": "seg:72([8a*2*18])"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乱賊之軰生前則不容天地之間没後則難迯春秋之法",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000073",
+      "prov_raw_locator": "seg:73([8a*4*16])"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "故史臣筆之通鑑深致意於其間焉",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000074",
+      "prov_raw_locator": "seg:74([8a*6*2])"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳氏既亡十二使君乘時蜂起吳日慶㨿唐林李朗公㨿超類矯順㨿洄湖吳南帝㨿夜澤阮超㨿扶烈范防遏㨿藤州陳明公㨿長州吳昌熾㨿平橋矯公罕㨿峯州阮太平㨿三帶杜景碩㨿杜洞阮守捷㨿仙逰",
+      "char_len": 82,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000075",
+      "prov_raw_locator": "seg:75([8a*6*16]+[8b*1*1])"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "各守封域莫䏻相攝",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000076",
+      "prov_raw_locator": "seg:76([8b*2*8])"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "世道至此風俗澆漓甚矣",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000077",
+      "prov_raw_locator": "seg:77([8b*2*16])"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "何則十二使君皆吳王之舊臣當後主親征唐阮為毒矢所中而殂爲臣下者固宜復讎致討而雪後主之耻可也亦當圖立嗣君以繼先主之統可也",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000078",
+      "prov_raw_locator": "seg:78([8b*3*8])"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "胡乃君既遇害臣皆恝心各相雄長僣僞紛紜非惟得罪於當時抑亦貽譏於後世",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000079",
+      "prov_raw_locator": "seg:79([8b*6*12])"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "卒為丁先皇所定固其宜也",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000080",
+      "prov_raw_locator": "seg:80([8b*8*8])"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "故史臣於十二使君以前著爲外紀以别内外之分自丁先皇以後著爲正統以明君臣之分",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000081",
+      "prov_raw_locator": "seg:81([8b*9*1]+[9a*1*1])"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "世道升降之幾於此可以見矣",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000082",
+      "prov_raw_locator": "seg:82([9a*2*1])"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁先皇因吳國之䘮乱平十二使君天𭁈人㱕轝圖混一任丁佃阮匐刘基鄭琇之儔為之輔佐剏制朝𱎹定立軍旅我𧻗正統之君實自此始",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000083",
+      "prov_raw_locator": "seg:83([9a*2*13])"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "論其平戎破敵功則偉矣然宗庙未立𭓇校未建設鼎養虎以爲刑獄之具遺犀納象徒爲貢献之勞禮樂刑政之不脩重門擊柝之不謹卒使身弑國危禍及其子是防微杜漸之無謀也",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000084",
+      "prov_raw_locator": "seg:84([9a*5*14])"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "少帝以幼虫之年嗣艱大之業國家多難社稷傾危加以占㓂擾其南宋師侵其北權臣攝政國内離心丁氏訖籙是保󰘊制治之無策也",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000085",
+      "prov_raw_locator": "seg:85([9a*9*14]+[9b*1*1])"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "盖丁氏之興雖出於天数及其衰也由三綱之不正焉",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000086",
+      "prov_raw_locator": "seg:86([9b*3*13])"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先皇廢嫡立少而父子之恩暌五后並立而夫婦之倫紊𫳭任杜釋以成簒弑之禍而君臣之道䘮",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000087",
+      "prov_raw_locator": "seg:87([9b*4*16])"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是則丁氏之興由於先皇丁氏之亡亦由於先皇非天命之不佑盖人謀之弗臧也",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000088",
+      "prov_raw_locator": "seg:88([9b*6*18])"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "黎大行擁十道之權行居攝之事主少國危乘時受命誅占城主以雪執使之耻摧趙宋師以挫必勝之謀",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000089",
+      "prov_raw_locator": "seg:89([9b*8*14]+[10a*1*1])"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "用洪献巨俩徐穆子安之流為之左右",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000090",
+      "prov_raw_locator": "seg:90([10a*2*1])"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "耕籍田於龍隊徵處士於象山󰱇用賢良創立𭓇校有帝王之大畧",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000091",
+      "prov_raw_locator": "seg:91([10a*2*16])"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然土木繁興以金玉而飭其宫室干戈屡起以草芥而視其人民雖欲不衰其可得乎中宗奉大行之遺詔入承國統赦母弟簒弑之罪而政失於柔懦",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000092",
+      "prov_raw_locator": "seg:92([10a*4*6])"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "卧朝不君弑兄虐眾以火焦刀鋸而爲刑以木杪水牢而為獄溺乱女色伐性傷生雖欲不亡其可得乎盖大行之興雖出於眾心及其亡也亦由三綱之不正焉",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000093",
+      "prov_raw_locator": "seg:93([10a*7*10]+[10b*1*1])"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大行廢丁皇之子而降為衛王則無君臣之𱻊生子有九而不早定皇儲則無父子之恩立后有五而上蒸丁后則無夫婦之道知有欲而不知有𱻊知有身而不知有子好殺而不好生好刑而不好德身既亡而國隨滅由不仁之積也",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000094",
+      "prov_raw_locator": "seg:94([10b*1*18])"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "李太祖因卧朝之失德恊震文之休祥應天順人乘時啓運有寬人之大度有宏遠之䂓模迁都定鼎敬天愛民田租有賜賦役有制南北通好天下晏然",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000095",
+      "prov_raw_locator": "seg:95([10b*6*18]+[11a*1*1])"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然聖𭓇不開儒風未振僧尼半於民間佛寺滿於天下非創業垂統之道也",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000096",
+      "prov_raw_locator": "seg:96([11a*1*5])"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太宗勇智兼全征伐四克友好友之德習禮樂之文討賊平戎勸農耕籍伸寃有鍾制刑有律爲守成之令主也",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000097",
+      "prov_raw_locator": "seg:97([11a*2*16])"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然耽僊遊詩偈之禅感西天𰙔調之曲非經國子民之道也",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000098",
+      "prov_raw_locator": "seg:98([11a*5*5])"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "聖宗恤民重農柔遠䏻迩置博𭓇之科重養廉之令秘閣之有其官明倫之有其制文脩武僃海内謐寕爲嗣德之賢君也",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000099",
+      "prov_raw_locator": "seg:99([11a*6*10])"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然疲民力以築報天之㙮費民財以造霪潭之宫此其短也",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000100",
+      "prov_raw_locator": "seg:100([11a*9*3]+[11b*1*1])"
+    },
+    {
+      "sent_idx": 100,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仁宗天資仁孝稱爲盛德重名臣之󰱇置進士之科侍經筵之有其官開言路之有其詔求賢納諫薄賦輕徭故䏻身致太平俗臻殷富足為承平之令主也",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000101",
+      "prov_raw_locator": "seg:101([11b*1*8])"
+    },
+    {
+      "sent_idx": 101,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然開覧山宴而咱母后之盤遊鑄龜田鍾而𨺻僧尼之簧惑此其失也",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000102",
+      "prov_raw_locator": "seg:102([11b*4*14])"
+    },
+    {
+      "sent_idx": 102,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "神宗脩政立事任賢使䏻設宏詞之科定兵農之令政則勤矣",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000103",
+      "prov_raw_locator": "seg:103([11b*6*5])"
+    },
+    {
+      "sent_idx": 103,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然酷好祥瑞崇尚浮屠破敵而㱕功於佛献鹿而得濫其官何其愚也英宗設講武之塲以嚴武僃脩孔子之庙以振文風",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000104",
+      "prov_raw_locator": "seg:104([11b*7*11]+[12a*1*1])"
+    },
+    {
+      "sent_idx": 104,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "籍田有耕圜法有立治則詳矣",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000105",
+      "prov_raw_locator": "seg:105([12a*1*4])"
+    },
+    {
+      "sent_idx": 105,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然儉邪莫辨賞罰不明𫳭任奸臣而開象脚之路崇信佛老而制僧道之科何其暗也髙宗初年專任蘇憲誠李敬脩之賢臣共圖政治賑貧有令求賢有詔故天資嘉瑞以前其政猶有可觀",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000106",
+      "prov_raw_locator": "seg:106([12a*1*16])"
+    },
+    {
+      "sent_idx": 106,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至天嘉寳祐以後土木蝟興盗賊蜂起而亡國之兆已萌於此矣",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000107",
+      "prov_raw_locator": "seg:107([12a*5*17])"
+    },
+    {
+      "sent_idx": 107,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "惠宗󰱏縱荒淫委政蘇忠嗣陳慶餘之權臣君弱臣強天怨民怒政暴刑繁民窮盗起而䘮國之兆以决於斯矣",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000108",
+      "prov_raw_locator": "seg:108([12a*7*6])"
+    },
+    {
+      "sent_idx": 108,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "加以昭皇女主負苛不堪陳氏因之以移李祚可勝惜㢤抑又論之李朝之時世更八帝傳祚二百餘年所可稱者太祖有帝王之量太宗有智勇之資聖宗有愛民之仁仁宗有惠民之德",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000109",
+      "prov_raw_locator": "seg:109([12a*9*13]+[12b*1*1])"
+    },
+    {
+      "sent_idx": 109,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然太祖立后者三情牽於爱而家道不正",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000110",
+      "prov_raw_locator": "seg:110([12b*4*13])"
+    },
+    {
+      "sent_idx": 110,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太宗制峯有五當哀而樂而孝道以𧇊",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000111",
+      "prov_raw_locator": "seg:111([12b*5*11])"
+    },
+    {
+      "sent_idx": 111,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "聖宗蹈太祖之轍而立后過制",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000112",
+      "prov_raw_locator": "seg:112([12b*6*8])"
+    },
+    {
+      "sent_idx": 112,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仁宗惑生母之言而幽殺嫡母至於禁嫁百官之女則神宗溺乱女色之迷也",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000113",
+      "prov_raw_locator": "seg:113([12b*7*2])"
+    },
+    {
+      "sent_idx": 113,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "爱養滛乱之臣則英宗嬖𫳭儉人之過也",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000114",
+      "prov_raw_locator": "seg:114([12b*8*14])"
+    },
+    {
+      "sent_idx": 114,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "髙宗以荒滛爲樂惠宗以酒色自娛",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000115",
+      "prov_raw_locator": "seg:115([12b*9*12]+[13a*1*1])"
+    },
+    {
+      "sent_idx": 115,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝王脩齊治平之道果如是乎在朝之臣則有李道成之托孤蘇憲誠之輔政彷彿乎伊尹周公之忠爱固可嘉矣",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000116",
+      "prov_raw_locator": "seg:116([13a*1*8])"
+    },
+    {
+      "sent_idx": 116,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至於陶甘沐陶碩輔梁任文陶處中李道紀廖嘉貞金英傑曹良翰楊景通魏仲弘刘禹儞李公平黄義賢李敬脩之諸彦不䏻正其君以成俗宜其治之不古若也",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000117",
+      "prov_raw_locator": "seg:117([13a*3*16])"
+    },
+    {
+      "sent_idx": 117,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "他如杜英武之驕滛譚以𫎇之暴横何足道㢤",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000118",
+      "prov_raw_locator": "seg:118([13a*7*7])"
+    },
+    {
+      "sent_idx": 118,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陳太宗應天命之㱕受昭皇之樿有仁厚之德有簡重之容討叛保民設科取士",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000119",
+      "prov_raw_locator": "seg:119([13a*8*7]+[13b*1*1])"
+    },
+    {
+      "sent_idx": 119,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "宰相則擇宗室賢䏻朝典則定禮𱎹刑律陳家制度由此而興",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000120",
+      "prov_raw_locator": "seg:120([13b*1*2])"
+    },
+    {
+      "sent_idx": 120,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然閨門慙德踵於唐太之昏風",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000121",
+      "prov_raw_locator": "seg:121([13b*2*8])"
+    },
+    {
+      "sent_idx": 121,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "聖宗有仁恕之心有孝悌之德仁親睦族尊賢重道侍經筵則擇其賢良輔東宫則󰱇其德行陳家基業由此而固",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000122",
+      "prov_raw_locator": "seg:122([13b*3*2])"
+    },
+    {
+      "sent_idx": 122,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然釋教󰱏心流於梁武之弊習",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000123",
+      "prov_raw_locator": "seg:123([13b*5*10])"
+    },
+    {
+      "sent_idx": 123,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仁宗得聖賢之精有金僊之相體質渾全慈仁和易",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000124",
+      "prov_raw_locator": "seg:124([13b*6*4])"
+    },
+    {
+      "sent_idx": 124,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "下詔賑貧而民心益固󰱇将禦戎而元㓂以平重興事業昭映千古足爲陳家之賢君",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000125",
+      "prov_raw_locator": "seg:125([13b*7*6])"
+    },
+    {
+      "sent_idx": 125,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然遊心釋典而築天健之庵給養僧尼而鑄普明之鼎非帝王之治也",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000126",
+      "prov_raw_locator": "seg:126([13b*9*3]+[14a*1*1])"
+    },
+    {
+      "sent_idx": 126,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "英宗定朝班文武之階制士人科𱑏之式大旱則録囚大飢則賑貸治急養民政先風憲文物制度渙然一新亦足為陳家之令主",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000127",
+      "prov_raw_locator": "seg:127([14a*1*12])"
+    },
+    {
+      "sent_idx": 127,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然從沙門於安子之山勞民力於英雲之閣非帝王之量也",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000128",
+      "prov_raw_locator": "seg:128([14a*4*8])"
+    },
+    {
+      "sent_idx": 128,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明宗天性謙冲受英宗議逰神於翰墨之娛馳筆於水雲之集勸賢有詩嗜酒有戒似可稱矣",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000129",
+      "prov_raw_locator": "seg:129([14a*5*13])"
+    },
+    {
+      "sent_idx": 129,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然官制冗多刑獄寃濫輕信克終之奸以致國頊之死",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000130",
+      "prov_raw_locator": "seg:130([14a*7*13])"
+    },
+    {
+      "sent_idx": 130,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "𡸈不爲聰明之玷乎憲宗天資英睿運撫承平撰御書則有集教皇子則有詩隨朝𭓇士之定其令著作典雅之有其官築石堤以防水患立倉漕以賑流民亦可嘉矣",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000131",
+      "prov_raw_locator": "seg:131([14a*8*16]+[14b*1*1])"
+    },
+    {
+      "sent_idx": 131,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然逍遙於甘露之峰勤懇於瓊林之佛逐日博戲以爲娛頻年災異而不𮗓𡸈不為人明之累乎裕宗至性聰敏𭓇問髙明武僃文脩四夷賓服",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000132",
+      "prov_raw_locator": "seg:132([14b*3*8])"
+    },
+    {
+      "sent_idx": 132,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "紹豊大治之時政事悉𱑏似可取矣",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000133",
+      "prov_raw_locator": "seg:133([14b*6*9])"
+    },
+    {
+      "sent_idx": 133,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然而晚節信任鄒庚縱聚麀之欲開暏博之塲荒游無度飢饉荐臻陳家之業由此而衰",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000134",
+      "prov_raw_locator": "seg:134([14b*7*5])"
+    },
+    {
+      "sent_idx": 134,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "藝宗削平内難光復舊物有敬天爱民之實有保󰘊制治之䂓僊逰有取士之科葆和有餘暇之集定國朝禮𱎹之制除沙州截脚之令䂓模功烈炳彪宇宙",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000135",
+      "prov_raw_locator": "seg:135([14b*9*3]+[15a*1*1])"
+    },
+    {
+      "sent_idx": 135,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然恭儉有餘而剛斷不足外而占㓂侵逼京畿内而逆胡窺窬神噐陳家之業由此而亡",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000136",
+      "prov_raw_locator": "seg:136([15a*3*9])"
+    },
+    {
+      "sent_idx": 136,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "睿宗受神之初留心圖治󰱇将練兵設科取士帝箴有制皇訓有書自可有為",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000137",
+      "prov_raw_locator": "seg:137([15a*5*7])"
+    },
+    {
+      "sent_idx": 137,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然𫳭任外戚以啓奸臣僣竊之謀拒黎錫忠諫之䟽聽子平詭奏之言親征占城輕入倚忙之洞忿兵取禍卒殞其身",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000138",
+      "prov_raw_locator": "seg:138([15a*7*1])"
+    },
+    {
+      "sent_idx": 138,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "簡皇童心益甚秉德不常運寶貨以臧天健之山頒旗劎以厚季犛之賜禦㓂無謀威令不振卒使蒲黄得志而資福見囚",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000139",
+      "prov_raw_locator": "seg:139([15a*9*10]+[15b*1*1])"
+    },
+    {
+      "sent_idx": 139,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "順宗聽命權臣徒擁虚噐金甌之役未󰰾石城之宴方醲列侯就誅至靈㱕隱卒使赤觜横行而玉清見逼",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000140",
+      "prov_raw_locator": "seg:140([15b*3*3])"
+    },
+    {
+      "sent_idx": 140,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "少帝以幼冲之年廢立之權出於胡季犛之口而陳家之祚亡矣",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000141",
+      "prov_raw_locator": "seg:141([15b*5*8])"
+    },
+    {
+      "sent_idx": 141,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "抑又論之陳家歷代凡十二帝享國一百七十餘年",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000142",
+      "prov_raw_locator": "seg:142([15b*6*15])"
+    },
+    {
+      "sent_idx": 142,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "所可稱者太宗有帝王之量聖宗有仁厚之德仁宗有重興之功英宗有達孝之實明宗有文治之體藝宗有恢復之績",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000143",
+      "prov_raw_locator": "seg:143([15b*7*17]+[16a*1*1])"
+    },
+    {
+      "sent_idx": 143,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然惠宗見弑而君臣之道䘮仁者不爲也靈慈見娶而夫婦之恩乖義者不爲也以堂堂之天子而爲竹林之禅智者不爲也以肅肅之王姬而爲占城之配禮者不爲也",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000144",
+      "prov_raw_locator": "seg:144([16a*1*9])"
+    },
+    {
+      "sent_idx": 144,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "親迎其子之妻則倫之亂矣嬖幸倡人之女則禍之胎矣",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000145",
+      "prov_raw_locator": "seg:145([16a*5*2])"
+    },
+    {
+      "sent_idx": 145,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後宫苑池之逰則志荒矣外戚權臣之𫳭則政蠹矣帝王脩齊治平之道果如是乎在朝之臣則有日燏建𳐝子之功國峻献白藤之捷亦頡頏於郭汾陽㓂萊公之名𳁰固可稱矣",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000146",
+      "prov_raw_locator": "seg:146([16a*6*6]+[16b*1*1])"
+    },
+    {
+      "sent_idx": 146,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至於陳光啓馮佐周陳元旦范五老段汝諧張漢超丁拱垣范師孟阮忠彦黎伯适之諸賢而時君或以見踈宜其治之不古若也",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000147",
+      "prov_raw_locator": "seg:147([16b*1*3])"
+    },
+    {
+      "sent_idx": 147,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "他如陳克終之奸邪陳慶餘之貪鄙何足𬢱㢤",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000148",
+      "prov_raw_locator": "seg:148([16b*3*17])"
+    },
+    {
+      "sent_idx": 148,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大抵李陳之亡雖由綱常之紊亂亦由異端之蠱惑𭛁庫钱而造佛像𭛁庫銅而鑄洪鍾𭛁庫紙而寫佛經李朝之事佛謹矣然殺李氏之子孫者纔出於陳守度之兇險而佛不䏻救",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000149",
+      "prov_raw_locator": "seg:149([16b*4*17])"
+    },
+    {
+      "sent_idx": 149,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以天子而爲大士以妃嬪而爲丘尼以王主而爲僧眾陳家之事佛篤矣然弑陳氏之宗室者皆出於胡季犛之奸甚而佛不䏻度",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000150",
+      "prov_raw_locator": "seg:150([16b*8*15]+[17a*1*1])"
+    },
+    {
+      "sent_idx": 150,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "則奉佛之事果何補㢤若夫胡季犛倚掖庭之親稔奸臣之惡肆虐以暴其民欺君而簒其位罪盈怨積海内離心明人入㓂身虜國亡死作他鄕之鬼卒為天下所笑",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000151",
+      "prov_raw_locator": "seg:151([17a*2*11])"
+    },
+    {
+      "sent_idx": 151,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "胡漢蒼承簒國之後行暴民之政",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000152",
+      "prov_raw_locator": "seg:152([17a*6*3])"
+    },
+    {
+      "sent_idx": 152,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明人南侵而䦕河失守社稷為墟天綱恢恢踈而不漏",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000153",
+      "prov_raw_locator": "seg:153([17a*6*16])"
+    },
+    {
+      "sent_idx": 153,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "嗚呼禮莫大於分分莫大於名名分者國之隄防不可不謹",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000154",
+      "prov_raw_locator": "seg:154([17a*8*1])"
+    },
+    {
+      "sent_idx": 154,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "名分正則綱常立",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000155",
+      "prov_raw_locator": "seg:155([17a*9*6])"
+    },
+    {
+      "sent_idx": 155,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "彼龍鋌以弟弑兄而簒其國是乱賊之尤也而史臣乃以皇帝書之則名不正矣",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000156",
+      "prov_raw_locator": "seg:156([17a*9*13]+[17b*1*1])"
+    },
+    {
+      "sent_idx": 156,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛以臣弑君而奪其位是奸臣之魁也而史臣乃以先主書之則分不明矣",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000157",
+      "prov_raw_locator": "seg:157([17b*2*8])"
+    },
+    {
+      "sent_idx": 157,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "若按春秋之法定褒貶之公固當削卧朝之僞稱以誅逆賊去季犛之僣號以討奸臣然後正名分於當時扶綱常於萬世而史臣之謬可盡洗矣",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000158",
+      "prov_raw_locator": "seg:158([17b*4*2])"
+    },
+    {
+      "sent_idx": 158,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至若陳家忠義之臣如周居敬陳平仲阮翰陳錫阮鋭陶堅陳實黎桶陳紹范玄齡黎亞夫阮决阮雲霓阮訶黎勤刘常阮沆何德鄰陳渴真梁元彪之諸賢正氣猶存芳名不朽其節𱻊之稱不可枚𱑏",
+      "char_len": 77,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000159",
+      "prov_raw_locator": "seg:159([17b*7*4]+[18a*1*1])"
+    },
+    {
+      "sent_idx": 159,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "為陳家而思報仇裴伯耆之心即包胥豫讓之心也為陳家而請立後黎景詢之心即舅犯仁傑之心也",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000160",
+      "prov_raw_locator": "seg:160([18a*2*9])"
+    },
+    {
+      "sent_idx": 160,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "萬言之書忠貫日月非斯文之力乎七斬之疏𱻊感鬼神非吾儒之功乎惜其時君昏暗不䏻信聽以𦤶淪亡無足怪矣",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000161",
+      "prov_raw_locator": "seg:161([18a*4*13])"
+    },
+    {
+      "sent_idx": 161,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "迨夫後陳簡定帝即位於播迁之餘有鄧悉景真之徒與之恊謀奮興𱻊旅致討明賊逋姑之戦幾復陳祚所謂仁𱻊之師也",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000162",
+      "prov_raw_locator": "seg:162([18a*7*5])"
+    },
+    {
+      "sent_idx": 162,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夫何輕信讒言遽殺良将速取於敗",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000163",
+      "prov_raw_locator": "seg:163([18a*9*17]+[18b*1*1])"
+    },
+    {
+      "sent_idx": 163,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陳重光帝即位於離乱之際有鄧容阮帥之儔𭁈之戮力共圖帝業",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000164",
+      "prov_raw_locator": "seg:164([18b*1*13])"
+    },
+    {
+      "sent_idx": 164,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "蔡茄之捷軍聲大振所謂復讐之𱑏也",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000165",
+      "prov_raw_locator": "seg:165([18b*3*3])"
+    },
+    {
+      "sent_idx": 165,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夫何将帥不和失其機會遂至於亡嗟夫鄧悉景真以讒見殺而明人入㓂視夫檀道濟見殺而魏人來侵岳武穆見殺而金人入㓂",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000166",
+      "prov_raw_locator": "seg:166([18b*3*18])"
+    },
+    {
+      "sent_idx": 166,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "讒侫覆人國家前後一轍人君用舍之際不可不謹",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000167",
+      "prov_raw_locator": "seg:167([18b*6*15])"
+    },
+    {
+      "sent_idx": 167,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "閏胡既虜後陳亦亡境内爪分蝠裂甚於周季之時",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000168",
+      "prov_raw_locator": "seg:168([18b*7*17])"
+    },
+    {
+      "sent_idx": 168,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "官吏法峻刑苛慘於秦亡之日",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000169",
+      "prov_raw_locator": "seg:169([18b*9*1])"
+    },
+    {
+      "sent_idx": 169,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "由是明人肆虐生民塗炭未有甚於此時也",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000170",
+      "prov_raw_locator": "seg:170([18b*9*13]+[19a*1*1])"
+    },
+    {
+      "sent_idx": 170,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "幸頼天道好還人心恊順",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000171",
+      "prov_raw_locator": "seg:171([19a*1*12])"
+    },
+    {
+      "sent_idx": 171,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "洪惟國朝太祖髙皇帝以殷湯智勇之資奮周武仁𱻊之旅收用豪傑掃蕩妖氛雖以明将梟䧺如柳昇梁銘之軰皆陣𨺻而屍輿狡譎如崔聚黄福之徒亦計窮而靣縛",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000172",
+      "prov_raw_locator": "seg:172([19a*2*4])"
+    },
+    {
+      "sent_idx": 172,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "二十餘年之乱一旦削平山河以之改觀海宇以之寕謚由太祖髙皇帝勇智寬仁君臣恊心同德之所𦤶也",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000173",
+      "prov_raw_locator": "seg:173([19a*7*7])"
+    },
+    {
+      "sent_idx": 173,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "觀其帝之神武不殺即天地之心也秋豪無犯即天地之量也秋養諸路流民即天地之仁也",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000174",
+      "prov_raw_locator": "seg:174([19b*1*1])"
+    },
+    {
+      "sent_idx": 174,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "放㱕十萬降卒即天地之德也",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000175",
+      "prov_raw_locator": "seg:175([19b*3*1])"
+    },
+    {
+      "sent_idx": 175,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "𱑏賢有令即成湯之立賢無方也論降有書即成湯之代虐以寬也",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000176",
+      "prov_raw_locator": "seg:176([19b*3*13])"
+    },
+    {
+      "sent_idx": 176,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "兵農有法即武王之農用八政也牧民有條即武王之𫳭綏四方也",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000177",
+      "prov_raw_locator": "seg:177([19b*5*3])"
+    },
+    {
+      "sent_idx": 177,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "論以十條軍政講君臣之𱻊也布以六條教化明父子之倫也",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000178",
+      "prov_raw_locator": "seg:178([19b*6*11])"
+    },
+    {
+      "sent_idx": 178,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "慎重刑罰謹號令之信也結好明國存交鄰之禮也",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000179",
+      "prov_raw_locator": "seg:179([19b*7*17])"
+    },
+    {
+      "sent_idx": 179,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "若夫建太庙以奉祖考設𭓇校以明人倫",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000180",
+      "prov_raw_locator": "seg:180([19b*9*1])"
+    },
+    {
+      "sent_idx": 180,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "平吳大誥無非仁義忠信之言藍山實録無非脩齊治平之道",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000181",
+      "prov_raw_locator": "seg:181([19b*9*17]+[20a*1*1])"
+    },
+    {
+      "sent_idx": 181,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "宜乎定大越之乾坤奠皇圖之社稷𡸈趙丁李陳所䏻及㢤",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000182",
+      "prov_raw_locator": "seg:182([20a*2*5])"
+    },
+    {
+      "sent_idx": 182,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然後知帝王大業也鋼常正道也",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000183",
+      "prov_raw_locator": "seg:183([20a*3*10])"
+    },
+    {
+      "sent_idx": 183,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "鋼常立而帝王之大業以成仁𱻊明而天下之大噐以定",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000184",
+      "prov_raw_locator": "seg:184([20a*4*5])"
+    },
+    {
+      "sent_idx": 184,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "湯武推仁𱻊之心爽仁𱻊之師",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000185",
+      "prov_raw_locator": "seg:185([20a*5*9])"
+    },
+    {
+      "sent_idx": 185,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其得天下以正守天下以仁故䏻臻有道之長",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000186",
+      "prov_raw_locator": "seg:186([20a*6*3])"
+    },
+    {
+      "sent_idx": 186,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "欽惟太祖髙皇帝取天下於狂明㓂亂之餘其得天下也甚正其守天下也以仁尤必維持之以𱻊固結之以仁照臨之以智範圍之以信其脩齊治平之道則𭁈唐󰔄三代而比隆于以衍億載綿洪之業",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000187",
+      "prov_raw_locator": "seg:187([20a*7*3]+[20b*1*1])"
+    },
+    {
+      "sent_idx": 187,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其積累固非一日矣",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000188",
+      "prov_raw_locator": "seg:188([20b*3*4])"
+    },
+    {
+      "sent_idx": 188,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "方今皇上陛下恢太祖髙皇帝之洪圖備太祖髙皇帝之良法特命臣𢮪𧻗鑑通考總論盖以扶天地綱常之道明帝王治亂之原𭁈夫述太祖髙皇帝創業之艱難使天下後世誦念而不忘焉",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000189",
+      "prov_raw_locator": "seg:189([20b*3*12])"
+    },
+    {
+      "sent_idx": 189,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "伏願皇帝陛下於萬幾之暇講明治道讀趙丁李陳之事則知天命人心之去留識國統󰘊圖之隆賛辨君子小人之消長察氣数風俗之盛衰而歷代政事之得失可得而明矣",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000190",
+      "prov_raw_locator": "seg:190([20b*9*3]+[21a*1*1])"
+    },
+    {
+      "sent_idx": 190,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "讀本朝太祖髙皇帝創業之事則想卧薪嘗膽之焦勞念沐雨櫛風之艰苦審制治保󰘊之至計恢子民經國之遠圖而聖朝宏遠䂓模可得而見矣",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000191",
+      "prov_raw_locator": "seg:191([21a*5*2])"
+    },
+    {
+      "sent_idx": 191,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "於是聖𭓇益以髙明聖域益以深造治道益以尊隆所以爲天地而立心所以爲綱常而立極為生民而立命為億萬世而開太平于以奠國勢於泰盤于以措生民於袵席而帝王大業洪圖𭁈天地同悠久矣",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000192",
+      "prov_raw_locator": "seg:192([21a*9*12]+[21b*1*1])"
+    },
+    {
+      "sent_idx": 192,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "洪順六年甲戌仲秋",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000193",
+      "prov_raw_locator": "seg:193([21b*6*1])"
+    },
+    {
+      "sent_idx": 193,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賜甲辰科進士特進金紫榮禄大夫少保禮部尚書東閣大𭓇士兼國子監祭酒知經筵事󰦛書伯柱國臣黎嵩謹奉勅𢮪",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_lzh_original_000194",
+      "prov_raw_locator": "seg:194([21b*7*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "VIỆT GIÁM THÔNG KHẢO TỔNG LuẬN.",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần nghe: Ngu điển tức là sách sử của nhà Ngu, từ khi Khổng Tử sửa sách Thượng Thư để làm điển mô thì đạo tu tề trị bình của đế vương càng rõ.",
+      "char_len": 143,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xuân Thu vốn là sử của nước Lỗ, từ khi Khổng Tử làm kinh Xuân Thu để định khen chê thì quyền điển lễ mệnh thảo của thiên tử càng tôn.",
+      "char_len": 133,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho nên các bậc đế vương thánh minh trị thiên hạ, có chí ở trách nhiệm làm vua, làm thầy, không thể không nghiên cứu cái học của đế vương; mà có chí ở việc nghiên cứu cái học của đế vương thì không thể không biết rõ cái lý của xưa nay.",
+      "char_len": 235,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xem như thế thì các sách sử làm ra sở dĩ thành rùa bói gương soi cho vua các đời là bởi ý ấy.",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kính nghĩ: Hoàng thượng bệ hạ học thánh cao minh, lòng đạo thuần tuý, nối sự tốt đẹp của công đức tổ tông, ứng vận hội lúc trời cho người phục, nghiệp to lớn đã thành, công trị bình đã định, mới chú ý việc thái bình, lưu tâm đén sách vở, có chí ở cái học đế vương, nghiên cứu sâu các sách thánh hiền.",
+      "char_len": 300,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xem các tập Thiên Nam Dư Hạ của Thánh Tông Thuần Hoàng Đế để thấu tỏ điển chương, phép tắc theo khuôn thước thánh hiền.",
+      "char_len": 119,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đọc các tập Lạc Uyển Dư Nhàn của Đức Tông Kiến Hoàng Đế mà hiểu đúng nguồn gốc sâu xa của mẫu mực đế vương.",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi nhà rỗi thì tuỳ việc mà làm thơ phú.",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lời nói tỏ ý răn ngừa, thì như bài ca kính mệnh trời của Ngu Thuấn đồ dùng chọn nghĩa khắc chữ để sủa mình thì như bài minh trên chậu thau của Ân Thang.",
+      "char_len": 152,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phàm những văn chương ngang trời dọc đất, bàn luận đạo trị nước tề nhà, không gì không thông suốt.",
+      "char_len": 98,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hàng ngày mở Kinh diên tìm trị đạo.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn sai Binh bộ thượng thư Quốc tử giám tư nghiệp kiêm Sử quán đô tổng tài là Vũ Quỳnh soạn bộ Việt Giám Thông Khảo, chép từ Hồng Bàng thị đến Mười hai sứ quân, tách làm Ngoại Kỷ, từ Đinh Tiên Hoàng đến năm đầu Thái Tổ Cao Hoàng Đế của quốc triều đại định [thiên hạ] chép làm Bản Kỷ, cả thảy 26 quyển.",
+      "char_len": 301,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lớn như đạo tam cương ngũ thường, cho đến các lẽ tế vi của sự vật, không điều gì không ghi chép.",
+      "char_len": 96,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại sai Bí thư giám là bọn Hoàng Khu chép thành bản riêng để truyền lại lâu dài.",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bây giờ Hoàng thượng bệ hạ, lấy lòng sâu rộng mà bao trùm trời đất, lấy trí sáng suốt mà soi rõ như mặt trời mặt trăng, muốn tóm tắt đại yếu để khi xem đến là đạo cương thường của trời đất càng tỏ rõ, đạo trị bình của đế vương càng sáng ngời, như giềng lưới đã cất thì các mắt lưới đều căng ra, như gương sáng đã treo lên thì muôn hình tượng đều chiếu thấy, có quan hệ đến sự giáo hoá ở đời thật là to lớn.",
+      "char_len": 406,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn sai thần là Lê Tung làm bài tổng luận.",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nghĩ thần học thức sơ sài, kiến văn nông mỏng, sao đủ để bàn xét việc xưa nay, mà phát huy hết nghĩa lý.",
+      "char_len": 104,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song đã lạm vâng minh chiếu, dám đâu không đáp lại để tuyên dương mệnh tốt của thánh thiên tử.",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần kính cẩn chắp tay rập đầu xin dâng bài tổng luận như sau: Thần nghe sách chu dịch nói: \"Có trời đất rồi sau mới có muôn vật, có muôn vật rồi sau mới có vợ chồng.",
+      "char_len": 166,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có vợ chồng rồi sau mới có cha con, có cha con rồi sau mới có vua tôi\".",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đó là lí do khiến cho đạo cương thường được sáng tỏ.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sách Đại Học nói: \"Lòng có chính thì sau mới sửa mình được, sủa mình thì sau mới tề nhà được, tề nhà thì sau mới trị nước được, nước trị thì sau thiên hạ mới bình\".",
+      "char_len": 164,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đó là lí do khiến cho đạo trị bình được thi hành.",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xem thế thì đạo trời đất không thể ngoài cương thường mà lập giới hạn, đạo đế vương há có thể ngoài cương thường mà yên trị sao!",
+      "char_len": 128,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kể từ khi Kinh Dương Vương, họ Hồng Bàng nối dòng dõi Thần Nông, lấy con gái vua Động Đình, sáng rõ đạo vợ chồng, theo đúng nguồn phong hoá, vua thì lấy đức mà cảm hoá dân, giũ áo khoanh tay.",
+      "char_len": 191,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dân thì cày ruộng, đào giếng, ra ngoài thì làm lụng, trở về thì nghỉ ngơi, chẳng phải là phong tục thái cổ của Viêm Đế ư?",
+      "char_len": 121,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lạc Long Quân nối đời Hồng Bàng, lấy con gái họ Âu Lạc mà có điềm lành sinh trăm con trai, tổ của người Bách Việt thực bắt đầu từ đấy, hưởng nước trải nhiều năm rất là lâu dài, đã giàu thọ lại nhiều con trai, từ xưa đến nay chưa từng có.",
+      "char_len": 237,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hùng Vương nối nghiệp của Lạc Long, chăm ban đức huệ để vỗ yên dân, chuyên nghề làm ruộng, chăn tằm, không lo can qua chinh chiến, con cháu nối đời đều gọi là Hùng Vương, phúc gồm 18 đời, trải hơn hai nghìn năm; buộc nút dây mà làm chính sự, dân không gian dối, có thể thấy được phong tục thuần hậu quê mùa vậy.",
+      "char_len": 311,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến vua sau đức kém, lười chính sự, bỏ sửa sang vũ bị, ham mê tửu sắc làm vui, binh nước Thục vừa đến thì quốc thống bèn mất.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "An Dương Vương, phía tây thì dời sang Ba Thục, phía nam thì diệt vua Hùng Vương, đóng đô ở Loa Thành, giữ nước Âu Lạc, nhờ được nỏ móng rùa, đánh lui quân nhà Tần, quen mui đánh thắng, yên vui sinh kiêu, quân Triệu đến đánh mà cõi bờ không giữ được.",
+      "char_len": 249,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Triệu Vũ Đế nhân loạn nhà Tần, chiếm lấy đấy Lĩnh Biểu đóng đô ở Phiên Ngung, cùng với Hán Cao Tổ, đều làm đế một phương; có lòng nhân thương dân, có mưu trí giữ nước.",
+      "char_len": 167,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vũ công khiến Tàm Tùng phải kinh sợ, văn giáo khiến Tượng Quận được chấn hưng, lấy thi thư mà biến đổi tục nước, lấy nhân nghĩa mà cố kết lòng người, dạy dân cày trồng, nước giàu binh mạnh, đến như các việc sai sứ [sang nhà Hán] thì lời rất khiêm tốn, Nam Bắc chung vui, thiên hạ vô sự, hưởng nước hơn trăm năm, đúng là bậc anh hùng tài lược.",
+      "char_len": 342,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Văn Vương là đích tôn của Vũ Đế, nỗi giữ nghiệp cũ, phàm các chế độ diển chương, hết thảy cả đều tuân theo phép cũ của vua trước, lấy nghĩa mà cảm nước láng giềng, đánh lui quân địch, giữ yên biên cương, cũng là bậc vua nối được thể chế, giữ được cơ nghiệp vậy.",
+      "char_len": 261,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Minh Vương buổi đầu nối nghiệp, yên vui buông thả.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cù Hậu được yêu, vợ Việt bị bỏ, trong nước không hoà, kỷ cương đại loạn.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ai Vương tuổi ấu thơ, chưa biết lẽ trị nước, mẫu hậu kiêu dâm, quyền thần chấp chính, mà cơ nghiệp họ Triệu rốt cuộc lụi bại.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuật Dương Vương là anh Ai Vương, lập nên bởi tay quyền thần, trí kém sức yếu, giặc mạnh xâm lấn mà cơ đồ nhà Triệu từ đấy sụp đổ.",
+      "char_len": 131,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xét tai hoạ của Ai Vương, tuy ở Lữ gia, nhưng thực ra là do ở Minh Vương yêu chiều Cù Hậu mà gây ra.",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nữ sắc làm nghiêng đổ nước nhà như thế, phải lấy làm răn.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kịp đến Trưng Vương là dòng dõi Hùng Vương, chị em đều có tiếng dũng lược, căm giận Tô Định chính lệnh hà khắc tàn ngược, tụ họp người các bộ, hăng hái dấy đội quân hùng mạnh, lừng lẫy uy danh, quận huyện hưởng ứng, cho nên lấy được 65 thành ở Lĩnh Ngoại, thu lại hết đất cũ Nam Việt, cũng là bậc hào kiệt trong nữ lưu.",
+      "char_len": 319,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song vì trời không giúp họ Lạc nên quân Hán lại sang xâm lược, nếu bấy giờ có anh hùng tài lược, thì nhà Hán đâu dám dòm ngó đến đèo Mai Lĩnh.",
+      "char_len": 142,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sĩ Vương tập theo phong hoá nước Lỗ, học vấn rộng khắp, khiêm tốn với sĩ phu, đổi tục nước bằng thi thư, sửa lòng người bằng lễ nhạc, trị nước hơn 40 năm, trong cõi vô sự.",
+      "char_len": 171,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng vì con là Huy nhẹ dạ tin lời Sĩ Khuông, không đặt binh bị nên bị Lữ Đại giết hại.",
+      "char_len": 87,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Triệu Ẩu là người con gái ở quận Cửu Chân, họp quân trong núi, đánh phá thành ấp, các bộ đều theo như bóng theo hình, dễ hơn trở bàn tay.",
+      "char_len": 137,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tuy chưa chiếm giữ được đất Lĩnh Biểu như việc cũ của Trưng Vương, nhưng cũng là bậc hùng tài trong nữ giới.",
+      "char_len": 108,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiền [Lý] Nam Đế tính rất thông minh, đủ tài văn võ, phía bắc đánh đuổi Tiêu Tư, phía nam dẹp yên Lâm Ấp, dựng quốc hiệu, chính ngôi tôn, đặt trăm quan, định niên hiệu, có đại lược quy hoạch của đế vương.",
+      "char_len": 204,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng quân ở Triệt Hồ đã vỡ, giặc Bá Tiên đương hăng, xem chữ trên lưng nghé trắng đủ biết số trời đã định.",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đào Lang Vương là anh của Nam Đế, thu nhặt quân sót lại, đánh một trận liền thua, lui giữ [động] Dã Năng, là vì uy lực không đủ vậy.",
+      "char_len": 132,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Triệu Việt Vương nối ngôi Tiền Nam Đế, giữ đất Chu Diên, lúc đầu cùng với Đào Lang nhân thời mà xưng vương, đến sau với Hậu Lý chia nước mà cùng trị.",
+      "char_len": 149,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "May được móng rồng điềm tốt, phá tan được quân nhà Lương.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng rồi thành Loa đất đắp chưa khô, biển Nha quân liền chết đuối, tai hoạ lông ngỗng ấy là lỗi của ai?",
+      "char_len": 104,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hậu Nam Đế nối nghiệp của hai anh, trị nước hơn 4 kỷ.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song bội nghĩa mà diệt Triệu nghe gió mà hàng Tuỳ, đến nỗi bị nhục đưa về bắc triều cũng bởi tự mình làm ra cả.",
+      "char_len": 111,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Than ôi!",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mệnh trời không thường, lòng người khó tin.",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước thì An Dương Vương cậy có điềm móng rùa, sinh lòng trễ biếng mà nước bị diệt, sau thì Triệu Việt Vương cậy có điềm móng rồng, sinh lòng kiêu căng mà nước bị mất.",
+      "char_len": 167,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chuyện điềm lành có ích gì đâu!",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Triệu Vũ Đế sai Trọng Thuỷ giả danh lấy con gái An Dương Vương rồi lấy trộm móng rùa, đánh An Dương Vương để lấy nước, thế thì kế của Triệu Vũ Đế cũng hiểm, nhưng rồi Triệu cũng bị Hán diệt, Hậu [Lý] Nam Đế sai Nhã lang giả danh lấy con gái Triệu Việt Vương, rồi lấy trộm móng rồng, đánh Triệu Việt Vương mà cướp ngôi, thế thì mưu của Hậu Nam Đế cũng sâu, nhưng rồi Lý cũng bị mất với Tuỳ.",
+      "char_len": 389,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ôi! diệt nước của người thì người khác lại diệt nước của mình, đạo trời rõ ràng, đủ làm bài học.",
+      "char_len": 96,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mai Hắc Đế, nổi lên từ Châu Hoan, căm giận chính lệnh tàn ngược của Sở Khách, cất quân tiến đánh, phía nam giữ đất Hải Lĩnh, phía bắc chống lại nhà Đường, có thể gọi là bậc vua hào kiệt.",
+      "char_len": 186,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiếc rằng không tài chống giặc, lòng người ít theo, nên không thể át nổi cái loạn Dương Tư Húc.",
+      "char_len": 95,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phùng Bố Cái là người anh hào ở Đường Lâm ghét sự tàn ngược của Chính Bình, anh em thừa thời quật khởi cứu dân dẹp loạn, ban đức lập công, có thể gọi là bậc vua nhân hậu.",
+      "char_len": 170,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiếc rằng con trai là An không nối giữ được cơ nghiệp, Do Phá Cần lập nên, rồi đầu hàng Triệu Xương; tuy có Đỗ Anh Hàn là bề tôi mưu lược việc nước, cũng không cứu vãn được sự bại vong của họ Phùng.",
+      "char_len": 198,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khúc Tiên Chúa [Thừa Dụ] mấy đời là hào tộc, mạnh sáng chí lược, nhân nhà Đường mất, lòng người yêu mến, suy tôn làm chúa, dựng đô La Thành, dân yên nước trị, công đức truyền mãi, nhưng hưởng tuổi không dài.",
+      "char_len": 207,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khúc Trung Chúa [Hạo] nối cơ nghiệp trước, khoan hoà có phong thái của ông nội, trù hoạch quyết thắng, ngoài ý mọi người, chống mọi các nước Bắc triều, là bậc chúa hiền của nước Việt, định ra hộ tịch và chức quản giáp, chế độ mới lập ít nhiều, nửa chừng thì mất.",
+      "char_len": 262,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đời Hậu Chúa [Thừa Mỹ] nhàm can qua, nặng phú dịch, trăm họ oán trách rồi bị Nam Hán đánh diệt.",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dương Chính Công [Đình Nghệ] nghĩ đất đai của nước Việt ta bị Nam Hán thôn tính đã lâu, thu dùng hào kiệt, cả mấy nghĩa quân, hai lần đánh bại tướng giặc, thu lại dư đồ.",
+      "char_len": 169,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song không có mưu dự phòng tai hoạ, rồi bị con nuôi giết chết.",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngô Tiên Chúa [Quyền] giết được nghịch thần Công Tiễn, phá được giặc mạnh Hoằng Thao, đặt ra cấp bậc các quan văn võ, định chế độ luật lệ y phục, thực là bậc tài giỏi cứu đời.",
+      "char_len": 175,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song ký thác không được người tốt, để lại tai vạ cho con.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dương Tam Kha là bà con ngoại thích, chịu ký thác con côi, song bỏ chúa mà tự lập, khó tránh khỏi tội chết vì cướp khôi giết vua.",
+      "char_len": 129,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngô Hậu Chúa [Xương Văn] thu phục cơ nghiệp của tổ tông, giữ yên nhân dân trong cõi, đủ làm bậc vua nối nghiệp thái bình.",
+      "char_len": 121,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song chính sự nhu nhơ, đánh dẹp nhàm bậy, chuốc hoạ vào thân.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Sách Vương [Xương Ngập] là con đích của Tiên Chúa, trước bị gian thần cướp ngôi mà không biết trị tội, sau lại bức bách Nam Tấn Vương mà không biết nhường công, chuyên quyền làm oai làm phúc, lại mất tình nghĩa anh em.",
+      "char_len": 224,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cả hai người đều là bậc vua tài hèn cả.",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Than ôi!",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ khi có trời đất, tức có cương thường, cha làm cương cho con, vua làm cương cho tôi, muôn đời hẳn không thể rối được.",
+      "char_len": 119,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Như Kiều Công Tiễn kia vốn là con nuôi của Dương Chính Công mà quên ơn nuôi nấng, đem bè đảng giết Chính Công, thế là con giết cha, rốt cũng bị tiên chúa giết chết.",
+      "char_len": 164,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tam Kha là bề tôi cũ của Ngô Xương Ngập mà trái lời ký thác, đuổi vua đi mà tự lập, thế là tôi phản vua, rồi lại bị Hậu Chúa giáng truất.",
+      "char_len": 137,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn loạn tặc, lúc còn sống thì không thể dung trong trời đất, sau khi chết thì khó tránh khỏi phép [khen chê] của Kinh Xuân Thu.",
+      "char_len": 128,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho nên sử thần soạn sách Thông Giám để ý sâu vào chỗ ấy.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Ngô đã mất, Mười hai sứ quân thừa thời nổi dậy như ong: Ngô Nhật Khánh giữ Đường Lâm, Lý Lãng công giữ Siêu Loại, Kiểu Thuận giữ Hồi Hồ, Ngô Nam Đế giữ Dạ Trạch, Nguyễn Siêu giữ Phù Liệt, Phạm Phòng Át giữ Đằng Châu, Trần minh Công giữ Trường Xuân, Ngô Xương Xí giữ Bình Kiều, Kiều Công Hãn giữ Phong Châu, Nguyễn Thái Bình giữ Tam Đới, Đỗ Cảnh Thạc giữ Đỗ Động, Nguyễn Thủ Tiệp giữ Tiên Du.",
+      "char_len": 394,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mỗi người giữ lấy đất riêng, không thể thông nhiếp nhau được.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế đạo đến bấy giờ, phong tục kiêu bạc quá lắm rồi.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sao thế?",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mười hai sứ quân đều là tôi cũ của Ngô Vương, khi Hậu chúa thân đi đánh hai thôn đem quân đến đánh báo thù để rửa nhục cho Hậu chúa mới là phải, lại phải lo lập ra nối ngôi để nối lại thống hệ của Tiên chúa mới là phải.",
+      "char_len": 219,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế mà vua bị hại, bề tôi đều dửng dưng, tự xưng hùng trường với nhau, tiếm nguỵ rối ren, không chỉ có tội với đương thời, lại còn để tiếng chê cười cho đời sau nữa.",
+      "char_len": 165,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rốt cuộc bị Đinh Tiên Hoàng bình định là đáng lắm.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho nên sử thần tách từ Mười hai sứ quân về trước chép làm Ngoại Kỷ để phân biệt phần trong phần ngoài, từ Đinh Tiên Hoàng về sau, chép làm chính thống để tỏ rõ phận vua tôi.",
+      "char_len": 174,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cơ vi thế đạo lên xuống, xem có thể thấy được.",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Tiên Hoàng nhân khi nhà Ngô loạn lạc mất nước, dẹp được Mười hai sứ quân, trời cho người theo, nhất thông bờ cõi, dùng bọn Đinh Điền, Nguyễn Bặc, Lưu Cơ, Trinh Tú làm người phù tá, sáng chế chiều nghi, định lập quân đội, vua chính thống của nước Việt ta thực bắt đầu từ đấy.",
+      "char_len": 279,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kể về mặt dẹp giặc phá định, thì công to lắm; nhưng tông miếuchưa dựng, nhà học chưa xây, đặt vạc, nuôi hổ để làm đồ dùng hình ngục, biếu tê dâng voi, chỉ vất vả về cống dâng; lễ nhạc hình chính không sửa sang, giữ cửa canh đêm không cẩn thận; rốt cùng chính mình bị giết, nước bị nguy, vạ lây đến con, đó là không có mưu phòng giữ từ lúc việc còn bé nhỏ, ngăn ngừa từ khi việc mới chớm ra.",
+      "char_len": 390,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiếu đế tuổi còn thơ ấu nối giữ cơ nghiệp khó khăn, nước nhà nhiều nạn, xã tắc lâm nguy, lại thêm giặc Chiêm quấy nhiễu phía nam, quân Tống xâm lăng phía bắc, quyền thần nắm việc nước, người trong nước lìa lòng, [kỷ] nhà Đinh hết chép, là vì không có sách lược để giữ nước trị dân vậy.",
+      "char_len": 286,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Đinh dấy lên, tuy do số trời, nhưng đến lúc suy tàn là do tam cương không chính.",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiên Hoàng bỏ con đích lập con nhỏ, mà ân tình cha con trái lìa; lập năm hàng hậu ngang nhau mà tình nghĩa vợ chồng rối loạn, yêu dùng Đỗ Thích để thành hoạ cướp ngôi giết vua, mà đạo vua tôi không còn.",
+      "char_len": 202,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế thì họ Đinh dấy lên do ở Tiên Hoàng mà họ Đinh mất đi cũng là do Tiên Hoàng, không phải là mệnh trời không giúp, chính là vì mưu của người không ra gì.",
+      "char_len": 155,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lê Đại Hành cầm quyền [tướng quân] mười đạo, giữ chức nhiếp chính, vua bé nước nguỵ, nhân thời chịu mệnh, giết vua Chiêm Thành để rửa cái nhục sứ thần bị bắt, phá quân Triệu Tống làm nhụt cái mưu tất thắng của chúng.",
+      "char_len": 216,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dùng bọn Hồng Hiến, Cự Lạng, Từ Mục, Tử An để làm tả hữu.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cày ruộng tịch điền ở Long Đội, mời người xử sĩ ở Tượng Sơn, kén dùng hiền tài, dựng mở trường học, có mưu lược to lớn của bậc đế vương.",
+      "char_len": 136,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 100,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng làm lắm việc thổ mộc, lấy vàng ngọc trang sức cung lầu, gây nhiều việc can qua, coi nhân dân không khác cỏ rác, dẫu muốn không suy, có thể được không?",
+      "char_len": 156,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 101,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trung tông vâng di chiếu của Đại Hành, vào nối ngôi vua, tha tội tranh cướp ngôi vua cho em cùng mẹ, nhưng chính lệnh quá nhu nhược.",
+      "char_len": 132,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 102,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngoạ Triều không đáng ngôi vua, giết anh, ngược dân, dùng hình bằng lửa đốt dao cưa, làm ngục ở ngọn cây chuồng nước, mê đắm nữ sắc, thương tổn sinh linh, dẫu muốn không mất, có thể được không?",
+      "char_len": 193,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 103,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Là bởi Đại Hành dấy lên tuy là do lòng dân chúng, kịp đến khi mất cũng do tam cương không chính.",
+      "char_len": 96,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 104,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại Hành phế con Đinh Hoàng, giáng làm VệVương, thế là không có nghĩa vua tôi, sinh được chín con trai mà không sớm lập thái tử, thế là không có ân cha con.",
+      "char_len": 156,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 105,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lập đến năm hoàng hậu mà lại gian dâm với bề trên là Đinh Hậu, thế là không có đạo vợ chồng; chỉ biết có lòng dục mà không biết tình nghĩa, chỉ biết có mình mà không biết có con, thích giết chết mà không thích làm sống, thích hình phạt mà không thích ân đức, mình chết thì nước cũng bị diệt theo, là do chứa chấp điều bất nhân vậy.",
+      "char_len": 331,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 106,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lý Thái Tổ nhân Ngoạ Triều thất đức, hiệp điềm tốt sét đánh thành chữ, ứng mệnh trời, thuận lòng người, thừa thời mở vận; có đại độ khoan nhân, có quy mô xa rộng, dời đô định vạc, kính trời yêu dân, tô ruộng có lệnh tha, phú dịch có mức độ.",
+      "char_len": 240,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 107,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bắc Nam thông hiếu, thiên hạ bình yên.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 108,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song thánh học chẳng nghe, nho phong chưa thịnh, tăng ni chiếm nửa dân gian, chùa chiền dựng đầy thiên hạ, không phải là đạo sáng nghiệp truyền dòng vậy.",
+      "char_len": 153,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 109,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái Tông trí dũng gồm hai, đánh đâu được đấy; có đức hiếu hữu, học tập lễ nhạc, dẹp giặc, bình man, cày tịch điền, khuyến việc nông, thân oan có chuông, hình chế có luật, là một bậc vua giỏi giữ nền nếp vậy.",
+      "char_len": 208,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 110,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song say thơ kệ đạo Phật ở chùa Tiên Du, mê điệu hát Tây Thiên [của nước Chiêm Thành], không phải là đạo nuôi dân trị nước.",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 111,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thánh Tông thương dân, trọng nông, vỗ người xa, yêu người gần, đặt khoa bác học, trọng lệnh dưỡng liêm, đặt quan bí các, làm đường Minh Luân, sửa sang việc văn, chuẩn bị việc võ, trong nước đều yên tĩnh, là bậc vua hiền nối đức trước vậy.",
+      "char_len": 238,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 112,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Songnhọc sức dân để xây tháp Báo Thiên, phí của dân để dựng cung Dâm Đàn, đó là chỗ kém.",
+      "char_len": 88,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 113,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhân Tông tính trời nhân hiếu, có tiếng đức tốt, trọng kén chọn danh thần, đặt khoa thi tiến sĩ, có quan hầu kinh diên, xuống chiếu mở đường nói, cầu người hiền, nghe lời can, nhẹ thuế khoá, ít phu dịch, cho nên thân được hưởng thái bình, dân trở nên giàu thịnh, đáng gọi là bậc vua giỏi nối đời thái bình vậy.",
+      "char_len": 310,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 114,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song Lãm Sơn mở tiệc để mẫu hậu dạo chơi; Quy Điền đúc chuông cho bọn tăng ni lừa phỉnh, đó là chỗ kém.",
+      "char_len": 103,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 115,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần Tông sửa sang chính sự, nhậm dụng hiềm năng, đặt khoa Hoành từ, định lệnh binh nông, kể về chính trị thế là siêng năng.",
+      "char_len": 124,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 116,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song quá thích điềm lành, sùng thượng đạo Phật, thắng giặc cũng quy công cho Phật, dâng hươu cũng cho lạm tước quan.",
+      "char_len": 116,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 117,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sao mà ngu thế?",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 118,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Anh Tông đặt ra trường giảng võ để nghiêm võ bị, làm miếu Khổng Tử để chấn văn phong.",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 119,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cày ruộng tịch điền, lập dàn Nam Giao, kể mặt chính trị cũng hiểu rõ đấy.",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 120,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song không phân biệt được kẻ gian tà, không công minh trong việc thưởng phạt, yêu dùng kẻ gian thần mà gây ra thói tệ đoán mò.",
+      "char_len": 126,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 121,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tin dùng đạo Phật, đạo Lão mà đặt khoa tăng đạo, sao mà u ám thế?",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 122,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cao Tông buổi đầu chuyên dùng các hiền thần là Tô Hiến Thành, Lý Kính Tu cùng lo việc chính trị, chẩn bần có lệnh, cầu hiền có chiếu, cho nên từ năm Thiên Tư Gia Thuỵ về trước, chính sự còn khả quan.",
+      "char_len": 199,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 123,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến năm Thiên Gia Bảo Hựu về sau, thổ mộc tủa dày như lông nhím, giặc cướp nổi như đàn ong, mà triệu chứng mất nước đã manh nha từ đấy.",
+      "char_len": 135,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 124,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Huệ Tông say đắm hoang dâm, giao chính sự cho quyền thần Tô Trung Tự, Trần Tự Khánh, vua yếu tôi mạnh, trời oán người giận, chính lệnh bạo ngược, hình phạt phiền hà, dân nghèo, giặc nổi, mà cái điềm mất nước đã quyết định từ đấy.",
+      "char_len": 229,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 125,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hơn nữa Chiêu Hoàng vua nữ, gánh vác không kham, họ Trần nhân đó mà dời ngôi nhà Lý, đáng tiếc biết bao!",
+      "char_len": 104,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 126,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hoặc lại bàn rằng: Triều lý trải 8 đời vua, ngôi truyền hơn 200 năm, bậc đáng khen là Thái Tổ có độ lượng đế vương, Thái Tông có tư chất trí dũng, Thánh Tông có lòng yêu nước thương dân, Nhân Tông có đức ban ơn dân.",
+      "char_len": 215,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 127,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song Thái Tổ lập hoàng hậu ba ngôi, tình vấn vít yêu, mà đạo nhà không chính.",
+      "char_len": 77,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 128,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái Tông làm ra núi năm ngọn, đương tang lại vui, mà đạo hiếu đã vơi.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 129,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thánh Tông theo theo vết của Thái Tổ mà lập hoàng hậu quá định chế.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 130,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhân Tông quá nghe theo lời của mẹ đẻ mà giam chết mẹ đích, còn như cấm các quan gả con gái lấy chồng, thì Thần Tông say đắm nữ sắc quá lắm.",
+      "char_len": 140,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 131,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Yêu nuôi kẻ bề tôi dâm loạn thì Anh Tông thật quá nuông chiều tiểu nhân.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 132,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cao tông lấy hoang dâm làm thích, Huệ Tông lấy tửu sắc làm vui.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 133,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đạo tu tề trị bình của đế vương có như thế chăng?",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 134,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bề tôi trong triều thì có Lý Đạo Thành được ký thác vua côi, Tô Hiến Thành được giữ chức phụ chính, cũng phảng phất như trung ái của Y Doãn, Chu Công, cố nhiên đáng khen.",
+      "char_len": 170,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 135,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn những bậc như Đào Cam Mộc, Đào Thạc Phụ, Lương Nhậm Văn, Đào Xử Trung, Lý Đạo Kỷ, Liêu Gia Trinh, Kim Anh Kiệt, Tào Lương Hàn, Dương Cảnh Thông, Nguỵ Trọng Hoằng, Lưu Vũ Nễ, Lý Công Bình, Hoàng Nghĩa Hiền, Lý Kính Tu, không biết can vua để nêu tục tốt, cho nên chính trị không được bằng đời cổ là phải.",
+      "char_len": 306,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 136,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến như Đỗ Anh Vũ kiêu dâm, Đàm Dĩ Mông ngang ngược, có thể làm gì.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 137,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trần Thái Tông ứng mệnh trời trao cho, nhận Chiêu Hoàng nhường ngôi, có đức nhân hậu, có tính giản dị chắc chắn, đánh giặc yên dân, mở khoa thi lấy người giỏi.",
+      "char_len": 159,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 138,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tể tướng thì chọn người tôn thất hiền năng, triều điển thì định ra lễ nghi hình luật, chế độ nhà Trần do đấy hưng thịnh.",
+      "char_len": 120,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 139,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song chốn buồng the kém đức, theo thói dâm bôn của Đường Thái Tông.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 140,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thánh Tông có lòng nhân thứ, có đức hiếu đễ, yêu người thân, hoà trong họ, tôn người hiền, trọng đạo đức, hầu kinh diên thì chọn người hiền lương, giúp thái tử kén người đức hạnh, cơ nghiệp nhà Trần, do đấy cững bền.",
+      "char_len": 216,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 141,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song đạo Phật đắm lòng, cùng một tệ tập như Lương Vũ Đế.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 142,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhân Tông được tinh anh của thánh hiền, có tướng mạo của thần tiên, thể chất hồn hậu hoàn toàn, nhân từ hoà nhã giản dị.",
+      "char_len": 120,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 143,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xuống chiếu khẩn cấp người nghèo mà lòng dân cố kết; chọn tướng chống cự nhung địch mà giặc Nguyên dẹp yên; sự nghiệp trùng hưng rực rỡ thiên cổ, đủ làm một bậc vua hiền của nhà Trần.",
+      "char_len": 183,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 144,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song vui lòng kinh Phật mà dựng am Thiên Kiện, cấp nuôi tăng ni mà đúc vạc Phổ Minh, không phải là trị đạo của đế vương.",
+      "char_len": 120,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 145,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Anh Tông định cấp bậc triều ban của văn võ, đặt quy thức khoa cử của sĩ nhân; khi đại hạn thì soát ngục tha tù, năm đói to thì cho vay phát chẩn; trị đạo lấy nuôi dân làm kíp, chính sự lấy phong hiến làm đầu; văn vật chế độ một phen đổi mới, cũng đủ làm bậc vua giỏi của nhà Trần.",
+      "char_len": 280,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 146,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song theo bọn sa môn ở núi Yên Tử, làm nhọc sức dân xây gác Anh Vân, không phải là độ lượng của đế vương.",
+      "char_len": 105,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 147,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Minh tông tính thời khiêm hoà, nhận Anh Tông nhường ngôi, để tâm vào thú hàn mặc, phóng bút trong tập Thuỷ Vân, có thơ khuyên người hiền, có bài răn uống rượu, dường như cũng đáng khen.",
+      "char_len": 185,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 148,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song quan chế phiền nhũng, hình phạt nhiều oan, nhẹ dạ tin mưu gian của Khắc Chung đến nỗi Quốc Chẩn phải chết.",
+      "char_len": 111,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 149,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Há chẳng phải vết xấu của người thông minh ư?",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 150,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hiến Tông tư trời anh tuệ vận nối thái bình, soạn ngự thư có tập, dạy hoàng tử có thơ, định lệnh học sĩ theo chầu, đặt quan trước tác điển nhã, đắp đê đá để phòng nước lụt tràn, lập kho thóc để chẩn dân phiêu tán, cũng đáng khen vậy.",
+      "char_len": 233,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 151,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song rong chơi núi Cam Lộ, chăm chút Phật Quỳnh Lâm, hàng ngày cờ bạc ham vui, luôn năm tai dị mà không biết, há chẳng phải là luỵ cho người nhân minh ư?",
+      "char_len": 153,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 152,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dụ Tông tính rất thông mẫn, học vấn cao minh, sửa sang văn vũ, tứ di phục chầu.",
+      "char_len": 79,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 153,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vào thời Thiệu Phong, Đại Trị, chính sự đều được ban hành, dường như có phần khả thủ.",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 154,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song về sau tin dùng Trâu Canh làm điều loạn luân, mở sòng đánh bạc, hoang chơi vô độ, đói kém xảy luôn, cơ nghiệp nhà Trần từ đấy suy dần.",
+      "char_len": 139,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 155,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nghệ Tông dẹp yên nạn trong, khôi phục ngôi cũ, có lòng thực kính trời yêu dân có quy mô giữ nước mưu trị, thi lấy người giỏi ở núi Tiên Du, làm tập Dư Hạ ở cung Bảo Hoà định chế độ lễ nghi trong triều, bỏ mệnh lệnh cắt lấy đất bãi, quy mô công liệt rực rỡ đất trời.",
+      "char_len": 266,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 156,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song đức cung kiệm có thừa mà tài cương đoán không đủ.",
+      "char_len": 54,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 157,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngoài thì giặc Chiêm lấn bức Kinh kỳ, trong thì nghịch Hồ dòm ngó ngôi báu, cơ nghiệp nhà Trần do đấy mà mất.",
+      "char_len": 109,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 158,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Duệ Tông mới được nhường ngôi, lưu tâm lo trị, chọn tướng rèn quân, mở khoa thủ sĩ, soạn bài để trâm, làm sách hoàng huấn, dường như cũng khá chịu làm.",
+      "char_len": 151,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 159,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song tin dùng ngoại thích, khởi mối cho gian thần tiếm ngôi, gạt lời sớ nói thẳng của Lê Tích, nghe lời tâu gian trá của Tử Bình, thân đi đánh Chiêm Thành, khinh suất vào động Ỷ Mang, liều quân chuốc vạ, đến nỗi bỏ mình.",
+      "char_len": 220,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 160,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giản Hoàng lại càng non trẻ, giữ đức không thường, đem của báu đem chôn giấu ở núi Thiên Kiện, ban cờ kiếm hậu tứ cho Quý Ly chống giặc không mưu mô, uy lệnh không chấn tác, rốt cuộc kẻ mặc áo bồ hoàng đắc chí mà thân bị cầm tù ở chùa Tư Phúc.",
+      "char_len": 243,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 161,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuận Tông theo lệnh của quyền thần, ngồi giữ ngôi không, công việc ở Kim Âu chưa xong, yến tiệc ở Thạch Thành đương nồng mà các công hầu bị giết.",
+      "char_len": 146,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 162,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Núi Chí Linh [Trần Nguyên Đán] về ở ẩn, khiến cho tên Mỏ đỏ hoành hành, sau rốt bức hại vua ở Ngọc Thanh quán.",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 163,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiếu Đế đương tuổi ấu thơ, quyền phế lập đều do ở miệng Hồ Quý Ly, ngôi nhà Trần phải mất.",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 164,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hoặc lại bàn rằng: nhà Trần cả thảy 12 đời vua, hưởng nước hơn 170 năm.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 165,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các vua đáng khen thì Thái Tông có lượng đế vương; Thánh Tông có đức nhân hậu; Nhân Tông có công trùng hưng; Anh Tông có lòng đại hiếu; Minh Tông có thể chế văn trị, Nghệ Tông có công khôi phục.",
+      "char_len": 194,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 166,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song Huệ Tông [Nhà Lý] bị giết chẳng còn đạo vua tôi, người nhân không ai làm thế; lấy Linh Từ làm vợ là trái đạo vợ chồng, người có nghĩa không ai làm thế; đường đường một vị thiên tử mà làm thiền sư Trúc Lâm, người trí không ai làm thế; đoan trang con gái nhà vua mà gả cho Chiêm Thành làm vợ, người có lễ không ai làm thế.",
+      "char_len": 325,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 167,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tự mình đi đón vợ cho con, thế là nhân luân rối loạn; yêu nhiều con gái kẻ phường hát, thế là tai học nảy mầm.",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 168,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rong chơi vườn ao hậu cung, thế là tâm trí đã hoang đãng; yêu chuộng kẻ quyền thần ngoại thích, thế là chính trị đã ruỗng mọt; đạo tu tề trị bình của đế vương hẳn có như thế ru!",
+      "char_len": 177,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 169,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bề tôi ở triều thì có Nhật Duật lập công ở của Hàm Tử, Quốc Tuấn thắng trận ở sông Bạch Đằng, cũng suýt soát với tiếng tốt của Quách Phần Dương, Khấu Lai Công cố nhiên đáng khen.",
+      "char_len": 178,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 170,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến những người hiền như Trần Quang Khải, Phùng Tá Chu, Trần Nguyên Đán, Phạm Ngũ Lão, Đoàn Nhữ Hài, Trương Hán Siêu, Đinh Củng Viên, Phạm Sư Mạnh, Nguyễn Trung Ngạn, Lê Bá Quát, mà vua đương thời hoặc có khi không dùng, cho nên chính trị không bằng thời cổ là phải.",
+      "char_len": 266,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 171,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngoài ra như Trần Khắc Chung gian tà, Trần Khánh Dư tham bỉ thì có kể làm gì.",
+      "char_len": 77,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 172,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại để nhà Lý, nhà Trần mất nước, tuy do ở cương thường rối loạn, nhưng cũng là bởi ở mê hoặc dị đoan; phát tiền kho để làm tượng Phật, xuất đồng kho để đúc chuông lớn, đem giấy kho để viết kinh Phật.",
+      "char_len": 200,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 173,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Lý thờ Phật rất kính, thế mà con cháu nhà Lý bị giết ở tay hung hiểm của Trần Thủ Độ mà Phật chẳng cứu nổi.",
+      "char_len": 111,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 174,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Là thiên tử mà làm đại sĩ, là phi tần mà làm khưu ni, là cương chúa mà làm tăng chúng, nhà Trần thờ Phật hết lòng, thế mà tôn thất nhà Trần bị giết ở tay gian trá của Hồ Quý Ly, Phật cũng chẳng độ lượng được.",
+      "char_len": 208,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 175,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế thì việc thờ Phật có ích gì không?",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 176,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn như Hồ Quý Ly dựa thế thân thích ở hậu cung mà chứa chất tội ác gian thần, thả sức ngược hại dân, lừa dối vua để cướp ngôi báu, tội đầy oán chất, trong nước lìa lòng, người Minh vào cướp, thân tù nước mất, chết làm ma đất khách, rốt cục để thiên hạ cười chê.",
+      "char_len": 262,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 177,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hồ Hán Thương nối ngôi thoán đoạt, bạo chính hại dân.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 178,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người Minh xâm lăng, cõi bờ thất thủ, xã tắc tan hoang; lưới trời lồng lộng, thưa mà không lọt.",
+      "char_len": 95,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 179,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Than ôi!",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 180,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lễ không gì lớn bằng phận, phận không gì lớn bằng danh, danh phận là bờ đê của nước, không thể không cẩn thận.",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 181,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Danh phận chính thì cương thường mới lập.",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 182,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Long Đĩnh là em mà giết anh để cướp nước, ấy là loạn tặc quá lắm mà sử thần vẫn chép là hoàng đế thì danh không chính.",
+      "char_len": 118,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 183,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly là bề tôi giết vua để cướp ngôi, ấy là kẻ gian thần tột mực mà sử thần chép là Tiên Chúa thì phận không minh.",
+      "char_len": 116,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 184,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu theo phép của kinh Xuân Thu định công luận khen chê, cố nhiên phải tước danh xằng của Ngoạ Triều để trị kẻ nghịch tặc; phải bỏ hiệu tiếm của Quý Ly để đánh kẻ gian thần, có thế thì mới chính danh phận cho đương thời, giữ cương thường cho vạn thế, mà sự sai lầm của sử thần mới rửa hết được.",
+      "char_len": 294,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 185,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn như bề tôi chung nghĩa của nhà Trần như các hiền thần Chu Cư Kính, Trần Bình Trọng, Nguyễn Hàn, Trần Tích, Nguyễn Nhuệ, Đào Kiên, Trần Thực, Lê Thống, Trần Thiệu, Phạm Huyền Linh, Lê Á Phu, Nguyễn Quyết, Nguyễn Văn Nghê, Nguyễn Kha, Lê Cần, Lưu Thường, Nguyễn Hãng, Hà Đức Lân, Trần Khát Chân, Lương Nguyên Bưu thì chính khí vẫn còn, tiếng thơm không mất và tiếng khen tiết nghĩa của từng người không thể nhất nhất kể ra hết được.",
+      "char_len": 434,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 186,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vì nhà Trần mà lo báo thù, tấm lòng của Bùi Bá Kỳ cũng như Bao Tư, Dự Nhượng; vì nhà Trần mà xin lập con cháu, tấm lòng của Lê Cảnh Tuân cũng như Cửu Phạm, Nhân Kiệt.",
+      "char_len": 166,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 187,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thư Vạn Ngôn, lòng trung thấu mặt trời, mặt trăng, chẳng phải là do sức mạnh của văn chương sao?",
+      "char_len": 96,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 188,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sớ \"Thất Trảm\", nghĩa khí động quỷ thần, chẳng phải là công của đạo Nho ta sao?",
+      "char_len": 79,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 189,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiếc rằng vua bấy giờ mờ tối, không biết nghe theo, để đến nỗi chìm đắm, không đủ lấy làm lạ.",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 190,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kịp đến Giản Định Đế thời Hậu Trần, lên ngôi trong lúc siêu giạt, có bọn Đặng Tất, Cảnh Chân mưu giúp đỡ, hăng nổi nghĩa binh đi đánh giặc Minh, trận đánh Bồ Cô cơ hồ khôi phục nhà Trần, đáng gọi là quân nhân nghĩa vậy.",
+      "char_len": 219,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 191,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sao lại nhẹ dạ nghe lời gièm pha, vột giết tướng giỏi mà mau chuốc bại vong.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 192,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trùng Quang Đế lên ngôi trong lúc ly loạn, có bọn Đặng Dung, Nguyễn Suý giúp sức cùng mưu tính khôi phục nghiệp đế.",
+      "char_len": 115,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 193,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trận thắng ở Thái Già, tiếng quân lừng lẫy, đáng gọi là việc phục thù.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 194,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sao lại trong tướng suý bất hoà, bỏ mất cơ hội, đến nỗi mất nước?",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 195,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Than ôi!",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 196,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đặng Tất, Cảnh Chân vì lời gièm mà bị giết mà người Minh vào cướp, cũng như Đàn Đạo Tế bị giết mà quân Nguỵ xâm lăng; Nhạc Vũ Mục bị giết mà quân Kim vào cướp.",
+      "char_len": 159,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 197,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn xiển nịnh làm sụp đổ nước nhà, trước sau cùng một lối, người làm vua trong việc dùng người bỏ người không thể không cẩn thận.",
+      "char_len": 129,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 198,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhuận Hồ đã bị bắt, Hậu Trần cũng mất theo, đất nước bị xé nát hơn buổi cuối nhà Chu.",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 199,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quan lại pháp lệnh tàn khốc, hình phạt nặng nề, còn thảm hơn khi nhà Tần sắp mất.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 200,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đấy người Minh thả sức bạo ngược, sinh dân lầm than, chưa có lúc nào hơn lúc ấy.",
+      "char_len": 83,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 201,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "May mà đạo trời muốn trở lại, lòng dân thuận theo.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 202,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kính nghĩ: Quốc triều Thái Tổ Cao Hoàng Đế tư chất trí dũng như Thành Thang nhà Ân, dấy quân nhân nghĩa như Vũ Vương nhà Chu, thu dùng hào kiệt, quét sạch khí tà, tuy tướng Minh dữ tợn như bọn Liễu Thăng, Lương Minh, đều thua trận xé thây, giảo quyệt như lũ Thôi Tụ, Hoàng Phúc, cùng kế cũng chịu trói.",
+      "char_len": 302,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 203,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Loạn lạc hơn hai chục năm, một sớm dẹp yên, non sông nhờ đấy đổi mới, đất nước nhờ đấy bình yên, là bởi Thái Tổ Cao Hoàng Đế trí dũng khoan nhân, vua tôi hợp lòng cùng đức mà được như vậy.",
+      "char_len": 188,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 204,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hãy xem Thái Tổ thần vũ không giết người, ấy là lòng của trời đất; tơ hào không phạm của dân, ấy là lượng của trời đất; thu nuôi lưu dân các lộ, ấy là lòng nhân của trời đất.",
+      "char_len": 174,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 205,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tha về mười vạn hàng binh, ấy là đức của trời đất.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 206,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có lệnh tiến cử người hiền, ấy là Thành Thang chọn người hiền không hạn phương nào; có chiếu dụ bảo kẻ hàng, tức như Thành Thang lấy khoan nhân thay cho bạo ngược.",
+      "char_len": 163,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 207,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Binh nông có phép tức như tám việc chính sự của Vũ Vương lấy nghề nông làm chính; chăn dân có lệ, ấy là Vũ Vương vỗ yên bốn phương.",
+      "char_len": 131,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 208,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dụ quân chính mười điều, giảng giải nghĩa vua tôi, giáo hoá ban sáu điều, tỏ rõ luân thường phụ tử.",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 209,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thận trọng hình phạt là cẩn thủ chữ tín của hiệu lệnh, kết hiếu nước Minh là gìn giữ lễ bang giao với láng giềng.",
+      "char_len": 113,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 210,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn như dựng Thái Miếu để thờ tiên tổ, lập học hiệu để làm sáng nhân luân.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 211,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bình Ngô Đại Cáo không câu nào không là lời nhân nghĩa, trung tín; Lam Sơn Thực Lục không chỗ nào không là đạo tu tề trị bình.",
+      "char_len": 126,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 212,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bình định được trời đất của Đại Việt, đặt vững được xã tắc của Hoàng triều, các đời Triệu, Đinh, Lý, Trần làm sao sánh kịp.",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 213,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế mới biết đế vương là nghiệp lớn, cương thường là đạo chính.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 214,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cương thường lập thì nghiệp lớn của đế vương mới thành, nhân nghĩa tỏ thì ngôi báu của thiên hạ mới định.",
+      "char_len": 105,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 215,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Thang, vua Vũ, suy lòng nhân nghĩa, rạng danh quân nhân nghĩa.",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 216,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy được thiên hạn do chính nghĩa, giữ được thiên hạ do đức nhân, cho nên đạt đến sự hữu đạo lâu dài.",
+      "char_len": 101,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 217,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kính nghĩ: Thái Tổ Cao Hoàng Đế, lấy thiên hạ ở giặc Minh cường bạo, ấy là được thiên hạ rất chính đáng, giữ thiên hạ dùng nhân, ắt là càng phải duy trì thiên hạ bằng nghĩa, lấy nhân để cố kết, lấy trí để xét soi, lấy tín để khuôn phép; đạo tu tề trị bình có thể sánh cao với Đường Ngu, Tam Đại; để cho cơ nghiệp được lâu dài.",
+      "char_len": 326,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 218,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cơ nghiệp đến ức vạn năm cố nhiên không phải một ngày mà có thể tích luỹ được.",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 219,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngày nay, Hoàng thượng bệ hạ khôi phục cơ đồ to lớn của Thái Tổ Cao Hoàng Đế, nối phép hay của Thái Tổ Cao Hoàng Đế, đặc sai thần làm bài tổng luận cho sách Việt Giám Thông Khảo là có ý nâng cao đạo cương thường của trời đất, làm rõ gốc trị loạn của đế vương, cùng là việc thuật lại việc sáng nghiệp khó nhọc của Thái Tổ Cao Hoàng Đế, để thiên hạ đời sau xem đọc mà không quên.",
+      "char_len": 377,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 220,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cúi xin Hoàng đế bệ hạ khi rảnh rang sau muôn việc, giảng giải cho rõ đạo trị nước; đọc các việc của Triệu, Đinh, Lý, Trần thì biết được mệnh trời, lòng người mất hay còn, hiểu rõ quốc thống cơ đồ hưng hay phế, phân biệt quân tử, tiểu nhân tiêu hay trưởng, xét rõ khí số phong tục thịnh hay suy; do đó mà chính sự của các triều đại hay dở thế nào có thể biết rõ được.",
+      "char_len": 367,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 221,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đọc sự tích sáng nghiệp của Thái Tổ Cao Hoàng Đế bản triều thì nghĩ đến sự nếm mật nằm gai xiết bao lo nghĩ; nhớ đến công gội mưa chải gió lắm nỗi gian truân, xét mưu kế hay nhất để lập trị giữ nước, khôi phục ý đồ lâu dài để trị nước nuôi dân, quy mô xa rộng của thánh triều có thể thấy rõ được.",
+      "char_len": 296,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 222,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đó thì thánh học càng thêm cao sáng, cõi thánh càng thêm sâu xa, đạo trị càng thêm tôn thịnh, để vì trời đất mà lập đạo tâm, vì cương thường mà định hạn, vì sinh dân mà đặt vận mệnh, mở nền thái bình cho ức vạn đời, để cho thế nước vững như Thái Sơn, bàn thạch, dắt sinh dân lên chiếu đệm ấm êm, thì cơ đồ sự nghiệp to lớn của đế vương cùng với trời đất dài lâu mãi mãi.",
+      "char_len": 373,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 223,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm Giáp Tuất niên hiệu Hồng Thuận thứ 6, tháng trọng thu.",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 224,
+      "doc_id": "dvsktt_106_khao_tong_luan",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tứ Giáp Thìn khoa tiến sĩ, đặc tiến Kim tử Vinh lộc đại phu, Thiếu bảo, Lễ bộ thượng thư Đông các đại học sĩ kiêm Quốc tử giám tế tửu, tri Kinh diên sự, Đôn Thư bá, Trụ quốc, thần Lê Tung kính cẩn vâng theo sắc chỉ mà soạn.",
+      "char_len": 223,
+      "parent_segment_id": "dvsktt_106_khao_tong_luan_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    }
+  ]
+}

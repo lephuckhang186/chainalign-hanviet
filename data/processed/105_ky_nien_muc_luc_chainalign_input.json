@@ -1,0 +1,3182 @@
+{
+  "doc_id": "dvsktt_105_ky_nien_muc_luc",
+  "N_source_sentences": 121,
+  "M_target_sentences": 196,
+  "total_src_chars": 962,
+  "total_tgt_chars": 9247,
+  "corpus_char_ratio_r": 0.104,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "外紀",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000001",
+      "prov_raw_locator": "seg:1([1a*02*01])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之一",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000002",
+      "prov_raw_locator": "seg:2([1a*03*02])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "鴻庞氏紀起壬戌至癸卯年凣二千六百二十二年",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000003",
+      "prov_raw_locator": "seg:3([1a*04*01])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "涇陽王",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000004",
+      "prov_raw_locator": "seg:4([1a*05*01])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "貉龍君",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000005",
+      "prov_raw_locator": "seg:5([1a*06*01])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "䧺王凣十八世皆号䧺王",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000006",
+      "prov_raw_locator": "seg:6([1a*07*01])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後王",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000007",
+      "prov_raw_locator": "seg:7([1a*08*01])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "安陽王",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000008",
+      "prov_raw_locator": "seg:8([1b*01*01])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之二",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000009",
+      "prov_raw_locator": "seg:9([1b*02*02])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "趙氏紀起甲午至庚午凣九十七年",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000010",
+      "prov_raw_locator": "seg:10([1b*02*01])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "武帝在位七十一年",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000011",
+      "prov_raw_locator": "seg:11([1b*04*01])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "文王在位十二年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000012",
+      "prov_raw_locator": "seg:12([1b*05*01])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明王在位十二年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000013",
+      "prov_raw_locator": "seg:13([1b*06*01])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "属西漢紀起辛未至己亥凣一百四十九年",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000014",
+      "prov_raw_locator": "seg:14([2a*01*01])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "徵女王紀起庚子至壬寅凣三年",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000015",
+      "prov_raw_locator": "seg:15([2a*02*01])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "徵王在位三年",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000016",
+      "prov_raw_locator": "seg:16([2a*03*01])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "属東漢紀起癸卯至丙寅凣一百四十",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000017",
+      "prov_raw_locator": "seg:17([2a*04*01])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "前李南帝在位七年紀元者一",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000018",
+      "prov_raw_locator": "seg:18([2b*01*01])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天德凣七",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000019",
+      "prov_raw_locator": "seg:19([2b*02*01])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "趙越王紀起戊辰至庚寅凣二十三年",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000020",
+      "prov_raw_locator": "seg:20([2b*03*01])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "附桃郎王",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000021",
+      "prov_raw_locator": "seg:21([2b*03*16])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "趙越王在位二十三年",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000022",
+      "prov_raw_locator": "seg:22([2b*04*01])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "曲節度父子共十四年",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000023",
+      "prov_raw_locator": "seg:23([3a*01*01])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "楊正公在位八年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000024",
+      "prov_raw_locator": "seg:24([3a*02*01])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳氏紀起己亥至丁卯凣二十九年",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000025",
+      "prov_raw_locator": "seg:25([3a*03*01])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "前吳王在位六年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000026",
+      "prov_raw_locator": "seg:26([3a*04*01])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "楊三哥簒位六年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000027",
+      "prov_raw_locator": "seg:27([3a*04*08])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先皇在位十二年紀元者一",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000028",
+      "prov_raw_locator": "seg:28([3b*01*01])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太平凣十二",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000029",
+      "prov_raw_locator": "seg:29([3b*02*01])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "廢帝在位一年仍太平年號",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000030",
+      "prov_raw_locator": "seg:30([3b*03*01])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "黎紀起辛巳至己酉凣二十九年",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000031",
+      "prov_raw_locator": "seg:31([3b*04*01])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大行皇帝在位二十四年紀",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000032",
+      "prov_raw_locator": "seg:32([3b*05*01])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "景瑞凣四",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000033",
+      "prov_raw_locator": "seg:33([4a*01*01])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之二",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000034",
+      "prov_raw_locator": "seg:34([4a*02*02])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "李紀起庚戌至乙酉年凣二百十六年",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000035",
+      "prov_raw_locator": "seg:35([4a*03*01])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太祖皇帝在位十八年紀元者一",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000036",
+      "prov_raw_locator": "seg:36([4a*04*01])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "順天凣十八",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000037",
+      "prov_raw_locator": "seg:37([4a*005*01])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太宗皇帝在位二十七年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000038",
+      "prov_raw_locator": "seg:38([4a*06*01])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之三",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000039",
+      "prov_raw_locator": "seg:39([4b*01*01])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "聖宗皇帝在位十七年紀元者五",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000040",
+      "prov_raw_locator": "seg:40([4b*02*01])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "龍瑞太平凣四",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000041",
+      "prov_raw_locator": "seg:41([4b*03*01])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "彰聖嘉慶凣七",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000042",
+      "prov_raw_locator": "seg:42([4b*03*07])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "龍章天嗣凣三",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000043",
+      "prov_raw_locator": "seg:43([4b*04*01])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天貺寳象凣一",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000044",
+      "prov_raw_locator": "seg:44([4b*04*07])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天符睿武凣七",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000045",
+      "prov_raw_locator": "seg:45([5a*01*01])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天符慶壽凣一",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000046",
+      "prov_raw_locator": "seg:46([5a*01*07])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "神宗皇帝在位十一年紀元者二",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000047",
+      "prov_raw_locator": "seg:47([5a*02*01])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天順凣六",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000048",
+      "prov_raw_locator": "seg:48([5a*03*01])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天彰寳嗣凣五",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000049",
+      "prov_raw_locator": "seg:49([5a*03*05])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之四",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000050",
+      "prov_raw_locator": "seg:50([5a*04*02])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "英宗皇帝在位三十七年紀元",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000051",
+      "prov_raw_locator": "seg:51([5a*05*01])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天嘉寳祐凣三",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000052",
+      "prov_raw_locator": "seg:52([5a*01*01])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "治平龍應凣五",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000053",
+      "prov_raw_locator": "seg:53([5b*01*07])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "惠宗皇帝在位十四年紀元者一",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000054",
+      "prov_raw_locator": "seg:54([5b*02*01])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "建嘉凣十四",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000055",
+      "prov_raw_locator": "seg:55([5b*03*01])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天章有道凣一",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000056",
+      "prov_raw_locator": "seg:56([5b*03*06])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "昭皇在位一年仍天章有道號",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000057",
+      "prov_raw_locator": "seg:57([5b*04*01])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "聖宗皇帝在位二十一年紀元者二",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000058",
+      "prov_raw_locator": "seg:58([6a*01*01])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "紹隆凣十五",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000059",
+      "prov_raw_locator": "seg:59([6a*02*01])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "寳符凣六",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000060",
+      "prov_raw_locator": "seg:60([6a*02*06])"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仁宗皇帝在位十四年紀元者二",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000061",
+      "prov_raw_locator": "seg:61([6a*03*01])"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "紹寳凣六",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000062",
+      "prov_raw_locator": "seg:62([6a*04*01])"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "重興凣八",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000063",
+      "prov_raw_locator": "seg:63([6a*04*05])"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之七",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000064",
+      "prov_raw_locator": "seg:64([6b*01*02])"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "憲宗皇帝在位十二年紀元者一",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000065",
+      "prov_raw_locator": "seg:65([6b*02*01])"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "開祐凣十二",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000066",
+      "prov_raw_locator": "seg:66([6b*03*01])"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "裕宗皇帝在位二十八年紀元者二",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000067",
+      "prov_raw_locator": "seg:67([6b*04*01])"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "附楊日禮六月以後",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000068",
+      "prov_raw_locator": "seg:68([6b*04*15])"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之八",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000069",
+      "prov_raw_locator": "seg:69([7a*01*01])"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "廢帝在位十二年紀元者一",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000070",
+      "prov_raw_locator": "seg:70([7a*02*01])"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "昌符凣十二",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000071",
+      "prov_raw_locator": "seg:71([7a*03*01])"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "順宗皇帝在位九年紀元者一",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000072",
+      "prov_raw_locator": "seg:72([7a*04*01])"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "光泰凣九",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000073",
+      "prov_raw_locator": "seg:73([7a*05*01])"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "少帝在位二年紀元者一",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000074",
+      "prov_raw_locator": "seg:74([7a*06*01])"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後陳紀起丁亥至癸巳凣七年",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000075",
+      "prov_raw_locator": "seg:75([7b*01*01])"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "簡定帝在位二年紀元者一",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000076",
+      "prov_raw_locator": "seg:76([7b*02*01])"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "興慶凣二",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000077",
+      "prov_raw_locator": "seg:77([7b*03*01])"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "重光帝在位五年紀元者一",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000078",
+      "prov_raw_locator": "seg:78([7b*04*01])"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "重光凣五",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000079",
+      "prov_raw_locator": "seg:79([7b*05*01])"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "順天凣六",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000080",
+      "prov_raw_locator": "seg:80([8a*01*01])"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之十一",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000081",
+      "prov_raw_locator": "seg:81([8a*02*02])"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太宗文皇帝在位九年紀元者二",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000082",
+      "prov_raw_locator": "seg:82([8a*03*01])"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "紹平凣七",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000083",
+      "prov_raw_locator": "seg:83([8a*04*01])"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大寳凣二",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000084",
+      "prov_raw_locator": "seg:84([8a*04*05])"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仁宗宣皇帝在位十七年紀元者二",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000085",
+      "prov_raw_locator": "seg:85([8a*05*01])"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之十三",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000086",
+      "prov_raw_locator": "seg:86([8b*01*02])"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "聖宗淳皇帝上",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000087",
+      "prov_raw_locator": "seg:87([8b*02*01])"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "洪德凣二十五",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000088",
+      "prov_raw_locator": "seg:88([8b*03*01])"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之十四",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000089",
+      "prov_raw_locator": "seg:89([8b*04*02])"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "憲宗睿皇帝在位七年紀元者一",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000090",
+      "prov_raw_locator": "seg:90([8b*05*01])"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "景統凣七",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000091",
+      "prov_raw_locator": "seg:91([8b*06*01])"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "肅宗欽皇帝在位一年紀元者",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000092",
+      "prov_raw_locator": "seg:92([8b*07*01])"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "端慶凣五",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000093",
+      "prov_raw_locator": "seg:93([9a*01*01])"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之十五",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000094",
+      "prov_raw_locator": "seg:94([9a*02*02])"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "㐮翼帝在位七年紀元者一",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000095",
+      "prov_raw_locator": "seg:95([9a*03*01])"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "洪順凣七",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000096",
+      "prov_raw_locator": "seg:96([9a*04*01])"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陀陽王在位六年紀元者一",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000097",
+      "prov_raw_locator": "seg:97([9a*05*01])"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "光紹凣六",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000098",
+      "prov_raw_locator": "seg:98([9a*06*01])"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "恭皇在位五年紀元者一",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000099",
+      "prov_raw_locator": "seg:99([9a*07*01])"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之十六",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000100",
+      "prov_raw_locator": "seg:100([9b*01*02])"
+    },
+    {
+      "sent_idx": 100,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莊宗裕帝在位十六年紀元者一",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000101",
+      "prov_raw_locator": "seg:101([9b*02*01])"
+    },
+    {
+      "sent_idx": 101,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "元和凣十六",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000102",
+      "prov_raw_locator": "seg:102([9b*03*01])"
+    },
+    {
+      "sent_idx": 102,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "附莫登瀛大正八年",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000103",
+      "prov_raw_locator": "seg:103([9b*04*01])"
+    },
+    {
+      "sent_idx": 103,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "福海廣和六年",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000104",
+      "prov_raw_locator": "seg:104([9b*04*09])"
+    },
+    {
+      "sent_idx": 104,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "福源永定一年景曆一年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000105",
+      "prov_raw_locator": "seg:105([9b*04*15])"
+    },
+    {
+      "sent_idx": 105,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "洪福凣一",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000106",
+      "prov_raw_locator": "seg:106([10a*01*01])"
+    },
+    {
+      "sent_idx": 106,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "附莫福源光寳五年",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000107",
+      "prov_raw_locator": "seg:107([10a*02*01])"
+    },
+    {
+      "sent_idx": 107,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "茂洽淳福五年崇康六年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000108",
+      "prov_raw_locator": "seg:108([10a*02*09])"
+    },
+    {
+      "sent_idx": 108,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "〇卷之十七",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000109",
+      "prov_raw_locator": "seg:109([10a*03*02])"
+    },
+    {
+      "sent_idx": 109,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "世宗毅皇帝在位二十七年紀元者二",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000110",
+      "prov_raw_locator": "seg:110([10a*04*01])"
+    },
+    {
+      "sent_idx": 110,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "神宗淵皇帝上在位二十五年紀元者三",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000111",
+      "prov_raw_locator": "seg:111([10b*01*01])"
+    },
+    {
+      "sent_idx": 111,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "永祚凣十",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000112",
+      "prov_raw_locator": "seg:112([10b*02*01])"
+    },
+    {
+      "sent_idx": 112,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "德隆凣七",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000113",
+      "prov_raw_locator": "seg:113([10b*02*05])"
+    },
+    {
+      "sent_idx": 113,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陽和凣八",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000114",
+      "prov_raw_locator": "seg:114([10b*03*01])"
+    },
+    {
+      "sent_idx": 114,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "真宗順皇帝在位七年紀元者一",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000115",
+      "prov_raw_locator": "seg:115([10b*04*01])"
+    },
+    {
+      "sent_idx": 115,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "玄宗穆皇帝在位九年紀元者一",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000116",
+      "prov_raw_locator": "seg:116([11a*01*01])"
+    },
+    {
+      "sent_idx": 116,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "景治凣九",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000117",
+      "prov_raw_locator": "seg:117([11a*02*01])"
+    },
+    {
+      "sent_idx": 117,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "嘉宗美皇帝在位四年紀元者二",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000118",
+      "prov_raw_locator": "seg:118([11a*03*01])"
+    },
+    {
+      "sent_idx": 118,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陽德凣三",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000119",
+      "prov_raw_locator": "seg:119([11a*04*01])"
+    },
+    {
+      "sent_idx": 119,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "德元凣一",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000120",
+      "prov_raw_locator": "seg:120([11a*04*05])"
+    },
+    {
+      "sent_idx": 120,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "皇黎朝萬萬世",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_lzh_original_000121",
+      "prov_raw_locator": "seg:121([11a*07*01])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngoại kỷ Quyển I Kỷ Hồng Bàng Thị [Từ năm Nhâm Tuất đến năm Quý Mão [1278-256 TCN]. cộng 2622 năm].",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kinh Dương Vương Lạc Long Quân Hùng Vương [tất cả 18 đời, đều gọi là Hùng Vương].",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các vua sau Kỷ Nhà Thuộc (từ năm Giáp Thìn đến năm Quý Tỵ [257-208TCN] cộng 50 năm).",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "An Dương Vương Quyển II Kỷ nhà Triệu [Từ năm Giáp Ngọ đến năm Canh Ngọ [207-111 TCN]. cộng 97 năm].",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vũ Đế [ở ngôi 71 năm [207-136 TCN] ].",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Văn Vương [ở ngôi 12 năm [136-124 TCN] ].",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Minh Vương [ở ngôi 12 năm [124-112]) Ai Vương [ở ngôi 1 năm [112 TCN] ].",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuật Dương Vương [ở ngôi 1 năm [111 TCN] ].",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển III Kỷ thuộc Tây Hán [Từ năm Tân Mùi đến năm Kỷ Hợi [110 TCN - 39]. cộng 149 năm].",
+      "char_len": 88,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ Trưng Nữ Vương [Từ năm Canh Tý đến năm Nhâm Dần [40-42]. cộng 3 năm].",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trưng Vương [ở ngôi 3 năm [40-42] ].",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ thuộc Đông Hán [Từ năm Quý Mão đến năm Bính Dần [43-186]. cộng 144 năm].",
+      "char_len": 75,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ Sĩ Vương [Từ năm Đinh Mão đến năm Bính Ngọ [187-226]. cộng 40 năm].",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sĩ Vương [ở ngôi 40 năm [187-226] ].",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển IV Kỷ thuộc Ngô, Tấn, Tống, Tề, Lương [Từ năm Đinh Mùi đến năm Canh Thân [227-540]. cộng 314 năm].",
+      "char_len": 104,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Triệu Ẩu Kỷ nhà Tiền Lý [Từ năm Tân Dậu đến năm Đinh Mão [541-547]. cộng 7 năm].",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiền Lý Nam Đế [ở ngôi 7 năm, đặt niên hiệu 1 lần].",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Đức [7 năm [544-547] ].",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ Triệu Việt Vương [Từ năm Mậu Thìn đến năm Canh Dần [548-570]. cộng 23 năm].",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Đào Lang Vương Triệu Việt Vương [ở ngôi 23 năm].",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ hậu Lý [Từ năm Tân Mão đến năm Nhâm Tuất [571-602]. cộng 32 năm].",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hậu Lý Nam Đế [ở ngôi 32 năm [571-603] ].",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển V Kỷ thuộc Tuỳ Đường [Từ năm Quý Hợi đến năm Bính Dần [603-906]. cộng 304 năm].",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Hắc Đế Đô Quân Kỷ Nam Bắc phân tranh [Từ năm Đinh Mão đến năm Mậu Tuất [907-938]. cộng 32 năm].",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khúc Tiết độ sứ [cha con cộng 14 năm].",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dương Chính Công [ở ngôi 8 năm].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ nhà Ngô [Từ năm Kỷ Hợi đến năm Đinh Mão [939-967]. cộng 29 năm].",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiền Ngô Vương [ở ngôi 6 năm [939-944] ].",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dương Tam Kha [cướp ngôi 6 năm [945-950].",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hậu Ngô Vương [ở ngôi 15 năm [951-965] ].",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Thiên Sách Vương].",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngô Sứ Quân [2 năm].",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: các Sứ quân Bản kỷ Quyển I Kỷ nhà Đinh [Từ năm Mậu Thìn đến năm Canh Thìn [968- 980]. cộng 13 năm].",
+      "char_len": 104,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiên Hoàng Đế [ở ngôi 12 năm, đặt niên hiệu 1 lần].",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái Bình [12 năm].",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phế Đế [Vệ Vương Đinh Toàn].",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "[ở ngôi 1 năm, vẫn theo niên hiệu Thái Bình].",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ nhà Lê [Từ năm Tân Tỵ đến năm Kỷ Dậu [981-1009]. cộng 29 năm].",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại Hành Hoàng Đế [ở ngôi 24 năm, đặt niên hiệu 3 lần].",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Phúc [8 năm [980-988] ].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hưng Thống [4 năm [989-994] ].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ứng Thiên [12 năm [994-1005] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trung Tông Hoàng Đế [ở ngôi 1 năm, vẫn theo niên hiệu Ứng Thiên ].",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngoạ Triều Hoàng Đế [ở ngôi 4 năm, đặt niên hiệu 1 lần].",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cảnh Thuỵ [4 năm].",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyền II Kỷ nhà Lý [Từ năm Canh Tuất đến năm Ất Dậu [1010-1225]. cộng 216 năm].",
+      "char_len": 79,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái Tổ Hoàng Đế [ở ngôi 18 năm, đặt niên hiệu 1 lần].",
+      "char_len": 54,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuận Thiên [18 năm [1010-1028] ].",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái Tông Hoàng Đế [ở ngôi 27 năm, đặt niên hiệu 6 lần].",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Thành [7 năm [1028-1033] ].",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thông Thuỵ [4 năm [1034-1038] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Càn Phù Hữu Đạo [4 năm [1039-1041] ].",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Minh Đạo [2 năm [1042-1043] ].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Cảm Thánh Vũ [ 5 năm [1044-1048].",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sùng Hưng Đại Bảo [5 năm [1049-1054] ].",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển III Thánh Tông Hoàng Đế [ở ngôi 17 năm, đặt niên hiệu 5 lần].",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Long Thuỵ Thái Bình [4 năm [1054-1058] ].",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chương Thánh Gia Khánh [7 năm [1059-1065] ].",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Long Chương Thiên Tự [3 năm [1066-1067] ].",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Huống Bảo Tượng [1 năm ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần Vũ [2 năm [1069-1072] ].",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhân Tông Hoàng Đế [ở ngôi 56 năm, đặt niên hiệu 8 lần].",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái Ninh [4 năm [1072-1075] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Anh Vũ Chiêu Thắng [9 năm [1076-1084] ].",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quảng Hựu [7 năm [1085-1091] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hội Phong Long Phù [9 năm [1101-1109] ].",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hội Tường Đại Khánh [10 năm [1110-1119] ].",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000007",
+      "prov_raw_locator": "para:7"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Phù Duệ Vũ [7 năm [1120-1126] ].",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Phù Khánh Thọ [1 năm ].",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần Tông Hoàng Đế [ở ngôi 11 năm, đặt niên hiệu 2 lần].",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Thuận [6 năm [1128-1132] ].",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Chương Bảo Tự [5 năm [1133-1138] ].",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển VI Anh Tông Hoàng Đế [ở ngôi 37 năm, đặt niên hiệu 4 lần].",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiệu Minh [1 năm [1138-1139] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại Định [22 năm [1140-1162] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chính Long Bảo Ứng [12 năm [1163-1173] ].",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cảm Thiên Chí Bảo [1 năm [1174-1175] ].",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cao Tông Hoàng Đế [ở ngôi 35 năm, đặt niên hiệu 4 lần].",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trinh Phù [11 năm [1176-1185] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Tư Gia Thuỵ [16 năm [1186-1201] ].",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000008",
+      "prov_raw_locator": "para:8"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Gia Bảo Hựu [3 năm [1202-1204] ].",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000009",
+      "prov_raw_locator": "para:9"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trị Bình Long Ứng [5 năm [1205-1210] ].",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000009",
+      "prov_raw_locator": "para:9"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Huệ Tông Hoàng Đế [ở ngôi 15 năm, đặt niên hiệu 2 lần].",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000009",
+      "prov_raw_locator": "para:9"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kiến Gia [14 năm [1211-1224] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000009",
+      "prov_raw_locator": "para:9"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Chương Hữu Đạo [1 năm [1224-1225] ].",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000009",
+      "prov_raw_locator": "para:9"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chiêu Hoàng [ở ngôi 1 năm, vẫn theo niên hiệu Thiên Chương Hữu Đạo ].",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000009",
+      "prov_raw_locator": "para:9"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển V Trần kỷ [Từ năm Bính Tuất đến năm Kỷ Mão [1226-1399]. cộng 174 năm].",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000009",
+      "prov_raw_locator": "para:9"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái Tông Hoàng Đế [ở ngôi 31 năm, đặt niên hiệu 3 lần].",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000009",
+      "prov_raw_locator": "para:9"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kiến Trung [6 năm [1226-1231] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000009",
+      "prov_raw_locator": "para:9"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Ứng Chính Trị [19 năm [1232-1250] ].",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000009",
+      "prov_raw_locator": "para:9"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nguyên Phong [7 năm [1251-1258] ].",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000009",
+      "prov_raw_locator": "para:9"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thánh Tông Hoàng Đế [ở ngôi 21 năm, đặt niên hiệu 2 lần].",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000010",
+      "prov_raw_locator": "para:10"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiệu Long [15 năm [1258-1272] ].",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000010",
+      "prov_raw_locator": "para:10"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bảo Phù [6 năm [1273-1278] ].",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000010",
+      "prov_raw_locator": "para:10"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhân Tông Hoàng Đế [ở ngôi 14 năm, đặt niên hiệu 2 lần].",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000010",
+      "prov_raw_locator": "para:10"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiệu Bảo [6 năm [1279-1284] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000010",
+      "prov_raw_locator": "para:10"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trùng Hưng [8 năm [1285-1293] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000010",
+      "prov_raw_locator": "para:10"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển VI Anh Tông Hoàng Đế [ở ngôi 21 năm, đặt niên hiệu 1 lần].",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000010",
+      "prov_raw_locator": "para:10"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hưng Long [21 năm [1294-1314] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000010",
+      "prov_raw_locator": "para:10"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Minh Tông Hoàng Đế [ở ngôi 15 năm, đặt niên hiệu 2 lần].",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000010",
+      "prov_raw_locator": "para:10"
+    },
+    {
+      "sent_idx": 100,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại Khánh [9 năm [1314-1323] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000010",
+      "prov_raw_locator": "para:10"
+    },
+    {
+      "sent_idx": 101,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khai Thái [6 năm [1324-1329] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000010",
+      "prov_raw_locator": "para:10"
+    },
+    {
+      "sent_idx": 102,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển VII Hiến Tông Hoàng Đế [ở ngôi 12 năm, đặt niên hiệu 1 lần].",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000011",
+      "prov_raw_locator": "para:11"
+    },
+    {
+      "sent_idx": 103,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khai Hựu [12 năm [1329-1341] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000011",
+      "prov_raw_locator": "para:11"
+    },
+    {
+      "sent_idx": 104,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dụ Tông Hoàng Đế [ở ngôi 28 năm, đặt niên hiệu 2 lần].",
+      "char_len": 54,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000011",
+      "prov_raw_locator": "para:11"
+    },
+    {
+      "sent_idx": 105,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Dương Nhật Lễ [từ tháng 6 [Đại Trị thứ 12. trở về sau].",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000011",
+      "prov_raw_locator": "para:11"
+    },
+    {
+      "sent_idx": 106,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiệu Phong [16 năm [1341-1357] ].",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000011",
+      "prov_raw_locator": "para:11"
+    },
+    {
+      "sent_idx": 107,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại Trị [12 năm [1358-1369] ].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000011",
+      "prov_raw_locator": "para:11"
+    },
+    {
+      "sent_idx": 108,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nghệ Tông Hoàng Đế [ở ngôi 3 năm, đặt niên hiệu 1 lần].",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000011",
+      "prov_raw_locator": "para:11"
+    },
+    {
+      "sent_idx": 109,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Dương Nhật Lễ [từ tháng 10 [Thiệu Khánh 1]. trở về trước].",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000011",
+      "prov_raw_locator": "para:11"
+    },
+    {
+      "sent_idx": 110,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiệu Khánh [3 năm [1370-1372] ].",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000011",
+      "prov_raw_locator": "para:11"
+    },
+    {
+      "sent_idx": 111,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Duệ Tông Hoàng Đế [ở ngôi 4 năm, đặt niên hiệu 1 lần].",
+      "char_len": 54,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000011",
+      "prov_raw_locator": "para:11"
+    },
+    {
+      "sent_idx": 112,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Long Khánh [4 năm [1373-1377] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000011",
+      "prov_raw_locator": "para:11"
+    },
+    {
+      "sent_idx": 113,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển VIII Phế Đế [Trần Nghiễn].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 114,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "[ở ngôi 12 năm, đặt niên hiệu 1 lần].",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 115,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xương Phù [12 năm [1377-1388] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 116,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuận Tông Hoàng Đế [ở ngôi 9 năm, đặt niên hiệu 1 lần].",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 117,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quang Thái [9 năm [1388-1398] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 118,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiếu Đế [ở ngôi 2 năm, đặt niên hiệu 1 lần].",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 119,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kiến Tân [2 năm [1398-1400] ].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 120,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Hồ Quý Ly [Thánh Nguyên [1 năm [1400-1401] ].",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 121,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hồ Hán Thương.",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 122,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiệu Thành [1 năm [1401-1402]].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 123,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khai Đại [5 năm [1403-1407]]].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 124,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển IX Kỷ hậu Trần [Từ năm Đinh Hợi đến năm Quý Tỵ [1407-1413]. cộng 7 năm].",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 125,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giản Định Đế [ở ngôi 2 năm, đặt niên hiệu 1 lần].",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 126,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hưng Khánh [2 năm [1407-1409] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 127,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trùng Quang Đế [ở ngôi 5 năm, đặt niên hiệu 1 lần].",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 128,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trùng Quang [5 năm [1410-1413] ].",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 129,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ thuộc Minh [Từ năm Giáp Ngọ đến năm Đinh Dậu [1414-1417]. cộng 4 năm].",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 130,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển X Kỷ Lê Hoàng Triều Thái Tổ Cao Hoàng Đế [khởi nghĩa 10 năm, ở ngôi 6 năm, cộng 16 năm, đặt niên hiệu 1 lần].",
+      "char_len": 115,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000012",
+      "prov_raw_locator": "para:12"
+    },
+    {
+      "sent_idx": 131,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuận Thiên [6 năm [1428-1433] ].",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000013",
+      "prov_raw_locator": "para:13"
+    },
+    {
+      "sent_idx": 132,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyền XI Thái Tông Văn Hoàng Đế [ở ngôi 9 năm, đặt niên hiệu 2 lần].",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000013",
+      "prov_raw_locator": "para:13"
+    },
+    {
+      "sent_idx": 133,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiệu Bình [7 năm [1434-1439] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000013",
+      "prov_raw_locator": "para:13"
+    },
+    {
+      "sent_idx": 134,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại Bảo [2 năm [1440-1442] ].",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000013",
+      "prov_raw_locator": "para:13"
+    },
+    {
+      "sent_idx": 135,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhân Tông Tuyên Hoàng Đế [ở ngôi 17 năm, đặt niên hiệu 2 lần].",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000013",
+      "prov_raw_locator": "para:13"
+    },
+    {
+      "sent_idx": 136,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái Hoà [11 năm [1443-1453] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000013",
+      "prov_raw_locator": "para:13"
+    },
+    {
+      "sent_idx": 137,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Diên Ninh [6 năm [1454-1459] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000013",
+      "prov_raw_locator": "para:13"
+    },
+    {
+      "sent_idx": 138,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển XII Thánh Tông Thuần Hoàng Đế, thượng [ở ngôi 38 năm, đặt niên hiệu 2 lần].",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000013",
+      "prov_raw_locator": "para:13"
+    },
+    {
+      "sent_idx": 139,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quang Thuận [10 [1460-1469] ].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000013",
+      "prov_raw_locator": "para:13"
+    },
+    {
+      "sent_idx": 140,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hồng Đức [3 năm [1470-1472] ].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000013",
+      "prov_raw_locator": "para:13"
+    },
+    {
+      "sent_idx": 141,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển XIII Thánh Tông Thuần Hoàng Đế, hạ Hồng Đức [25 năm [1472-1497] ].",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000014",
+      "prov_raw_locator": "para:14"
+    },
+    {
+      "sent_idx": 142,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển XIV Hiến Tông Duệ Hoàng Đế [ở ngôi 7 năm, đặt niên hiệu 1 lần].",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000014",
+      "prov_raw_locator": "para:14"
+    },
+    {
+      "sent_idx": 143,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cảnh Thống [7 năm [1498-1504] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000014",
+      "prov_raw_locator": "para:14"
+    },
+    {
+      "sent_idx": 144,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Túc Tông Khâm Hoàng Đế [ở ngôi 1 năm, đặt niên hiệu 1 lần].",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000014",
+      "prov_raw_locator": "para:14"
+    },
+    {
+      "sent_idx": 145,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái Trinh [1 năm ].",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000014",
+      "prov_raw_locator": "para:14"
+    },
+    {
+      "sent_idx": 146,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Uy Mục Đế [ở ngôi 5 năm, đặt niên hiệu 1 lần].",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000014",
+      "prov_raw_locator": "para:14"
+    },
+    {
+      "sent_idx": 147,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đoan Khánh [5 năm [1505-1509] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000015",
+      "prov_raw_locator": "para:15"
+    },
+    {
+      "sent_idx": 148,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển XV Tương Dực Đế [ở ngôi 7 năm, đặt niên hiệu 1 lần].",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000015",
+      "prov_raw_locator": "para:15"
+    },
+    {
+      "sent_idx": 149,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hồng Thuận [7 năm [1509-1516] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000015",
+      "prov_raw_locator": "para:15"
+    },
+    {
+      "sent_idx": 150,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đà Dương Vương [ở ngôi 6 năm, đặt niên hiệu 1 lần].",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000015",
+      "prov_raw_locator": "para:15"
+    },
+    {
+      "sent_idx": 151,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quang Thiệu [6 năm [1516-1522] ].",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000015",
+      "prov_raw_locator": "para:15"
+    },
+    {
+      "sent_idx": 152,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cung Hoàng Đế [ở ngôi 5 năm, đặt niên hiệu 1 lần].",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000015",
+      "prov_raw_locator": "para:15"
+    },
+    {
+      "sent_idx": 153,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thống Nguyên [5 năm [1522-1527] ].",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000015",
+      "prov_raw_locator": "para:15"
+    },
+    {
+      "sent_idx": 154,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Mạc Đăng Dung [Minh Đức [3 năm [1527-1529] ].",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000015",
+      "prov_raw_locator": "para:15"
+    },
+    {
+      "sent_idx": 155,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mạc Đăng Doanh [Đại Chính [3 năm [1530-1532] ].",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000015",
+      "prov_raw_locator": "para:15"
+    },
+    {
+      "sent_idx": 156,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển XVI Trang Tông Dụ Hoàng Đế [ở ngôi 16 năm, đặt niên hiệu 1 lần].",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 157,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nguyên Hoà [16 [1533-1548] ].",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 158,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Mạc Đăng Doanh [Đại Chính [8 năm [1533-1540] ].",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 159,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mạc Phúc Hải [Quảng Hoà [6 năm [1541-1546] ].",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 160,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mạc Phúc Nguyên [Vĩnh Định [1 năm ].",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 161,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cảnh Lịch [1 năm ].].",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 162,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trung Tông Vũ Hoàng Đế [ở ngôi 8 năm, đặt niên hiệu 1 lần].",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 163,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuận Bình [8 năm [1549-1556] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 164,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Mạc Phúc Nguyên [Cảnh Lịch [5 năm [1549-1553] ].",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 165,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quang Bảo [3 năm [1554-1556] ].].",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 166,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Anh Tông Tuấn Hoàng Đế [ở ngôi 16 năm, đặt niên hiệu 3 lần].",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 167,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiên Hựu [1 năm ].",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 168,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chính Trị [14 năm [1558-1571] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000016",
+      "prov_raw_locator": "para:16"
+    },
+    {
+      "sent_idx": 169,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hồng Phúc [1 năm [1572-1573] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000017",
+      "prov_raw_locator": "para:17"
+    },
+    {
+      "sent_idx": 170,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Mạc Phúc Nguyên [Quang Bảo [5 năm [1557-1561] ].",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000017",
+      "prov_raw_locator": "para:17"
+    },
+    {
+      "sent_idx": 171,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mạc Mậu Hợp [Thuần Phúc [5 năm [1562-1565] ], Sùng Khang [6 năm [1556-1571] ].].",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000017",
+      "prov_raw_locator": "para:17"
+    },
+    {
+      "sent_idx": 172,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển XVIIThế Tông Nghị Hoàng Đế [ở ngôi 27 năm, đặt niên hiệu 2 lần].",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000017",
+      "prov_raw_locator": "para:17"
+    },
+    {
+      "sent_idx": 173,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Gia Thái [5 năm [1573-1577] ].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000017",
+      "prov_raw_locator": "para:17"
+    },
+    {
+      "sent_idx": 174,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quang Hưng [22 năm [1578-1599] ].",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000017",
+      "prov_raw_locator": "para:17"
+    },
+    {
+      "sent_idx": 175,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Mạc Mậu Hợp [Sùng Khang [6 năm [1572-1577] ], Diên Thành [7 năm [1578-1585] ], Đoan Thái [2 năm [1586-1587] ], Hưng Trị [3 năm [1588-1590] ], Hồng Ninh [2 năm [1591-1592] ].].",
+      "char_len": 180,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000017",
+      "prov_raw_locator": "para:17"
+    },
+    {
+      "sent_idx": 176,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển XVIII Kính Tông Huệ Hoàng Đế [ở ngôi 19 năm, đặt niên hiệu 2 lần].",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000017",
+      "prov_raw_locator": "para:17"
+    },
+    {
+      "sent_idx": 177,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuận Đức [1 năm ].",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000017",
+      "prov_raw_locator": "para:17"
+    },
+    {
+      "sent_idx": 178,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hoằng Định [18 năm [1601-1619] ].",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000017",
+      "prov_raw_locator": "para:17"
+    },
+    {
+      "sent_idx": 179,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần Tông Uyên Hoàng Đế, thượng [ở ngôi 25 năm, truyền ngôi cho Thái Tử, đặt niên hiệu 3 lần].",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 180,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vĩnh Tộ [10 năm [1619-1628] ].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 181,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đức Long [7 năm [1629-1634] ].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 182,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dương Hoà [8 năm [1635-1643] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 183,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chân Tông Thuận Hoàng Đế [ở ngôi 7 năm, đặt niên hiệu 1 lần].",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 184,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phúc Thái [7 năm [1643-1649] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 185,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần Tông Uyên Hoàng Đế, hạ [lại lên ngôi 17 năm, đặt niên hiệu 4 lần].",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 186,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khánh Đức [5 năm [1649-1652] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 187,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thịnh Đức [6 năm [1653-1657] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 188,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vĩnh Thọ [5 năm [1658-1661] ].",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 189,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vạn Khánh [1 năm ].",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 190,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyển XIX Huyền Tông Mục Hoàng Đế [ở ngôi 9 năm, đặt niên hiệu 1 lần].",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 191,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cảnh Trị [9 năm [[1663-1671] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 192,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Gia Tông Mỹ Hoàng Đế [ở ngôi 4 năm, đặt niên hiệu 2 lần].",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 193,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dương Đức [3 năm [1672-1673] ].",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 194,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đức Nguyên [1 năm [1674-1675] ].",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    },
+    {
+      "sent_idx": 195,
+      "doc_id": "dvsktt_105_ky_nien_muc_luc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hoàng Lê triều vạn vạn thế",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_105_ky_nien_muc_luc_vi_dich_nghia_000018",
+      "prov_raw_locator": "para:18"
+    }
+  ]
+}

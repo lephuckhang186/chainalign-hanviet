@@ -1,0 +1,315 @@
+{
+  "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+  "slug": "13-Ky-Nam-Bac-phan-tranh",
+  "title": "Kỷ Nam Bắc phân tranh",
+  "page_title": "Kỷ Nam Bắc phân tranh [ 5 trang ]",
+  "hierarchy": [
+    "Ngoại kỷ toàn thư"
+  ],
+  "section": "Ngoại kỷ toàn thư",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/13-Ky-Nam-Bac-phan-tranh?uiLang=vn",
+  "total_pages_crawled": 5,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "17b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/13_ky_nam_bac_phan_tranh_pages/page_000.html",
+      "raw_html_sha256": "244554efc09ca5bdd608621194f606f00c69608fb52c86fe6055d59715ef962d"
+    },
+    {
+      "curPg": "1",
+      "page_label": "18a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/13_ky_nam_bac_phan_tranh_pages/page_001.html",
+      "raw_html_sha256": "9163585deab7c6d84b291c4b61bc4ebe8a24c0cd8b3732ae2d4493da248d6668"
+    },
+    {
+      "curPg": "2",
+      "page_label": "18b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/13_ky_nam_bac_phan_tranh_pages/page_002.html",
+      "raw_html_sha256": "1aa250267460f47e0d7d9baf0ae619ce71b95290529a380005f4ffde5716a98a"
+    },
+    {
+      "curPg": "3",
+      "page_label": "19a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/13_ky_nam_bac_phan_tranh_pages/page_003.html",
+      "raw_html_sha256": "c6843b22514398851ce0e291714cc6a8953feffd42a1f510ffa8a0502604901d"
+    },
+    {
+      "curPg": "4",
+      "page_label": "19b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/13_ky_nam_bac_phan_tranh_pages/page_004.html",
+      "raw_html_sha256": "c22868c1d81869c32be926c6e59b0015def05e871b8e3def4211670de3ae205e"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "丁卯唐天祐四年梁太祖朱全忠更名晃開平元年",
+      "folio_ref": "[17b*1*1]",
+      "phien_am_raw": "Đinh Mão, [Đường Thiên Hựu tứ niên; Lương Thái Tổ Chu Toàn Trung, cánh danh Hoảng, Khai Bình nguyên niên]."
+    },
+    {
+      "lzh_raw": "梁以廣州節度使劉隐兼靜海軍節度使封南平王",
+      "folio_ref": "[17b*1*21]",
+      "phien_am_raw": "Lương dĩ Quảng Châu Tiết độ sứ Lưu Ẩn kiêm Tĩnh Hải quân Tiết độ sứ, phong Nam Bình Vương."
+    },
+    {
+      "lzh_raw": "時隐據番禺交州人曲顥據州治稱節度使志在相圖",
+      "folio_ref": "[17b*2*13]",
+      "phien_am_raw": "Thời, Ẩn cứ Phiên Ngung, Giao Châu nhân Khúc Hạo cứ châu trị, xưng Tiết Độ sứ, chí tại tương đồ."
+    },
+    {
+      "lzh_raw": "是歲唐亡",
+      "folio_ref": "[17b*3*15]",
+      "phien_am_raw": "Thị tuế Đường vong."
+    },
+    {
+      "lzh_raw": "辛未梁乾化元年",
+      "folio_ref": "[17b*4*1]",
+      "phien_am_raw": "Tân Mùi, [Lương Càn Hoá, nguyên niên]."
+    },
+    {
+      "lzh_raw": "梁南平王劉隐卒弟巖立",
+      "folio_ref": "[17b*4*8]",
+      "phien_am_raw": "Lương Nam Bình Vương Lưu Ẩn tốt, đệ Nham lập."
+    },
+    {
+      "lzh_raw": "丁丑梁末帝友貞更名瑱貞明三年",
+      "folio_ref": "[17b*5*1]",
+      "phien_am_raw": "Đinh sửu, [Lương Mạt đế Hữu Trinh, cánh danh Chẩn, Trinh Minh tam niên]."
+    },
+    {
+      "lzh_raw": "梁廣州知留後劉巖建國號曰漢即南漢紀元乾亨元年",
+      "folio_ref": "[17b*5*15]",
+      "phien_am_raw": "Lương Quảng Châu tri lưu hậu Lưu Nham kiến quốc hiệu viết Hán [tức Nam Hán],  kỷ Nguyên Càn Hanh nguyên niên."
+    },
+    {
+      "lzh_raw": "曲顥遣子承美為歡好使如廣州因覘虚實",
+      "folio_ref": "[17b*6*13]",
+      "phien_am_raw": "Khúc Hạo khiển tử Thừa Mĩ vi Hoan hảo sứ như Quảng Châu nhân siêm hư thực."
+    },
+    {
+      "lzh_raw": "顥卒承美襲位",
+      "folio_ref": "[17b*7*9]",
+      "phien_am_raw": "Hạo tốt, Thừa Mĩ tập vị."
+    },
+    {
+      "lzh_raw": "己卯梁貞明五年",
+      "folio_ref": "[17b*8*1]",
+      "phien_am_raw": "Kỉ Mão, [Lương Trinh Minh ngũ niên]."
+    },
+    {
+      "lzh_raw": "曲承美遣使求節鉞於梁",
+      "folio_ref": "[17b*8*8]",
+      "phien_am_raw": "Khúc Thừa Mĩ khiển sứ cầu tiết việt ư Lương."
+    },
+    {
+      "lzh_raw": "梁授之",
+      "folio_ref": "[17b*8*19]",
+      "phien_am_raw": "Lương thụ chi."
+    },
+    {
+      "lzh_raw": "漢主大怒",
+      "folio_ref": "[17b*8*22]",
+      "phien_am_raw": "Hán chủ đại nộ."
+    },
+    {
+      "lzh_raw": "漢主初名岩更名涉又名龔因白龍見故名焉",
+      "folio_ref": "[17b*9*4]",
+      "phien_am_raw": "[Hán chủ sơ danh Nham, cánh danh Thiệp, hựu danh Cung, nhân bạch long hiện, cố danh yên."
+    },
+    {
+      "lzh_raw": "至晋天福大年以龔為不利乃自改𪚔字而名之",
+      "folio_ref": "[17b*9*21]+[18a*1*1]",
+      "phien_am_raw": "Chí Tấn Thiên Phúc lục niên, dĩ Cung vi bất lợi, nãi tự cải Nghiễm tự nhi. danh chi]."
+    },
+    {
+      "lzh_raw": "癸未梁龍德三年唐荘宗李存朂同光元年",
+      "folio_ref": "[18a*2*1]",
+      "phien_am_raw": "Quý Mùi, [Lương Long Đức tam niên; Đường Trang Tông Lí Tồn Húc, Đồng Quang nguyên niên]."
+    },
+    {
+      "lzh_raw": "是𡻕梁亡",
+      "folio_ref": "[18a*2*18]",
+      "phien_am_raw": "Thị tuế Lương vong."
+    },
+    {
+      "lzh_raw": "秋七月漢主遣驍将李克正領兵攻交州擒節度使承美以㱕以其将李進代之",
+      "folio_ref": "[18a*2*23]",
+      "phien_am_raw": "Thu, thất nguyệt, Hán chủ khiến kiêu tướng Lí Khắc Chính lĩnh binh công Giao Châu, cầm Tiết độ sứ Thừa Mĩ dĩ quy, dĩ kì tướng Lí Tiến đại chi."
+    },
+    {
+      "lzh_raw": "克正留守州為曲徃将愛州人楊廷藝所逐",
+      "folio_ref": "[18a*4*9]",
+      "phien_am_raw": "Khắc Chính lưu thủ châu, vi Khúc Hạo tướng Ái Châu nhân Dương Đình Nghệ sở trục."
+    },
+    {
+      "lzh_raw": "漢主授廷藝爵位以李進為交州刺史與李克正守其城謂左右曰交跐民好亂但可覊縻而已",
+      "folio_ref": "[18a*5*7]",
+      "phien_am_raw": "Hán chủ thụ Đình Nghệ tước vị, dĩ Lí Tiến vi Giao Châu thứ sử, dữ Lí Khắc Chính thủ kì thành, vị tả hữu viết: \"Giao Chỉ dân hiếu loạn, đãn khả ki mi nhi dĩ\"."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰劉𪚔當北朝擾亂之時席兄舊業建國紀元與曲顥爭覊卒擒承美取交州䧺據一方與北朝諸僣國相頡頑",
+      "folio_ref": "[18a*8*1]+[18b*1*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Lưu Nghiễm đương Bắc triều nhiễu loạn chi thời, tịch huynh cựu nghiệp kiến quốc kỷ nguyên, dữ Khúc Hạo tranh bá, tốt cầm Thừa Mĩ, thủ Giao Châu, hùng cứ nhất phương, dữ Bắc triều chư tiếm quốc tương hiệt ngoan."
+    },
+    {
+      "lzh_raw": "故前吳王之興雖殲其子殁其軍而不䏻守其地劉氏之綂綿綿不絶至宋祖興而其地始入於宋焉",
+      "folio_ref": "[18b*1*13]",
+      "phien_am_raw": "Cố Tiền Ngô Vương chi hưng, tuy tiêm kì tử, một kì quân, nhi bất năng thủ kì địa, Lưu thị chi thống miên miên bất tuyệt, chí Tống tổ hưng nhi kì địa thuỷ nhập ư Tống yên."
+    },
+    {
+      "lzh_raw": "辛卯唐明宗嗣原長興二年",
+      "folio_ref": "[18b*4*1]",
+      "phien_am_raw": "Tân Mão, [Đường Minh Tông Tự Nguyên Trường Hưng nhị niên]."
+    },
+    {
+      "lzh_raw": "冬十二月楊廷藝養假子三千人圖恢復",
+      "folio_ref": "[18b*4*12]",
+      "phien_am_raw": "Đông, thập nhị nguyệt, Dương Đình Nghệ dưỡng giả tử tam thiên nhân, đồ khôi phục."
+    },
+    {
+      "lzh_raw": "李進知之馳以告漢主",
+      "folio_ref": "[18b*5*5]",
+      "phien_am_raw": "Lí Tiến tri chi, trì dĩ cáo Hán chủ."
+    },
+    {
+      "lzh_raw": "是歲廷藝𭛁兵圍進",
+      "folio_ref": "[18b*5*14]",
+      "phien_am_raw": "Thị tuế, Đình Nghệ phát binh vi Tiến."
+    },
+    {
+      "lzh_raw": "漢主遣承旨陳寶将兵救之未至而城𨺻",
+      "folio_ref": "[18b*6*3]",
+      "phien_am_raw": "Hán chủ khiển Thừa chỉ Trần Bảo tương binh cứu chi, vị chí nhi thành thao."
+    },
+    {
+      "lzh_raw": "進逃㱕",
+      "folio_ref": "[18b*6*19]",
+      "phien_am_raw": "Tiến đào quy."
+    },
+    {
+      "lzh_raw": "寶至圍城廷藝出戰寶敗死",
+      "folio_ref": "[18b*7*3]",
+      "phien_am_raw": "Bảo chí vi thành, Đình Nghệ xuất chiến, Bảo bại tử."
+    },
+    {
+      "lzh_raw": "於是廷藝自稱節度使領州事",
+      "folio_ref": "[18b*7*14]",
+      "phien_am_raw": "Ư thị, Đình Nghệ tự xưng Tiết độ sứ, lĩnh châu sự."
+    },
+    {
+      "lzh_raw": "丙申唐廢帝從珂清泰三年晋髙祖石敬塘天福元年",
+      "folio_ref": "[18b*9*1]",
+      "phien_am_raw": "Bính Thân, [Đường Phế Đế Tông Kha, Thanh Thái tam niên, Tấn Cao Tổ Thạch Kính Đường, Thiên Phúc nguyên niên]."
+    },
+    {
+      "lzh_raw": "是歲唐亡",
+      "folio_ref": "[18b*9*22]",
+      "phien_am_raw": "Thị tuế Đường vong."
+    },
+    {
+      "lzh_raw": "丁酉晋天福二年",
+      "folio_ref": "[19a*1*1]",
+      "phien_am_raw": "Đinh Dậu, [Tấn Thiên Phúc nhị niên]."
+    },
+    {
+      "lzh_raw": "春三月廷藝牙将矯公羡綱目作交殺廷藝而代之",
+      "folio_ref": "[19a*1*8]",
+      "phien_am_raw": "Xuân, tam nguyệt, Đình Nghệ nha tướng Kiều Công Tiễn [Cương mục tác giao] sát Đình Nghệ nhi đại chi."
+    },
+    {
+      "lzh_raw": "戊戌晋天福三年",
+      "folio_ref": "[19a*3*1]",
+      "phien_am_raw": "Mậu Tuất, [Tấn Thiên Phúc tam niên]."
+    },
+    {
+      "lzh_raw": "冬十二月廷藝牙将吳權自愛州舉兵攻公羡",
+      "folio_ref": "[19a*3*8]",
+      "phien_am_raw": "Đông, thập nhị nguyệt, Đình Nghệ nha tướng Ngô Quyền tự Ái Châu cử binh công Công Tiễn."
+    },
+    {
+      "lzh_raw": "公羡遣使以賂求救於漢",
+      "folio_ref": "[19a*4*5]",
+      "phien_am_raw": "Công Tiễn khiển sứ dĩ lộ cầu cứu ư Hán."
+    },
+    {
+      "lzh_raw": "主龔欲因其亂而取之乃以其子萬王弘操為靜海軍節度使徒封交王将兵救公羡",
+      "folio_ref": "[19a*4*15]",
+      "phien_am_raw": "Hán chủ Cung dục nhân kì loạn nhi thủ chi, nãi dĩ kì tử Vạn Vương Hoằng Thao vi Tĩnh Hải quân tiết độ sứ, đồ phong Giao Vương, tương binh cứu Công Tiễn."
+    },
+    {
+      "lzh_raw": "漢主自将屯海門為之聲援",
+      "folio_ref": "[19a*6*11]",
+      "phien_am_raw": "Hán chủ tự tướng, đồn Hải Môn vi chi thanh viện."
+    },
+    {
+      "lzh_raw": "問策於崇文使蕭益益曰今霖雨積旬海道險遠吳權桀黠未可輕也",
+      "folio_ref": "[19a*7*3]",
+      "phien_am_raw": "Vấn sách ư Sùng Văn sứ Tiêu Ích, Ích viết: \"Kim lâm vũ tích tuần, hải đạo hiểm viễn, Ngô Quyền kiệt hiệt, vị khả khinh dã."
+    },
+    {
+      "lzh_raw": "大軍當持重多用鄕導然後可進",
+      "folio_ref": "[19a*8*11]",
+      "phien_am_raw": "Đại quân đương trì trọng, đa dụng hướng đạo nhiên hậu khả tiến\"."
+    },
+    {
+      "lzh_raw": "不聽命弘操将舟師自白滕江入欲攻權而權已誅公羡矣",
+      "folio_ref": "[19a*9*5]+[19b*1*1]",
+      "phien_am_raw": "Bất thính, mệnh Hoằng Thao tương chu sư tự Bạch Đằng Giang nhập, dục công Quyền, nhi Quyền dĩ tru Công Tiễn hĩ."
+    },
+    {
+      "lzh_raw": "權聞弘操且至謂将佐曰弘操一癡兒耳将兵遠來士卒疲弊又聞公羡死無内應氣已先奪",
+      "folio_ref": "[19b*1*9]",
+      "phien_am_raw": "Quyền văn Hoằng Thao thả chí, vị tướng tá viết: \"Hoằng Thao nhất si nhi nhĩ, tương binh viễn lai, sĩ tốt bì tệ, hựu văn Công Tiễn tử vô nội ứng, khí dĩ tiên đoạt."
+    },
+    {
+      "lzh_raw": "吾眾以力待疲破之必矣",
+      "folio_ref": "[19b*3*7]",
+      "phien_am_raw": "Ngô chúng dĩ lực đãi bì, phá chi tất hĩ."
+    },
+    {
+      "lzh_raw": "然彼利於艦不先為之備則勝負之形未可知也",
+      "folio_ref": "[19b*3*17]",
+      "phien_am_raw": "Nhiên bỉ lợi ư hạm, bất tiên vi chi bị, tắc thắng phụ chi hình vị khả tri dã."
+    },
+    {
+      "lzh_raw": "若使人先於海門潜植大杙鉄其首󰱆之以紩彼船隨潮漲入杙内然後我易制無有出此者",
+      "folio_ref": "[19b*4*17]",
+      "phien_am_raw": "Nhược sử nhân tiên ư hải môn, tiềm thực đại dặc thiết, kì thủ cốt chi dĩ thiết, bỉ thuyền tuỳ triều trướng nhập dặc nội, nhiên hậu ngã dị chế, vô hữu xuất thử giả\"."
+    },
+    {
+      "lzh_raw": "計定遂植杙海口两徬",
+      "folio_ref": "[19b*6*15]",
+      "phien_am_raw": "Kế định, toại thực dặc hải khẩu lưỡng bàng."
+    },
+    {
+      "lzh_raw": "潮漲權使人以輕舟挑戰佯比以𦤶之",
+      "folio_ref": "[19b*7*5]",
+      "phien_am_raw": "Triều trướng, Quyền sử nhân dĩ khinh chu khiêu chiến, dạng tỉ dĩ trí chi."
+    },
+    {
+      "lzh_raw": "弘操果進兵",
+      "folio_ref": "[19b*8*1]",
+      "phien_am_raw": "Hoằng Thao quả tiến binh."
+    },
+    {
+      "lzh_raw": "至舟師既入杙内",
+      "folio_ref": "[19b*8*6]",
+      "phien_am_raw": "Chí chu sư ký nhập dặc nội."
+    },
+    {
+      "lzh_raw": "潮退杙露權乃進兵擊之皆殊死戰",
+      "folio_ref": "[19b*8*13]",
+      "phien_am_raw": "Triều thoái dặc lộ, Quyền nãi tiến binh kích chi, giai thù tử chiến."
+    },
+    {
+      "lzh_raw": "不暇治舟而潮退甚急舟皆着",
+      "folio_ref": "[19b*9*8]",
+      "phien_am_raw": "Bất hạ trị chu nhi triều thoái thậm cấp, chu giai trước.."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "KỶ NAM BẮC PHÂN TRANH.  Đinh Mão [907], (Đường Thiên Hựu năm thứ 4; Lương Thái Tổ Chu Toàn Trung, đổi tên là Hoảng, Khai Bình năm thứ 1). Nhà Lương cho Quảng Châu tiết độ sứ là Lưu Ẩn kiêm chức Tĩnh Hải quân tiết độ sứ, tước Nam Bình Vương. Khi ấy, Ẩn chiếm giữ Phiên Ngung, người Giao Châu là Khúc Hạo [Chú giải] chiếm giữ châu trị, xưng là Tiết độ sứ, có ý mưu đồ lẫn nhau. Năm ấy nhà Đường mất.  Tân Mùi [911], (Lương Càn Hoá năm thứ 1). Nam Bình Vương nhà Lương là Lưu Ẩn chết, em là Nham lên thay.  Đinh Sửu [917], (Lương Mạt Đế Hữu Trinh, đổi tên là Chẩn, Trinh Minh năm thứ 3). Quảng Châu tri lưu hậu nhà Lương là Lưu Nham đặt quốc hiệu là Hán (tức Nam Hán [Chú giải]), niên hiệu Càn Hanh năm thứ 1. Khúc Hạo sai con là Thừa Mỹ làm Hoan hảo sứ sang Quảng Châu để thăm dò tình hình [Nam Hán] hư thực thế nào. Hạo chết, Khúc Thừa Mỹ lên thay [Chú giải].  Kỷ Mão [919], (Lương Trinh Minh năm thứ 5). Khúc Thừa Mỹ sai sứ sang nhà Lương xin được lĩnh tiết việt, nhà Lương trao cho. Vua [Nam Hán] cả giận (vua là Nghiễm {216}).  Quý Mùi [923], (Lương Long Đức năm thứ 3; Đường Trang Tông Lý Tồn Húc, Đồng Quang năm thứ 1). Năm ấy nhà Lương mất.  Mùa thu, tháng 7, vua Hán sai kiêu tướng là Lý Khắc Chính {217} đem quân sang đánh Giao Châu {218}, bắt được Tiết độ sứ là [Khúc] Thừa Mỹ đem về [Khắc Chính] lấy bộ tướng của mình là Lý Tiến thay thế. Lý Khắc Chính ở lại giữ Giao Châu, bị tướng của Khúc Hạo là Dương Đình Nghệ {219} người Ái Châu đánh đuổi. Vua Hán trao cho Đình Nghệ tước vị, lấy Lý Tiến làm thứ sử Giao Châu, cùng với Lý Khắc Chính giữ thành, bảo tả hữu rằng: \"Dân Giao Chỉ hay làm loạn, chỉ có thể ràng buộc (ki mi) mà thôi\".  Sử thần Ngô Sĩ Liên nói: Lưu Nghiễm đương lúc triều đình phương Bắc rối loạn, nhờ nghiệp cũ của anh {220 mà dựng nước, đặt niên hiệu, cùng với Khúc Hạo tranh bá, rồi bắt Thừa Mỹ, lấy Giao Châu, hùng cứ một phương, cùng xuýt xoát với các nước tiếm ngôi ở Bắc triều. Cho nên, Tiền Ngô Vương nổi lên, tuy giết được con, phá được quân [của Nghiễm], nhưng không giữ được đất, quốc thống họ Lưu kéo dài không dứt, mãi đến khi Tống [Thái] Tổ dấy lên thì đất ấy mới nhập vào nhà Tống.  Tân Mão [931], (Đường Minh Tông Tự Nguyên, Trường Hưng năm thứ 2). Mùa đông, tháng 12, Dương Đình Nghệ nuôi 3 nghìn con nuôi, mưu đồ việc khôi phục. Lý Tiến biết, sai chạy ngựa báo cho vua Hán. Năm ấy, Đình Nghệ đem quân vây Tiến. Vua Hán sai Thừa chỉ Trần Bảo đem quân sang cứu, chưa đến nơi, thành đã mất. Tiến trốn về nước. Bảo đến vây thành, Đình Nghệ đưa quân ra đánh, Bảo thua chết. Từ đó Đình Nghệ tự xưng là Tiết độ sứ, trông coi việc châu.  Bính Thân [936], (Đường Phế Đế Tông Kha, Thanh Thái năm thứ 3, Tấn Cao Tổ Thạch Kim Đường, Thiên Phúc năm thứ 1). Năm ấy nhà [Hậu] Đường mất.",
+    "Đinh Dậu [937], (Tấn Thiên Phúc năm thứ 2). Mùa xuân, tháng 3, nha tướng của Đình Nghệ là Kiều Công Tiễn (Cương mục [Trung Quốc] chép _____) [Chú giải] giết Đình Nghệ để thay chức.  Mậu Tuất [938], (Tấn Thiên Phúc năm thứ 3). Mùa đông, tháng 12, nha tướng của Đình Nghệ là Ngô Quyền từ Ái Châu cất quân đánh Công Tiễn. Công Tiễn sai sứ sang đút lót để cầu cứu với nhà Hán. Vua Hán là Cung muốn nhân khi nước ta có loạn chiếm lấy nước, bèn cho con là Vạn Vương Hoằng Tháo [Chú giải] làm Tĩnh Hải quân tiết độ sứ, đổi tước phong là Giao Vương, đem quân sang cứu Công Tiễn. Vua Hán tự làm tướng, đóng ở Hải Môn để làm thanh viện. Vua Hán hỏi kế ở Sùng văn sứ là Tiêu Ích, Ích nói: \"Nay mưa dầm đã mấy tuần, đường biển thì xa xôi nguy hiểm, Ngô Quyền lại là người kiệt hiệt, không thể khinh suất được. Đại quân phải nên thận trọng chắc chắn, dùng nhiều người hướng đạo rồi sau mới nên tiến\". Vua Hán không nghe, sai Hoằng Tháo đem chiến thuyền theo sông Bạch Đằng mà vào, muốn đánh Quyền, nhưng Quyền đã giết Kiều Công Tiễn rồi.  Quyền nghe tin Hoằng Tháo sắp đến, bảo các tướng tá rằng: \"Hoằng Tháo là đứa trẻ khờ dại, đem quân từ xa đến, quân lính còn mỏi mệt, lại nghe Công Tiễn đã chết, không có người làm nội ứng, đã mất vía trước rồi. Quân ta lấy sức còn khỏe địch với quân mỏi mệt, tất phá được. Nhưng bọn chúng có lợi ở chiến thuyền, ta không phòng bị trước thì thế được thua chưa biết ra sao. Nếu sai người đem cọc lớn vạt nhọn đầu bịt sắt [Chú giải] đóng ngầm ở trước cửa biển, thuyền của bọn chúng theo nước triều lên vào trong hàng cọc thì sau đó ta dễ bề chế ngự, không cho chiếc nào ra thoát\". Định kế rồi, bèn cho đóng cọc ở hai bên cửa biển. Khi nước triều lên, Quyền sai người đem thuyền nhẹ ra khiêu chiến, giả thua chạy để dụ địch đuổi theo. Hoằng Tháo quả nhiên tiến quân vào. Khi binh thuyền đã vào trong vùng cắm cọc, nước triều rút, cọc nhô lên, Quyền bèn tiếng quân ra đánh, ai nấy đều liều chết chiến đấu. [Quân Hoằng Tháo] không kịp sửa thuyền mà nước triều rút xuống rất gấp, t"
+  ]
+}

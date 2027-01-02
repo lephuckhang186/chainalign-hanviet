@@ -1,0 +1,362 @@
+{
+  "doc_id": "dvsktt_9_ky_tien_ly",
+  "slug": "9-Ky-tien-Ly",
+  "title": "Kỷ Tiền Lý",
+  "page_title": "Kỷ Tiền Lý [ 6 trang ]",
+  "hierarchy": [
+    "Ngoại kỷ toàn thư"
+  ],
+  "section": "Ngoại kỷ toàn thư",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/9-Ky-tien-Ly?uiLang=vn",
+  "total_pages_crawled": 6,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "14b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/9_ky_tien_ly_pages/page_000.html",
+      "raw_html_sha256": "fb4f594d204eb252f77dabf0521e4e2d3dec0eadd92eae9d1af3f78a9b297491"
+    },
+    {
+      "curPg": "1",
+      "page_label": "15a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/9_ky_tien_ly_pages/page_001.html",
+      "raw_html_sha256": "1e974c4e9718d92274d72baed34df101e55fd51da6292ebccc5d984a130389f5"
+    },
+    {
+      "curPg": "2",
+      "page_label": "15b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/9_ky_tien_ly_pages/page_002.html",
+      "raw_html_sha256": "3d67a276f66de21a71fccd90e2fbd242c2cc728e168879657fecf987d32e9aec"
+    },
+    {
+      "curPg": "3",
+      "page_label": "16a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/9_ky_tien_ly_pages/page_003.html",
+      "raw_html_sha256": "3be1863c3a6331b31581acfed042c8d1526c7ddfb908111e998b2a7731dc2d95"
+    },
+    {
+      "curPg": "4",
+      "page_label": "16b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/9_ky_tien_ly_pages/page_004.html",
+      "raw_html_sha256": "f06adb7d2234e41362731765772263051284a3851f870ceded71942af6e2702a"
+    },
+    {
+      "curPg": "5",
+      "page_label": "17a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/9_ky_tien_ly_pages/page_005.html",
+      "raw_html_sha256": "f2adec2593348c1f6eb6ef5136e2f33cef243bb71462af24e995a0acf64e924e"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "右属于吳晋宋齊梁起丁未終庚申共三百十四年",
+      "folio_ref": "[14b*1*1]",
+      "phien_am_raw": "Hữu thuộc vu Ngô, Tấn, Tống, Tề, Lương, khởi Đinh Mùi, chung Canh Thân, Cộng tam bách thập tứ niên."
+    },
+    {
+      "lzh_raw": "前李紀",
+      "folio_ref": "[14b*3*1]",
+      "phien_am_raw": "Tiền Lí KỶ."
+    },
+    {
+      "lzh_raw": "前李南帝",
+      "folio_ref": "[14b*4*1]",
+      "phien_am_raw": "Tiền Lí Nam Đế."
+    },
+    {
+      "lzh_raw": "在位七年",
+      "folio_ref": "[14b*4*5]",
+      "phien_am_raw": "Tại vị thất niên."
+    },
+    {
+      "lzh_raw": "帝志在滅賊救民不幸遭陳霸先侵伐飲恨而没",
+      "folio_ref": "[14b*5*1]",
+      "phien_am_raw": "[Đế chí tại diệt tặc cứu dân, bất hạnh tao Trần Bá Tiên xâm phạt, ẩm hận nhi một."
+    },
+    {
+      "lzh_raw": "惜夫",
+      "folio_ref": "[14b*5*20]",
+      "phien_am_raw": "Tích phu!]."
+    },
+    {
+      "lzh_raw": "帝姓李諱賁龍興太平人也",
+      "folio_ref": "[14b*6*1]",
+      "phien_am_raw": "Đế tính Lí, huý Bí, Long Hưng, Thái Bình nhân dã."
+    },
+    {
+      "lzh_raw": "其先北人西漢末苦於征伐避居土七世遂爲南人",
+      "folio_ref": "[14b*6*12]",
+      "phien_am_raw": "Kì tiên Bắc nhân, Tây hán mạt, khổ ư chinh phạt, tị cư Nam thổ, thất thế toại vi Nam nhân."
+    },
+    {
+      "lzh_raw": "有文武才初仕梁遭亂歸太平",
+      "folio_ref": "[14b*8*1]",
+      "phien_am_raw": "Hữu văn vũ tài, sơ sĩ Lương, tao loạn quy Thái Bình."
+    },
+    {
+      "lzh_raw": "時守令暴刻林邑寇邊帝起兵攻逐之稱爲南帝國號萬春都龍邊",
+      "folio_ref": "[14b*8*13]+[15a*1*1]",
+      "phien_am_raw": "Thời thú lệnh bạo khắc, Lâm Ấp khấu biên, Đế khởi binh công trục chi, xưng vi Nam Đế, quốc hiệu Vạn Xuân, đô Long Biên."
+    },
+    {
+      "lzh_raw": "辛酉元年梁七年",
+      "folio_ref": "[15a*2*1]",
+      "phien_am_raw": "Tân Dậu, nguyên niên [Lương thất niên]."
+    },
+    {
+      "lzh_raw": "大同交州刺史武林侯蕭諮以刻暴失眾心",
+      "folio_ref": "[15a*2*8]",
+      "phien_am_raw": "Đại Đồng Giao Châu Thứ sử Vũ Lâm hầu Tiêu Tư, dĩ khắc bạo thất chúng tâm."
+    },
+    {
+      "lzh_raw": "帝世家豪右天資奇才仕不得志",
+      "folio_ref": "[15a*3*4]",
+      "phien_am_raw": "Đế thế gia hào, hữu thiên tư kì tài, sĩ bất đắc chí."
+    },
+    {
+      "lzh_raw": "又有并韶者富於詞藻詣繏求官",
+      "folio_ref": "[15a*3*17]",
+      "phien_am_raw": "Hựu hữu Tinh Thiều giả phú ư từ tảo, nghệ tuyển cầu quan."
+    },
+    {
+      "lzh_raw": "梁吏部尙書蔡樽以并姓無前賢除廣陽門郎",
+      "folio_ref": "[15a*4*11]",
+      "phien_am_raw": "Lương Lại bộ Thượng thư Sái Tôn dĩ Tinh tính vô tiền hiền, trừ Quảng Dương môn lang."
+    },
+    {
+      "lzh_raw": "韶耻之還鄕里從帝謀起兵",
+      "folio_ref": "[15a*5*10]",
+      "phien_am_raw": "Thiều sỉ chi, hoàn hương lí, tòng đế mưu khởi binh."
+    },
+    {
+      "lzh_raw": "帝時監九德州因連結數州豪傑惧響應",
+      "folio_ref": "[15a*6*2]",
+      "phien_am_raw": "Đế thời giám Cửu Đức châu, nhân liên kết sổ châu hào kiệt, cụ hưởng ứng."
+    },
+    {
+      "lzh_raw": "有朱鳶酋長趙肅者服帝才德首率眾歸焉",
+      "folio_ref": "[15a*6*18]",
+      "phien_am_raw": "Hữu Chu Diên tù trưởng Triệu Túc giả, phục đế tài đức, thủ suất chúng quy yên."
+    },
+    {
+      "lzh_raw": "諮覺之賄輸于帝奔還廣州",
+      "folio_ref": "[15a*7*16]",
+      "phien_am_raw": "Tư giác chi, hối thâu vu đế, bôn hoàn Quảng Châu."
+    },
+    {
+      "lzh_raw": "帝出據州城即龍編也",
+      "folio_ref": "[15a*8*8]",
+      "phien_am_raw": "Đế xuất cứ châu thành [Tức Long Biên dã]."
+    },
+    {
+      "lzh_raw": "壬戌二年梁大同八年",
+      "folio_ref": "[15a*9*1]",
+      "phien_am_raw": "Nhâm Tuất, nhị niên, [Lương Đại Đồng bát niên]."
+    },
+    {
+      "lzh_raw": "冬十二月梁帝命孫冋盧子䧺來侵",
+      "folio_ref": "[15a*9*10]+[15b*1*1]",
+      "phien_am_raw": "Đông, thập nhị nguyệt, Lương đế mệnh Tôn Quýnh, Lư Tử Hùng lai xâm."
+    },
+    {
+      "lzh_raw": "冏以春瘴方起請待秋時",
+      "folio_ref": "[15b*1*3]",
+      "phien_am_raw": "Quýnh dĩ xuân chướng phương khởi, thỉnh đãi thu thời."
+    },
+    {
+      "lzh_raw": "廣州刺史新喻侯瑍不許武林侯諮趣之",
+      "folio_ref": "[15b*1*13]",
+      "phien_am_raw": "Quảng Châu Thứ sử Tân Dụ hầu Hoán bất hứa, Vũ Lâm hầu tư thú chi."
+    },
+    {
+      "lzh_raw": "子䧺等到合浦死者十六七眾潰而歸",
+      "folio_ref": "[15b*2*10]",
+      "phien_am_raw": "Tử Hùng đẳng đáo Hợp Phố, tử giả thập lục thất, chúng hội nhi quy."
+    },
+    {
+      "lzh_raw": "諮誣奏冏及子䧺追遛皆賜死",
+      "folio_ref": "[15b*3*6]",
+      "phien_am_raw": "Tư vu tấu Quýnh cập Tử Hùng truy lưu, giai tứ tử."
+    },
+    {
+      "lzh_raw": "癸亥三年梁大同九年",
+      "folio_ref": "[15b*4*1]",
+      "phien_am_raw": "Quý Hợi, tam niên, [Lương Đại Đồng cửu niên]."
+    },
+    {
+      "lzh_raw": "夏四月林邑王寇日南帝命其將范脩擊破之于九德",
+      "folio_ref": "[15b*4*10]",
+      "phien_am_raw": "Hạ, tứ nguyệt, Lâm Ấp vương khấu Nhật Nam, Đế mệnh kì tướng Phạm Tu kích phá chi vu Cửu Đức."
+    },
+    {
+      "lzh_raw": "甲子天德元年梁大同十年",
+      "folio_ref": "[15b*6*1]",
+      "phien_am_raw": "Giáp Tí, Thiên Đức nguyên niên, [Lương Đại Đồng thập niên]."
+    },
+    {
+      "lzh_raw": "春正月帝因勝敵自稱南越帝即位建元置百官建國號曰萬春望社稷至萬世也",
+      "folio_ref": "[15b*6*12]",
+      "phien_am_raw": "Xuân, chính nguyệt, Đế nhân thắng địch tự xưng Nam Việt Đế, tức vị, kiến nguyên, trí bách quan, kiến quốc hiệu viết: Vạn Xuân, vọng xã tắc chí vạn thế dã."
+    },
+    {
+      "lzh_raw": "起萬壽殿以爲朝會之所",
+      "folio_ref": "[15b*8*4]",
+      "phien_am_raw": "Khởi Vạn Thọ điện dĩ vi triều hội chi sở."
+    },
+    {
+      "lzh_raw": "以趙肅爲太傅并韶范脩等並拜將相官",
+      "folio_ref": "[15b*8*14]",
+      "phien_am_raw": "Dĩ Triệu Túc vi Thái Phó, Tịnh Thiều, Phạm Tu đẳng tịnh bái tướng tướng quan."
+    },
+    {
+      "lzh_raw": "乙丑二年梁大同十一年",
+      "folio_ref": "[16a*1*1]",
+      "phien_am_raw": "Ất Sửu, nhị niên [Lương Đại Đồng thập nhất niên]."
+    },
+    {
+      "lzh_raw": "夏六月梁以楊㬓純招反又七妙反爲交州刺史陳霸先爲司馬將兵來侵命定州刺史蕭勃會㬓於江西",
+      "folio_ref": "[16a*1*11]",
+      "phien_am_raw": "Hạ, lục nguyệt, Lương dĩ Dương Thiêu [Thuần chiêu phiên hựu thất diệu phiên], vi Giao Châu Thứ sử, Trần Bá Tiên vi Tư mã, tương binh lai xâm, mệnh Định Châu Thứ sử Tiêu Bột hội Thiêu ư Giang Tây."
+    },
+    {
+      "lzh_raw": "勃知士卒憚遠役因詭説留㬓",
+      "folio_ref": "[16a*3*8]",
+      "phien_am_raw": "Bột tri sĩ tốt đạn viễn dịch, nhân nguỵ thuyết lưu Thiêu."
+    },
+    {
+      "lzh_raw": "㬓集諸將問計",
+      "folio_ref": "[16a*4*1]",
+      "phien_am_raw": "Thiêu tập chư tướng vấn kế."
+    },
+    {
+      "lzh_raw": "覇先曰交州叛换罪由宗室遂使溷亂數州逋誅累歲",
+      "folio_ref": "[16a*4*7]",
+      "phien_am_raw": "Bá Tiên viết: \"Giao Châu phản hoán, tội do tông thất, toại sử hỗn loạn sổ châu, bô tru luỹ tuế."
+    },
+    {
+      "lzh_raw": "定州欲偷安目前不顧𡐡計",
+      "folio_ref": "[16a*5*9]",
+      "phien_am_raw": "Định châu dục thâu an mục tiền, bất cố đại kế."
+    },
+    {
+      "lzh_raw": "節下奉辞伐罪當死生以之𡸈可逗瀏不進長寇沮眾乎",
+      "folio_ref": "[16a*6*1]",
+      "phien_am_raw": "Tiết hạ phụng từ phạt tội, đương tử sinh dĩ chi khởi, khả đậu lưu bất tiến trường khấu tự chúng hồ?\"."
+    },
+    {
+      "lzh_raw": "遂勒眾先發𭛁以覇先爲前鋒",
+      "folio_ref": "[16a*7*4]",
+      "phien_am_raw": "Toại lặc chúng tiên phát, phát dĩ Bá Tiên vi tiền phong."
+    },
+    {
+      "lzh_raw": "至州帝率眾三萬拒之敗於朱鳶又敗於蘇歷江口帝奔嘉寧城",
+      "folio_ref": "[16a*7*16]",
+      "phien_am_raw": "Chí châu, đế suất chúng tam vạn cự chi, bại ư Chu Diên, hựu bại ư Tô Lịch giang khẩu, Đế bôn Gia Ninh thành."
+    },
+    {
+      "lzh_raw": "梁兵追圍之",
+      "folio_ref": "[16a*9*3]",
+      "phien_am_raw": "Lương binh truy vi chi."
+    },
+    {
+      "lzh_raw": "丙寅三年梁中大同元年",
+      "folio_ref": "[16b*1*1]",
+      "phien_am_raw": "Bính Dần tam niên, [Lương Trung Đại Đồng nguyên niên]."
+    },
+    {
+      "lzh_raw": "春正月覇先等克嘉寧城",
+      "folio_ref": "[16b*1*11]",
+      "phien_am_raw": "Xuân, chính nguyệt, Bá Tiên đẳng khắc Gia Ninh thành."
+    },
+    {
+      "lzh_raw": "帝入新昌獠中",
+      "folio_ref": "[16b*1*21]",
+      "phien_am_raw": "Đế nhập Tân Xương Lạo trung."
+    },
+    {
+      "lzh_raw": "梁兵遂屯嘉寧江口",
+      "folio_ref": "[16b*2*5]",
+      "phien_am_raw": "Lương binh toại đồn Gia Ninh giang khẩu."
+    },
+    {
+      "lzh_raw": "秋八月帝復率二萬自獠中率屯典澈湖大造舟艦充塞湖中",
+      "folio_ref": "[16b*2*13]",
+      "phien_am_raw": "Thu, bát nguyệt, Đế phục suất nhị vạn tự Lạo trung xuất đồn Điển Triệt hồ, đại tạo chu hạm sung tắc hồ trung."
+    },
+    {
+      "lzh_raw": "梁兵憚之頓湖口不敢進",
+      "folio_ref": "[16b*3*18]",
+      "phien_am_raw": "Lương binh đạn chi đồn hồ khẩu, bất cảm tiến."
+    },
+    {
+      "lzh_raw": "覇先謂諸將曰我師已老將士疲勞且孤軍無援入人心腹若一戰不利𡸈望生全",
+      "folio_ref": "[16b*4*9]",
+      "phien_am_raw": "Bá Tiên vị chư tướng viết: \"Ngã sư dĩ lão, tướng sĩ bì lao, thả cô quân vô viện, nhập nhân tâm phúc, nhược nhất chiến bất lợi, khởi vọng sinh toàn."
+    },
+    {
+      "lzh_raw": "今藉其屢敗人情未固夷獠烏合易爲摧殄正當共出百死决力取之無故停留時事去矣",
+      "folio_ref": "[16b*6*3]",
+      "phien_am_raw": "Kim tịch kì lũ bại, nhân tình vị cố, Di Lạo ô hợp, dị vi thôi điển, chính đương cộng xuất bách tử quyết lực thủ chi, vô cố đình lưu thời sự khứ hĩ\"."
+    },
+    {
+      "lzh_raw": "諸將皆默然莫應",
+      "folio_ref": "[16b*7*19]",
+      "phien_am_raw": "Chư tướng giai mặc nhiên mạc ứng."
+    },
+    {
+      "lzh_raw": "是夜江水暴漲七尺注湖中",
+      "folio_ref": "[16b*8*7]",
+      "phien_am_raw": "Thị dạ, giang thuỷ bạo trướng thất xích, chú hồ trung."
+    },
+    {
+      "lzh_raw": "覇先勒所部兵隨流水先進",
+      "folio_ref": "[16b*8*18]",
+      "phien_am_raw": "Bá Tiên lặc sở bộ binh tuỳ lưu thuỷ tiên tiến."
+    },
+    {
+      "lzh_raw": "梁眾皷譟而前",
+      "folio_ref": "[16b*9*10]",
+      "phien_am_raw": "Lương chúng cổ táo nhi tiền."
+    },
+    {
+      "lzh_raw": "帝素不爲備因大潰退保屈獠洞中治兵欲復戰委大將趙光復守國調兵擊覇先",
+      "folio_ref": "[16b*9*16]+[17a*1*1]",
+      "phien_am_raw": "Đế tố bất vi bị, nhân đại hội, thoái bảo Khuất Lạo động trung, trị binh dục phục chiến, uỷ đại tướng Triệu Quang Phục thủ quốc, điều binh kích Bá Tiên."
+    },
+    {
+      "lzh_raw": "丁卯四年梁太清元年",
+      "folio_ref": "[17a*3*1]",
+      "phien_am_raw": "Đinh Mão tứ niên [Lương Thái Thanh nguyên niên]."
+    },
+    {
+      "lzh_raw": "春正月朔日食",
+      "folio_ref": "[17a*3*10]",
+      "phien_am_raw": "Xuân, chính nguyệt, sóc, nhật thực."
+    },
+    {
+      "lzh_raw": "趙光復與陳覇先將持未决勝負",
+      "folio_ref": "[17a*3*17]",
+      "phien_am_raw": "Triệu Quang Phục dữ Trần Bá Tiên tương trì, vị quyết thắng phụ."
+    },
+    {
+      "lzh_raw": "而覇先軍甚盛光復度不能之乃退保夜澤其澤在朱鳶周廻不知里數草木榛莽叢薄交蔽中有基地可居四靣泥淖沮洳人馬難行惟用獨木小舟篙行於水草之上乃可到",
+      "folio_ref": "[17a*4*8]",
+      "phien_am_raw": "Nhi Bá Tiên quân thậm thịnh, Quang Phục độ bất năng chi, nãi thoái bảo Dạ Trạch, kì Trạch tại Chu Diên, chu hồi bất tri lí sổ, thảo mộc trăn mãng, tùng bạc giao tế, trung hữu cơ địa khả cư, tứ diện nê náo, tự như nhân mã nan hành, duy dụng độc mộc tiểu chu, sào hành ư thuỷ thảo chi thượng nãi khả đáo."
+    },
+    {
+      "lzh_raw": "然非諳識岐路則迷不知處誤墮水中爲虫蛇所傷死",
+      "folio_ref": "[17a*7*19]",
+      "phien_am_raw": "Nhiên phi am thức kì lộ, tắc mê bất tri xứ, ngộ đoạ thuỷ trung vi trùng xà sở thương tử."
+    },
+    {
+      "lzh_raw": "光復諳得脉絡率二萬餘人屯澤中址晝則泯",
+      "folio_ref": "[17a*9*2]",
+      "phien_am_raw": "Quang Phục am đắc mạch lạc, suất nhị vạn dư nhân đồn trạch trung chỉ, trú tắc dẫn.."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "Trở lên thuộc Ngô, Tấn, Tống, Tề, Lương, từ năm Đinh Mùi đến năm Canh Thân, cộng 314 năm [227-540].  KỶ NHÀ TIỀN LÝ.  TIỀN LÝ NAM ĐẾ.  Ở ngôi 7 năm [541-547].  Vua có chí diệt giặc cứu dân, không may bị Trần Bá Tiên sang đánh chiếm, nuốt hận mà chết. Tiếc thay!  Vua họ Lý, tên huý là Bí {135, người Thái Bình [phủ] Long Hưng {136. Tổ tiên là người Bắc, cuối thời Tây Hán khổ về việc đánh dẹp, mới tránh sang ở đất phương Nam, được 7 đời thì thành người Nam. Vua có tài văn võ, trước làm quan với nhà Lương, gặp loạn, trở về Thái Bình. Bấy giờ bọn thú lệnh tàn bạo hà khắc, Lâm Ấp cướp phá ngoài biên, vua dấy binh đánh đuổi được, xưng là Nam Đế, đặt quốc hiệu là Vạn Xuân, đóng đô ở Long Biên {137}.  Tân Dậu, năm thứ 1 [541], (Lương Đại Đồng năm thứ 7). Thứ sử Giao Châu là Vũ Lâm hầu Tiêu Tư, vì hà khắc tàn bạo, mất lòng người. Vua vốn con nhà hào trưởng, thiên tư lỗi lạc, làm quan không được vừa ý. Lại có người là Tinh Thiều giỏi từ chương từng đến [kinh đô nhà Lương] xin được chọn làm quan. Thượng thư bộ Lại nhà Lương là Sái Tôn cho rằng họ Tinh trước không có ai hiển đạt, nên chỉ bổ cho chức Quảng Dương môn lang. Thiều lấy làm nhục, trở về làng, theo vua mưu việc dấy binh. Vua bấy giờ làm chức Giám quân ở châu Cửu Đức {138, nhân liên kết với hào kiệt mấy châu, đều hưởng ứng. Có Triệu Túc tù trưởng ở Chu Diên {139 phục tài đức của vua, bèn dẫn đầu đem quân theo về. Tiêu Tư biết việc, đem của đến hối lộ cho vua, rồi chạy về Quảng Châu. Vua ra chiếm giữ châu thành (tức là Long Biên).  Nhâm Tuất, năm thứ 2 [542], (Lương Đại Đồng năm thứ 8). Mùa đông, tháng 12, vua Lương sai Tôn Quýnh, Lư Tử Hùng sang xâm chiếm. Quýnh lấy cớ là chướng khí mùa xuân đương bốc, xin đợi đến mùa thu. Bấy giờ Thứ sử Quảng Châu là Tân Dụ hầu Hoán {140 không cho, Vũ Lâm hầu cũng thúc giục. Bọn Tử Hùng đi đến Hợp Phố, 10 phần chết đến 6, 7 phần, quân tan rã mà về. Tiêu Tư tâu vu [với vua Lương] rằng Quýnh và Tử Hùng dùng dằng không chịu đi, đều bị buộc phải tự tử.  Quý Hợi, năm thứ 3 [543], (Lương Đại Đồng năm thứ 9). Mùa hạ, tháng 4, vua Lâm Ấp cướp quận Nhật Nam, vua sai tướng là Phạm Tu đánh tan ở Cửu Đức.  Giáp Tý [Thiên Đức] năm thứ 1 [544], (Lương Đại Đồng năm thứ 10). Mùa xuân, tháng giêng, vua nhân thắng giặc, tự xưng là Nam Việt Đế, lên ngôi, đặt niên hiệu, lập trăm quan, dựng quốc hiệu là Vạn Xuân, ý mong cho xã tắc truyền đến muôn đời vậy. Dựng điện Vạn Thọ làm nơi triều hội. Lấy Triệu Túc làm Thái Phó, bọn Tinh Thiều, Phạm Tu đều làm tướng văn, tướng võ.",
+    "Ất Sửu [Thiên Đức] năm thứ 2 [545], (Lương Đại Đồng năm thứ 11). Mùa hạ, tháng 6, nhà Lương cho Dương Thiêu {141 làm Thứ sử Giao Châu, Trần Bá Tiên làm Tư mã, đem quân sang xâm, sai Thứ sử Định Châu là Tiêu Bột hội với bọn Thiêu ở Giang Tây {142. Bột biết các quân lính sợ đi đánh xa, nhân đó nói dối để giữ Thiêu ở lại. Thiêu học các tướng để hỏi kế. Bá Tiên nói: \"Giao Châu làm phản, tội do người tông thất {143 để mấy châu hỗn loạn, trốn tội đã nhiều năm nay. [Thứ sử] Định Châu chỉ muốn trộm yên trước mắt, không nghĩ đến kế lớn. Tiết hạ {144 vâng chiếu đi đánh kẻ có tội, phải nên liều sống chết, há nên dùng dằng không tiến để nuôi cho thế giặc thêm mạnh mà làm ngăn trở quân mình hay sao?\" Rồi Bá Tiên đem quân đi trước, Thiêu cho Bá Tiên làm tiên phong. Khi [quân của Bá Tiên] đến Giao Châu, vua đem 3 vạn quân ra chống cự, bị thua ở Chu Diên, lại thua ở cửa sông Tô Lịch, vua chạy về thành Gia Ninh {145. Quân Lương đuổi theo vây đánh.",
+    "Bính Dần [Thiên Đức] năm thứ 3 [546], (Lương Đại Đồng năm thứ 1). Mùa xuân, tháng giêng, bọn Bá Tiên đánh lấy được thành Gia Ninh. Vua chạy vào đất người Lạo ở Tân Xương. Quân Lương đóng ở cửa sông Gia Ninh. Mùa thu, tháng 8, vua lại đem 2 vạn quân từ trong đất Lạo ra đóng ở hồ Điển Triệt {146, đóng nhiều thuyền đậu chật cả mặt hồ. Quân Lương sợ, cứ đóng lại ở cửa hồ không dám tiến vào. Trần Bá Tiên bảo các tướng rằng: \"Quân ta ở đây đã lâu, tướng sĩ mỏi mệt, vả lại thế cô không có tiếp viện. Tiến sâu vào trong lòng [nước] người, nếu một đánh mà không thắng, thì đừng mong sống sót. Nay nhân lúc bọ họ vừa thua luôn mấy trận, lòng người chưa vững, mà người Di Lạo ô hợp, dễ đánh giết, chính nên cùng ra tay liều chết, cố sức đánh lấy, không có cớ gì mà dừng lại thì lỡ mất thời cơ\". Các tướng đều im lặng, không ai hưởng ứng. Đêm hôm ấy nước sông lên mạnh, dâng cao 7 thước, tràn đổ vào hồ. Bá Tiên đem quân bản bộ theo dòng nước tiến trước vào. Quân Lương đánh trống reo hò mà tiến. Vua vốn không phòng bị, vì thế quân vỡ, phải lui giữ ở trong động Khuất Lạo {147 để sửa binh đánh lại, uỷ cho đại tướng là Triệu Quang Phục giữ việc nước, điều quân đi đánh Bá Tiên.  Đinh Mão [Thiên Đức] năm thứ 4 [547], (Lương Thái Thanh năm thứ 1). Mùa xuân, tháng giêng, ngày mồng 1, nhật thực. Triệu Quang Phục cầm cự với Trần Bá Tiên, chưa phân thắng bại. Nhưng quân của Bá Tiên rất đông, Quang Phục liệu thế không chống nổi bèn lui về giữ đầm Dạ Trạch {148. Đầm này ở huyện Chu Diên, chu vi không biết bao nhiêu dặm, cỏ cây um tùm, bụi rậm che kín, ở giữa có nền đất cao có thể ở được, bốn mặt bùn lầy, người ngựa khó đi, chỉ có thể dùng thuyền độc mộc nhỏ chống sào đi lướt trên cỏ nước mới có thể đến được. Nhưng nếu không quen biết đường lối thì lạc không biết là đâu, lỡ rơi xuống nước liền bị rắn độc cắn chết. Quang Phục thuộc rõ đường đi lối lại, đem hơn 2 vạn người vào đóng ở nền đất trong đầm, ban ngày"
+  ]
+}

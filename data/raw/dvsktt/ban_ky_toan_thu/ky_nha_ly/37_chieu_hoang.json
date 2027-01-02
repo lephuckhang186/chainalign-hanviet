@@ -1,0 +1,283 @@
+{
+  "doc_id": "dvsktt_37_chieu_hoang",
+  "slug": "37-Chieu-Hoang",
+  "title": "Chiêu Hoàng",
+  "page_title": "Chiêu Hoàng [ 7 trang ]",
+  "hierarchy": [
+    "Bản kỷ toàn thư",
+    "Kỷ nhà Lý"
+  ],
+  "section": "Bản kỷ toàn thư / Kỷ nhà Lý",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/37-Chieu-Hoang?uiLang=vn",
+  "total_pages_crawled": 7,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "32b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_ly/37_chieu_hoang_pages/page_000.html",
+      "raw_html_sha256": "8c0c031253ff2c9d4c67d7fd5e02658e72ff0aa75c9d957024699f3242d25177"
+    },
+    {
+      "curPg": "1",
+      "page_label": "33a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_ly/37_chieu_hoang_pages/page_001.html",
+      "raw_html_sha256": "db9ac731240e52374c2b49cb93617bd8998e1c92a1fb24fe49aa4b057f396f8e"
+    },
+    {
+      "curPg": "2",
+      "page_label": "33b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_ly/37_chieu_hoang_pages/page_002.html",
+      "raw_html_sha256": "dbf110590620b82fb2a7c7bc38f0df39b117b92e9592794948aaf35df6369a9e"
+    },
+    {
+      "curPg": "3",
+      "page_label": "34a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_ly/37_chieu_hoang_pages/page_003.html",
+      "raw_html_sha256": "3d4717826e740522f277f66df77d05545879ee0d41acd5fe12f3825aa4251f1f"
+    },
+    {
+      "curPg": "4",
+      "page_label": "34b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_ly/37_chieu_hoang_pages/page_004.html",
+      "raw_html_sha256": "33da04057d49f3e0f634af7c51cd21593309096ff9876f30e86dcc6f052fbb79"
+    },
+    {
+      "curPg": "5",
+      "page_label": "35a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_ly/37_chieu_hoang_pages/page_005.html",
+      "raw_html_sha256": "44e669cd4ed5fcf9c9a7e60890693636f4e489cefe43c4abf769bf89c2293f5f"
+    },
+    {
+      "curPg": "6",
+      "page_label": "35b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_ly/37_chieu_hoang_pages/page_006.html",
+      "raw_html_sha256": "e91a3c81b682720193e0dc927a985ebe1ee57411d93883e00c72edcc63c68a56"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "至疾病之後立女子爲嗣而傳位𡸈理也哉",
+      "folio_ref": "[32b*1*1]",
+      "phien_am_raw": "chí tật bệnh chi hậu, lập nữ tử vi tự nhi truyền vị khởi lí dã tai."
+    },
+    {
+      "lzh_raw": "當時人臣不爲社則謀遂使馮佐周援吕武爲説以成昭皇禪陳之事李氏之罪人也",
+      "folio_ref": "[32b*1*18]",
+      "phien_am_raw": "Đương thời nhân thần bất vi xã tắc mưu, toại sử Phùng Tá Chu viện Lữ, Vũ vi thuyết dĩ thành Chiêu Hoàng thiền Trần chi sự, Lí thị chi tội nhân dã."
+    },
+    {
+      "lzh_raw": "昭皇[初諱𫢋金後改天馨惠宗次女也惠宗無嗣立爲皇太子以傳位在位二年遂禪位于陳]",
+      "folio_ref": "[32b*4*1]",
+      "phien_am_raw": "Chiêu Hoàng [Sơ huý Phật Kim, hậu cải Thiên Hinh, Huệ Tông thứ nữ dã. Huệ Tông vô tự, lập vi hoàng thái tử dĩ truyền vị, tại vị nhị niên toại thiền vị vu Trần]."
+    },
+    {
+      "lzh_raw": "乙酉天彰有道二年[十二月陳太宗建中元年宋理宗煦寳慶元年]",
+      "folio_ref": "[32b*6*1]",
+      "phien_am_raw": "Ất Dậu Thiên Chương Hữu Đạo nhị niên [Thập nhị nguyệt Trần Thái Tông Kiến Trung nguyên niên Tống Lí Tông Hú Bảo Khánh nguyên niên]."
+    },
+    {
+      "lzh_raw": "冬十月詔選内外官員子弟充内色役六火侍宫外祗侯内人侍内日夜番上侍從",
+      "folio_ref": "[32b*6*27]",
+      "phien_am_raw": "Đông thập nguyệt, chiếu tuyển nội ngoại quan viên tử đệ sung nội sắc dịch Lục hoả thị cung ngoại, Chi hậu, Nội nhân thị nội, nhật dạ phiên thượng thị tòng."
+    },
+    {
+      "lzh_raw": "殿前指揮使陳守度知城市内外諸軍事",
+      "folio_ref": "[32b*8*12]",
+      "phien_am_raw": "Điện tiền chỉ huy sứ Trần Thủ Độ tri thành thị nội ngoại chư quân sự."
+    },
+    {
+      "lzh_raw": "守度姪陳不及爲近侍暑六局祗候陳僉爲祗應局陳煚爲政首[煚陳太宗",
+      "folio_ref": "[32b*9*9]+[33a*1*1]",
+      "phien_am_raw": "Thủ Độ điệt Trần Bất Cập vi Cận thị thử lục cục chi hậu, Trần Thiêm vi Chi ứng cục, Trần Cảnh vi Chính Thủ [Cảnh Trần Thái Tông]."
+    },
+    {
+      "lzh_raw": "時方八歲侍侯於外",
+      "folio_ref": "[33a*1*19]",
+      "phien_am_raw": "Thời phương bát tuế, thị hầu ư ngoại."
+    },
+    {
+      "lzh_raw": "一日當司盥洗因入侍内昭皇見而悅之每夜逰召與同逰見煚在暗處即親臨挑謔之或曳其髮或立其影",
+      "folio_ref": "[33a*2*6]",
+      "phien_am_raw": "Nhất nhật đương tư quán tẩy, nhân nhập thị nội, Chiêu Hoàng kiến nhi duyệt chi, mỗi dạ du triệu dữ đồng du, kiến Cảnh tại ám xứ tức thân lâm thiểu hước chi hoặc duệ kì phát hoặc lập kì ảnh."
+    },
+    {
+      "lzh_raw": "他日煚捧水𠤷[音移]侍立昭皇盥頮[音以誨]手掬水濺煚靣而謔笑及煚捧檳榔巾則以巾拋與之",
+      "folio_ref": "[33a*4*10]",
+      "phien_am_raw": "Tha nhật Cảnh bổng thuỷ di [âm di] thị lập Chiêu Hoàng quán hối [âm dĩ hối] thủ cúc thuỷ tiễn Cảnh diện nhi hước tiếu cập Cảnh bổng tân lang cân tắc dĩ cân phao dữ chi."
+    },
+    {
+      "lzh_raw": "煚不敢言音以告守度",
+      "folio_ref": "[33a*6*8]",
+      "phien_am_raw": "Cảnh bất cảm ngôn, âm dĩ cáo Thủ Độ."
+    },
+    {
+      "lzh_raw": "守度曰誠有如此皇族乎亦族乎",
+      "folio_ref": "[33a*6*17]",
+      "phien_am_raw": "Thủ Độ viết: thành hữu như thử hoàng tộc hồ xích tộc hồ?."
+    },
+    {
+      "lzh_raw": "又一日昭皇又以檳榔巾拋與煚煚拜曰陛下赦臣罪否臣願奉命",
+      "folio_ref": "[33a*7*11]",
+      "phien_am_raw": "Hựu nhất nhật Chiêu Hoàng hựu dĩ tân Lang cân phao dữ Cảnh, Cảnh bái viết: Bệ hạ xá thần tội phủ, thần nguyện phụng mệnh\"."
+    },
+    {
+      "lzh_raw": "昭皇笑曰赦汝今汝已智辨",
+      "folio_ref": "[33a*8*18]",
+      "phien_am_raw": "Chiêu Hoàng tiếu viết: \"Xá nhữ, kim nhữ dĩ trí biện\"."
+    },
+    {
+      "lzh_raw": "煚又以吿守度守度恐事泄併誅於是自率家属親戚入禁中",
+      "folio_ref": "[33a*9*10]+[33b*1*1]",
+      "phien_am_raw": "Cảnh hựu dĩ cáo Thủ Độ Thủ Độ khủng sự tiết tịnh tru ư thị tự suất gia thuộc thân thích nhập cấm trung."
+    },
+    {
+      "lzh_raw": "守度䦕城門及諸宫門令人守之百官進朝不得入",
+      "folio_ref": "[33b*1*15]",
+      "phien_am_raw": "Thủ Độ quan thành môn cập chư cung môn, lệnh nhân thủ chi, bách quan tiến triều bất đắc nhập."
+    },
+    {
+      "lzh_raw": "守度徧吿曰陛下已有尙矣群臣皆曰諾請擇日朝見",
+      "folio_ref": "[33b*2*16]",
+      "phien_am_raw": "Thủ Độ biến cáo viết: \"Bệ hạ dĩ hữu thượng hĩ\" quần thần giai viết nặc, thỉnh trạch nhật triều kiến."
+    },
+    {
+      "lzh_raw": "本月二十一日群臣進朝拜賀",
+      "folio_ref": "[33b*3*18]",
+      "phien_am_raw": "Bản nguyệt, nhị thập nhất nhật, quần thần tiến triều bái hạ."
+    },
+    {
+      "lzh_raw": "下昭曰自古南越帝王治天下者有矣",
+      "folio_ref": "[33b*4*11]",
+      "phien_am_raw": "Hạ chiếu viết: \"Tự cổ Nam Việt đế vương trị thiên hạ giả hữu hĩ."
+    },
+    {
+      "lzh_raw": "惟我李受天眷命奄有四海列聖相承二百餘年奈以上皇嬰疾承統無人國勢傾危命朕受明詔勉強即位自古已來未之有也",
+      "folio_ref": "[33b*5*7]",
+      "phien_am_raw": "Duy ngã Lí thụ thiên quyến mệnh, yểm hữu tứ hải, liệt thánh tương thừa nhị bách dư niên, nại dĩ thượng hoàng anh tật, thừa thống vô nhân, quốc thế khuynh nguy, mệnh trẫm thụ minh chiếu, miễn cưỡng tức vị, tự cổ dĩ lai vị chi hữu dã."
+    },
+    {
+      "lzh_raw": "嗟朕惟爲女主才德俱傾輔弼無人盗賊蜂起安可秉持神噐之太重朕夙興夜寐惟恐難堪每念求賢良君子同輔政治夙夜拳拳於斯極矣詩曰君子好求求之不得寤寐思服悠哉悠哉",
+      "folio_ref": "[33b*7*19]+[34a*1*1]",
+      "phien_am_raw": "Ta trẫm duy vi nữ chủ, tài đức cụ khuynh, phụ bật vô nhân, đạo tặc phong khởi, an khả bỉnh trì thần khí chi thái trọng? Trẫm túc hưng dạ mị, duy khủng nan kham, mỗi niệm cầu hiền lương quân tử đồng phụ chính trị, túc dạ quyền quyền ư tư cực hĩ, Thi viết: Quân tử hảo cầu, cầu chi bất đắc, ngộ mị tư phục, du tai du tai\"."
+    },
+    {
+      "lzh_raw": "今朕反覆獨筭惟得陳煚文質彬彬誠賢人君子之體威儀抑抑有聖神文武之資雖漢高唐太未之能過",
+      "folio_ref": "[34a*2*16]",
+      "phien_am_raw": "Kim trẫm phản phú độc toán duy đắc Trần Cảnh văn chất bân bân, thành hiền nhân quân tử chi thể, uy nghi ức ức, hữu thánh thần văn vũ chi tư, tuy Hán Cao, Đường Thái vị chi năng quá."
+    },
+    {
+      "lzh_raw": "想熟晨昏驗之有素可遜大位以慰天心以副朕懷𱝅可同心戮力共扶國祚以享太平之福",
+      "folio_ref": "[34a*4*19]",
+      "phien_am_raw": "Tưởng thục thần hôn nghiệm chi hữu tố khả tốn đại vị dĩ uý thiên tâm, dĩ phó trẫm hoài thứ khả đồng tâm lục lực cộng phù quốc tộ dĩ hưởng thái bình chi phúc."
+    },
+    {
+      "lzh_raw": "布誥天下咸使聞知",
+      "folio_ref": "[34a*6*18]",
+      "phien_am_raw": "Bố cáo thiên hạ, hàm sử văn tri\"."
+    },
+    {
+      "lzh_raw": "十二月十一日戊寅昭皇設大會于天安殿御寳床百官朝服進朝拜于庭下",
+      "folio_ref": "[34a*7*8]",
+      "phien_am_raw": "Thập nhị nguyệt thập nhất nhật Mậu Dần, Chiêu Hoàng thiết đại hội vu Thiên An điện, Ngự bảo sàng, bách quan triều phục tiến triều bái vu đình hạ."
+    },
+    {
+      "lzh_raw": "昭皇乃降服勸進陳煚即皇帝位",
+      "folio_ref": "[34a*9*3]",
+      "phien_am_raw": "Chiêu Hoàng nãi giáng phục khuyên tiến Trần Cảnh tức Hoàng đế vị."
+    },
+    {
+      "lzh_raw": "改元見中元年大赦稱鱔皇尋改文皇群臣上尊號曰啓天立極至仁彰孝皇帝",
+      "folio_ref": "[34a*9*16]+[34b*1*1]",
+      "phien_am_raw": "Cải nguyên Kiến Trung Nguyên niên, đại xá, xưng Thiện hoàng tầm cải văn hoàng quần thần thượng tôn hiệu viết: \"Khải Thiên Lập Cực Chí Nhân Chương Hiếu Hoàng đế\"."
+    },
+    {
+      "lzh_raw": "拜陳守度爲國尙父掌理天下事",
+      "folio_ref": "[34b*2*11]",
+      "phien_am_raw": "Bái Trần Thủ Độ vi quốc thượng phụ chưởng lí thiên hạ sự."
+    },
+    {
+      "lzh_raw": "守度曰今盗賊並起禍亂日滋",
+      "folio_ref": "[34b*3*6]",
+      "phien_am_raw": "Thủ Độ viết: \"Kim đạo tặc tịnh khởi, hoạ loạn nhật tư."
+    },
+    {
+      "lzh_raw": "段尙㨿東阮嫩㨿北廣威大遠亦未削平",
+      "folio_ref": "[34b*3*18]",
+      "phien_am_raw": "Đoàn Thượng cứ đông, Nguyễn Nộn cứ bắc Quảng Oai, Đại Viễn diệc vị tước bình."
+    },
+    {
+      "lzh_raw": "李家衰弱國勢傾危昭皇女主不克負荷託以二郎未諳國勢政事多鈌國祚𥘉開民心未服其禍不小",
+      "folio_ref": "[34b*4*16]",
+      "phien_am_raw": "Lí gia suy nhược, quốc thế khuynh nguy, Chiêu Hoàng nữ chủ bất khắc phụ hà thác dĩ nhị lang vị am quốc thể, chính sự đa khuyết, quốc tộ sơ khai, dân tâm vị phục, kì hoạ bất tiểu."
+    },
+    {
+      "lzh_raw": "其雖叔父不識文字東馳西騖以扞盗賊不如且勸聖父權攝國政爲上皇後一二年天下一統復政二郎",
+      "folio_ref": "[34b*7*2]",
+      "phien_am_raw": "Ngã tuy thúc phụ, bất thức văn tự, đông trì tây vụ, dĩ hãn đạo tặc, bất như thả khuyến thánh phụ quyền nhiếp quốc chính vi thượng hoàng, hậu nhất nhị niên thiên hạ nhất thống phục chính nhị lang\"."
+    },
+    {
+      "lzh_raw": "群臣稱善勸聖父陳承居攝",
+      "folio_ref": "[34b*9*7]",
+      "phien_am_raw": "quần thần xưng thiện khuyến thánh phụ Trần Thừa cư nhiếp."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰惠宗之世天下之蠱已深而人君非陽剛之主當國以柔懦之臣欲幹深弊之蠱其何能濟",
+      "folio_ref": "[35a*1*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Huệ Tông chi thế, thiên hạ chi cổ dĩ thâm, nhi nhân quân phi dương cương chi chủ, đương quốc dĩ nhu nhu chi thần dục cán thâm tệ chi cổ, kì hà năng tế."
+    },
+    {
+      "lzh_raw": "况帝嬰惡疾治之弗効又無嗣子以承大統危亡之兆已先見矣",
+      "folio_ref": "[35a*3*6]",
+      "phien_am_raw": "Huống đế anh ác tật, trị chi phất hiệu, hựu vô tự tử dĩ thừa đại thống, nguy vong chi triệu dĩ tiên kiến hĩ."
+    },
+    {
+      "lzh_raw": "世傳李祖𥘉得天下車駕回古法幸扶董鄕寺有神人題詩寺柱曰一鉢功德水隨緣化世間光光重照燭没影日登山",
+      "folio_ref": "[35a*4*13]",
+      "phien_am_raw": "Thế truyền Lí Tổ sơ đắc thiên hạ, xa giá hồi Cổ Pháp hạnh Phù Đổng hương tự hữu thần nhân đề thi tự trụ viết: \"Nhất bát công đức thuỷ, tuỳ duyên hoá thế gian, quang quang trọng chiếu chúc, một ảnh nhật đăng sơn\"."
+    },
+    {
+      "lzh_raw": "自僧萬行以其詩進",
+      "folio_ref": "[35a*7*5]",
+      "phien_am_raw": "Tự tăng Vạn Hạnh dĩ kì thi tiến."
+    },
+    {
+      "lzh_raw": "李祖覧之曰神人之事不可曉也",
+      "folio_ref": "[35a*7*13]",
+      "phien_am_raw": "Lí tổ lãm chi viết: \"Thần nhân chi sự bất khả hiểu dã\"."
+    },
+    {
+      "lzh_raw": "世人傳誦莫識所謂",
+      "folio_ref": "[35a*8*8]",
+      "phien_am_raw": "Thế nhân truyền tụng, mạc thức sở vị."
+    },
+    {
+      "lzh_raw": "及李氏終以詩爲驗",
+      "folio_ref": "[35a*8*16]",
+      "phien_am_raw": "Cập Lí thị chung dĩ thi vi nghiệm."
+    },
+    {
+      "lzh_raw": "盖自惠宗上至太祖八代而惠宗名旵爲日登山沒影也",
+      "folio_ref": "[35a*9*6]+[35b*1*1]",
+      "phien_am_raw": "Cái tự Huệ Tông thượng chí Thái Tổ bát đại nhi Huệ Tông danh Sảm vi nhật đăng sơn, một ảnh dã."
+    },
+    {
+      "lzh_raw": "然則李氏之興天也其亡亦天也",
+      "folio_ref": "[35b*1*10]",
+      "phien_am_raw": "Nhiên tắc Lí thị chi hưng thiên dã kì vong diệc thiên dã."
+    },
+    {
+      "lzh_raw": "右李朝九帝始太祖庚戌終昭皇乙酉共二百六十年",
+      "folio_ref": "[35b*3*1]",
+      "phien_am_raw": "Hữu Lí triều cửu đế thuỷ Thái Tổ Canh Tuất chung Chiêu Hoàng Ất Dậu cộng nhị bách lục thập niên."
+    },
+    {
+      "lzh_raw": "大越史記本紀全書卷之四終",
+      "folio_ref": "[35b*9*1]",
+      "phien_am_raw": "Đại Việt sử ký bản kỷ toàn thư quyển chi tứ chung."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "đến sau lúc tật bệnh mới lập con gái mà truyền ngôi cho, thế có phải lẽ không? Các quan bấy giờ không ai nghĩ gì đến xã tắc, để cho Phùng Tá Chu viện dẫn việc Lữ hậu và Vũ hậu làm cớ mà thành ra việc Chiêu Hoàng nhường ngôi cho họ Trần, ấy là người có tội với họ Lý.  CHIÊU HOÀNG.  Trước tên huý là Phật kim, sau đổi là Thiên Hinh, con gái thứ của Huệ Tông. Huệ Tông không có con trai nối, lập làm hoàng thái tử để truyền ngôi [Chú giải], ở ngôi được 2 năm [1224- 1225] rồi nhường ngôi cho họ Trần.  Ất Dậu, Thiên Chương Hữu Đạo năm thứ 2 [1125], (Từ tháng 12 về sau là niên hiệu Trần Thái Tông Kiến Trung năm thứ 1; Tống Lý Tông Hú, Bảo Khánh thứ 1). mùa ông, tháng 10, xuống chiếu tuyển con em của quan viên trong ngoài sung vào các sắc dịch trong nội, như lục hoả thị cung ngoại, Chi hậu, Nội nhân thị nội [Chú giải], ngày đêm thay phiên nhau chầu hầu. Điện tiền chỉ huy sứ Trần Thủ Độ coi giữ mọi việc quân sự trong ngoài thành thị. Cháu gái Thủ Độ bằng chú là Trần Bất Cập làm Cận thị thự lục cục chi hậu [Chú giải], Trần Thiêm làm Chi ứng cục, Trần Cảnh làm Chính thủ (Cảnh sau là Trần Thái Tông). Cảnh lúc ấy mới lên 8 tuổi, chực hầu ở bên ngoài. Một hôm phải giữ việc bưng nước rửa, nhân thế vào hầu bên trong. Chiêu Hoàng trông thấy làm ưa, mỗi khi chơi đêm cho gọi Cảnh đến cùng chơi, thấy Cảnh ở chỗ tối thì thân đến trêu chọc, hoặc nắm lấy tóc, hoặc đứng lên bóng. Có một hôm, Cảnh bưng chậu nước hầu, Chiêu Hoàng rửa mặt lấy tay vốc nước té ướt cả mặt Cảnh rồi cười trêu, đến khi Cảnh bưng khăn trầu thì lấy khăn ném cho Cảnh. Cảnh không dám nói gì, về nói ngầm với Thủ Độ. Thủ Độ nói: “Nếu thực như thế thì họ ta thành hoàng tộc hay bị diệt tộc đây?”. Lại một hôm, Chiêu Hoàng lại lấy khăn trầu ném cho Cảnh, Cảnh lạy rồi nói: “Bệ hạ có tha tội cho thần không? Thần xin vâng mệnh”. Chiêu Hoàng cười và nói: “Tha tội cho ngươi. Nay ngươi đã biết nói khôn đó”. Cảnh lại về nói với Thủ Độ. Thủ độ sợ việc tiết lộ thì bị giết cả, bấy giờ mới tự đem gia thuộc thân thích vào trong cung cấm. Thủ Độ đóng cửa thành và các cửa cung, sai người coi giữ, các quan vào chầu không được vào. Thủ Độ loan báo rằng: “Bệ hạ đã có chồng rồi”. Các quan đều vâng lời, xin chọn ngày vào chầu. Tháng ấy, ngày 21, các quan vào chầu lạy mừng. Xuống chiếu rằng: “Từ xưa nước Nam Việt ta đã có đế vương trị thiên hạ. Duy triều Lý ta vâng chịu mệnh trời, có cả bốn biển, các tiên thánh truyền nối hơn hai trăm năm, chỉ vì thượng hoàng có bệnh, không người nối dõi, thế nước nghiêng nguy, sai trẫm nhận minh chiếu, cố gượng lên ngôi, từ xưa đến giờ chưa từng có việc ấy. Khốn nổi trẫm là nữ chúa, tài đức đều thiếu, không người giúp đỡ, giặc cướp nổi lên như ong, làm sao mà giữ nổi ngôi báu nặng nề? Trẫm dậy sớm thức khuya, chỉ sợ không cáng đáng nổi, vẫn nghĩ tìm người hiền lương quân tử để cùng giúp chính trị, đêm ngày khẩn khoản đến thế là cùng cực rồi, Kinh thi có nói “Quân tử tìm bạn, tìm mãi không được, thức ngủ không nguôi, lâu thay lâu thay”. Nay trẫm suy đi tính lại một mình, duy có Trần Cảnh là người văn chất đủ vẻ, thực thể cách quân tử hiền nhân, uy nghi đường hoàng, có tư chất thánh thần văn võ, dù đến Hán Cao Tổ, Đường Thái Tông cũng không hơn được. Sớm hôm nghĩ chín từ lâu nghiệm xem nên nhường ngôi báu, để thoả lòng trời, cho xứng lòng trẫm, mong đồng lòng hết sức, cùng giúp vận nước, hưởng phúc thái bình. Vậy bố cáo thiên hạ để mọi người điều biết”. Tháng 12, ngày mồng một Mậu Dần, Chiêu Hoàng mở hội lớn ở điện Thiên An, ngự trên sập báu, các quan mặc triều phục vào chầu, lạy ở dưới sân.  Chiêu Hoàng bèn trút bỏ áo ngự mời Trần Cảnh lên ngôi hoàng đế. Đổi niên hiệu là Kiến trung năm thứ 1, đại xá thiên hạ, xưng là Thiện Hoàng [Chú giải], sau đổi là Văn Hoàng. Bầy tôi dâng tôn hiệu là Khải Thiên Lập Cực Chí Nhân Chương Hiếu Hoàng Đế. Phong Trần Thủ Độ làm Quốc thượng phụ, nắm giữ mọi việc cai trị trong nước. Thủ Độ nói: “Hiện nay giặc cướp đều nổi, hoạ loạn ngày tăng. Đoàn Thựng giữ mạn đông, Nguyễn Nộn giữ mạn bắc, các châu Quảng Oai, Đại Viễn [Chú giải] cũng chưa dẹp yên. Nhà Lý suy yếu, thế nước nghiêng nguy, nữ chúa Chiêu Hoàng không gánh vác nổi, mới uỷ thác cho nhị lang [Chàng Hai]. Nhưng Nhị lang chưa am hiểu việc nước, chính sự nhiều chổ thiếu sót, vận nước mới mở, lòng dân chưa phục, mối hoạ không phải là nhỏ. Ta tuy là chú nhưng không biết chữ nghĩa gì, còn phải rong ruổi đông tây để chống giặc cướp, không gì bằng mời thánh phụ làm thượng hoàng tạm coi việc nước, một hai năm sau thiên hạ nhất thống, lại giao quyền chính cho Nhị lang”. Các quan đều cho là phải, mời thánh phụ Trần Thừa nhiếp chính.",
+    "Sử thần Ngô Sĩ Liên nói: “Đến thời Huệ Tông, cái độc hại cho thiên hạ đã ăn sâu lắm, mà vua không phải người giỏi giang cứng cáp, bề tôi giúp nước thì nhu nhược hèn kém, muốn chữa cái độc đã sâu thì làm thế nào được. Huống chi vua lại bị chứng hiểm, chữa không khỏi, lại không có con trai để nối nghiệp lớn, thế là điểm nguy vong đã hiện ra rồi. Tục truyền rằng Lý [Thái] Tổ khi mới được thiên hạ, xa giá về Cổ Pháp ngự chơi chùa ở hương Phù Đổng, có thần nhân đề thơ ở cột chùa rằng: “Nhất bất công đức thuỷ, Tuỳ duyên hoa thế gian. Quang quang trùng chiếu chúc. Một ảnh nhật đăng san”. [Một bát nước công đức [của Phật], theo duyên sinh hoá ở thế gian. Sáng rực hai lần đuốc rọi, mặt trời gác núi là hết bóng]. Sư chùa là vạn hạnh đem bài thơ ấy dâng lên. Lý Thái Tổ xem xong rồi nói: “Việc của thần nhân thì không thể hiểu được”. Người đời truyền tụng, không ai biết thơ ấy nói thế nào. Đến khi nhà Lý mất, mới cho bài thi8 ấy là nghiệm. Vì từ đời Huệ Tông trở lên đến Thái Tổ là tam đời mà Huệ Tông tên là Sảm, tức là mặt trời gác núi, hết bóng [Chú giải]. Thế thì nhà Lý được nước là tự trời, mất nước cũng là tự trời vậy.  Trở lên triều Lý, 9 vua, từ Thái Tổ năm canh Tuất [1010] đến Chiêu Hoàng năm Ất Dậu [1225], cộng 216 năm."
+  ]
+}

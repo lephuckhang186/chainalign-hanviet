@@ -1,0 +1,24 @@
+{
+  "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ban_ky_tuc_bien/74_trung_tong_vu_hoang_de.json",
+  "total_loaded": 60,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 60,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 7,
+  "unique_rare_cjk_sample": [
+    "㨿",
+    "䏻",
+    "䦕",
+    "䧺",
+    "𬢱",
+    "𰙔",
+    "𱼫"
+  ],
+  "pua_char_count": 0,
+  "pua_unique_count": 0,
+  "pua_unique_sample": []
+}

@@ -1,0 +1,41 @@
+{
+  "doc_id": "dvsktt_54_ky_hau_tran",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ban_ky_toan_thu/54_ky_hau_tran.json",
+  "total_loaded": 225,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 225,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 19,
+  "unique_rare_cjk_sample": [
+    "㐌",
+    "㓂",
+    "㨿",
+    "䏓",
+    "䐧",
+    "䖏",
+    "䘮",
+    "䦕",
+    "䧺",
+    "𠧨",
+    "𠬧",
+    "𡧸",
+    "𡸈",
+    "𢙇",
+    "𤂬",
+    "𤱈",
+    "𤼵",
+    "𦾔",
+    "𲟏"
+  ],
+  "pua_char_count": 6,
+  "pua_unique_count": 4,
+  "pua_unique_sample": [
+    "U+F0803",
+    "U+F097A",
+    "U+F0C40",
+    "U+F0CA7"
+  ]
+}

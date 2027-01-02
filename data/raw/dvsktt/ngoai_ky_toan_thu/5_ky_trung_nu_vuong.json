@@ -1,0 +1,121 @@
+{
+  "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+  "slug": "5-Ky-Trung-Nu-Vuong",
+  "title": "Kỷ Trưng Nữ Vương",
+  "page_title": "Kỷ Trưng Nữ Vương [ 2 trang ]",
+  "hierarchy": [
+    "Ngoại kỷ toàn thư"
+  ],
+  "section": "Ngoại kỷ toàn thư",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/5-Ky-Trung-Nu-Vuong?uiLang=vn",
+  "total_pages_crawled": 2,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "2a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/5_ky_trung_nu_vuong_pages/page_000.html",
+      "raw_html_sha256": "9186771f52932ab8a1e7ccf4342f531abae73648088af3d5b4eff6ee0384d083"
+    },
+    {
+      "curPg": "1",
+      "page_label": "2b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/5_ky_trung_nu_vuong_pages/page_001.html",
+      "raw_html_sha256": "17b96c5f278ce69bb901fac14dbc70f9c2c3ff460b65c0959893341256769415"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "徵女王紀",
+      "folio_ref": "[2a*1*1]",
+      "phien_am_raw": "Trưng Nữ Vương KỶ."
+    },
+    {
+      "lzh_raw": "徵王",
+      "folio_ref": "[2a*2*1]",
+      "phien_am_raw": "Trưng Vương."
+    },
+    {
+      "lzh_raw": "在位三年",
+      "folio_ref": "[2a*2*3]",
+      "phien_am_raw": "Tại vị tam niên."
+    },
+    {
+      "lzh_raw": "王甚雄勇逐蘇定建國稱王然以女主不能成再造之功",
+      "folio_ref": "[2a*3*1]",
+      "phien_am_raw": "[Vương thậm hùng dũng, trục Tô Định, kiến quốc xưng vương, nhiên dĩ nữ chủ, bất năng thành tái tạo chi công]."
+    },
+    {
+      "lzh_raw": "諱側姓徵",
+      "folio_ref": "[2a*4*1]",
+      "phien_am_raw": "Huý Trắc, tính Trưng."
+    },
+    {
+      "lzh_raw": "本姓雒峯州麋冷縣雒將之女朱鳶縣詩索之妻也",
+      "folio_ref": "[2a*4*5]",
+      "phien_am_raw": "Bản tính Lạc, Phong Châu Mê Linh huyện Lạc tướng chi nữ, Chu Diên huyện Thi Sách chi thê dã."
+    },
+    {
+      "lzh_raw": "詩索亦雒將子两家子相爲婚姻綱目集覧以雒爲姓誤矣都麋冷麋音縻",
+      "folio_ref": "[2a*5*9]",
+      "phien_am_raw": "[Thi Sách diệc Lạc tướng tử, lưỡng gia tử tương vi hôn nhân cương mục tập lãm dĩ lạc vi tính ngộ hĩ]  đô Mê Linh [Mê âm mi]."
+    },
+    {
+      "lzh_raw": "庚子元年漢建武十六年",
+      "folio_ref": "[2a*7*1]",
+      "phien_am_raw": "Canh Tí, nguyên niên [Hán Kiến Vũ thập lục niên]."
+    },
+    {
+      "lzh_raw": "春二月王苦太守蘇定绳以法及讐定之殺其夫乃與其妹貳舉兵攻陷州治",
+      "folio_ref": "[2a*7*11]",
+      "phien_am_raw": "Xuân, nhị nguyệt, vương khổ Thái thú Tô Định thằng dĩ pháp, cập thù Định chi sát kì phu, nãi dữ kì muội Nhị cử binh công hãm châu trị."
+    },
+    {
+      "lzh_raw": "定奔還",
+      "folio_ref": "[2a*8*19]",
+      "phien_am_raw": "Định bôn hoàn."
+    },
+    {
+      "lzh_raw": "南海九真日南合浦皆應之畧定嶺南六十五城自立爲王始稱徵姓焉",
+      "folio_ref": "[2a*9*3]+[2b*1*1]",
+      "phien_am_raw": "Nam Hải, Cửu Chân, Nhật Nam, Hợp Phố giai ứng chi, lược định Lĩnh Nam lục thập ngũ thành, tự lập vi vương, thuỷ xưng Trưng tính yên."
+    },
+    {
+      "lzh_raw": "辛丑二年漢建武十七年",
+      "folio_ref": "[2b*2*1]",
+      "phien_am_raw": "Tân Sửu, nhị niên [Hán Kiến Vũ thập thất niên]."
+    },
+    {
+      "lzh_raw": "春二月晦日食",
+      "folio_ref": "[2b*2*11]",
+      "phien_am_raw": "Xuân, nhị nguyệt, hối, nhật thực."
+    },
+    {
+      "lzh_raw": "漢以徵氏稱王舉兵攻陷城邑邊郡苦之乃命長沙合浦及我交州具車船修橋道通障溪儲粮榖拜馬援爲伏波將軍以扶樂侯刘隆爲副來侵",
+      "folio_ref": "[2b*2*17]",
+      "phien_am_raw": "Hán dĩ Trưng thị xưng vương, cử binh công hãm thành ấp, biên quận khổ chi, nãi mệnh Trường Sa, Hợp Phố cập ngã Giao Châu cụ xa thuyền, tu kiều đạo, thông chướng khê, trữ lương cốc, bái Mã Viện vi Phục ba tướng quân, dĩ Phù Lạc hầu Lưu Long vi phó lai xâm."
+    },
+    {
+      "lzh_raw": "壬寅三年漢建武十八年",
+      "folio_ref": "[2b*6*1]",
+      "phien_am_raw": "Nhâm Dần, tam niên [Hán Kiến Vũ thập bát niên]."
+    },
+    {
+      "lzh_raw": "春正月馬援沿海而進隨山刊道千餘里至浪泊上羅城西街之西名浪泊與王戰",
+      "folio_ref": "[2b*6*11]",
+      "phien_am_raw": "Xuân, chính nguyệt, Mã Viện duyên hải nhi tiến, tuỳ sơn san đạo thiên dư lí, chí Lãng Bạc thượng La Thành Tây Nhai chi tây danh Lãng Bạc]  dữ vương chiến."
+    },
+    {
+      "lzh_raw": "王見虜𱐬大張自度烏合之󰕛恐不能支退保禁溪禁溪史作金溪󰕛亦以王女子慮不能勝敵遂走散",
+      "folio_ref": "[2b*7*22]",
+      "phien_am_raw": "Vương kiến lỗ thế đại trương, tự độ ô hợp chi chúng, khủng bất năng chi, thoái bảo Cấm Khê [Cấm Khê sử tác Kim Khê] Chúng diệc dĩ vương nữ tử, lự bất năng thắng địch, toại tẩu tán."
+    },
+    {
+      "lzh_raw": "國統復絶",
+      "folio_ref": "[2b*9*17]",
+      "phien_am_raw": "Quốc thống phục tuyệt."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "KỶ TRƯNG NỮ VƯƠNG.  TRƯNG VƯƠNG.  Ở ngôi 3 năm.  Vua rất hùng dũng, đuổi Tô Định, dựng nước xưng vương, nhưng vì là vua đàn bà, không thể làm nên công tái tạo.  Tên huý là Trắc, họ Trưng. Nguyên là họ Lạc, con gái của Lạc tướng huyện Mê Linh [Chú giải], Phong Châu, vợ của Thi Sách ở huyện Chu Diên [Chú giải]. (Thi Sách cũng là con Lạc tướng, con hai nhà tướng kết hôn với nhau. Sách Cương mục tập lãm lấy Lạc làm họ là lầm). Đóng đô ở Mê Linh.  Canh Tý, năm thứ 1 [40], (Hán Kiến Vũ năm thứ 16). Mùa xuân, tháng 2, vua khổ vì Thái thú Tô Định dùng pháp luật trói buộc, lại thù Định giết chồng mình, mới cùng với em gái là Nhị nổi binh đánh hãm trị sở ở châu. Định chạy về nước. Các quận Nam Hải, Cửu Chân, Nhật Nam, Hợp Phố đều hưởng ứng, lấy được 65 thành ở Lĩnh Nam, tự lập làm vua, mới xưng là họ Trưng.  Tân Sửu, năm thứ 2 [41], (Hán Kiến Vũ năm thứ 17). Mùa xuân, tháng 2, ngày 30, nhật thực. Nhà Hán thấy họ Trưng xưng vương, dấy quân đánh lấy các thành ấp, các quận biên thuỳ bị khổ, mới hạ lệnh cho Trường Sa, Hợp Phố và Giao Châu ta sắp sẵn xe thuyền, sửa sang cầu đường, thông các núi khe, chứa thóc lương, cho Mã Viện làm Phục Ba tướng quân, Phù Lạc hầu Lưu Long làm phó sang xâm lược.  Nhâm Dần, năm thứ 3 42], (Hán Kiến Vũ năm thứ 18). Mùa xuân, tháng giêng, Mã Viện theo ven biển mà tiến, san núi làm đường hơn nghìn dặm, đến Lãng Bạc (ở phía tây Tây Nhai của La Thành, gọi là Lãng Bạc) [Chú giải] đánh nhau với vua. Vua thấy thế giặc mạnh lắm, tự nghĩ quân mình ô hợp, sợ không chống nổi, lui quân về giữ Cấm Khê (Cấm Khê, sử chép là Kim Khê). Quân cũng cho vua là đàn bà, sợ không đánh nổi địch, bèn tan chạy. Quốc thống lại mất."
+  ]
+}

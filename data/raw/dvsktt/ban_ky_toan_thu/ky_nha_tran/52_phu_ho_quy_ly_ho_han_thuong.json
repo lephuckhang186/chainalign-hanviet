@@ -1,0 +1,374 @@
+{
+  "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+  "slug": "52-Phu-Ho-Quy-Ly-Ho-Han-Thuong",
+  "title": "Phụ: Hồ Quý Ly, Hồ Hán Thương",
+  "page_title": "Phụ: Hồ Quý Ly, Hồ Hán Thương [ 7 trang ]",
+  "hierarchy": [
+    "Bản kỷ toàn thư",
+    "Kỷ nhà Trần"
+  ],
+  "section": "Bản kỷ toàn thư / Kỷ nhà Trần",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/52-Phu-Ho-Quy-Ly-Ho-Han-Thuong?uiLang=vn",
+  "total_pages_crawled": 7,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "33a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/52_phu_ho_quy_ly_ho_han_thuong_pages/page_000.html",
+      "raw_html_sha256": "67bc0d2a2a6daf08928fb56f8c9af1cfbedb1ab8c065494b5c5e9aed18b17adf"
+    },
+    {
+      "curPg": "1",
+      "page_label": "33b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/52_phu_ho_quy_ly_ho_han_thuong_pages/page_001.html",
+      "raw_html_sha256": "7a5307b0c2ef4c731adf75ae6b20c8cab04f0012abaf9afdd748433f653eea9d"
+    },
+    {
+      "curPg": "2",
+      "page_label": "34a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/52_phu_ho_quy_ly_ho_han_thuong_pages/page_002.html",
+      "raw_html_sha256": "398ccfbf117946601d6c28513cbe2246d30efaf3b30a0f3e0d0db0e4eb351b4c"
+    },
+    {
+      "curPg": "3",
+      "page_label": "34b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/52_phu_ho_quy_ly_ho_han_thuong_pages/page_003.html",
+      "raw_html_sha256": "b732911bfe717682361ad6d976fb4a6d65d0ec70c7364dd7a2c8071d131382d9"
+    },
+    {
+      "curPg": "4",
+      "page_label": "35a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/52_phu_ho_quy_ly_ho_han_thuong_pages/page_004.html",
+      "raw_html_sha256": "3bf5e8c6047dcc12f2801fcc44f82a25c176d1b7e14086f0ce498acac70c607d"
+    },
+    {
+      "curPg": "5",
+      "page_label": "35b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/52_phu_ho_quy_ly_ho_han_thuong_pages/page_005.html",
+      "raw_html_sha256": "a2ee4e1457548eb7552bb148ea585f301264d003c4f29af5f472a213f5a20d66"
+    },
+    {
+      "curPg": "6",
+      "page_label": "36a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/52_phu_ho_quy_ly_ho_han_thuong_pages/page_006.html",
+      "raw_html_sha256": "81e78427bb7e48ef1205428a7ea873b0f9a625baa666b43170a315a21ff7969c"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "官公同檢度修簿五年乃成",
+      "folio_ref": "[33a*1*1]",
+      "phien_am_raw": "quan công đồng kiểm độ tu bạ ngũ niên nãi thành."
+    },
+    {
+      "lzh_raw": "無供結者取為田公少帝名𭴣順宗子也",
+      "folio_ref": "[33a*1*12]",
+      "phien_am_raw": "Vô cúng kết giả thủ vi [điền công,] Thiếu Đế [danh An, Thuận Tông tử dã."
+    },
+    {
+      "lzh_raw": "在位二年季犛篡位廢為保寕大王",
+      "folio_ref": "[33a*2*9]",
+      "phien_am_raw": "Tại vị nhị niên, Quý Li soán vị phế vi Bảo Ninh Đại Vương."
+    },
+    {
+      "lzh_raw": "附胡季犛漢蒼季犛字理元自推其先祖胡興逸本浙江人五季後漢時來守演州",
+      "folio_ref": "[33a*3*1]",
+      "phien_am_raw": "] Phụ Hồ Quý Li, Hán Thương [Quý Li tự Lí Nguyên, tự suy kì tiên tổ Hồ Hưng Dật, bản Chiết Giang nhân, Ngũ Quý Hậu Hán thời lai thú Diễn Châu."
+    },
+    {
+      "lzh_raw": "其後家居本州之泡突鄕因為寨主至李時取月的公主生月端公主",
+      "folio_ref": "[33a*4*3]",
+      "phien_am_raw": "Kì hậu gia cư bản châu chi Bào Đột hương nhân vi trại chủ chí Lí thời thú Nguyệt Đích công chúa sinh Nguyệt Đoan công chúa."
+    },
+    {
+      "lzh_raw": "至十二代孫胡廉徒居清化大吏鄕為宣尉黎訓𱻊子",
+      "folio_ref": "[33a*4*30]",
+      "phien_am_raw": "Chí thập nhị đại, tôn Hồ Liêm đồ cư Thanh Hoá Đại Lại hương, vi Tuyên uý Lê Huấn nghĩa tử."
+    },
+    {
+      "lzh_raw": "自此以黎為姓",
+      "folio_ref": "[33a*5*17]",
+      "phien_am_raw": "Tự thử dĩ Lê vi tính."
+    },
+    {
+      "lzh_raw": "季犛其四世孫也",
+      "folio_ref": "[33a*5*23]",
+      "phien_am_raw": "Quý Li kì tứ thế tôn dã."
+    },
+    {
+      "lzh_raw": "陳藝宗時自祗侯四局正掌陞樞𡧸大使迁小司空進封司平章事累加輔政太師攝政欽德興烈大王國祖章皇遂移陳祚國號大󰔄復姓胡未踰年以位與其子漢蒼",
+      "folio_ref": "[33a*5*30]",
+      "phien_am_raw": "Trần Nghệ Tông thời, tự Chi hậu tứ cục chính chưởng, thăng Khu mật đại sứ, thiên Tiểu tư không, tiến phong Ti Bình chương sự, luỵ gia phụ chính thái sư nhiếp chính Khâm Đức Hưng Liệt Đại Vương Quốc Tổ Chương Hoàng, toại di Trần, tộ quốc hiệu Đại Ngu, phục tính Hồ, vị du niên dĩ vị dữ kì tử Hán Thương."
+    },
+    {
+      "lzh_raw": "漢蒼舊名火僣位六年餘",
+      "folio_ref": "[33a*7*27]",
+      "phien_am_raw": "Hán Thương cựu danh Hoả, tiếm vị lục niên dư."
+    },
+    {
+      "lzh_raw": "後父子皆為明人所擄〇",
+      "folio_ref": "[33a*8*3]",
+      "phien_am_raw": "Hậu phụ tử giai vi Minh nhân sở lỗ ."
+    },
+    {
+      "lzh_raw": "舊以二胡紀年今黜而正之",
+      "folio_ref": "[33a*8*13]",
+      "phien_am_raw": "Cựu dĩ nhị Hồ kỷ niên kim truất nhi chính chi."
+    },
+    {
+      "lzh_raw": "己卯建新二年明太祖建文元年夏四月季犛逼令帝出",
+      "folio_ref": "[33a*8*24]",
+      "phien_am_raw": "]"
+    },
+    {
+      "lzh_raw": "家奉道教居淡水村玉清觀𡧸使内寝學生阮謹隨行護視",
+      "folio_ref": "[33b*1*1]",
+      "phien_am_raw": "gia phụng Đạo giáo, cư Đạm Thuỷ thôn, Ngọc Thanh quan, mật sử nội tẩm học sinh Nguyễn Cẩn tuỳ hành hộ thị."
+    },
+    {
+      "lzh_raw": "帝問曰汝之侍我欲何為耶謹不忍言",
+      "folio_ref": "[33b*2*6]",
+      "phien_am_raw": "Đế vấn viết: Nhữ chi thị ngã dục hà vi da? Cẩn bất nhẫn ngôn."
+    },
+    {
+      "lzh_raw": "季犛作詩告謹曰元君不死汝當死之",
+      "folio_ref": "[33b*3*3]",
+      "phien_am_raw": "Quý Li tác thi cáo Cẩn viết: Nguyên Quân bất tử nhữ đương tử chi."
+    },
+    {
+      "lzh_raw": "又作詩上元君曰前有庸暗君昏德及靈德何不早安排徒使劳人力謹遂進毒藥不死又進椰漿而斷食又不子",
+      "folio_ref": "[33b*3*18]",
+      "phien_am_raw": "Hựu tác thi thượng Nguyên Quân viết: Tiền hữu dung ám quân, Hôn Đức cập Linh Đức, Hà bất tảo an bài, Đồ sử lao nhân lực? Cẩn toại tiến độc dược bất tử, hựu tiến gia tương nhi đoạn thực hựu bất tử."
+    },
+    {
+      "lzh_raw": "至是令軍騎衛上将軍范可永縊之",
+      "folio_ref": "[33b*6*8]",
+      "phien_am_raw": "Chí thị, lệnh quân kị vệ thượng tướng quân Phạm Khả Vĩnh ải chi."
+    },
+    {
+      "lzh_raw": "塟安生陵廟號順宗〇",
+      "folio_ref": "[33b*7*4]",
+      "phien_am_raw": "Táng Yên Sinh lăng, miếu hiệu Thuận Tông ."
+    },
+    {
+      "lzh_raw": "太保陳沆上將軍陳渴真等謀誅季犛不克死之",
+      "folio_ref": "[33b*7*13]",
+      "phien_am_raw": "Thái bảo Trần Hàng, Thượng tướng quân Trần Khát Chân đẳng mưu tru Quý Li bất khắc, tử chi."
+    },
+    {
+      "lzh_raw": "是日季犛會盟於頓山",
+      "folio_ref": "[33b*8*14]",
+      "phien_am_raw": "Thị nhật, Quý Li hội minh ư Đốn Sơn."
+    },
+    {
+      "lzh_raw": "渴真等已有誅之之意",
+      "folio_ref": "[33b*9*5]",
+      "phien_am_raw": "Khát Chân đẳng dĩ hữu tru chi chi ý."
+    },
+    {
+      "lzh_raw": "季犛坐渴真家樓以觀之比天子幸廟泊寺之例",
+      "folio_ref": "[33b*9*14]+[34a*1*1]",
+      "phien_am_raw": "Quý Li toạ Khát Chân gia lầu dĩ quan chi, tỉ Thiên tử hạnh miếu bạc tự chi lệ."
+    },
+    {
+      "lzh_raw": "可永姪范祖𠬧及刺客范牛悉按劎欲進",
+      "folio_ref": "[34a*1*15]",
+      "phien_am_raw": "Khả Vĩnh điệt Phạm Tổ Thu cập thích khách Phạm Ngưu Tất án kiếm dục tiến."
+    },
+    {
+      "lzh_raw": "渴真瞪目止之遂不果",
+      "folio_ref": "[34a*2*13]",
+      "phien_am_raw": "Khát Chân trừng mục chỉ chi, toại bất quả."
+    },
+    {
+      "lzh_raw": "季犛心動而起衛士擁下樓",
+      "folio_ref": "[34a*3*4]",
+      "phien_am_raw": "Quý Li tâm động nhi khởi vệ sĩ ủng hạ lầu."
+    },
+    {
+      "lzh_raw": "牛悉擲劎於地曰舉眾徒死耳",
+      "folio_ref": "[34a*3*15]",
+      "phien_am_raw": "Ngưu Tất trịch kiếm ư địa viết: Cử chúng đồ tử nhĩ."
+    },
+    {
+      "lzh_raw": "事覺宗室沆柱國日暾将軍陳渴真范可永行遣何德鄰梁元彪范翁善范牛悉等僚屬親戚凡三百七十餘人皆被殺没籍其家女人為婢男子自一歳以上或生瘞於地或沉於水",
+      "folio_ref": "[34a*4*9]",
+      "phien_am_raw": "Sự giác, tông thất Hàng, Trụ quốc Nhật Thôn, Tướng quân Trần Khát Chân, Phạm Khả Vĩnh, Hành khiển Hà Đức Lân, Lương Nguyên Bưu, Phạm Ông Thiện, Phạm Ngưu Tất đẳng liêu thuộc thân thích phàm tam bách thất thập dư nhân giai bị sát, một tịch kì gia, nữ nhân vi tì, nam tử tự nhất tuế dĩ thượng hoặc sinh ế ư địa hoặc trầm ư thuỷ."
+    },
+    {
+      "lzh_raw": "逮捕餘黨連年不絶",
+      "folio_ref": "[34a*8*7]",
+      "phien_am_raw": "Đãi bổ dư đảng liên niên bất tuyệt."
+    },
+    {
+      "lzh_raw": "相識者但以目而不敢偶語",
+      "folio_ref": "[34a*8*15]",
+      "phien_am_raw": "Tương thức giả đản dĩ mục nhi bất cảm ngẫu ngữ."
+    },
+    {
+      "lzh_raw": "人家不容行人宿歇有宿歇者則吿鄰家公同審問帖子行李經由以為保証",
+      "folio_ref": "[34a*9*8]+[34b*1*1]",
+      "phien_am_raw": "Nhân gia bất dung hành nhân túc hiết, hữu túc hiết giả tắc cáo lân gia công đồng thẩm vấn thiếp tử, hành lí, kinh do, dĩ vi bảo chứng."
+    },
+    {
+      "lzh_raw": "各社並置廵店日夜廵警",
+      "folio_ref": "[34b*2*2]",
+      "phien_am_raw": "Các xã tịnh trí tuần điếm nhật dạ tuần cảnh."
+    },
+    {
+      "lzh_raw": "盟誓之禮自此不復行矣",
+      "folio_ref": "[34b*2*12]",
+      "phien_am_raw": "Minh thệ chi lễ tự thử bất phục hành hĩ."
+    },
+    {
+      "lzh_raw": "渴真永寕縣何朗人三代為上?軍",
+      "folio_ref": "[34b*3*4]",
+      "phien_am_raw": "Khát Chân Vĩnh Ninh huyện Hà Lãng nhân, tam đại vi Thượng tướng quân."
+    },
+    {
+      "lzh_raw": "世傳渴真臨刑時上頓山驚號三聲死踰三日靣猶生蠅蚋不敢集",
+      "folio_ref": "[34b*3*18]",
+      "phien_am_raw": "Thế truyền Khát Chân lâm hình thời, thượng Đốn Sơn kinh hiệu tam thanh, tử du tam nhật diện do sinh, dăng nhuế bất cảm tập."
+    },
+    {
+      "lzh_raw": "後或遇旱禱雨輙應",
+      "folio_ref": "[34b*5*8]",
+      "phien_am_raw": "Hậu, hoặc ngộ hạn, đảo vũ triếp ứng."
+    },
+    {
+      "lzh_raw": "元彪宣光人",
+      "folio_ref": "[34b*5*16]",
+      "phien_am_raw": "Nguyên Bưu Tuyên Quang nhân."
+    },
+    {
+      "lzh_raw": "先祖世充李朝撮通王兼父道",
+      "folio_ref": "[34b*6*3]",
+      "phien_am_raw": "Tiên tổ Thế Sung Lí triều Toát Thông Vương kiêm phụ đạo."
+    },
+    {
+      "lzh_raw": "子文献桂並封侯",
+      "folio_ref": "[34b*6*15]",
+      "phien_am_raw": "Tử Văn, Hiến, Quế, tịnh phong hầu."
+    },
+    {
+      "lzh_raw": "桂子孝抱以擊唆都功封冠服侯",
+      "folio_ref": "[34b*7*4]",
+      "phien_am_raw": "Quế tử Hiếu Bão dĩ kích Toa Đô công, phong Quan phục hầu."
+    },
+    {
+      "lzh_raw": "孝抱生世則封勒順侯",
+      "folio_ref": "[34b*7*17]",
+      "phien_am_raw": "Hiếu Bão sinh Thế Tắc, phong Lặc Thuận hầu."
+    },
+    {
+      "lzh_raw": "世則生菊孫為觀察使",
+      "folio_ref": "[34b*8*8]",
+      "phien_am_raw": "Thế Tắc sinh Cúc Tôn vi quan sát sứ."
+    },
+    {
+      "lzh_raw": "菊孫生元彪",
+      "folio_ref": "[34b*8*17]",
+      "phien_am_raw": "Cúc Tôn sinh Nguyên Bưu."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰季犛至是罪惡貫盈矣",
+      "folio_ref": "[35a*1*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Quý Li chí thị tội ác quán doanh hĩ."
+    },
+    {
+      "lzh_raw": "陳沆先期交懽将相矣",
+      "folio_ref": "[35a*1*16]",
+      "phien_am_raw": "Trần Hàng tiên kì giao hoan tướng tướng hĩ."
+    },
+    {
+      "lzh_raw": "苟䏻臨機而斷聲以弑君之罪倂可永誅之則名正言順而事濟矣",
+      "folio_ref": "[35a*2*8]",
+      "phien_am_raw": "Câu năng lâm cơ nhi đoạn thanh dĩ thích quân chi tội, tính Khả Vĩnh tru chi, tắc danh chính ngôn thuận nhi sự tế hĩ."
+    },
+    {
+      "lzh_raw": "惜其猶豫懾怯取敗也",
+      "folio_ref": "[35a*3*17]",
+      "phien_am_raw": "Tích kì do dự nhiếp khiếp thủ bại dã."
+    },
+    {
+      "lzh_raw": "六月季犛自稱國祖章皇服蒲黃色居仁壽宫依太子例出入用黃盖十二柄子漢蒼稱攝太傅居皇元殿之右",
+      "folio_ref": "[35a*5*2]",
+      "phien_am_raw": "Lục nguyệt, Quý Li tự xưng Quốc Tổ Chương Hoàng phục bồ hoàng sắc cư Nhân Thọ cung, y Thái tử lệ, xuất nhập dụng hoàng cái thập nhị bính, tử Hán Thương xưng Nhiếp thái phó cư Hoàng Nguyên điện chi hữu."
+    },
+    {
+      "lzh_raw": "元澄為司徒",
+      "folio_ref": "[35a*7*9]",
+      "phien_am_raw": "Nguyên Trừng vi Tư đồ."
+    },
+    {
+      "lzh_raw": "榜文曰奉攝政國祖章皇但稱予而未敢稱朕",
+      "folio_ref": "[35a*7*14]",
+      "phien_am_raw": "Bảng văn viết: Phụng nhiếp chính Quốc Tổ Chương Hoàng, đản xưng dư nhi vị cảm xưng trẫm."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰楚公子圉未篡之前設服離衛蒲宫有前踞傲整居先露其氣以挫折於人人無或違然後無所忌憚而大肆其惡",
+      "folio_ref": "[35a*9*1]+[35b*1*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Sở công tử Ngữ vị soán chi tiền, thiết phục li vệ bồ cung hữu tiền cứ ngạo chỉnh cư tiên lộ kì khí dĩ toả triết ư nhân, nhân vô hoặc vi nhiên hậu vô sở kị đạn nhi đại tứ kì ác."
+    },
+    {
+      "lzh_raw": "胡氏所為同出一?秋七月清化古滕人阮用甫上書其畧曰章皇何號蒲黃何色𥘾先帝顧托何季犛囚數日餘乃釋〇",
+      "folio_ref": "[35b*2*17]",
+      "phien_am_raw": "Hồ thị sở vi đồng xuất nhất ve-chu Thu thất nguyệt, Thanh Hoá Cổ Đằng nhân Nguyễn Dụng Phủ thượng thư kì lược viết: Chương Hoàng hà hiệu? Bồ hoàng hà sắc? nhị tiên đế cố thác hà? Quý Li tù số nhật dư nãi thích ."
+    },
+    {
+      "lzh_raw": "八月盗阮汝盖竄鐵山偽造寳鈔行使",
+      "folio_ref": "[35b*6*4]",
+      "phien_am_raw": "Bát nguyệt, đạo Nguyễn Nhữ Cái thoán Thiết Sơn, nguỵ tạo bảo sao hành sử."
+    },
+    {
+      "lzh_raw": "會順宗見弑渴真被殺遂招誘良民得眾萬餘徃來立石底江歷山沱江傘圓等處恣行侵掠州縣不能制〇",
+      "folio_ref": "[35b*7*1]",
+      "phien_am_raw": "Hội Thuận Tông kiến thích, Khát Chân bị sát, toại chiêu dụ lương dân đắc chúng vạn dư vãng lai Lập, Thạch, Để Giang, Lịch Sơn, Đà Giang, Tản Viên, đẳng xứ tứ hành xâm lược, châu huyện bất năng chế ."
+    },
+    {
+      "lzh_raw": "九月移杲田罪人就清化湘没社〇",
+      "folio_ref": "[35b*9*7]+[36a*1*1]",
+      "phien_am_raw": "Cửu nguyệt, di Cảo Điền tội nhân tựu Thanh Hoá Tương Một xã ."
+    },
+    {
+      "lzh_raw": "令陳寗督清化府人樹刺竹於城西邊",
+      "folio_ref": "[36a*1*3]",
+      "phien_am_raw": "Lệnh Trần Ninh đốc Thanh Hoá phủ nhân thụ thích trúc ư thành tây biên."
+    },
+    {
+      "lzh_raw": "南自頓山北自安縣直至泡潭口西自域山可朗市至𤂬江園繞為羅城",
+      "folio_ref": "[36a*1*18]",
+      "phien_am_raw": "Nam tự Đốn Sơn, Bắc tự An huyện trực chí Bào Đàm khẩu, Tây tự Vực Sơn, Khả Lãng thị chí Lỗi Giang viên nhiễu vi la thành."
+    },
+    {
+      "lzh_raw": "人民道笋者處死",
+      "folio_ref": "[36a*3*10]",
+      "phien_am_raw": "Nhân dân đạo duẫn giả xử tử ."
+    },
+    {
+      "lzh_raw": "拖林野設舘舍有大津橋至潭舍渡以便軍民徃來憇歇〇",
+      "folio_ref": "[36a*3*18]",
+      "phien_am_raw": "Tha lâm dã thiết quán xá, hữu đại tân kiều chí đàm xá, độ dĩ tiện quân dân vãng lai khệ hiết ."
+    },
+    {
+      "lzh_raw": "大吏江置廵檢所令施大索於江中凡上水船使之曳索隨次而行不得爭先〇",
+      "folio_ref": "[36a*5*5]",
+      "phien_am_raw": "Đại Lại Giang trí tuần kiểm sở, lệnh thi đại sách ư giang trung, phàm thượng thuỷ thuyền sử chi duệ sách, tuỳ thứ nhi hành bất đắc tranh tiên ."
+    },
+    {
+      "lzh_raw": "冬十月改流罪人為浚渠兵浚圍沉濠等港至河華海口以便舟船徃來〇",
+      "folio_ref": "[36a*6*18]",
+      "phien_am_raw": "Đông thập nguyệt, cải lưu tội nhân vi tuấn cừ binh tuấn Vi Trầm, Hào đẳng cảng chí Hà Hoa hải khẩu dĩ tiện chu thuyền vãng lai ."
+    },
+    {
+      "lzh_raw": "十二月命東路安撫使阮鵬𱑏討阮汝盖平之鵬𱑏北江東岸人",
+      "folio_ref": "[36a*8*11]",
+      "phien_am_raw": "Thập nhị nguyệt, mệnh Đông lộ An phủ sứ Nguyễn Bằng Cử thảo Nguyễn Nhữ Cái bình chi [Bằng Cử Bắc Giang Đông Ngạn nhân,].."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "cùng khám xét, đo đạc, lập thành sổ sách, 5 năm mới xong. Ruộng nào không có giấy khai sinh báo hay cam kết thì lấy làm quan điền [Chú giải].  THIẾU ĐẾ.  Tên là An, là con trưởng của Thuận Tông, ở ngôi 2 năm, Quý Ly cướp ngôi, phế làm Bảo Ninh Đại Vương.  Phụ: HỒ QUÝ LY và HÁN THƯƠNG.  Quý Ly tên tự là Lý Nguyên, tự suy tổ tiên là Hồ Hưng Dật vốn người Chiết Giang, đời Hậu Hán thời Ngũ Quý [Chú giải] sang làm Thái thú Diễn Châu. Sau đó, làm nhà ở hương Bào Đột châu này, rồi là trại chủ. Đến đời Lý, [có người] lấy công chúa Nguyệt Đích, sinh ra công chúa Nguyệt Đoan, đến đời cháu thứ 12 là Hồ Liêm dời đến ở hương Đại Lại, Thanh Hoá, làm con nuôi tuyên uý Lê Huấn, từ đấy lấy Lê làm họ mình. Quý Ly là cháu bốn đời của Huấn. Đời Trần Nghệ Tông, từ chức Chi hậu tứ cục chánh chưởng thăng lên Khu mật đại sứ, lên Tiểu tư không, tiến phong Đồng bình chương sự, liên tiếp gia phong tới Phụ chính thái sư nhiếp chính, Khâm Đức Hưng Liệt Đại Vương, Quốc Tổ Chương Hoàng, rồi thay ngôi nhà Trần, đặt quốc Kỷ Mão, [Kiến Tân] năm thứ 2 [1399], (Minh Thái Tổ Kiến Văn năm thứ 1 [Chú giải]). Mùa hạ, tháng 4, Quý Ly cương bức vua phải xuất gia thờ Đạo giáo, ra ở quán Ngọc Thanh thôn Đạm Thuỷ [Chú giải], mật sai nội tẩm học sinh Nguyễn Cẩn đi theo để trông coi. Vua hỏi rằng:  \"Người theo hầu ta muốn làm gì chăng?\".  Cẩn không nỡ trả lời. Quý Ly làm bài thơ bảo Cẩn rằng:  \"Nguyên Quân [Chú giải] không chết, thì ngươi phải chết!\".  Lại làm bài thơ đưa cho Nguyên Quân rằng:  Tiền hữu dung ám quân,  Hôn Đức cập Linh Đức.  Hà bất tảo an bài,  Đồ sử lao nhân lực.  (Trước đó vua hèn ngu,  Hôn Đức và Linh Đức.  Sao không sớm liệu đi,  Để cho người nhọc sức?).  Cẩm bèn dâng thuốc độc. Vua không chết, lại dâng nước dừa và không cho ăn mà vẫn không chết. Đến đây, sai Xa kỵ vệ thượng tướng quân Phạm Khả Vĩnh thắt cổ chết. Chôn ở lăng Yên Sinh, miếu hiệu là Thuận Tông.  Bọn Thái bảo Trần Hãng, Thượng tướng quân Trần Khát Chân mưu giết Quý Ly khô để xem, y như lệ thiên tử ngự đến miếu đến chùa [Chú giải]. Cháu Khả Vĩnh là Phạm Tổ Thu và thích khách là Phạm Ngưu Tất cầm gươm định lên, Khát Chân trừng mắt ngăn lại, nên việc không xong.  Quý Ly chột dạ đứng dậy, vệ sĩ hộ vệ xuống lầu.  Ngưu Tất vứt gươm xuống đất nói: \"Chết uổng cả lũ thôi\".  Sự việc bị phát giác, bọn tôn thất Hãng, Trụ quốc Nhật Đôn, tướng quân Trần Khát Chân, Phạm Khả Vĩnh, hành khiển Hà Đức Lân, Lương Nguyên Bửu, Phạm Ông Thiện, Phạm Ngưu Tất và các liêu thuộc, thân thích gồm hơn 370 người đều bị giết cả, tịch thu gia sản, con gái bắt làm nô tỳ, con trai từ 1 tuổi trở lên bị chôn sống, hoặc bị dìm nước. Lùng bắt dư đảng liền mấy năm không ngớt. Người quen biết nhau chỉ đưa mắt ra hiệu, không dám nói chuyện với nhau. Nhà dân không được chứa người đi đường ngủ trọ, hễ có người ngủ trọ, thì phải báo nhà láng giềng, cùng nhau xét hỏi giấy tờ, hành lý, lý do đi qua để làm chứng cứ bảo lĩnh. Các xã đều đặt điểm tuần, ngày đêm tuần tra canh giữ. Lễ minh thệ từ đó không cử hành nữa.  Khát Chân người Hà Lãng, huyện Vĩnh Linh [Chú giải], ba đời làm thượng tướng quân. Người đời truyền Khát Chân khi sắp bị hành hình, lên núi Đốn Sơn gào thét 3 tiếng, chết qua 3 ngày sắc mặt vẫn như khi sống, ruồi nhặng không dám bâu. Sau có hạn hán, cầu mưa thì ứng nghiệm ngay.  Nguyên Bưu người Tuyên Quang, tiên tổ là Thế Sung làm Toát Thông Vương kiêm phụ đạo ở triều Lý. Các con là Văn, Hiến, Quế đều được phong hầu. Con của Quế là Hiếu Bão vì có công đánh Toa Đô được phong Quan phục hầu; Hiếu Bão sinh ra Thế Tắc được phong Lặc Thuận hầu; Thế Tắc sinh ra Cúc Tôn làm Quan sát sứ; Cúc Tôn sinh ra Nguyên Bưu.",
+    "Sử thần Ngô Sĩ Liên nói: Quý Ly đến đây tội ác đã chất đầy rồi. Trần Hãng đã đi lại, hẹn ước với các tướng văn tướng võ từ trước, nếu biết thừa cơ quyết đoán, vạch tội giết vua của Quý Ly, hiệp sức với Khả Vĩnh mà giết nó đi, thì danh chính ngôn thuận, mà việc cũng xong rồi. Đánh tiếc lại do dự, sợ sệt, đến nỗi chuốc lấ y bại vong.  Tháng 6, Quý Ly tự xưng là Quốc Tổ Chương Hoàng, mặc áo màu bồ hoàng [Chú giải], ở cung Nhân Thọ, ra vào theo lệ thái tử [Chú giải], dùng 12 chiếc lọng vàng. Con là Hán Thương xưng là Nhiếp thái phó, ở bên hữu điện Hoàng Nguyên. Nguyên Trừng làm tư đồ. Bảng văn thì đề là Phụng Nhiếp Chính Quốc Tổ Chương Hoàng, chỉ xưng là \"dư\" mà chưa dám xưng \"trẫm\" [Chú giải].  Sử thần Ngô Sĩ Liên nói: Công tử Ngữ nước Sở trước khi cướp ngôi, đặt phục chế, bày quân hầu, kết cỏ bồ như cung vua, ngang nhiên ngạo mạn, lộ vẻ hung hăng để làm nhụt chí mọi người. Thấy không ai dám chống lại, bấy giờ mới không còn kiêng sợ gì nữa mà trổ hết ngón ác [Chú giải]. Việc làm của họ Hồ cũng cùng một duộc!.  Mùa thu, tháng 7, Nguyễn Dụng Phủ, người Cổ Đằng [Chú giải] phủ Thanh Hoá dâng thư đại ý nói rằng:  Chương Hoàng là hiệu gì? Bồ hoàng là sắc gì? Đối với việc phó thách cuả tiên đế thì thế nào?  Quý Ly bắt giam mấy ngày rồi tha.  Tháng 8, tên cướp Nguyễn Nhữ Cái trốn vào núi Thiết Sơn làm giả tiền giấy tiêu dùng. Gặp lúc Thuận Tông bị giết, Khát Chân bị chém, mới chiêu dụ dân lành được hơn vạn người, hoạt động ở các xứ Lập Thạch, sông Đáy, Lịch Sơn [Chú giải], sông Đà, Tản Viên, cướp bóc bừa bãi, các châu huyện không sao chống được.  Tháng 9, dời các tội nhân giam ở Cảo Điền vào xã Tương Một,Thanh Hoá.",
+    "Sai Trần Ninh dốc suất người phủ Thanh Hoá trồng tre gai ở phía tây thành, phía nam từ Đốn Sơn, phía bắc từ An Tôn đến tận cửa Bào Đàm, phía tây từ chợ Khả Lãng ở Vực Sơn đến sông Lỗi Giang, vây quanh làm toà thành lớn bọc phía ngoài. Dân chúng ai lấy trộm măng thì bị xử tử.  Dọc rừng rậm và đồng hoang dựng các quán xá, từ cầu Đại Tân đến bến Đàm Xá để tiện cho quân dân qua lại nghỉ ngơi.  Đặt sở tuần kiểm ở sông Đại Lại. Sai chăng dây chão to ở giữa sông phàm các thuyền trên sông phải kéo dây theo thứ tự mà đi, không được tranh nhau đi trước.  Mùa đông, tháng 10, đổi người có tội đi đày làm lính khơi mương, sai đi khơi các con kênh Vi, kênh Trầm, kênh Hào, đến tận cửa biển Hà Hoa để tiện thuyền bè qua lại.  Tháng 12, sai Nguyễn Bằng Cử, An phủ sứ Đông Lộ [Chú giải] đi đánh Nguyễn Nhữ Cái, dẹp yên được. (Bằng Cử người huyện Đông Ngàn, Bắc Giang)."
+  ]
+}

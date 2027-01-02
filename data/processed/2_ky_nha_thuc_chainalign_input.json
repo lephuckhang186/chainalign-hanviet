@@ -1,0 +1,2182 @@
+{
+  "doc_id": "dvsktt_2_ky_nha_thuc",
+  "N_source_sentences": 103,
+  "M_target_sentences": 114,
+  "total_src_chars": 2186,
+  "total_tgt_chars": 11362,
+  "corpus_char_ratio_r": 0.1924,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "女父道之稱觀之今朝改爲輔導是也理或然也",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000001",
+      "prov_raw_locator": "seg:1([5b*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "若山精水精之事亦甚恠誕信書不如無書姑述其舊以傳疑焉",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000002",
+      "prov_raw_locator": "seg:2([5b*1*20])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "右鴻庞氏自涇陽王壬戌受封與帝宜同時傳至雄王季世當周赧王五十七年季卯終該二千六百二十二年",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000003",
+      "prov_raw_locator": "seg:3([5b*4*1])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "蜀紀安陽王",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000004",
+      "prov_raw_locator": "seg:4([5b*7*1])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "在位五十年",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000005",
+      "prov_raw_locator": "seg:5([5b*8*4])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "姓蜀諱泮巴蜀人也都封溪今古螺城是也",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000006",
+      "prov_raw_locator": "seg:6([5b*9*1])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "甲辰元年",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000007",
+      "prov_raw_locator": "seg:7([6a*1*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "周赧王五十八年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000008",
+      "prov_raw_locator": "seg:8([6a*1*5])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王既併文郎國改國號曰甌貉國",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000009",
+      "prov_raw_locator": "seg:9([6a*1*12])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "初王屢興兵攻雄王雄王兵強將勇王屢敗",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000010",
+      "prov_raw_locator": "seg:10([6a*2*3])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "雄王謂王曰我有神力蜀不畏乎遂廢武備而不修需酒食以爲樂",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000011",
+      "prov_raw_locator": "seg:11([6a*3*1])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "蜀軍逼近猶沉醉未醒乃吐血墮井薨其󰕛倒戈降蜀王",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000012",
+      "prov_raw_locator": "seg:12([6a*4*8])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "於是築城于越裳廣千丈盤旋如螺形故號螺城又名思龍城唐人呼曰崑崙城謂其城最高也",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000013",
+      "prov_raw_locator": "seg:13([6a*5*11])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其城築畢旋崩王患之乃齋戒禱于天地山川神祇再興功築之",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000014",
+      "prov_raw_locator": "seg:14([6a*7*6])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丙午三年東周君元年",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000015",
+      "prov_raw_locator": "seg:15([6a*9*1])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春三月忽有神人到城門指城笑曰工築何時成乎",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000016",
+      "prov_raw_locator": "seg:16([6a*9*10]+[6b*1*1])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王接入殿上問之答曰待江使來",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000017",
+      "prov_raw_locator": "seg:17([6b*1*9])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "即辭去",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000018",
+      "prov_raw_locator": "seg:18([6b*2*3])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後日早王出城門果見金龜從東浮江來稱江使能説人言談未來事",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000019",
+      "prov_raw_locator": "seg:19([6b*2*6])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王甚喜以金盤盛之置盤殿上",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000020",
+      "prov_raw_locator": "seg:20([6b*3*14])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "問城崩之由金龜曰此本土山川精氣前王子附之爲國報仇隱於七耀山",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000021",
+      "prov_raw_locator": "seg:21([6b*4*7])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "山中有鬼是前代伶人死葬於此化爲鬼",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000022",
+      "prov_raw_locator": "seg:22([6b*5*17])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "山傍有舘舘主翁曰悟空者有一女并白鷄一隻是精之餘氣凣人往來至此夜宿必死鬼害之也",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000023",
+      "prov_raw_locator": "seg:23([6b*6*14])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "所以能嘯聚成群墮壞其城",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000024",
+      "prov_raw_locator": "seg:24([6b*8*14])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "若殺白鷄除此精氣則其城自爾完固矣",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000025",
+      "prov_raw_locator": "seg:25([6b*9*6]+[7a*1*1])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王將金龜就舘假爲宿泊人",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000026",
+      "prov_raw_locator": "seg:26([7a*1*3])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "舘主翁曰郎君即貴人也願速行勿留取禍",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000027",
+      "prov_raw_locator": "seg:27([7a*1*14])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王笑曰死生有命鬼魅何能爲",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000028",
+      "prov_raw_locator": "seg:28([7a*2*12])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃留宿焉",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000029",
+      "prov_raw_locator": "seg:29([7a*3*5])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夜聞鬼精從外來呼開門金歸叱之鬼不能入鷄鳴時󰕛鬼走散",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000030",
+      "prov_raw_locator": "seg:30([7a*3*9])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "金龜請王追躡之",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000031",
+      "prov_raw_locator": "seg:31([7a*4*15])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至七耀山精氣收藏殆盡王還舘",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000032",
+      "prov_raw_locator": "seg:32([7a*5*3])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明且舘主翁以爲王必死呼人就舘欲行收葬",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000033",
+      "prov_raw_locator": "seg:33([7a*5*16])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "見王欣笑語趍拜曰郎君安得若此必聖人也",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000034",
+      "prov_raw_locator": "seg:34([7a*6*15])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王乞取白鷄殺而祭之",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000035",
+      "prov_raw_locator": "seg:35([7a*7*14])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "鷄殺女亦子",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000036",
+      "prov_raw_locator": "seg:36([7a*8*4])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "即令人掘山得古樂噐及其骸骨燒碎爲灰散之江河妖氣遂絶",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000037",
+      "prov_raw_locator": "seg:37([7a*8*9])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "自此築城不過半月而成",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000038",
+      "prov_raw_locator": "seg:38([7a*9*15]+[7b*1*1])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "金龜辭歸",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000039",
+      "prov_raw_locator": "seg:39([7b*1*6])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王感謝請曰荷君之恩其城以固如有外侮何以禦之",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000040",
+      "prov_raw_locator": "seg:40([7b*1*10])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "金歸乃脱其爪付王曰國家安危自有天數人亦防之倘見賊來用此靈爪爲弩機向賊發箭無憂也",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000041",
+      "prov_raw_locator": "seg:41([7b*2*12])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王命臣臯魯或云皐通造神弩以爪爲機名曰靈光金爪神弩",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000042",
+      "prov_raw_locator": "seg:42([7b*4*13])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "唐高王平南詔兵還過武寧州夜夢異人稱高魯曰昔輔安陽王有却敵大功被貉侯譖去之没後天帝憫其無過命賜一條江山管領都統將軍征討寇賊及農時稼穡皆主之",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000043",
+      "prov_raw_locator": "seg:43([7b*5*16])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "今既從明公討平逆虜復至本部不告謝非禮也",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000044",
+      "prov_raw_locator": "seg:44([7b*7*23])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "高王寤以語僚属有詩曰美矣交州地悠悠萬載來",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000045",
+      "prov_raw_locator": "seg:45([7b*8*4])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "古賢能得見終不負灵臺",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000046",
+      "prov_raw_locator": "seg:46([7b*8*24])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "壬子九年東周君七年燕趙魏韓齊秦楚七國",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000047",
+      "prov_raw_locator": "seg:47([7b*9*1])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "庚辰三十七年秦始皇吕政二十六年",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000048",
+      "prov_raw_locator": "seg:48([8a*1*1])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秦併六國稱皇帝",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000049",
+      "prov_raw_locator": "seg:49([8a*1*16])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時我交趾慈廉人李翁仲身長二丈三尺少時往鄕邑供力役爲長官所笞遂入仕秦至司隷校尉",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000050",
+      "prov_raw_locator": "seg:50([8a*1*24])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "始皇得天下使將兵守臨洮聲振匈奴",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000051",
+      "prov_raw_locator": "seg:51([8a*3*19])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及老歸田里卒",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000052",
+      "prov_raw_locator": "seg:52([8a*4*15])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "始皇以爲異鑄銅爲像置咸陽司馬門腹中容數十人潜摇動之匈奴以爲生校尉不敢犯唐趙昌爲交州都護常夜夢與翁仲講春秋左氏傳因訪其故宅在焉立祠𦤶祭",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000053",
+      "prov_raw_locator": "seg:53([8a*5*2])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "迨高王破南詔常顯應助順高王重修祠宇雕木立像號李校尉其神祠在慈廉縣瑞香社",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000054",
+      "prov_raw_locator": "seg:54([8a*7*28])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁亥四十四年秦始皇三十三年",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000055",
+      "prov_raw_locator": "seg:55([8a*9*1])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秦發諸道逋亡人贅壻賈人爲兵使校尉屠雎將樓船之士使史祿𮢶渠運糧深入嶺南略取陸糧地置桂林今廣西明貴縣是也南海即今廣東象郡即南安以任囂爲南海尉趙佗爲龍川令竜川南海属縣領謫徒兵五十萬人戍五嶺囂佗因謀侵我",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000056",
+      "prov_raw_locator": "seg:56([8a*9*14]+[8b*1*1])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "贅壻男無財聘以身自質於妻家曰贅壻如人身之肬贅是餘剩之物陸梁地嶺南人多處山陸間其性強梁故曰陸梁辛卯四十八年秦始皇三十七年冬十月秦始皇崩于沙丘",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000057",
+      "prov_raw_locator": "seg:57([8b*5*3])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "任囂趙佗帥師來侵",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000058",
+      "prov_raw_locator": "seg:58([8b*8*2])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "佗駐軍北江僊遊山與王戰",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000059",
+      "prov_raw_locator": "seg:59([8b*8*10])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王以靈弩射之佗敗走",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000060",
+      "prov_raw_locator": "seg:60([8b*9*2])"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時囂將舟師在小江即都護府後訛爲東湖今東湖津犯土神染病歸",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000061",
+      "prov_raw_locator": "seg:61([8b*9*11]+[9a*1*1])"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "謂佗曰秦亡矣用計攻泮可以立國",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000062",
+      "prov_raw_locator": "seg:62([9a*1*19])"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "佗知王有神弩不可敵退守武寧山通使講和",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000063",
+      "prov_raw_locator": "seg:63([9a*2*8])"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王喜乃分平江今東岸天德江是也以北佗治之以南王治之",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000064",
+      "prov_raw_locator": "seg:64([9a*3*7])"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "佗遣子仲始入侍宿衛求婚王女媚珠",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000065",
+      "prov_raw_locator": "seg:65([9a*4*8])"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "許之",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000066",
+      "prov_raw_locator": "seg:66([9a*5*4])"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仲始誘媚珠竊觀靈弩潜毀其機易之託以北歸省親謂媚珠曰夫婦恩情不可將亡如兩國失和南北隔别我來到此如何得相見媚珠曰妾有鵝毛錦褥常附於身到處拨毛置岐路以示之",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000067",
+      "prov_raw_locator": "seg:67([9a*5*6])"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仲始歸以告佗",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000068",
+      "prov_raw_locator": "seg:68([9a*9*4])"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "癸巳五十年秦二世亥二年",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000069",
+      "prov_raw_locator": "seg:69([9b*1*1])"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "胡任囂病且死謂佗曰聞陳勝等作亂民心爲之所附",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000070",
+      "prov_raw_locator": "seg:70([9b*1*12])"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "此土僻遠吾恐群盗侵犯至此欲以絶道秦所開自備待諸侯變會",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000071",
+      "prov_raw_locator": "seg:71([9b*2*11])"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "病甚曰番禺漢曰南城負山阻水東西各數千里頗有秦人相輔亦足見國興王爲一方之主也",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000072",
+      "prov_raw_locator": "seg:72([9b*3*18])"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "郡中長吏無足與謀者故特召公告之",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000073",
+      "prov_raw_locator": "seg:73([9b*5*15])"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "因以佗自代",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000074",
+      "prov_raw_locator": "seg:74([9b*6*11])"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "囂死佗即移檄告横浦陽山潢谿關曰盗兵且至急絶道聚兵自守",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000075",
+      "prov_raw_locator": "seg:75([9b*6*16])"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "檄至州郡皆應之",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000076",
+      "prov_raw_locator": "seg:76([9b*8*4])"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "於是盡殺秦所至長吏以其親黨代爲守",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000077",
+      "prov_raw_locator": "seg:77([9b*8*11])"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "佗發兵攻王王不知弩機已失圍棊笑曰佗不畏吾神弩耶佗軍逼近王舉弩已折矣",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000078",
+      "prov_raw_locator": "seg:78([9b*9*8]+[10a*1*1])"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "尋走敗坐媚珠於馬上與王南奔",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000079",
+      "prov_raw_locator": "seg:79([10a*2*3])"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仲始認鵝毛追之",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000080",
+      "prov_raw_locator": "seg:80([10a*2*16])"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王至海濱途窮無舟楫連呼金龜速來救我金龜湧出水上叱曰乘馬後者是賊也盍殺之",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000081",
+      "prov_raw_locator": "seg:81([10a*3*4])"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王拨劍欲斬媚珠媚珠祝曰忠信一節爲人所詐願化爲珠玉雪此讐耻",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000082",
+      "prov_raw_locator": "seg:82([10a*5*1])"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王竟斬之血流水上蛤蚌含入心化成明珠",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000083",
+      "prov_raw_locator": "seg:83([10a*6*10])"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王持七寸文犀入海去今辟水犀也",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000084",
+      "prov_raw_locator": "seg:84([10a*7*8])"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "世傳演州高舍社夜山是其處",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000085",
+      "prov_raw_locator": "seg:85([10a*7*21])"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仲始追及之見媚珠以死慟哭抱其尸歸葬螺城化爲玉石",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000086",
+      "prov_raw_locator": "seg:86([10a*8*12])"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仲始懷惜媚珠還於粧浴處悲想不自勝竟投身井底死",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000087",
+      "prov_raw_locator": "seg:87([10a*9*11]+[10b*1*1])"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後人得東海明珠以井水洗之色愈光瑩",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000088",
+      "prov_raw_locator": "seg:88([10b*1*14])"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰金龜之説信乎有莘降神石能言容或有之",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000089",
+      "prov_raw_locator": "seg:89([10b*3*1])"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "蓋神於人而行詫物以言也",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000090",
+      "prov_raw_locator": "seg:90([10b*4*6])"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "國之將興神明降之以監其德將亡神亦降之以觀其惡",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000091",
+      "prov_raw_locator": "seg:91([10b*4*17])"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "故有待神以興亦有以亡",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000092",
+      "prov_raw_locator": "seg:92([10b*6*3])"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "安陽王興功築城之役有不節民力故神託金龜告之非怨讟動乎民而能然耶猶似之也",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000093",
+      "prov_raw_locator": "seg:93([10b*6*13])"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及其憂後患而要請於神則私意起矣",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000094",
+      "prov_raw_locator": "seg:94([10b*8*12])"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "私意一萌則天理隨滅神安得不羞以禍耶其脱靈爪付之謂是以却其禍之萌乎如神有賜虢土田之命而虢隨以亡也",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000095",
+      "prov_raw_locator": "seg:95([10b*9*9]+[11a*1*1])"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "厥後果然",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000096",
+      "prov_raw_locator": "seg:96([11a*3*3])"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "何莫非依人而行也如無要請之言但循理而行安知國祚之不長久乎至於媚珠鵝毛表道之事未必有也",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000097",
+      "prov_raw_locator": "seg:97([11a*3*7])"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "如或有之僅一見焉可也後趙越王女再模倣言之何耶蓋編史者以蜀趙亡國之由皆出於女壻故因一事而两言之歟然則鬼能𮥠城亦信乎曰伯有爲厲之類也彼立其後得所歸而止",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000098",
+      "prov_raw_locator": "seg:98([11a*5*13])"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "此除其妖無所附而止",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000099",
+      "prov_raw_locator": "seg:99([11a*9*14]+[11b*1*1])"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至於史記安陽王敗亡因神弩易機趙越王敗亡因兜鍪失爪乃假辞以神其物爾",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000100",
+      "prov_raw_locator": "seg:100([11b*1*5])"
+    },
+    {
+      "sent_idx": 100,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "若夫固國禦戒自有其道得道者多助而興失道者寡助而亡非爲此也",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000101",
+      "prov_raw_locator": "seg:101([11b*3*1])"
+    },
+    {
+      "sent_idx": 101,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "右安陽王起甲辰終癸巳凣五十年",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000102",
+      "prov_raw_locator": "seg:102([11b*5*1])"
+    },
+    {
+      "sent_idx": 102,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記外紀全書卷之一終",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_lzh_original_000103",
+      "prov_raw_locator": "seg:103([11b*9*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "nữ phụ đạo (nay bản triều đổi chữ phụ đạo #? thành chữ phụ đạo?# thì có lẽ đúng như thế).",
+      "char_len": 89,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn như việc Sơn Tinh, Thuỷ Tinh thì rất là quái đản, tin sách chẳng bằng không có sách, hãy tạm thuật lại chuyện cũ để truyền lại sự nghi ngờ thôi).",
+      "char_len": 149,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trở lên là [kỷ] Hồng Bàng thị, từ Kinh Dương Vương được phong năm Nhâm Tuất, cùng thời với Đế Nghi, truyền đến cuối thời vua Hùng Vương, ngang với đời Noãn Vương nhà Chu năm thứ 57 [258 TCN] là năm Quý Mão thì hết, tất cả 2.622 năm [2879-258 TCN].",
+      "char_len": 247,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KỶ NHÀ THỤC.",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "AN DƯƠNG VƯƠNG.",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Thục, tên huý là Phán, người Ba Thục, ở ngôi 50 năm, đóng đô ở Phong Khê (nay là thành Cổ Loa).",
+      "char_len": 98,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáp Thìn, năm thứ 1 [257 TCN], (Chu Noãn Vương năm thứ 58).",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua đã thôn tính được nước Văn Lang, đổi quốc hiệu là Âu Lạc.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước kia vua nhiều lần đem quân đánh Hùng Vương, nhưng Hùng Vương binh hùng tướng mạnh, vua bị thua mãi.",
+      "char_len": 105,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hùng Vương bảo vua rằng: \"Ta có sức thần, nước Thục không sợ ư?\"",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rồi Hùng Vương bỏ không sửa sang võ bị, chỉ ham ăn uống vui chơi.",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân Thục kéo sát đến nơi, hãy còn say mềm chưa tỉnh, rồi thổ huyết nhảy xuống giếng chết, quân lính quay giáo đầu hàng Thục Vương.",
+      "char_len": 131,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ Thục Vương đắp thành ở Việt Thường, rộng nghìn trượng, cuốn tròn như hình con ốc, cho nên gọi là Loa Thành, lại có tên là thành Tư Long (người nhà Đường gọi là thành Côn Lôn, vì thành rất cao ).",
+      "char_len": 202,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thành này cứ đắp xong lại sụt, vua lấy làm lo, mới trai giới khấn trời đất và thần kỳ núi sông, rồi khởi công đắp lại.",
+      "char_len": 118,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bính Ngọ, năm thứ 3 [255 TCN], (Động Chu Quân năm thứ 1).",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 3, chợt có thần nhân đến cửa thành, trỏ vào thành, cười mà nói rằng: \"Đắp đến bao giờ cho xong!\".",
+      "char_len": 113,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua mời vào điện hỏi, thần nhân trả lời: \"Cứ đợi giang sứ đến\".",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rồi cáo từ đi ngay.",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sáng hôm sau, vua ra cửa thành, quả thấy có con rùa vàng bơi trên sông từ phía đông đến, xưng là giang sứ, nói được tiếng người, bàn được việc tương lai.",
+      "char_len": 153,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua mừng lắm, để vào mâm vàng, đặt mâm lên trên điện.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua hỏi về nguyên do thành sụp, rùa vàng đáp: \"Đó là do tinh khí núi sông vùng này bị con vua trước phụ vào để báp thù nước, nấp ở núi Thất Diệu.",
+      "char_len": 145,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trong núi có con quỷ, đó là người con hát thời trước chôn ở đấy hoá làm quỷ.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cạnh núi có cái quán, chủ quán tên là Ngộ Không, có một đứa con gái và một con gà trắng, đó là dư khí của tinh, phàm người qua lại ngủ đêm ở đấy đều phải chết vì bị quỷ làm hại.",
+      "char_len": 177,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chúng có thể gọi nhau họp đàn lũ, làm cho sụp thành.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu giết con gà trắng để trừ tinh khí ấy, thì thành tự nhiên được bền vững.",
+      "char_len": 75,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua đem rùa vàng đến quán ấy, giả làm người ngủ trọ.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chủ quán nói: \"Ngài là quý nhân, xin đi ngay, chớ lưu lại đây mà bị hoạ\".",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua cười nói: \"Sống chết có mệnh, ma quỷ làm gì nổi?\".",
+      "char_len": 54,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rồi ngủ lại quán.",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đêm nghe tiếng tinh quỷ từ ngoài đến gọi mở cửa, rùa vàng liền quát mắng, quỷ không vào được, đến khi gà gáy thì lũ quỷ tan chạy hết.",
+      "char_len": 137,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rùa vàng xin vua đuổi theo.",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tới núi Thất Diệu thì tinh khí biến mất, vua trở về quán.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sáng sớm, chủ quán tưởng vua đã chết rồi, gọi người đến để khâm liệm đem chôn.",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thấy vua vẫn vui vẻ cười nói, chủ quán liền sụp lạy nói: \"Ngài làm sao được như thế, tất phải là thánh nhân!\".",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua xin con gà trắng giết để tế.",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Gà chết, con gái chủ quán cũng chết theo.",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua liền sai người đào núi, thấy có nhạc khí cổ và xương người, đem đốt thành tro, rải xuống sông, yêu khí mới mất hẳn.",
+      "char_len": 119,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đấy, đắp thành không quá nửa tháng thì xong.",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rùa vàng cáo từ ra về.",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua cảm tạ, hỏi rằng: \"Đội ơn ngài thành đắp đã vững, nếu có giặc ngoài đến, thì lấy gì mà chống giữ?\"",
+      "char_len": 102,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rùa vàng bèn trút chiếc móng trao cho vua và nói: \"Nước nhà yên hay nguy đều do số trời, nhưng người cũng nên phòng bị; nếu có giặc đến thì dùng móng thiêng này làm lẫy nỏ, nhằm vào giặc mà bắn thì không phải lo gì\".",
+      "char_len": 216,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua sai bề tôi là Cao Lỗ (có sách chép là Cao Thông ) làm nỏ thần, lấy móng rùa làm lẫy, đặt tên là Linh Quang Kim Trảo Thần Nỏ.",
+      "char_len": 128,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vũ Ninh, đêm nằm chiêm bao thấy có người lạ tự xưng là Cao Lỗ, nói: \"Ngày xưa giúp An Dương Vương, có công đánh lui giặc, bị Lạc hầu gièm pha, phải bỏ đi, sau khi chết, trời thương không có tội gì, ban cho một dải núi sông này, cho làm chức quản lĩnh đô thống tướng quân, làm chủ mọi việc đánh dẹp giặc giã và mùa màng cày cấy.",
+      "char_len": 327,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay theo minh công đi dẹp yên quân giặc, lại trở về bản bộ, không có lời từ biệt thì không phải lễ.",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cao Vương thức dậy, nói chuyện lại với liêu thuộc, có làm bài thơ: Mỹ hĩ Giao C Canh Thìn, năm thứ 37 [221 TCN], (Tần Thuỷ Hoàng Lữ Chính năm thứ 26).",
+      "char_len": 150,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nước Tần thôn tính cả 6 nước, xưng hoàng đế.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ người Từ Liêm, Giao Chỉ ta, là Lý Ông Trọng người cao 2 trượng 3 thước, lúc ít tuổi đến hương ấp làm lực dịch, bị trưởng quan đánh, bèn bỏ sang nước Tần làm quan đến chức Tư lệ hiệu uý.",
+      "char_len": 193,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuỷ Hoàng lấy được thiên hạ, sai ông đem quân đóng giữ đất Lâm Thao, uy danh chấn động nước Hung Nô.",
+      "char_len": 101,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi tuổi già, về làng rồi chết.",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuỷ Hoàng cho ông là người kỳ lạ, đúc đồng làm tượng, để ở cửa Tư Mã ở Hàm Dương, bụng tượng chứa được mấy chục người, ngầm lay thì chuyển động được, Hung Nô tưởng đó là hiệu uý còn sống, không dám đến xâm phạm (Triệu Xương nhà Đường làm đô hộ Giao Châu, đêm thường nằm chiêm bao thấy cùng Ông Trọng giảng bàn sách Xuân Thu, Tả Truyện, nhân hỏi chỗ ở cũ, rồi dựng đền thờ.",
+      "char_len": 373,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi Cao Vương đi đánh Nam Chiếu, thần thường hiển linh giúp sức.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cao Vương cho sửa lại đền thờ, tạc gỗ làm tượng, gọi là [tượng] Lý hiệu uý.",
+      "char_len": 75,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đề ở xã Thuỵ Hương huyện Từ Liêm).",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Hợ người đi buôn, ở các đạo ra làm binh, sai hiệu uý Đồ Thư đem quân lâu thuyền, sai Sử Lộc đào ngòi vận lương, đi sâu vào đất Lĩnh Nam, đánh lấy miền đất Lục Dương, đặt các quận Quế Lâm (nay là huyện Quý của đất Minh, Quảng Tây), Nam Hải (nay là tỉnh Quảng Đông) và Tượng Quận (tức là An Nam); cho Nhâm Ngao làm Nam Hải uý, Triệu Đà làm Long Xuyên lệnh (Long Xuyên là thuộc huyện của Nam Hải), đem những binh phải tội đồ 50 vạn người đến đóng đồn ở Ngũ Lĩnh, Ngao và Đà nhân đó mưu xâm chiếm nước ta.",
+      "char_len": 506,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Chuế tế: con trai không có tiền nộp sính lễ, lấy thân ở gửi nhà vợ nên gọi là chuế tế [ở gửi rể] như cái bướu ở mình người ta, là vật thừa.",
+      "char_len": 140,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lục Lương là người Lĩnh Nam phần nhiều ở chỗ núi rừng, trên cạn (lục), tính người mạnh tợn (cường lương) nên gọi là Lục Lương).",
+      "char_len": 127,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần Thuỷ Hoàng mất ở Sa Khâu.",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhâm Ngao và Triệu Đà đem quân sang xâm lấn.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đà đóng quân ở núi Tiên Du, Bắc Giang đánh nhau với vua.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua đem nỏ thần ra bắn, Đà thua chạy.",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ Ngao đem thuỷ quân đóng ở Tiểu Giang (tức là [con Đô hộ, sau lầm là Đông Hồ, tức là bến Đông Hồ ngày nay), vì phạm thổ thần nên bị bệnh, phải rút về.",
+      "char_len": 157,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhâm Ngao bảo Đà rằng: \"Nhà Tần sắp mất, dùng mưu kế đánh Phán thì có thể dựng nước được\".",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đà biết vua có nỏ thần, không thể địch nổi, bèn lui giữ núi Vũ Ninh, sai sứ đến giảng hoà.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua mừng, bèn chia từ Bình Giang (nay là sông Thiên Đức ở huyện Đông Ngàn) trở lên phía Bắc thuộc quyền cai trị của Đà, trở về phía Nam thuộc quyền cai trị của vua.",
+      "char_len": 164,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đà sai con là Trọng Thuỷ vào hầu làm túc vệ, cầu hôn con gái vua là Mỵ Châu.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua bằng lòng.",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trọng Thuỷ dỗ Mỵ Châu để xem trộm nỏ thần, rồi ngầm bẻ gãy lẫy nỏ, thay cái khác vào, giả vờ về Bắc thăm cha mẹ, bảo Mỵ Châu rằng: \"Ân tình vợ chồng không thể quên nhau, nếu lỡ hai nước không hoà, Nam Bắc cách biệt, ta lại tới đây thì làm thế nào mà tìm thấy nhau?\".",
+      "char_len": 266,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mỵ Châu nói: \"Thiếp có cái nệm gấm lông ngỗng, thường mang theo mình, đi đến đâu thì rút lông ngỗng rắc ở chỗ đường rẽ để làm dấu\".",
+      "char_len": 131,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trọng Thuỷ về báo cho Đà biết.",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Tỵ, năm thứ 50 [208 TCN] (Tần Nhị Thế Hồ Hợi, năm thứ 2).",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhâm Ngao ốm sắp chết, bảo Đà rằng: \"Tôi nghe nói bọn Trần Thắng làm loạn, lòng dân chưa biết theo về đâu.",
+      "char_len": 106,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đất này ở nơi xa lánh, sợ bọn giặc xâm phạm đến đây, muốn cùng ông chặt đường (đường vào đất Việt do nhà Tần mở), tự phòng bị, đợi xem chư hầu biến động thế nào\".",
+      "char_len": 162,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến khi ốm nặng, lại nói: \"Đất Phiên Ngung (nhà Hán gọi là Nam Thành) dựa núi cách sông, đông tây dài mấy nghìn dặm, vả có người Tần cùng giúp, cũng đủ dựng nước, dấy vương, làm chủ một phương.",
+      "char_len": 193,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các trưởng lại trong quận này không người nào đáng cùng mưu bàn, cho nên tôi gọi riêng ông để bảo\".",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rồi Ngao lấy Đà thay mình.",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngao chết, Đà liền gửi hịch đến các cửa ải Hoành Phố, Dương Sơn, Hoàng Khê, nói: \"Quân giặc sắp đến, phải gấp chặt đường, họp binh tự giữ\".",
+      "char_len": 139,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hịch đến nơi, các châu quận đều hưởng ứng.",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ Đà giết hết các trưởng lại do nhà Tần đặt, đem thân thích phe cánh thay làm thú lệnh.",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đà đem quân đến đánh vua, vua không biết lẫy nỏ đã mất, ngồi đánh cờ cười mà bảo: \"Đà không sợ nỏ thần của ta sao?\".",
+      "char_len": 116,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân của Đà tiến sát đến nơi, vua giương nỏ thì lẫy đã gãy rồi.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua thua chạy, để Mỵ Châu ngồi trên ngựa, cùng chạy về phía nam.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trọng Thuỷ nhận dấu lông ngỗng đuổi theo.",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua đến bờ biển, hết đường mà không có thuyền, liền gọi rùa vàng mấy tiếng: \"Mau đến cứu ta!\"",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rùa vàng nổi lên mặt nước, mắng rằng: \"Kẻ ngồi sau ngựa là giặc đấy, sao không giết đi?\".",
+      "char_len": 89,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua rút gươm muốn chém Mỵ Châu, Mỵ Châu khấn rằng: \"Trung tín trọn tiết, bị người đánh lừa, xin hoá thành ngọc châu để rửa thù nhục này\".",
+      "char_len": 137,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cuối cùng vua vẫn chép Mỵ Châu, máu chảy loang mặt nước, loài trai nuốt vào bụng, hoá làm hạt minh châu.",
+      "char_len": 104,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua cầm sừng tê văn dài 7 tấc xuống biển mà đi (tức như ngày nay gọi là sừng tê rẽ nước.",
+      "char_len": 88,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tục truyền núi Dạ Sơn xã Cao Xá ở Diễn Châu là nơi ấy).",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trọng Thuỷ đuổi theo đến nơi, thấy Mỵ Châu đã chết, thương khóc ôm xác đem về chôn ở Loa Thành, hoá làm đá ngọc.",
+      "char_len": 112,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trọng Thuỷ nhớ tiếc Mỵ Châu, trở lại chỗ Mỵ Châu tắm gội trang điểm khi trước, thương nhớ không nguôi, cuối cùng nhảy xuống giếng mà chết.",
+      "char_len": 138,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người sau được hạt minh châu ở biển Đông, lấy nước giếng ấy mà rửa, sắc ngọc càng sáng hơn.",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Chuyện rùa vàng đáng tin chăng?",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chuyện thần giáng đất Sần, chuyện đá biết nói cũng có thể là có.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vì việc làm của thần là dựa theo người, thác vào vật mà nói năng.",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nước sắp thịnh, thần minh giáng để xem đứa hoá; nước sắp mất, thần cũng giáng để xét tội ác.",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho nên có khi thần giáng mà hưng, cũng có khi thần giáng mà vong.",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "An Dương Vương hưng công đắp thành có phần không dè đặt sức dân, cho nên thần thác vào rùa vàng để răn bảo, chẳng phải là vì lời oán trách động dân mà thành ra như thế ư?",
+      "char_len": 170,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng thế cũng còn là khá.",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến như lo hoạ hoạn về sau mà nài xin với thần, thì lòng riêng đã nảy.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lòng riêng một khi nảy mầm thì lẽ trời theo đó mà mất, sao thần lại chẳng gieo cho tai hoạ!",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 100,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rùa vàng trút móng thiêng trao cho, bảo là có thể đánh lui được quân địch, đó là mầm hoạ chăng?",
+      "char_len": 95,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 101,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Như chuyện thần ban cho nước Quắc ruộng đất mà sao đó nước Quắc cũng mất theo.",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 102,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau [An Dương Vương] quả nhiên như vậy.",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 103,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế chẳng phải là thần theo người mà hành động sao?",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 104,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu không có lời nài xin [với rùa vàng], cứ theo đạo lý mà làm, biết đâu quốc thống lại chẳng được lâu dài?",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 105,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến như chuyện Mỵ Châu rắc lông ngỗng chỉ đường, thì chưa chắc đã có.",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 106,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu có thì chỉ một lần là phải, thế mà sau này con gái Triệu Việt Vương lại bắt chước mà cũng nói như thế, là làm sao?",
+      "char_len": 118,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 107,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có lẽ người chép sử cho rằng nhà Thục và nhà Triệu mất nước đều do con rể, cho nên nhân một việc mà nói hai lần chăng?",
+      "char_len": 118,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 108,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế thì việc ma quỷ làm đổ thành cũng đáng tin sao?",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 109,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trả lời rằng: Đại loại cũng như chuyện Bá Hữu làm quỷ dữ, sau người nước Trịnh lập con cháu của Hữu, [hồn của Hữu] có chỗ nương tựa rồi thì hết.",
+      "char_len": 144,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 110,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế là trừ bỏ yêu khí, quỷ không có chỗ phụ vào nữa thì phải thôi.",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 111,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến như sử chép An Dương Vương bại vong là do nỏ thần bị đỗi lẫy, Triệu Việt Vương bại vong vì mũ đâu mâu mất móng rồng, đều là mượn lời để cho vật trở thành thiêng mà thôi.",
+      "char_len": 173,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 112,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại phàm việc giữ nước chống giặc tự có đạo lý của nó, đúng đạo lý thì được nhiều người giúp mà nước hưng, mất đạo lý thì ít người giúp mà nước mất, không phải vì những thứ ấy.",
+      "char_len": 176,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 113,
+      "doc_id": "dvsktt_2_ky_nha_thuc",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trở lên là [kỷ] An Dương Vương, khởi từ năm Giáp Thìn đến năm Quý Tỵ là hết, tất cả 50 năm [257-208 TCN].",
+      "char_len": 105,
+      "parent_segment_id": "dvsktt_2_ky_nha_thuc_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    }
+  ]
+}

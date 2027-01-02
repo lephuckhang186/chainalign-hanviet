@@ -1,0 +1,1282 @@
+{
+  "doc_id": "dvsktt_56_ky_thuoc_minh",
+  "N_source_sentences": 58,
+  "M_target_sentences": 69,
+  "total_src_chars": 1403,
+  "total_tgt_chars": 7716,
+  "corpus_char_ratio_r": 0.1818,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "諸臣景異罵賊欲其速殺",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000001",
+      "prov_raw_locator": "seg:1([24b*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "阮表數賊罪惡以皆表表可稱者",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000002",
+      "prov_raw_locator": "seg:2([24b*1*11])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "獨胡彦臣奉使辱命已受誅潘僚告賊以國之彊弱雖免死於一時而我太祖髙皇帝又誅之也",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000003",
+      "prov_raw_locator": "seg:3([24b*2*7])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "嗚呼人臣之忠於國者雖死其義無𠧨且流芳於無窮",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000004",
+      "prov_raw_locator": "seg:4([24b*4*10])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其不忠皆國者不免於死又遣臭於千載有如此夫属明紀甲午明永樂十二年春正月明張輔沐晟招撫新平順化󰰻分官治與土官同辨事取勘人口攅造户𱏺升華府雖有設官而占城猶有長路占管明但載空名而以〇",
+      "char_len": 87,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000005",
+      "prov_raw_locator": "seg:5([24b*5*12]+[25a*1*1])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "京路仕䆠有避賊從重光帝如化州者至是有挈家去老撾者去占城者國人自是尽為明人臣妾矣〇",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000006",
+      "prov_raw_locator": "seg:6([25a*2*7])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏四月明總兵張輔沐晟兵部侍郎陳洽偕重光帝阮帥鄧容還東關",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000007",
+      "prov_raw_locator": "seg:7([25a*4*11])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "各府州縣官僃禮物圖帳彩旗來賀",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000008",
+      "prov_raw_locator": "seg:8([25a*6*2])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "令人送燕京重光帝至途中赴水死",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000009",
+      "prov_raw_locator": "seg:9([25a*6*16])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帥見重光帝已赴水没日與監守指揮圍棊得慣以棊秤打之墮水死",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000010",
+      "prov_raw_locator": "seg:10([25a*7*12])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帥遂隨入水死",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000011",
+      "prov_raw_locator": "seg:11([25a*9*3])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "國統遂属于明〇",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000012",
+      "prov_raw_locator": "seg:12([25a*9*9])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋七月張輔劄各府州縣凣軍家虜󰱐小厮婦女而迯在各䖏者捉送軍門",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000013",
+      "prov_raw_locator": "seg:13([25a*9*16]+[25b*1*1])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "各官希上司意多捕貧民流移者觧送之",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000014",
+      "prov_raw_locator": "seg:14([25b*2*9])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "八月明張輔沐晟陳洽北還分軍鎮守〇",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000015",
+      "prov_raw_locator": "seg:15([25b*3*8])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "九月明黃福榜示各府州縣設立文廟社稷風雲山川無祀等神壇壝時行祭禮〇",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000016",
+      "prov_raw_locator": "seg:16([25b*4*6])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明禁男女不許剪髮婦女穿短衣長裙化成俗〇",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000017",
+      "prov_raw_locator": "seg:17([25b*6*2])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月明開設學校及劄訪求儒醫隂陽僧道令府州縣以禮敦請從右參議彭道祥之言也〇",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000018",
+      "prov_raw_locator": "seg:18([25b*7*3])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明開墾田粮桑絲每户一𤱈開爲三𤱈是後勸課户口歲增田每户十𤱈謂每𤱈三髙",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000019",
+      "prov_raw_locator": "seg:19([25b*9*4]+[26a*1*1])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十𤱈實三𤱈每𤱈徵粟五升沙洲每户一𤱈徵絲一兩每絲一斤織絹一匹",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000020",
+      "prov_raw_locator": "seg:20([26a*1*19])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乙未明永樂十三年秋八月明取勘金銀塲起夫淘採及捕白象氽珍珠",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000021",
+      "prov_raw_locator": "seg:21([26a*4*1])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "重税後斂民不聊生",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000022",
+      "prov_raw_locator": "seg:22([26a*5*7])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "海濱盐塲禁民私賣並令内官管閙又設立本塲局使副以分管之",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000023",
+      "prov_raw_locator": "seg:23([26a*5*15])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "府州縣置税課司河泊所副使〇",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000024",
+      "prov_raw_locator": "seg:24([26a*7*5])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明開盐法先令本塲使副督人煎煮每月若干送提舉卑收貯",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000025",
+      "prov_raw_locator": "seg:25([26a*7*18])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "内官募商出金領布政勘給大勘合開盐十斤小勘盐合開一斤方得𤼵賣",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000026",
+      "prov_raw_locator": "seg:26([26a*9*6]+[26b*1*1])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "如無同私盐法又禁行人例得盐三碗鹹一堈而已",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000027",
+      "prov_raw_locator": "seg:27([26b*1*17])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "九月明黃福差官押路送府州縣儒醫隂陽僧道正身赴燕京除授官職回本衙門管事",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000028",
+      "prov_raw_locator": "seg:28([26b*3*2])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仍令所在官司給與盤費伴送無者懲治沿途應付口粮脚刅〇",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000029",
+      "prov_raw_locator": "seg:29([26b*4*18])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月明總兵張輔復以征虜副将軍來鎮守〇",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000030",
+      "prov_raw_locator": "seg:30([26b*6*7])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明開永安萬寧水路設置迎運水驛直至欽州又設馬驛直至横州",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000031",
+      "prov_raw_locator": "seg:31([26b*7*8])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丙申明永樂十四年春正月明起送文武上官耆老赴燕京换總兵劄用部帖黄實授官職保",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000032",
+      "prov_raw_locator": "seg:32([26b*9*1]+[27a*1*1])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陞參議阮勛爲左布政使知府梁汝笏杜維忠爲參政",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000033",
+      "prov_raw_locator": "seg:33([27a*1*15])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其餘陞知府同知府知州同知州知縣等官",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000034",
+      "prov_raw_locator": "seg:34([27a*2*18])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "因賜勑曰昔平定交趾爾充輸誠効義歸心朝廷朕嘉爾誠授以官職",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000035",
+      "prov_raw_locator": "seg:35([27a*3*17])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "爾自受命以來能尽心竭力奪忠敵愾勦戮叛逆撫安境土勉脩厥貢職屡加陞賜以彰爾能",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000036",
+      "prov_raw_locator": "seg:36([27a*5*8])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "今詣闕朝貢眷兹誠悃宜用褒嘉",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000037",
+      "prov_raw_locator": "seg:37([27a*7*8])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "今特陞爾爲某官",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000038",
+      "prov_raw_locator": "seg:38([27a*8*3])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "爾尙益勵忠勤恪脩臣節勞來撫綏俾其民各安生業同享太平之福則上天保之爾茂膺爵禄延及子孫而爾之令名缹諸簡𱏺永匕無窮焉二",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000039",
+      "prov_raw_locator": "seg:39([27a*8*10]+[27b*1*1])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "二月明張輔劄閲土軍名数取民户三之一分隷各衛所每户各三丁爲准",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000040",
+      "prov_raw_locator": "seg:40([27b*2*12])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "清化以南人丁稀少以二丁為准",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000041",
+      "prov_raw_locator": "seg:41([27b*4*5])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "非衛所而有要害所亦立堡󱴨以民兵守之〇",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000042",
+      "prov_raw_locator": "seg:42([27b*4*18])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋九月新安縣兵起",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000043",
+      "prov_raw_locator": "seg:43([27b*5*18])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "張輔平之〇",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000044",
+      "prov_raw_locator": "seg:44([27b*6*8])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明招誘前朝舊官假拨軍民衙門辨事轉送燕京留之",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000045",
+      "prov_raw_locator": "seg:45([27b*6*13])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "奔競之徒素非舊官未得實授官職亦挺身出國内爲之空虚居數年艱苦往匕迯回〇",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000046",
+      "prov_raw_locator": "seg:46([27b*7*16])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明起送土吏满九年者留拨在京衙辨事除未满者放回",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000047",
+      "prov_raw_locator": "seg:47([27b*9*14]+[28a*1*1])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁酉明永樂十五年明内官馬騏奏總兵張輔在交趾選取土人壮勇者爲圍子手",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000048",
+      "prov_raw_locator": "seg:48([28a*2*1])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明帝疑之召輔還遣豐城侯李彬以總兵征夷将軍代守守",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000049",
+      "prov_raw_locator": "seg:49([28a*3*11])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明遣監察御史分司廵按自此始〇",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000050",
+      "prov_raw_locator": "seg:50([28a*4*16])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明兵部尙書陳洽復賛總兵軍政〇",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000051",
+      "prov_raw_locator": "seg:51([28a*5*12])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明定歲貢儒學生員充國子監府學每年二名州學二年三名縣學一年一名",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000052",
+      "prov_raw_locator": "seg:52([28a*6*8])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後又定府學每年一名州學三年二名縣學二年一名",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000053",
+      "prov_raw_locator": "seg:53([28a*8*2])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吏部勘合仰交趾布政按察二司及府州縣官期以明年正月一日到京朝覲不問正佐但在任年深者󰅾首領官吏同去",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000054",
+      "prov_raw_locator": "seg:54([28a*9*5]+[28b*1*1])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仍勘自甲午年七月至本年六月終三年内户口田粮等項造須知𱏺進呈󰏲考",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000055",
+      "prov_raw_locator": "seg:55([28b*2*16])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "黄福劄令豪富土官阮勛梁汝笏杜維忠杜希望梁士永楊巨覺等並以家人赴燕京報效營造宫殿",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000056",
+      "prov_raw_locator": "seg:56([28b*4*11])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明帝曰遠人𱽇苦優賜遣還",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000057",
+      "prov_raw_locator": "seg:57([28b*6*15])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記本紀全書卷之九終",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_lzh_original_000058",
+      "prov_raw_locator": "seg:58([28b*9*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "bề tôi của ngài như Cảnh Dị chửi giặc mong cho chúng giết ngay mình, Nguyễn Biểu kể tội ác của giặc rồi chết, đều là những người đáng ca ngợi cả.",
+      "char_len": 145,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chỉ có Hồ Ngạn Thần đi sứ làm nhục mệnh vua, đã bị giết rồi, Phan Liêu đem tình hìụnh mạnh yếu trong nước đi báo cho giặc, tuy được thoát chết trong một thời, nhưng sau lại bị Thái Tổ Cao Hoàng Đế ta giết chết.",
+      "char_len": 210,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Than ôi, người làm tôi trung với nước tuy chết vì nghĩa không có tội gì, mà để lại tiếng thơm mãi mãi, còn bọn bất trung phản quốc, không khỏi tránh khỏi chết, lại còn để tiếng xấu ngàn năm, thực đúng như thế.",
+      "char_len": 209,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KỶ THUỘC MINH.",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáp Ngọ,, (Minh Vĩnh Lạc năm thứ 12).",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, Trương Phụ và Mộc Thạnh nhà Minh chiêu dụ, vỗ về Tân Bình, Thuận Hoá, chia đặt quan cai trị để cùng làm việc với thổ quan, khám xét nhân khẩu, gộp làm sổ hộ.",
+      "char_len": 180,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phủ Thăng Hoa tuy có đặt quan, nhưng Chiêm Thành vẫn có trưởng lộ chiếm giữ cai trị, nên nhà Minh chỉ ghi tên không mà thôi.",
+      "char_len": 124,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quan lại ở kinh lộ, những ai lánh giặc đi theo Trùng Quang Đế đến Hoá Châu, đến đây người thì mang cả nhà chạy sang nước Lão Qua, người thì chạy sang Chiêm Thành, còn người trong nước từ đấy đều làm thần thiếp cho người Minh cả.",
+      "char_len": 228,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 4, tổng binh Trương Phụ, Mộc Thạnh, Binh bộ thị lang Trần Hiệp của nhà Minh đem trùng Quang Đế, Nguyễn Suý và Đặng Dung về Đông Quan.",
+      "char_len": 147,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quan lại các phủ, châu, huyện sắm lễ vật cùng trướng vẽ cờ thêu đến mừng.",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sai người giải về Yên Kinh.",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trùng Quang Đế đi đến nửa đường nhảy xuống nước chết.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Suý thấy Trùng Quang Đế đã nhảy xuống nước chết, ngày ngày chơi cờ với viên chỉ huy coi giữ mình, thành quen, mới lấy bàn cờ đánh hắn ngã xuống nước chết, Suý cũng nhảy xuống nước chết.",
+      "char_len": 185,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quốc thống từ đấy thuộc về nhà Minh.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 7, Trương Phụ nhà Minh ra lệnh cho các phủ, châu, huyện, phàn quân nhân bắt được tôi tớ, cùng đàn bà con gái trốn đi xứ khác thì giải về cửa quân.",
+      "char_len": 161,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn quan lại chìu ý cấp trên bắt nhiều dân nghèo xiêu tán giải nộp.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 8, Trương Phụ, Mộc Thạnh và Trần Hiệp trở về bắc, chia quân trấn giữ.",
+      "char_len": 75,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 9, Hoàng Phúc nhà Minh truyền bảng cho các phủ, châu, huyện dựng Văn Miếu và các đàn thờ thần xã tắc, thần gió, thần mây, thần núi, thần sông và những thần không ai thờ cúng để tế lễ thường xuyên.",
+      "char_len": 202,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Minh cấm con trai, con gái không được cắt tóc; phụ nữ mặc áo ngắn, quần dài, đồng hoá theo phong tục phương bắc.",
+      "char_len": 116,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, nhà Minh mở học hiệu và sức tìm tòi những người nho học, thầy thuốc, thầy tướng số, nhà sư, đạo sĩ, hạ lệnh cho các phủ, châu, huyện lấy lễ mà thành tân thỉnh mời.",
+      "char_len": 183,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đó là làm theo lời của Hữu tham tri Bành Đạo Trường.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Minh bắt khai số ruộng và đất trồng dâu, trưng thu lương thực, tơ tằm.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mỗi hộ 1 mẫu thì bắt khai thành 3 mẫu.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến sau xét hộ khẩu tăng hàng năm, định số ruộng mỗi hộ là 10 mẫu (nghĩa là mỗi mẫu chỉ có 3 sào, 10 mẫu thực ra chỉ có 3 mẫu).",
+      "char_len": 127,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mỗi mẫu thu 5 thăng thóc, đất bãi mỗi hộ một mẫu thu 1 lạng tơ, mỗi cân tơ dệt được 1 tấm lụa.",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ất Mùi,, (Minh Vĩnh Lạc năm thứ 13).",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 8, nhà Minh khám thu các mỏ vàng, bạc, mộ phụ đãi nhặt vàng bạc và bắt voi trắng, mò trân châu.",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuế khoá nặng, vơ vét nhiều, dân chúng điêu đứng.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bãi muối ven biển cấm dân mua bán riêng, sai nội quan coi giữ cả.",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại đặt chức cục sứ và phó của từng bãi muối để chia nhau trông coi.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các phủ, châu, huyện đêù đặt phó sứ ty Thuế khoá và sở Hà bạc.",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phép lấy muối của nhà Minh: Trước hết sai viên cục sứ và viên phó đốc thúc dân nấu muối, mỗi tháng được bao nhiêu đưa tới ty Đề cử thu giữ.",
+      "char_len": 139,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các viên nội quan mộ người buôn bỏ tiền ra lĩnh giấy khám hợp của ty Bố chính.",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giấy khám hợp lớn thì lấy 10 cân muối, giấy khám hợp nhỏ thì lấy 1 cân rồi mới được đem bán.",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu không có giấy [giấy khám hợp] thì [xử tội] như luật nấu lậu.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lạ cấm người đi đường, lệ chỉ được đem 3 bát muối và 1 lọ nước mắm thôi.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 9, Hoàng Phúc nhà Minh sai quan áp giải đích thân những bọn nho học, thầy thuốc, thầy tướng số, nhà sư, đạo sĩ đưa về Yên Kinh trao cho quan chức rồi đưa về các nha môn làm việc.",
+      "char_len": 184,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại ra lệnh cho các quan ty sở tại cấp cho tiền đi đường và ngưoời bạn tống, nếu không sẽ bị trừng trị; dọc đường phải cấp cơm ăn và tiền đi đường.",
+      "char_len": 147,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, Tổng binh nhà Minh là Trương Phụ giữ chức Chinh lỗ phó tướng quân, lại sang trấn thủ.",
+      "char_len": 105,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Minh mở đường thuỷ Vĩnh An, Vạn Ninh, đặt trạm đón chuyển đường thuỷ đến thẳng Khân Châu.",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại đặt trạm chạy ngựa đến thẳng Hoành Châu.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bính Thân,, (Minh Vĩnh Lạc năm thứ 14).",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, nhà Minh bắt đầu đưa những thượng quan văn võ và kỳ lão sang Yên Kinh, đổi trát văn của Tổng binh mà dùng giấy vàng của bộ để thực thụ quan chức.",
+      "char_len": 168,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thăng Tham nhgị Nguyễn Huân làm Tả bố chính sứ; Tri phủ Lương Nhữ Hốt, Đỗ Duy Trung làm Tham chính.",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn lại thì thăng chức Tri phủ, Đồng tri phủ, Tri châu, Đồng tri châu, Tri huyện.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhân đó, ban sắc rằng: \"Trước kia bình định Giao Chỉ, các ngươi đã tỏ lòng thành, làm việc nghĩa, lòng hướng về triều đình, trẫm khen ngợi lòng thành của các ngươi mà trao cho quan chức.",
+      "char_len": 186,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ khi nhận mệnh đến nay, đã biết tận tâm hết sức, hăng hái trung thành, quét diệt phản nghịch, vỗ yên bờ cõi, cố gắng làm tròn chức phận, đã nhiều lần thăng thưởng để biểu dương công trạng của các ngươi.",
+      "char_len": 204,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay các ngươi đến cửa khuyết triều cống, trẫm xét lòng thành, đánh nên khuyến khích.",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay đặc ân thăng cho các ngươi làm chức mỗ...",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các ngươi hãy cố gắng trung thành, cần mẫn hơn nữa, kính cẩn giữ khí tiết của người bề tôi, uý lạo, vỗ về, khiến cho dân chúng đều được yên nghiệp sinh sống, cùng hưởng phúc thái bình thì sẽ được trời che chở, các ngơi sẽ được phúc lộc dồi dào nối đến đời con đời cháu, mà tiếng tốt của các ngươi sẽ lưu truyền trong sử sách, mãi mãi không cùng\".",
+      "char_len": 346,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 2, Trương Phụ nhà Minh ra lệnh xét duyệt danh số thổ quân, lấy một phần ba số hộ khẩu chia về c1c vệ, sở.",
+      "char_len": 111,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mỗi hộ định mức là 3 đinh.",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ Thanh Hoá trở vào Nam, nhân đinh thưa thớt, định mức là 2 đinh.",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chỗ nào không phải là vệ, sở mà là nơi quan yếu, cũng lập đồn luỹ, lấy dân binh canh giữ.",
+      "char_len": 89,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 9, quân lính huyện Tân An nổi lên, Trương Phụ dẹp được.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Minh chiêu dụ các quan cũ của triều trước, giả cách bổ đi các nha môn quân, dân làm việc rồi chuyển đưa về Yên Kinh giữ lại.",
+      "char_len": 128,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn người bon chen, vốn không phải là quan lại cũ, chưa được thực thụ quan chức, cũng hănh hái ra nhận, trong nước vì thế trở nên trống rỗng.",
+      "char_len": 141,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở được vài năm, thấy vất vả khổ sở, thỉnh thoảnh họ lại trốn về.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Minh bắt đầu đưa các thổ lại đi, người nào đủ 9 năm thì giữ lại nha môn ở Kinh để làm việc, người nào chưa đủ năm thì cho về.",
+      "char_len": 129,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Dậu,, (Minh Vĩnh Lạc năm thứ 15).",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nội quan nhà Minh là Mã Kỳ tâu rằng Tổng binh Trương Phụ ở Giao Chỉ chọn lấy những thổ nhân mạnh khỏe can đảm làm vi tử thủ, vua Minh nghi ngờ, gọi Phụ về, sai Phong Thành hầu Lý Bân với chức Tổng binh Chinh Di tướng quân sang thay Phụ trấn giữ.",
+      "char_len": 245,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Minh sai Giám sát ngự sử chia giữ việc tuần xét bắt đầu từ đấy.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Binh bộ thượng thư nhà Minh là Trần Hiệp, lại giúp việc quân chính cho Tổng binh.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Minh định lệ mỗi năm cống các nho học, sinh viên saung vào Quốc tử giám; Nhà phủ học mỗi năm 2 tên, nhà châu học 2 năm 5 tên, nhà huyên học mỗi năm 1 tên.",
+      "char_len": 158,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau lại quy định nhà phủ học mỗi năm 1 tên, nhà châu học 3 năm 2 tên, nhà huyện học 2 năm 1 tên.",
+      "char_len": 96,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bộ Lại khám hợp, lệnh cho 2 ty Bố chính và Án sát cùng các quan phủ, châu, huyện, ở Giao Chỉ, hẹn đến ngày mồng 1 tháng giêng sang năm đến kinh triều cận, không kể là chức chánh hay chức tá, chỉ cần người giữ chức lâu năm, cho dẫn đầu, đưa các quan lại cùng đi.",
+      "char_len": 261,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại khám các hạng mục hộ khẩu, ruộng đất lương thực trong 3 năm, từ tháng 7 năm Giáp Ngọ, đến cuối tháng 6 năm này, làm thành sổ \"tu tri\" dâng lên để kê xét.",
+      "char_len": 157,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hoàng Phúc sức cho các hào phú, thổ quan là bọn Nguyễn Huân, Lương Nhữ Hốt, Đỗ Duy Trung, Đỗ Hy Vọng, Lương Sĩ Vĩnh, Dương Cự Giác đều phải đem người nhà sang Yên Kinh phục dịch, xây dựng cung điện.",
+      "char_len": 198,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_56_ky_thuoc_minh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Minh nói là làm khó nhọc người phương xa, ban cho ưu hậu rồi cho về.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_56_ky_thuoc_minh_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    }
+  ]
+}

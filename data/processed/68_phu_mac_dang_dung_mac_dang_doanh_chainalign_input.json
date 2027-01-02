@@ -1,0 +1,1092 @@
+{
+  "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+  "N_source_sentences": 54,
+  "M_target_sentences": 54,
+  "total_src_chars": 1376,
+  "total_tgt_chars": 6889,
+  "corpus_char_ratio_r": 0.1997,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "已移果何為哉",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000001",
+      "prov_raw_locator": "seg:1([69b*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "附莫登庸[僣位三年僣追稱尊號為太宗登庸宜陽古齋人初以漁為業及長有舅力考中力士出身",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000002",
+      "prov_raw_locator": "seg:2([69b*2*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "洪順間陞都指揮使武川伯歷士三朝",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000003",
+      "prov_raw_locator": "seg:3([69b*4*7])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "統元間位至太師仁國公後封安興王",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000004",
+      "prov_raw_locator": "seg:4([69b*5*5])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陰結朋黨内外恊謀人心㱕附",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000005",
+      "prov_raw_locator": "seg:5([69b*6*3])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "遂行簒弑假詔稱禪而即真矣",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000006",
+      "prov_raw_locator": "seg:6([69b*6*15])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是月登容入昇龍城居正殿",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000007",
+      "prov_raw_locator": "seg:7([69b*8*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "登柄評曰本紀言莫氏代黎盖以明夫簒逆之端",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000008",
+      "prov_raw_locator": "seg:8([69b*9*1]+[70a*1*1])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "當此之時𱑏朝諸大臣皆注目閉口靣靣相窺",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000009",
+      "prov_raw_locator": "seg:9([70a*1*3])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "向使黎朝中有一人䏻扙義與黎家出力誅逆禁惡以討叛臣之罪則其興復社稷猶可圖也",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000010",
+      "prov_raw_locator": "seg:10([70a*2*4])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "胡乃甘心守職依憑寵祿以苟富貴圖免其身",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000011",
+      "prov_raw_locator": "seg:11([70a*4*6])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "反縱小人陰賛然敎之謀助成其勢以求榮顯使莫氏日益驕弄得以自專上既無軍臣之分下自萌簒逆之心",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000012",
+      "prov_raw_locator": "seg:12([70a*5*7])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "恋爵固寵𱖨義損忠行若狗彘罪惡彰聞其視古之諸賢則遠矣",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000013",
+      "prov_raw_locator": "seg:13([70a*7*16])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "于斯時也權間勢大臣下異心天子孤立於其上舉朝無一人可托欲無傾覆𡸈䏻得乎",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000014",
+      "prov_raw_locator": "seg:14([70a*9*7]+[70b*1*1])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "卒使翻成光紹統元之禍逼脅人心天帝于荒丘奪取黎朝天下僣稱位號居于黄屋絞僞多端",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000015",
+      "prov_raw_locator": "seg:15([70b*2*7])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以海陽一隅之地稱爲陽京自廢黎朝陵寢誅戮前大功臣子尊迹其所行𭁈曹操無異",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000016",
+      "prov_raw_locator": "seg:16([70b*4*10])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "可勝痛哉",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000017",
+      "prov_raw_locator": "seg:17([70b*6*10])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "登庸封其宗室莫[鈌名]為靖國公中官阮世恩為蒞國公[唐安縣慕澤社人]使居輔弼左右",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000018",
+      "prov_raw_locator": "seg:18([70b*7*1])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "臣民失望天下惶惶",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000019",
+      "prov_raw_locator": "seg:19([70b*8*18])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "登庸恐人心懷𦾔久復生变乃遵守黎朝法度不敢廢置撫諭臣𱝅鎮則人心掩其耳目",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000020",
+      "prov_raw_locator": "seg:20([70b*9*4]+[71a*1*1])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "謀假求功臣世家子孫",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000021",
+      "prov_raw_locator": "seg:21([71a*2*2])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "於是人多迯竄山林或隐若姓名不出或羣聚為劫黨或去臣於外國以偷生莫知所從矣",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000022",
+      "prov_raw_locator": "seg:22([71a*2*11])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "戊子[莫僣明德二年明嘉靖七年]",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000023",
+      "prov_raw_locator": "seg:23([71a*5*1])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春正月是時登庸欲更立新政乃令鑄𦾔年號樣圜法通寶錢多不䏻成",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000024",
+      "prov_raw_locator": "seg:24([71a*5*15])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後復鑄鉛鉄新色諸間錢頒行天下各處使之通用焉",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000025",
+      "prov_raw_locator": "seg:25([71a*6*18])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "登柄評曰錢年莫氏雖以受禅猶書黎朝統元六年為正",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000026",
+      "prov_raw_locator": "seg:26([71a*9*1]+[71b*1*1])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "自茲以後黎朝無年號可紀乃以莫氏明德年號分注两行不得書正統以明簒僞也",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000027",
+      "prov_raw_locator": "seg:27([71b*1*6])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至癸巳年荘宗復起兵于哀牢國中𨿽未盡復然以正統書之盖以明夫君臣之分如此也",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000028",
+      "prov_raw_locator": "seg:28([71b*3*5])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "二月登庸以阮國憲為駙馬都尉太保林國公賜姓莫莫國楨為太師麟國公莫廷科為左都督謙郡公",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000029",
+      "prov_raw_locator": "seg:29([71b*6*1])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "少保通郡公阮時雍萊郡公陳棐淳溪侯屈瓊玖慶溪侯阮秉德宏禮侯范嘉謨蘭川伯潘廷佐道川侯阮文泰文達伯阮荗崇禮伯何景道沂川伯莫益徵興殷伯阮鏏祿憲侯阮狄文塲伯范正誼文斗侯阮專羙河汾伯阮度蘇川侯黎光賁文寧侯阮典敬及中宮掌監阮厚廉等五十六人皆陞秩賜爵有差",
+      "char_len": 119,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000030",
+      "prov_raw_locator": "seg:30([71b*8*5]+[72a*1*1])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "登庸使人徃燕京告于明人謂黎氏子孫無人丞嗣囑使大臣莫氏權官國事統撫民眾",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000031",
+      "prov_raw_locator": "seg:31([72a*6*1])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明人不信密使人徃探訪國内消息詰問因由陰求黎氏子孫以立之",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000032",
+      "prov_raw_locator": "seg:32([72a*7*17])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莫人每以文詞華飭對答又多以金銀賄賂",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000033",
+      "prov_raw_locator": "seg:33([72a*9*8]+[72b*1*1])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及使回密告謂黎氏子孫既絶弗䏻嗣政委托于莫",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000034",
+      "prov_raw_locator": "seg:34([72b*1*7])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "國人尊服㱕之乞少恕罪",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000035",
+      "prov_raw_locator": "seg:35([72b*2*9])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明帝罵不許",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000036",
+      "prov_raw_locator": "seg:36([72b*3*1])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "登庸恐明人問罪乃謀割地納㱕順二州人民及金銀二軀并寶珍奇貨異物",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000037",
+      "prov_raw_locator": "seg:37([72b*3*6])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明帝納之",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000038",
+      "prov_raw_locator": "seg:38([72b*4*18])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "自此南北復通使徃來",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000039",
+      "prov_raw_locator": "seg:39([72b*5*4])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月登庸以承平之後制度稍弛意欲更張振作乃命其臣國憲等議定兵制田制祿制及置興國昭武錦衣金吾四衛并五府内外各衛所所属各司司號官名及各衙門員數人數兵數倣如前朝官制依例編補充之",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000040",
+      "prov_raw_locator": "seg:40([72b*6*1]+[73a*1*1])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "廼以海陽處鎮兵属為興國衛山南處鎮兵属㱕昭武衛山西處鎮兵属㱕錦衣衛京北處鎮兵属歸金吾衛",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000041",
+      "prov_raw_locator": "seg:41([73a*1*14])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "分補各司每司置指揮使一貟指揮同知一員指揮僉事一貟忠校十貟忠士一千一百人分爲二十二番宿直",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000042",
+      "prov_raw_locator": "seg:42([73a*4*2])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "如有功勞除千户統制𬋩領中尉等職",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000043",
+      "prov_raw_locator": "seg:43([73a*6*9])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "每衛置書記一貟用前記錄出身如除首領牧民各職",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000044",
+      "prov_raw_locator": "seg:44([73a*7*6])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其忠士照例分番每番分為五甲每甲置甲首一貟本司官擇取忠校的當者具本除授",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000045",
+      "prov_raw_locator": "seg:45([73a*8*9]+[73b*1*1])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "己丑[莫明德三年明嘉靖八年]",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000046",
+      "prov_raw_locator": "seg:46([73b*2*1])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時黎朝𦾔臣鄭顒鄭昂兄弟二人奔告于明",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000047",
+      "prov_raw_locator": "seg:47([73b*2*13])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莫氏多用賄賂於明沮之",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000048",
+      "prov_raw_locator": "seg:48([73b*3*6])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "事未䏻濟皆死于明",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000049",
+      "prov_raw_locator": "seg:49([73b*3*16])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時清華右衛殿前將軍安清侯阮金[宋山沛庄人一云弘裕之子]等率子弟奔哀牢國",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000050",
+      "prov_raw_locator": "seg:50([73b*4*6])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "主乍斗以為唇齒之󰘊給以岑州人民及土地㱕之",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000051",
+      "prov_raw_locator": "seg:51([73b*5*23])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "由是畜養士卒招亡納叛陰求黎氏子孫立之以圖恢復",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000052",
+      "prov_raw_locator": "seg:52([73b*7*1])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莫開會試科",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000053",
+      "prov_raw_locator": "seg:53([73b*8*5])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賜杜綜[文江縣賴屋社]阮沆阮文徽三名進士及第阮雲光等八名進士出身",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_lzh_original_000054",
+      "prov_raw_locator": "seg:54([73b*8*10])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "đã chuyển dời, còn làm gì được nữa!",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phụ: Mạc Đăng Dung (Tiếm ngôi 3 năm, sau tiếm truy tôn là Thái Tổ) Đăng Dung người làng Cổ Trai, huyện Nghi Dương, hồi nhỏ làm nghề đánh cá, lớn lên có sức khoẻ, thi đỗ lực sĩ xuất thân.",
+      "char_len": 186,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đời Hồng Thuận, được thăng làm Đô chỉ huy sứ Vũ Xuyên bá, làm quan trải hai triều.",
+      "char_len": 82,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đời Thống Nguyên, làm đến Thái sư Nhân quốc công, sau được phong làm An Hưng Vương.",
+      "char_len": 83,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngầm kết bè đảng, trong ngoài hiệp mưu, lòng người quy phụ, rồi làm việc cướp ngôi, giết vua, làm giả tờ chiếu nhường ngôi mà lên ngôi thực.",
+      "char_len": 140,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng này, Đăng Dung vào thành Thăng Long, ở tại chính điện.",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đăng Bính bàn rằng: Bản kỷ nói họ Mạc thay nhà Lê có lẽ là để sáng rõ cái mầm soán nghịch.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trong lúc ấy, các đại thần cả triều đều trơ mắt ngậm miệng, người nọ liếc trộm người kia.",
+      "char_len": 89,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ví thử trong triều nhà Lê, giết kẻ phản nghịch, ngăn việc hung ác để trị tội kẻ bạn thần thì việc khôi phục xã tắc vẫn có thể làm được, sao lại cam tâm giữ chức, nương tựa sủng lộc, để tạm hưởng phú quý, mong được khỏi chết?",
+      "char_len": 224,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại còn trổ mưu khen ngầm xui kín, giúp cho nó được thể, để cầu hiển vinh, khiến cho họ Mạ ngày càng kiêu lộng, được tự chuyên quyền, trên đã không có phận vua tôi, dưới lại manh tâm làm việc soán nghịch.",
+      "char_len": 204,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tham tiếc tước lộc, tổn hại trung nghĩa, hành động như chó lợn, tội ác đã sờ sờ, so với các bậc hiền thần ngày xưa thì kém xa lắm.",
+      "char_len": 130,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lúc bấy giờ, kẻ quyền gian thế lớn, bọn thần hạ khác lòng, thiên tử bị cô lập ở trên, cả triều không một ai có thể uỷ thác được, muốn không sụp đổ, có thể được không?",
+      "char_len": 166,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Rốt cuộc xảy ra mối hoạ cho Quang Thiệu, Thống Nguyên, bức hiếp lòng người, dối vua đến gò hoang, cướp lấy thiên hạ của triều Lê, tiếm xưng vị hiệu, vào ở nhà vàng, đủ vành giảo quyệt.",
+      "char_len": 184,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy một xó đất Hải Dương gọi là Dương Kinh, tự tiện phế bỏ lăng tẩm của Lê triều, chém giết con cháu các công thần đời trước.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xét những việc làm của nó, không khác gì Tào Tháo.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đáng đau xót biết chừng nào!",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đăng Dung phong cho người tông thất mình là Mạc...",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(không rõ tên) làm Tĩnh quốc công, trung quan Nguyễn Thế Ân làm Lỵ quốc công (người xã Mộ Trạch, huyện Đường An ) để giúp dập ở bên cạnh mình.",
+      "char_len": 142,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần dân đều thất vọng, cả nước hoang mang.",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đăng Dung sợ lòng người nhớ vua cũ, để lâu lại sinh biến, nên phải tuân giữ pháp độ của triều Lê, không dám thay đổi, phủ dụ thần dân, trấn áp lòng người, che bịt tai mắt họ.",
+      "char_len": 174,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại lập mưu vờ tìm con cháu các nhà thế gia công thần.",
+      "char_len": 54,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ, những người ấy phần nhiều ẩn náu chạy trốn vào núi rừng, người thì ẩn giấu họ tên không chịu ra, kẻ thì tụ họp nhau thành đảng cướp, có người đi làm quan với nước ngoài để tạm sống, không còn biết là theo ai nữa.",
+      "char_len": 221,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mậu Tý,, (Mạc tiếm hiệu Minh Đức năm thứ 2; Minh Gia Tĩnh năm thứ 7).",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, bấy giờ Đăng Dung muốn đổi làm chính lệnh mới, bèn sai đúc tiền Thông Bảo theo kiểu cách đồng tiền cũ, nhưng phần nhiều không thành.",
+      "char_len": 155,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau lại đúc các loại tiền gián pha kẽm và sắt ban hành các xứ trong nước để thông dụng.",
+      "char_len": 87,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đăng Bính bàn rằng: Năm trước họ Mạc tuy đã được nhường ngôi nhưng vẫn ghi năm Thống Nguyên thứ 6 của triều Lê làm chính thống.",
+      "char_len": 127,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đây về sau, triều Lê không còn niên hiệu để chép nữa, mới lấy niên hiệu Minh Đức của họ Mạc chú riêng thành hai hàng, không được chép thành kỷ chính thống là để tỏ rõ cướp ngôi là nguỵ.",
+      "char_len": 188,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến năm Quý Tỵ, Trang Tông lại khởi binh ở Ai Lao, trong nước tuy chưa khôi phục được hết, nhưng cũng chép thành kỷ chính thống để tỏ rõ phận vua tôi phải như vậy.",
+      "char_len": 163,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 2, Đăng Dung lấy Nguyễn Quốc Hiến làm Phò mã đô uý thái bảo lâm quốc công, ban cho họ Mạc; Mạc Quốc Trinh làm Thái sư Lâm quốc công, Mạc Đình Khoa làm Tả đô đốc Khiêm quốc công.",
+      "char_len": 183,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn Thiếu bảo Thông quốc công Nguyễn Thì Ung, Lai quốc công Trần Phỉ, Thuần Khê hầu Khuất Quỳnh Cửu, Khánh Khê hầu Nguyễn Bỉnh Đức, Hoàng Lễ hầu Phạm Gia Mô, Lan Xuyên bá Phan Đình Tá, Đạo Xuyên hầu Nguyễn Văn Thái, Văn Đạt bá Nguyễn Mậu, Sùng Lễ bá Hà Cảnh Đạo, Nghi Xuyên bá Mạc Ích Trưng, Hưng Ân bá Nguyễn Tuệ.",
+      "char_len": 314,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lộc Hiến hầu Nguyễn Địch, Văn Trường bá Phạm Chính Nghị, Văn Đẩu hầu Nguyễn Chuyên Mỹ, Hà Phần bá Nguyễn Độ, Tô Xuyên hầu Lê Quang Bí, Văn Ninh hầu Nguyễn Điển Kính và Trung quan chưởng giám Nguyễn Hậu Liêm gồm 56 người đều được thăng trật, ban tước có thứ bậc khác nhau.",
+      "char_len": 271,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đăng Dung sai người sang Yên Kinh báo cho nhà Minh rằng: Con cháu họ Lê không còn ai thừa tự nữa, dặn lại cho đại thần là họ Mạc tạm coi việc nước, cai trị dân chúng.",
+      "char_len": 166,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Minh không tin, bí mật sai người sang dò thăm tin tức trong nước, xét hỏi nguyên do, ngầm tìm con cháu họ Lê để lập lên.",
+      "char_len": 124,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Mạc thường trả lời bằng những lời lẽ văn hoa, lại đem nhiều vàng bạc đút lót.",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến khi sứ giả về, mật tâu là con cháu họ Lê đã hết, không ai nối ngôi được, đã uỷ thác cho họ Mạc.",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người trong nước đều tôn phục và theo về họ Mạc cả, xin tha tội cho họ.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Minh mắng không nghe, Đăng Dung sợ nhà Minh hỏi tội, bèn lập mưu cắt đất dâng nhân dân hay châu Quy, Thuận và hai tượng người bằng vàng và bạc cùng châu báu, của lạ, vật lạ.",
+      "char_len": 177,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Minh thu nhận.",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đấy Nam Bắc lại thông sứ đi lại.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, Đăng Dung cho là sau khi bình yên, chế độ dần dần lỏng lẻo, ý muốn đổi thay chấn chỉnh lại, liền sai bề tôi là bọn Quốc Hiến bàn định binh chế, điền chế, lộc chế và đặt bốn vệ Hưng quốc, Chiêu vũ, Cẩm y, Kim ngô, năm phủ, các vệ sở trong ngoài, các ty sở thuộc, hiệu ty, tên quan và số lại viên, số người, số lính của các nha môn, phỏng theo quan chế triều trước, y lệ mà biên chế bổ sung.",
+      "char_len": 409,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy quân trấn giữ xứ Hải Dương cho lệ thuộc vào vệ Hưng quốc, quân trấn giữ Sơn Nam lệ thuộc vào vệ Chiêu vũ, quân trấn giữ xứ Sơn Tây lệ thuộc vào vệ Cẩm y, quân trấn giữ xứ Kinh Bắc lệ thuộc vào vệ Kim ngô.",
+      "char_len": 208,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phân bổ các ty, mỗi ty đặt 1 viên chỉ huy sứ, 1 viên chỉ huy đồng tri, 1 viên chỉ huy thiêm sự, 10 viên trung hiệu, 1100 trung sĩ, chia thành 22 phiên để túc trực.",
+      "char_len": 163,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu có công lao thì bổ lên các chức thiên hộ, thống chế, quản lĩnh, trung uý.",
+      "char_len": 77,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mỗi vệ đặt 1 viên thư ký, dùng hạng ký lục xuất thân khi trước, như là bổ các chức thủ lĩnh mục dân.",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn các trung sĩ thì theo lệ chia phiên, mỗi phiên chia thành 5 giáp, mỗi giáp đặt một viên giáp thủ, quan bản ty chọn lấy hạng trung hiệu người nào đích đáng thì làm bản đưa lên để thăng bổ.",
+      "char_len": 191,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ Sửu,, (Mạc Minh Đức năm thứ 3; Minh Gia Tĩnh năm thứ 8).",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi ấy, bề tôi cũ của triều Lê là hai anh em Trịnh Ngung, Trịnh Ngang chạy sang tố cáo với nhà Minh.",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Mạc đem nhiều lễ đút lót cho nhà Minh để phá.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Việc không thành, hai anh em đều chết ở bên Minh.",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ, bọn Thanh Hoa hữu vệ điện tiền tướng quân An Thanh hầu Nguyễn Kim (người Bái Trang, huyện Tống Sơn, có thuyết nói là con của Hoằng Dụ) dẫn con em chạy sang Ai Lao.",
+      "char_len": 172,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chúa nước ấy là Sạ Đẩu cho rằng ta là nước có quan hệ môi răng với họ, mới đem nhân dân và đất đai Sầm Châu cấp cho Kim.",
+      "char_len": 120,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đó, Nguyễn Kim nuôi dưỡng sĩ tốt, chiêu nạp những kẻ chạy trốn, làm phản, ngầm tìm con cháu họ Lê lập nên để mưu khôi phục.",
+      "char_len": 126,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Mạc mở khoa thi Hội.",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho bọn Đỗ Tống (người xã Lại Ốc, huyện Văn Giang), Nguyễn Hãng, Nguyễn Văn Huy 3 người đỗ tiến sĩ cập đệ; bọn Nguyễn Văn Quang 8 người đỗ tiến sĩ xuất thân;",
+      "char_len": 157,
+      "parent_segment_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    }
+  ]
+}

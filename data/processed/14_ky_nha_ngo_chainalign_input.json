@@ -1,0 +1,2172 @@
+{
+  "doc_id": "dvsktt_14_ky_nha_ngo",
+  "N_source_sentences": 100,
+  "M_target_sentences": 116,
+  "total_src_chars": 1947,
+  "total_tgt_chars": 10258,
+  "corpus_char_ratio_r": 0.1898,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "杙以襨蒼黃崩潰士卒溺死太半",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000001",
+      "prov_raw_locator": "seg:1([20a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "權乘勝追擊擒弘操殺之",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000002",
+      "prov_raw_locator": "seg:2([20a*1*14])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢主慟哭𠬧餘眾而退",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000003",
+      "prov_raw_locator": "seg:3([20a*2*5])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢主以名龔為嫌者盖蝟此也劉龔即劉𪚔也",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000004",
+      "prov_raw_locator": "seg:4([20a*2*14])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰劉龔貪人土地欲拓封疆土地未得而以毒其子及其人民即孟子所謂以其所不愛及其所愛者歟右南北分爭自丁卯至戊戌凣三十二年",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000005",
+      "prov_raw_locator": "seg:5([20a*4*1])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳紀",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000006",
+      "prov_raw_locator": "seg:6([20a*8*1])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "前吳王",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000007",
+      "prov_raw_locator": "seg:7([20a*9*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "在位六年壽四十七歲",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000008",
+      "prov_raw_locator": "seg:8([20a*9*4])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王善謀善戰再造之功以成為諸王之冠",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000009",
+      "prov_raw_locator": "seg:9([20b*1*1])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "姓吳諱權唐林人世為貴族父旻為本州牧",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000010",
+      "prov_raw_locator": "seg:10([20b*2*1])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王生有異光满室狀𩔗特殊背上有三黑子相者奇之蝟可為一方之主乃命名曰權",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000011",
+      "prov_raw_locator": "seg:11([20b*3*2])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及長魁梧奇偉也目光若電綬步如虎有智勇力䏻抗鼎為楊廷藝牙将廷藝以女妻之圈𬋩愛州",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000012",
+      "prov_raw_locator": "seg:12([20b*5*3])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至是誅矯公羡自立為王都螺城",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000013",
+      "prov_raw_locator": "seg:13([20b*7*8])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "己亥元年晋天福四年",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000014",
+      "prov_raw_locator": "seg:14([20b*9*1])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春王始稱王立楊氏為后置百官制朝儀定服色",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000015",
+      "prov_raw_locator": "seg:15([20b*9*10]+[21a*1*1])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "甲辰六年晋齊王重貴開運元年",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000016",
+      "prov_raw_locator": "seg:16([21a*2*1])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王薨",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000017",
+      "prov_raw_locator": "seg:17([21a*2*14])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "黎文休曰前吳王䏻以我越所集之兵破劉弘操百萬之眾拓土稱王使北人不敢復來者",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000018",
+      "prov_raw_locator": "seg:18([21a*3*1])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "可謂以一怒而安其民善謀而善戰者也",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000019",
+      "prov_raw_locator": "seg:19([21a*4*18])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "雖王自居未即帝位改元而我越之正綂𱝅幾乎復續矣",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000020",
+      "prov_raw_locator": "seg:20([21a*5*16])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰前吳之興非徒有戰勝之功其置百官制朝儀定服色帝王之䂓模可見",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000021",
+      "prov_raw_locator": "seg:21([21a*8*1])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "國不永未見治效惜哉楊三哥",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000022",
+      "prov_raw_locator": "seg:22([21a*9*18]+[21b*1*1])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "篡位六年",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000023",
+      "prov_raw_locator": "seg:23([21b*2*4])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三哥楊后之兄一作弟前吳王家臣僣稱平王",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000024",
+      "prov_raw_locator": "seg:24([21b*3*1])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乙巳楊三哥元年晋開運二年",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000025",
+      "prov_raw_locator": "seg:25([21b*5*1])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "初前吳王病革遣命三哥輔其子",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000026",
+      "prov_raw_locator": "seg:26([21b*5*13])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王薨三哥篡位",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000027",
+      "prov_raw_locator": "seg:27([21b*6*2])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳王長子昌岌惧奔南𱏺江住茶鄕范令公家",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000028",
+      "prov_raw_locator": "seg:28([21b*6*8])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三哥以吳王弟二子昌文為己子",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000029",
+      "prov_raw_locator": "seg:29([21b*7*7])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "次子南興乾興尚幼皆附於楊國母",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000030",
+      "prov_raw_locator": "seg:30([21b*8*1])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "久之三哥遣指揮使楊古利杜景碩将兵至令公家索取昌岌凣三反命",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000031",
+      "prov_raw_locator": "seg:31([21b*8*15]+[22a*1*1])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "令公惧遂匿昌岌山洞間",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000032",
+      "prov_raw_locator": "seg:32([22a*1*5])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三哥知之復索如初竟不䏻得",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000033",
+      "prov_raw_locator": "seg:33([22a*1*15])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰范令公之用心忠矣哉三哥以家臣逐君之鏑而篡其位以昌文為己子假飾之辝爾󰰽得而知幾且當時國人皆已君三可而令公敢匿昌岌欲不絶吳氏之祀也",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000034",
+      "prov_raw_locator": "seg:34([22a*3*1])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "程嬰杵臼之事再見於此",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000035",
+      "prov_raw_locator": "seg:35([22a*6*16])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "󰰽謂一國之大而無忠臣義士哉",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000036",
+      "prov_raw_locator": "seg:36([22a*7*8])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁未楊三哥三年後漢髙祖劉遠仍稱晋天福十二年",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000037",
+      "prov_raw_locator": "seg:37([22a*9*1])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "知是歲晋亡",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000038",
+      "prov_raw_locator": "seg:38([22a*9*22])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "庚戌楊三哥六年漢隱帝承祐仍稱乾祐三年",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000039",
+      "prov_raw_locator": "seg:39([22b*1*1])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三哥遣昌文及楊杜二使将兵攻太平唐阮二村",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000040",
+      "prov_raw_locator": "seg:40([22b*1*19])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "行至慈廉昌文從容位二使曰我先王之德洽於民心凣所施令罔不悅從不幸違棄羣臣平王自行不義奪我兄弟之位罪莫大焉",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000041",
+      "prov_raw_locator": "seg:41([22b*2*11])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "今又使我等征無辜之邑幸而勝之利已彼如不服為之奈何二使曰惟君之命",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000042",
+      "prov_raw_locator": "seg:42([22b*5*5])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "昌文曰我欲還師揜襲平王以復我先王之業可乎二使曰善",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000043",
+      "prov_raw_locator": "seg:43([22b*6*17])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃還襲三哥",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000044",
+      "prov_raw_locator": "seg:44([22b*8*3])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "眾欲殺之昌文曰平王於我有恩𡸈忍加刑乃降為張楊公因賜為食邑",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000045",
+      "prov_raw_locator": "seg:45([22b*8*8])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "今章陽度是也",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000046",
+      "prov_raw_locator": "seg:46([22b*9*17])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是歲漢亡",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000047",
+      "prov_raw_locator": "seg:47([23a*1*1])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "黎文休曰逐軍之子而自位公罪也養君之子為已子而食邑私恩也",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000048",
+      "prov_raw_locator": "seg:48([23a*2*1])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "逐昌岌而自位篡逆之臣於義固不容誅矣",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000049",
+      "prov_raw_locator": "seg:49([23a*3*10])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後吳王不正其罪乃以口私恩不忍加刑又賜之食邑𡸈不大謬乎後吳王",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000050",
+      "prov_raw_locator": "seg:50([23a*4*9])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "在位十五年",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000051",
+      "prov_raw_locator": "seg:51([23a*6*4])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "附天策王",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000052",
+      "prov_raw_locator": "seg:52([23a*6*9])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王克正皇綱光復舊物惜其動干戈於󰘊域之内反為所斃也",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000053",
+      "prov_raw_locator": "seg:53([23a*7*1])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王諱昌文前吳王次子也",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000054",
+      "prov_raw_locator": "seg:54([23a*8*1])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辛亥元年周太祖郭威廣順元年",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000055",
+      "prov_raw_locator": "seg:55([23a*9*1])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王既黜三哥即王位稱南晉遣使往迎其兄昌岌㱕京師同理國事",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000056",
+      "prov_raw_locator": "seg:56([23a*9*14]+[23b*1*1])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "昌岌稱天策王",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000057",
+      "prov_raw_locator": "seg:57([23b*1*17])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰南晉迎昌岌歸與之共政可謂克恭厥兄欲同其富貴矣",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000058",
+      "prov_raw_locator": "seg:58([23b*3*1])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "昌岌䏻以無功讓之俱俱其禄德𡸈不光大哉乃拘於嫡長之分稱王視政又擅作威福至使南晉王不得預政甚失友于之義志趣甚卑陋矣",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000059",
+      "prov_raw_locator": "seg:59([23b*4*11])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時華閭洞人丁部領以山谿險固不修臣職",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000060",
+      "prov_raw_locator": "seg:60([23b*8*1])"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "二王欲興師討之部領惧遣其子璉入質以止其兵",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000061",
+      "prov_raw_locator": "seg:61([23b*8*18])"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "璉至二王責其不庭竟執璉往征之",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000062",
+      "prov_raw_locator": "seg:62([24a*1*1])"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "踰月不克乃懸璉竿上使人謂部領曰不降則殺璉",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000063",
+      "prov_raw_locator": "seg:63([24a*1*15])"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "部領怒曰大丈夫以功名自許𡸈效兒女之愛子耶󰱩令士餘弩注璉俱𤼵",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000064",
+      "prov_raw_locator": "seg:64([24a*2*16])"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "二王驚曰我之懸其子欲使顧惜而速降彼殘忍如此焉用懸為",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000065",
+      "prov_raw_locator": "seg:65([24a*4*7])"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "即不殺璉而班師焉",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000066",
+      "prov_raw_locator": "seg:66([24a*5*13])"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時天策擅作威柄王不復預政",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000067",
+      "prov_raw_locator": "seg:67([24a*6*2])"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "二王由是有隙",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000068",
+      "prov_raw_locator": "seg:68([24a*6*14])"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "甲寅四年周世宗柴榮顯德元年",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000069",
+      "prov_raw_locator": "seg:69([24a*8*1])"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天策王薨",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000070",
+      "prov_raw_locator": "seg:70([24a*8*14])"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王復位遣使請命於南漢主劉鋹",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000071",
+      "prov_raw_locator": "seg:71([24a*8*19])"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "鋹以王為靜海軍節度使兼都護",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000072",
+      "prov_raw_locator": "seg:72([24a*9*8]+[24b*1*1])"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "庚申十年周恭帝宗訓元年宋太祖趙匡胤建龍元年",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000073",
+      "prov_raw_locator": "seg:73([24b*2*1])"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是歲周亡",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000074",
+      "prov_raw_locator": "seg:74([24b*2*22])"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乙丑十五年宋乾德三年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000075",
+      "prov_raw_locator": "seg:75([24b*3*1])"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王帥師攻太平唐阮二村",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000076",
+      "prov_raw_locator": "seg:76([24b*3*11])"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "纔入境止船上戰為伏弩所中薨",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000077",
+      "prov_raw_locator": "seg:77([24b*3*22])"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁璉歸華閭",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000078",
+      "prov_raw_locator": "seg:78([24b*4*13])"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "黎文休曰吳南晋前為家臣三哥之拘囚後為其兄昌岌之掩抑一旦得志不䏻自慎而享國日淺政績無聞惜哉然觀其免平王之罪過𡸈非仁乎容昌岌之驕倨𡸈非恭乎既仁且恭亦可見其為人矣",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000079",
+      "prov_raw_locator": "seg:79([24b*5*1])"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰吳南晋以義除殘克復舊物足以慰祖宗之靈紓神人之憤",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000080",
+      "prov_raw_locator": "seg:80([25a*1*1])"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其於政治方覩惟新而乃以仁姑息不正三哥篡奪之刑武黜干戈反為唐阮妄動之舉終以自斃惜哉吳使軍凣二年",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000081",
+      "prov_raw_locator": "seg:81([25a*2*12])"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "附各使軍",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000082",
+      "prov_raw_locator": "seg:82([25a*5*7])"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "姓吳諱昌熾天策王避難時取南𱏺江女之所生南晋王之姪也",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000083",
+      "prov_raw_locator": "seg:83([25a*6*1])"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丙寅十六年宋乾德四年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000084",
+      "prov_raw_locator": "seg:84([25a*8*1])"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "南晉亡羣䧺𧡟起各據郡邑自守吳昌熾據平橋矯公罕稱矯三制據峯州今白鶴縣阮寬稱阮太平據三帶吳日慶稱吳覧公據唐林一云據膠水杜景碩稱杜景公據杜洞江李圭稱李朗公據超類阮守捷稱阮令公據僊遊吕唐稱吕佐公據細江阮超稱阮右公據西扶烈矯順稱矯令公據回湖今華溪縣陳舍社猶有城故址在范白虎稱防遏范據據藤州陳覽稱陳明公據布海口號十二使君",
+      "char_len": 154,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000085",
+      "prov_raw_locator": "seg:85([25a*8*11]+[25b*1*1])"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁卯十七年宋乾德五年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000086",
+      "prov_raw_locator": "seg:86([25b*6*1])"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時海内無主十二使君爭長莫䏻相統",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000087",
+      "prov_raw_locator": "seg:87([25b*6*11])"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁部領聞陳明公有德而無嗣乃與其子璉往依之",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000088",
+      "prov_raw_locator": "seg:88([25b*7*5])"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明公見其形貌魁奇又有噐量因養為己子愛遇之恩日益隆厚因授領兵使攻羣䧺皆拨之",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000089",
+      "prov_raw_locator": "seg:89([25b*8*6]+[26a*1*1])"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "范防遏以兵降丁朝為親衛将軍",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000090",
+      "prov_raw_locator": "seg:90([26a*1*4])"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及明公卒會杜洞江吳先主子弟五百人餘率眾來攻纔入烏蠻終為鄕人吳副使所敗而還",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000091",
+      "prov_raw_locator": "seg:91([26a*1*17])"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "部領聞之舉兵攻其江及洞部落無不服者",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000092",
+      "prov_raw_locator": "seg:92([26a*3*12])"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "自此京府史民皆心㱕之",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000093",
+      "prov_raw_locator": "seg:93([26a*4*10])"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳氏亡",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000094",
+      "prov_raw_locator": "seg:94([26a*5*1])"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰天地之運否必有泰北南同一理也",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000095",
+      "prov_raw_locator": "seg:95([26a*6*1])"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "北朝五代壞亂而宋太祖起",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000096",
+      "prov_raw_locator": "seg:96([26a*7*3])"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "南朝十二使軍分擾而丁先皇興",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000097",
+      "prov_raw_locator": "seg:97([26a*7*14])"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "非偶然也天也",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000098",
+      "prov_raw_locator": "seg:98([26a*8*9])"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "右吳氏三王并楊三哥僣位起己亥終丁卯共二十九年",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000099",
+      "prov_raw_locator": "seg:99([26a*9*1]+[26b*1*1])"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記外紀全書卷之五終",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_lzh_original_000100",
+      "prov_raw_locator": "seg:100([26b*9*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "vào cọc mà lật úp, rối loạn tan vỡ, quân lính chết đuối quá nữa.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyền thừa thắng đuổi đánh, bắt được Hoằng Tháo giết đi.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán thương khóc, thu nhặt quân lính còn sót rút về.",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán cho tên Cung đáng ghét là vì vậy (Lưu Cung tức là Lưu Nghiễm).",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Lưu Cung tham đất đai của người, muốn mở rộng bờ cõi, đất đai chưa lấy được mà đã hại mất đứa con của mình và hại cả nhân dân, tức như Mạnh Tử nói: \"Đem cái mình không yêu mà hại cái mình yêu\" vậy chăng?",
+      "char_len": 228,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trở lên là [kỷ] Nam Bắc phân tranh, từ năm Đinh Mão đến năm Mậu Tuất [907-938], tất cả 32 năm.",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KỶ NHÀ NGÔ.",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "TIỀN NGÔ VƯƠNG.",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở ngôi 6 năm, thọ 47 tuổi [898-944].",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua mưu tài đánh giỏi, làm nên công tái tạo, đứng đầu các vua.",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Ngô, tên huý là Quyền, người Đường Lâm, đời đời là nhà quý tộc.",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cha là Mân làm chức châu mục ở bản châu.",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi vua mới sinh có ánh sáng lạ đầy nhà, trạng mạo khác thường, có 3 nốt ruồi ở lưng, thầy tướng cho là lạ, bảo có thể làm chủ một phương, nên mới đặt tên là Quyền.",
+      "char_len": 164,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến khi lớn lên, khôi ngô, mắt sáng như chớp, dáng đi thong thả như hổ, có trí dũng, sức có thể nâng được vạc; làm nha tướng của Dương Đình Nghệ, được Đình Nghệ gả con gái và cho quyền quản Ái Châu.",
+      "char_len": 198,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đây giết Kiều Công Tiễn, tự lập làm vương, đóng đô ở Loa Thành.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ Hợi, năm thứ 1, (Tấn Thiên Phúc năm thứ 4).",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, vua bắt đầu xưng vương, lập Dương thị làm hoàng hậu, đặt trăm quan, chế định triều nghi phẩm phục.",
+      "char_len": 108,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáp Thìn, năm thứ 6, (Tấn Tề Vương Trọng Quý, Khai Vận năm thứ 1).",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua mất.",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lê Văn Hưu nói: Tiền Ngô Vương có thể lấy quân mới họp của nước Việt ta mà đánh tan được trăm vạn quân của Lưu Hoằng Tháo, mở nước xưng vương, làm cho người phương Bắc không dám lại sang nữa.",
+      "char_len": 191,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có thể nói là một lần nổi giận mà yên được dân, mưu giỏi mà đánh cũng giỏi vậy.",
+      "char_len": 79,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tuy chỉ xưng vương, chưa lên ngôi đến, đổi niên hiệu, nhưng chính thống của nước Việt ta, ngõ hầu đã nối lại được.",
+      "char_len": 114,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Tiền Ngô [Vương] nổi lên không chỉ có công chiến thắng mà thôi, việc đặt trăm quan, chế định triều nghi phẩm phục, có thể thấy được quy mô của bậc đế vương.",
+      "char_len": 181,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng hưởng nước không được lâu, chưa thấy hiệu quả trị bình, đáng tiếc thay!",
+      "char_len": 77,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "DƯƠNG TAM KHA.",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cướp ngôi 6 năm.",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tam Kha là anh (có sách chép là em) của Dương hậu, là gia thần của Tiền Ngô Vương, tiếm xưng là Bình Vương.",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ất Tỵ, (Dương Tam Kha năm thứ 1, Tấn Khai Vận năm thứ 2).",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lúc trước, Tiền Ngô Vương bệnh nặng, có di chúc giao cho Tam Kha giúp rập cho con.",
+      "char_len": 82,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi Vương mất, Tam Kha cướp ngôi.",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Con trưởng của Ngô Vương là Xương Ngập sợ, chạy về Nam Sách Giang, trú ngụ ở nhà Phạm Lệnh Công ở Trà Hương.",
+      "char_len": 108,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tam Kha lấy con thứ hai của Ngô Vương là Xương Văn làm con mình.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các con thứ của Ngô Vương là Nam Hưng, Càn Hưng còn bé, đều theo Dương quốc mẫu.",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Được ít lâu, Tam Kha sai chỉ huy sứ là Dương Cát Lợi, Đỗ Cảnh Thạc đem quân đến nhà Lệnh Công đòi bắt Xương Ngập tất cả ba lần đều không thực hiện được mệnh lệnh.",
+      "char_len": 162,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lệnh Công sợ, bèn giấu Xương Ngập trong động núi.",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tam Kha biết, lại đòi bắt như trước, rốt cuộc vẫn không bắt được.",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Dụng tâm của Phạm Lệnh Công thật là trung.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tam Kha là kẻ gian thần mà đuổi con đích của vua để cướp ngôi, lấy Xương Văn làm con mình, chẳng qua là lời lẽ che đậy giả dối, ai mà biết được?",
+      "char_len": 144,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vả lại, lúc ấy người trong nước ai cũng xem Tam Kha là vua, mà Lệnh Công dám che giấu cho Xương Ngập, muốn cho dòng dõi họ Ngô không tuyệt tự, việc của Trình Anh, Chữ Cửu lại thấy ở đây.",
+      "char_len": 186,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ai bảo một nước rộng lớn mà không có trung thần nghĩa sĩ.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Mùi, (Dương Tam Kha năm thứ 3; Hậu Hán, Cao Tổ Lưu Tri Viễn lên ngôi vẫn dùng niên hiệu nhà Tấn, Thiên Phúc năm thứ 12).",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm ấy nhà Tấn mất.",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Canh Tuất, (Dương Tam Kha năm thứ 6; Hán Ẩn Đế Thừa Hựu, vẫn dùng niên hiệu Càn Hựu năm thứ 3).",
+      "char_len": 95,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tam Kha sai Xương Văn và hai [chỉ huy] sứ họ Dương, họ Đỗ đem quân đi đánh hai thôn Đường, Nguyễn ở Thái Bình.",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến Từ Liêm, Xương Văn ung dung bảo hai sứ rằng: \"Đức của Tiên vương ta thấm khắp lòng dân, phàm chính lệnh ban ra không ai không vui lòng nghe theo, không may lìa bỏ quần thần, Bình Vương tự làm việc bất nghĩa, cướp ngôi của anh em ta, tội không gì to bằng.",
+      "char_len": 258,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay lại sai bọn chúng ta đi đánh ấp không có tội, may mà đánh được thì thôi, nếu họ không phục thì làm thế nào?\"",
+      "char_len": 112,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hai sứ đều nói: \"Xin theo lệnh của ông\".",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xương Văn nói: \"Ta muốn đem quân quay lại đánh úp Bình Vương để khôi phục cơ nghiệp của Tiên Vương ta, có nên chăng?\"",
+      "char_len": 117,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hai sứ đều trả lời là nên lắm.",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn quay về đánh úp Tam Kha.",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mọi người muốn giết đi, Xương Văn nói: \"Bình Vương đối với ta có ơn, sao nỡ giết\".",
+      "char_len": 82,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn giáng làm Chương Dương Công, nhân đó ban cho thực ấp (nay là Chương Dương độ).",
+      "char_len": 82,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm ấy nhà Hán mất.",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lê Văn Hưu nói: Đuổi con vua mà tự lên làm vua, là tội công; nuôi con vua làm con mình mà cho thực ấp, là ơn riêng.",
+      "char_len": 115,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đuổi Xương Ngập mà tự lên làm vua, là bề tôi phản nghịch, đối với nghĩa thì hẳn là không dung được tội phải chết.",
+      "char_len": 113,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hậu Ngô Vương không trị tội, lại vì ơn riêng nuôi dưỡng mà không nỡ gia hình, lại ban cho thực ấp, há chẳng lầm to hay sao?",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "HẬU NGÔ VƯƠNG.",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Phụ: Thiên Sách Vương).",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở ngôi 15 năm [951-965].",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua nối được kỷ cương hoàng gia, khôi phục cơ nghiệp cũ.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiếc rằng gây việc can qua ở trong nước đến nỗi bị chết.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua tên huý là Xương Văn, con thứ của Tiền Ngô Vương.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tân Hợi, năm thứ 1, (Chu Thái Tổ Quách Uy, Quảng Thuận năm thứ 1).",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua đã truất bỏ Tam Kha, lên ngôi vua, xưng là Nam Tấn [Vương], sai sứ đi đón anh là Xương Ngập về Kinh sư, cùng trông coi việc nước.",
+      "char_len": 133,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xương Ngập xưng là Thiên Sách Vương.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Nam Tấn đón Xương Ngập về để cùng trông coi chính sự, có thể gọi là người biết kính anh, muốn cho cùng hưởng phú quý.",
+      "char_len": 142,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xương Ngập nên lấy sự mình không có công lao mà nhường ngôi cho em, để cùng hưởng lập, thì đức ấy há chẳng rạng rỡ lớn lao ư?",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại câu nệ về phận đích trưởng, cũng xưng vương, trông coi chính sự, lại chuyên quyền làm oai làm phúc, đến nỗi Nam Tấn Vương không được dự chính sự nữa, thật là mất đạo nghĩa anh em, chí thú rất là ti tiện.",
+      "char_len": 207,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ người động Hoa Lư là Đinh Bộ Lĩnh cậy núi khe hiểm cố, không chịu giữ chức phận làm tôi.",
+      "char_len": 96,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hai vương muốn cất quân đi đánh; Bộ Lĩnh sợ, sai con là Liễn vào triều làm con tin để ngăn chặn việc xuất quân.",
+      "char_len": 111,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Liễn đến, hai vương trách tội [Bộ Lĩnh] không đến chầu, rồi bắt giữ Liễn đem theo đi đánh.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hơn một tháng, không đánh nổi, bèn treo Liễn lên ngọn sào, sai người bảo Bộ Lĩnh, nếu không chịu hàng thì giết Liễn.",
+      "char_len": 116,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bộ Lĩnh tức giận nói: \"Đại trượng phu chỉ mong lập được công danh, há lại bắt chước thói đàn bà xót con hay sao?\".",
+      "char_len": 114,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Liền sai hơn mười tay nỏ nhắm Liễn mà bắn.",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hai vương kinh sợ: \"Ta treo con nó lên là muốn để nó đoái tiếc con mà ra hàng cho chóng.",
+      "char_len": 88,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nó tàn nhẫn như thế, còn treo con nó làm gì\".",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn không giết Liễn mà đem quân về.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ Thiên Sách Vương chuyên quyền làm uy [Nam Tấn] Vương không được dự chính sự nữa.",
+      "char_len": 88,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hai vương do đó hiềm khích với nhau.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáp Dần, năm thứ 4, (Chu Thế Tông Sài Vinh, Hiển Đức năm thứ 1) Thiên Sách Vương mất.",
+      "char_len": 86,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua [Nam Tấn Vương] lại giữ ngôi.",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sai sứ sang thỉnh mệnh vua Nam Hán là Lưu Xưởng.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xưởng cho vua làm Tỉnh Hải quân tiết độ sứ kiêm Đô hộ.",
+      "char_len": 54,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Canh Thân, năm thứ 10, (Chu Cung Đế Tông Huấn {233, năm thứ nhất; Tống Thái Tổ Triệu Khuông Dận, Kiến Long năm thứ 1).",
+      "char_len": 118,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm ấy nhà Chu mất.",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ất Sửu, năm thứ 15, (Tống Càn Đức năm thứ 3).",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua đem quân đi đánh hai thôn Đường và Nguyễn ở Thái Bình, mới vào đến cõi, đỗ thuyền lên bộ đánh, bị phục binh tay nỏ bắn trúng chết.",
+      "char_len": 134,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Liễn trở về Hoa Lư.",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lê Văn Hưu nói: Nam Tấn Vương nhà Ngô trước bị gia thần là Tam Kha giam giữ, sau bị anh là Xương Ngập áp chế, một sớm đắc chí, không biết cẩn thận giữ mình, cho nên hưởng nước ngắn ngủi, không có chính tích gì, đáng tiếc thay!",
+      "char_len": 226,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng, cứ xem việc tha tội cho Bình Vương, há không phải là nhân ư?",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chịu nhịn cho Xương Ngập kiêu xấc, há không phải là cung ư?",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đã nhân lại cung, cũng có thể thấy vương là người ra sao rồi.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Nam Tấn Vương nhà Ngô lấy nghĩa trừ kẻ bạo tàn, khôi phục cơ nghiệp cũ, đủ thoả được vong linh của tổ tông, hả lòng căm giận của thần và người.",
+      "char_len": 168,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Về chính trị, đang có đổi mới.",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế mà vì lòng nhân, thương người kiểu đàn bà trẻ con mà không trị tội Tam Kha cướp ngôi; tham việc can qua, vì hành động đánh dẹp càn rỡ ở hai thôn Đường, Nguyễn, rốt cuộc lại tự giết mình.",
+      "char_len": 190,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đáng tiếc thay!",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "NGÔ SỨ QUÂN.",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Phụ: Các Sứ Quân).",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tất cả 2 năm [966-967].",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Ngô, tên huý là Xương Xí, khi Thiên Sách Vương lánh nạn, lấy vợ ở Nam Sách Giang {234 sinh ra, là cháu gọi Nam Tấn Vương bằng chú.",
+      "char_len": 133,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 100,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bính Dần, năm thứ 16, (Tống Càn Đức năm thứ 4).",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 101,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nam Tấn [Vương] mất, các hùng trưởng đua nhau nổi dậy chiếm cứ quận ấp để tự giữ: Ngô Xương Xí chiếm Binh Kiều {235}; Kiểu Công Hãn (xưng là Kiểu Tam Chế) chiếm Phong Châu (nay là huyện Bạch Hạc) {236}; Nguyễn Khoan (xưng là Nguyễn Thái Bình) chiếm Tam Đái; Ngô Nhật Khánh (xưng là Ngô Lãm Công) chiếm Đường Lâm (có sách chép là chiếm Giao Thuỷ; Đỗ Cảnh Thạc (xưng là Đỗ Cảnh Công) chiếm Đỗ Động Giang; Lý Khuê (xưng là Lý Lãng Công) chiếm Siêu Loại; Nguyễn Thủ Tiệp (xưng là Nguyễn Lệnh Công) chiếm Tiên Du, Lữ Đường (xưng là Lữ Tá Công) chiếm Tế Giang; Nguyễn Siêu (xưng là Nguyễn Hữu Công) chiếm Tây Phù Liệt; Kiểu Thuận (xưng là Kiểu Lệnh Công) chiếm Hồi Hồ (nay ở xã Trần Xá huyện Hoa Khê vẫn còn nền thành cũ); Phạm Bạch Hổ (xưng là Phạm Phòng Át) chiếm Đằng Châu; Trần Lãm (xưng là Trần Minh Công) chiếm Bố Hải Khẩu; gọi là 12 sứ quân.",
+      "char_len": 842,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 102,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Mão, năm thứ 17, (Tống Càn Đức năm thứ 5).",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 103,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ trong nước không có chủ, 12 sứ quân tranh nhau làm trưởng, không ai chịu thống thuộc vào ai.",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 104,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Bộ Lĩnh nghe tiếng Trần Minh Công là người có đức mà không có con nối, bèn cùng với con là Liễn đến nương tựa.",
+      "char_len": 115,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 105,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Minh Công thấy Bộ Lĩnh dáng mạo khôi ngô lạ thường, đều thắng được cả.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 106,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phạm Phòng Át đem quân về hàng (dưới triều nhà Đinh, Phòng Át làm Thân vệ tướng quân).",
+      "char_len": 86,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 107,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi Minh Công mất, gặp lúc bọn con em của Ngô Tiên chúa ở Đỗ Động Giang hơn 500 người đem quân đến đánh, mới vào đến đất Ô Man thì bị người làng ấy là Ngô Phó sứ đánh bại phải trở về.",
+      "char_len": 183,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 108,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bộ Lĩnh nghe tin, liền cất quân đi đánh vùng sông và động ấy, không bộ lạc nào không hàng phục.",
+      "char_len": 95,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 109,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đó lại dân ở kinh phủ đều khâm phục theo về.",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 110,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Ngô mất.",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 111,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Vận trời đất, bĩ rồi ắt thái, Bắc Nam đều cùng một lẽ ấy.",
+      "char_len": 82,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 112,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thời Ngũ đại bên Bắc triều [Trung Quốc] suy loạn rồi Tống Thái Tổ nổi lên.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 113,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở Nam triều [nước ta], 12 sứ quân phân chia quấy nhiễu, rồi Đinh Tiên Hoàng nổi lên.",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 114,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Không phải là ngẫu nhiên mà do vận trời vậy.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 115,
+      "doc_id": "dvsktt_14_ky_nha_ngo",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trở lên là kỷ nhà Ngô gồm 3 vua và Dương Tam Kha cướp ngôi, từ năm Kỷ Hợi đến năm Đinh Mão [939-967] cộng 29 năm.",
+      "char_len": 113,
+      "parent_segment_id": "dvsktt_14_ky_nha_ngo_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    }
+  ]
+}

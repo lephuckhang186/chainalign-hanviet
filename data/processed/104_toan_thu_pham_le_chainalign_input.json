@@ -1,0 +1,612 @@
+{
+  "doc_id": "dvsktt_104_toan_thu_pham_le",
+  "N_source_sentences": 48,
+  "M_target_sentences": 12,
+  "total_src_chars": 1223,
+  "total_tgt_chars": 6310,
+  "corpus_char_ratio_r": 0.1938,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "篡修大越史記全書凣例",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000001",
+      "prov_raw_locator": "seg:1([1a*01*01])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一是書之作本黎文休潘孚先大越史記二書參以北史野史傳至諸本及所傳授見聞考技編輯爲之",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000002",
+      "prov_raw_locator": "seg:2([1a*02*01])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其記始於吳王者王我越人當南北分争之時䏻󰈫亂興󰘊以繼䧺王趙武之統故也今依武瓊所󰖠著本紀全書水自丁先皇以明其大一統也",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000003",
+      "prov_raw_locator": "seg:3([1a*04*05])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一歷代帝王在位久近前帝前王於某年創業以是年爲在位之首年至某年崩薨禪讓或弑後帝後王即位改元則是年猶爲前帝前王在位",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000004",
+      "prov_raw_locator": "seg:4([1a*07*01])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "之末年",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000005",
+      "prov_raw_locator": "seg:5([1b*01*01])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其或崩薨禪讓在某年之春夏則是年爲後帝後王在位之首年而春夏之月爲前帝前王之奇零月如崩薨禪讓在嵗終逆數在位之年猶有不盡之月亦爲奇零月",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000006",
+      "prov_raw_locator": "seg:6([1b*01*4])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至若楊日禮僣位雖已逾年然陳家曆數猶相接故以前年属裕宗後年属藝宗而通計焉附録日禮",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000007",
+      "prov_raw_locator": "seg:7([1b*4*15])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一涇陽王爲大越始封之王與帝宜同時故紀元與帝宜初年同",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000008",
+      "prov_raw_locator": "seg:8([1b*7*1])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一外紀所載本之野史其甚恠𧩙者?之不録",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000009",
+      "prov_raw_locator": "seg:9([1b*9*1])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "䧺",
+      "char_len": 1,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000010",
+      "prov_raw_locator": "seg:10([1b*9*19])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "䧺王以上無年表者世主傳序不可得而知也或云十八世恐未必然",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000011",
+      "prov_raw_locator": "seg:11([2a*1*1])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一趙紀當北朝漢高惠文景之世以建亥爲嵗首者庶考之朱子綱目不爲謬矣",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000012",
+      "prov_raw_locator": "seg:12([2a*3*1])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一每年甲子之下分註止書曆代繼正統者其餘列國不書無接我也",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000013",
+      "prov_raw_locator": "seg:13([2a*5*1])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "如吳魏南漢事有接我則書某主",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000014",
+      "prov_raw_locator": "seg:14([2a*6*10])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一凣紀本事而涉前後事本事大書前後事分註庶得耳見無遺",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000015",
+      "prov_raw_locator": "seg:15([2a*8*1])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一北朝歷代主皆書帝與我各帝一方也",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000016",
+      "prov_raw_locator": "seg:16([2b*1*1])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一凣我越人憤北人侵暴因人心甚惡攻弑郡守以自立皆書起兵稱國",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000017",
+      "prov_raw_locator": "seg:17([2b*2*1])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "不幸而敗亡者亦書起兵以予之",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000018",
+      "prov_raw_locator": "seg:18([2b*3*11])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一士王之時雖有守任然王以諸侯當國國人皆呼爲王守任徒爲虚設而王之貴重威服百蠻不下趙武後代追封王爵故表而出之𭁈諸王同",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000019",
+      "prov_raw_locator": "seg:19([2b*5*1])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一前後李南帝乃當時稱號非真即皇帝位故生",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000020",
+      "prov_raw_locator": "seg:20([2b*9*1])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "則書帝沒則書薨從諸侯例",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000021",
+      "prov_raw_locator": "seg:21([3a*1*1])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一趙越王時李天寳雖稱王立國然其迹微國統已属趙王故附錄于趙紀",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000022",
+      "prov_raw_locator": "seg:22([3a*2*1])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一布蓋王豪富勇力亦一時之䧺",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000023",
+      "prov_raw_locator": "seg:23([3a*4*1])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然乘亂用杜英翰計圍都護府守任官病子乃入居府治未正位號尋沒其子始尊以王爵故微之也",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000024",
+      "prov_raw_locator": "seg:24([3a*4*14])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一北人守任有政蹟者必書好善惡惡人心所同天下之公也",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000025",
+      "prov_raw_locator": "seg:25([3a*7*1])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一十二使君乘時無主各㨿地自守莫䏻相統然",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000026",
+      "prov_raw_locator": "seg:26([3a*9*1])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳昌熾以正統書吳是之後也",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000027",
+      "prov_raw_locator": "seg:27([3b*1*1])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一楊三哥前後胡皆以王莽篡例書名者沮僣?也",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000028",
+      "prov_raw_locator": "seg:28([3b*2*1])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一黎大行雖承正統然衛王璿猶在紀元分註?宋太祖之於周鄭王也",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000029",
+      "prov_raw_locator": "seg:29([3b*4*1])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一黎中宗即位三日而遇害雖未逾年然諸王争立凣八月實中宗嗣位之年",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000030",
+      "prov_raw_locator": "seg:30([3b*6*1])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "故書之爲君以正臥朝篡弑之罪而以嗣位一年數焉",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000031",
+      "prov_raw_locator": "seg:31([3b*7*13])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一衛王靈德前已即帝位後降王爵從史法書曰",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000032",
+      "prov_raw_locator": "seg:32([3b*9*1])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "廢帝",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000033",
+      "prov_raw_locator": "seg:33([4a*1*1])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一簡定即位建元在丁亥年十月而稱一年者尊正統黜僣僞與紹慶元年同",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000034",
+      "prov_raw_locator": "seg:34([4a*2*1])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一陳末二胡之後明人併㨿凣二十年止以四年属明者盖癸巳以前簡定重光猶係陳緒戊戌以後我朝太祖高皇帝已起義兵故不以属明書正國統也",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000035",
+      "prov_raw_locator": "seg:35([4a*4*1])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一人名地名有考㨿分註其下無則闕之",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000036",
+      "prov_raw_locator": "seg:36([4a*9*1])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一凣書日舊史甲子有闕依日庶書之",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000037",
+      "prov_raw_locator": "seg:37([4b*1*1])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一凣正誤必分註所由庶無惑於舊史間猶謬誤知者幸正之",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000038",
+      "prov_raw_locator": "seg:38([4b*2*1])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "續編凣例",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000039",
+      "prov_raw_locator": "seg:39([4b*4*1])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一外紀全書自鴻庞氏至吳使君舊史編爲一集并本己全書自李太祖至昭皇編爲一集自陳太宗至明宗編爲一集陳憲宗至重光帝編爲一集及本己實錄國朝聖宗淳皇帝?載爲一集",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000040",
+      "prov_raw_locator": "seg:40([4b*5*1])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "兹以其刪繁每",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000041",
+      "prov_raw_locator": "seg:41([4b*9*14])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一集分爲上下二集以便觀覽",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000042",
+      "prov_raw_locator": "seg:42([5a*1*1])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一恭皇爲權神莫登庸篡弑自丁亥至壬辰九六年無有位號則以次年紀之",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000043",
+      "prov_raw_locator": "seg:43([5a*2*1])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其莫僣則两行分註於次年之下以尊正統沮僣竊也",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000044",
+      "prov_raw_locator": "seg:44([5a*3*13])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一莊宗自癸巳年起義即位于行在萬賴𱏺雖未混一中元亦以正統書之明其爲帝胄承大統也",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000045",
+      "prov_raw_locator": "seg:45([5a*5*1])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一中宗英宗起義即位並以繼統書之明國緒相傳也",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000046",
+      "prov_raw_locator": "seg:46([5a*8*1])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一神宗在位二十五年書爲神宗上其遜位六年書在真宗紀又復帝位十三年書爲神宗下",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000047",
+      "prov_raw_locator": "seg:47([5b*1*1])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "凣例畢",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_lzh_original_000048",
+      "prov_raw_locator": "seg:48([5b*9*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phàm lệ về việc biên soạn Đại Việt sử kí toàn thư Sách này làm ra, gốc ở hai bộ Đại Việt sử ký của Lê Văn Hưu và của Phan Phu Tiên, tham khảo thêm Bắc sử, dã sử, các bản truyện chí và những việc nghe thấy truyền lại, rồi khảo đính, biên tập mà thành.",
+      "char_len": 250,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chép bắt đầu từ Ngô Vương, vì vương là người nước Việt ta đương lúc Nam Bắc phân tranh, đã dẹp loạn, dựng nước, để nối đại thống của Hùng Vương và Triệu Vũ [đế] (Nay theo Bản kỷ toàn thư của Vũ Quỳnh, bắt đầu từ Đinh Tiên Hoàng, là để nêu rõ đại nhất thống).",
+      "char_len": 258,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đế vương của các đời ở ngôi lâu hay chóng, đế vương trước sáng nghiệp năm nào thì lấy năm ấy làm năm bắt đầu ở ngôi, đến năm nào chết, nhường ngôi, hoặc bị giết, đế vương sau lên ngôi đổi niên hiệu, thì năm ấy hãy còn là năm cuối cùng ở ngôi của đế vương trước.",
+      "char_len": 261,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hoặc là bị chết hay nhường ngôi vào mùa xuân, mùa hạ năm nào đó, thì năm ấy là năm đầu ở ngôi vị sau, mà những tháng mùa xuân, mùa hạ ấy là tháng còn lẻ lại của vị trước; nếu chết hay nhường ngôi vào cuối năm, tính lại những năm ở ngôi còn có tháng chưa hết, thì cũng tính là tháng lẻ.",
+      "char_len": 285,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn như Dương Nhật Lệ tiếm ngôi, tuy đã hơn một năm, nhưng lịch số của nhà Trần còn nối tiếp cho nên lấy năm trước thuộc Dụ Tông, năm sau thuộc về Nghệ Tông mà tính gồm cả (Nhật Lễ thì chép phụ) Kinh Dương Vương là vua bắt đầu được phong của nước Đại Việt, cùng với Đế Nghi đồng thời, cho nên chép năm đầu ngang với năm đầu của Đế Nghi Những việc chép trong ngoại kỷ là gốc ở dã sử, những việc quá quái đản thì bỏ đi không chép Từ Hùng Từ Hùng Vương trở về trước, không có niên biểu, thứ tự các đời vua truyền nhau không thể biết được, có thuyết nói là 18 đời, sợ chưa chắc đã đúng Kỷ nhà Triệu tương đương với đời vua Cao Tổ, Huệ Đế, Văn Đế, Cảnh Đế nhà Hán của Bắc triều, lấy tháng Hợi làm tháng đầu năm, khảo với Cương mục của Chu Tử thì không phải là sai lầm Mỗi năm dưới tên can chi, chỉ chú thích các đời nối chính thống, ngoài ra đối với các nước khác thì không chép những nước không có giao tiếp với ta Như nước Ngô, Nguỵ, Nam Hán có giao giao tiếp với ta thì chép tên vua nước ấy Phàm chép một việc nào mà có dính đến việc trước việc sau, thì việc ấy viết to; còn việc trước, việc sau thì chia ra hai dòng mà chú thích, để có thể đều thấy cả không sót Các đời vua Bắc triều đều chép là đế, vì là cùng với ta đều làm đế một phương Phàm người nước Việt ta căm giận người Bắc triều xâm lược tàn bạo, nhân lòng người căm ghét, đánh giết quận thú để tự lập, thì đều chép là khởi binh, xưng quốc hiệu Không may mà bại vong thì cũng chép là khởi binh, để tỏ lòng khen ngợi Thời Sĩ Vương tuy có chức thái thú, nhưng vương là chư hầu coi một nước, người trong nước ai cũng gọi là vương, chức thái thú chỉ là đặt hão, mà sự quý trọng của vương uy phục các Man không kém gì Triệu Vũ [Đế], đời sau truy phong tước vương, cho nên nêu ra ngang với các vương Tiền, hậu Lý Nam Đế chỉ là xưng hiệu lúc bấy giờ, không phải thực có lên ngôi hoàng đế, cho nên còn sống thì chép là đế, chết thì chép chữ hoăng là theo lệ chư hầu Thời Triệu Việt Vương, Lý Thiên Bảo tuy xưng vương dựng nước, nhưng công tích nhỏ mọn, mà quốc thống đã thuộc về Triệu Vương rồi, cho nên chép phụ vào kỷ nhà Triệu Bố Cái Vương hào phú dũng lực, cũng là anh hùng một thời Nhưng nhân khi loạn lạc, dùng kế của Đỗ Anh Hàn vây phủ Đô hộ, thái thú ốm chết, bèn vào ở phủ trị, chưa chính vị hiệu, rồi chết, con mới truy tôn tước vương, cho nên chép nhỏ thôi Thái thú người Bắc triều, người nào có chính tích đều chép cả, ưa người thiện, ghét kẻ ác, lòng người ai cũng thế, [đó là] đạo của thiên hạ vậy Mười hai sứ quân, nhân lúc không có chủ, mỗi người đều chiếm đất để tự giữ, không ai thống nhiếp được nhau, nhưng Ngô Xương Xí là chính thống, nên chép ở sau họ Ngô Dương Tam Kha và họ Hồ trước, họ Hồ sau, đều theo như lệ Vương Mãng cướp ngôi [nhà Hán], chỉ chép tên, là để nén kẻ tiếm nghịch Lê Đại Hành tuy là nối chính thống, nhưng Vệ Vương Toàn vẫn còn, cho nên chỗ chép niên hiệu chia đôi mà chua, cũng như Tống Thái Tổ đối với Trịnh Vương nhà [Hậu] Chu Lê Trung Tông lên ngôi được 3 ngày thị bị giết, tuy chưa được một năm, nhưng các vương tranh nhau làm vua tất cả đến 8 tháng, thực đó là năm Trung Tông nối ngôi Cho nên chép Trung Tông là vua, để nêu tội của Ngoạ triều cướp ngôi giết anh, mà kể là Trung Tông nối ngôi được một năm Vệ Vương và Linh Đức Vương, trước đã lên ngôi hoàng đế, sau bị giáng xuống tước vương, theo phép chép sử, chép là Phế Đế Giản Định lên ngôi, đặt niên hiệu vào tháng 10 năm Đinh Hợi, cũng tính là một năm, là để tôn chính thống, truất kẻ tiếm nguỵ, cũng giống như việc chép năm Thiệu Khánh thứ 1 Cuối thời Trần, sau hai họ Hồ, người Minh xâm chiếm tất cả 20 năm, nhưng chỉ để 4 năm thuộc Minh, là vì từ năm Quý Tỵ về trước, Giản Định và Trùng Quang vẫn là dòng mối nhà Trần, từ năm Mậu Tuất về sau thì Thái Tổ Cao Hoàng Đế triều ta đã dấy nghĩa binh rồi, cho nên không cho là thuộc nhà Minh, là để chính quốc thống vậy Về tên người tên đất, xét có căn cứ thì cước chú ở dưới, nếu không thì thôi Phàm chép ngày, sử cũ có hoặc không ghi ngày can chi, đều căn cứ theo thứ tự ngày mà chép Phàm đính chính chỗ sai tất có cước chú lý do, ngõ hầu khỏi bị lầm theo sử cũ; gián hoặc còn có chỗ sai lầm, vị nào biết xin sửa cho Phàm lệ phần tục biên Ngoại kỷ toàn thư từ Hồng Bàng thị đến Ngô Sứ Quân, sử cũ chép làm một tập, và bản kỷ toàn thư từ Lý Thái Tổ đến Chiêu Hoàng chép làm một tập, từ Trần Thái Tông đến Minh Tông chép làm một tập, từ Trần Hiến Tông đến Trùng Quang Đế chép làm một tập; cùng là Bản kỷ thực lục về đời Thánh Tông Thuần Hoàng Đế của quốc triều, chép làm một tập.",
+      "char_len": 4479,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay san cho gọn, mỗi tập đều chia làm hai tập thượng, hạ để tiện xem đọc.",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cung Hoàng bị quyền thần Mạc Đăng Dung cướp ngôi giết chết, từ năm Đinh Hợi đến năm Nhâm Thìn, cộng 6 năm không có vị hiệu, thì theo thứ tự năm mà chép.",
+      "char_len": 152,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn Mạc tiếm ngôi thì chia làm hai dòng mà chua ở dưới thứ tự năm, thế là để tôn chính thống mà ném tiếm nghịch.",
+      "char_len": 112,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trang Tông khởi nghĩa từ năm Quý Tỵ, lên ngôi ở hành tại sách Vạn Lại, tuy chưa thống nhất được cả nước cũng chép là chính thống, để tỏ là dòng vua nối đại thống.",
+      "char_len": 162,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trung Tông, Anh Tông khởi nghĩa binh, lên ngôi đều chép là nối tiếp chính thống để tỏ quốc thống truyền nhau.",
+      "char_len": 109,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần Tông ở ngôi 25 năm thì chép là Thần Tông thượng, nhường ngôi 6 năm thì chép ở kỷ của Chân Tông, sau lại lên làm vua13 năm nữa, thì chép là thần Tông hạ.",
+      "char_len": 157,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_104_toan_thu_pham_le",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hết Phàm lệ.",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_104_toan_thu_pham_le_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    }
+  ]
+}

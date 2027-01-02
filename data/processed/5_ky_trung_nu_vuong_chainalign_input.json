@@ -1,0 +1,402 @@
+{
+  "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+  "N_source_sentences": 18,
+  "M_target_sentences": 21,
+  "total_src_chars": 314,
+  "total_tgt_chars": 1577,
+  "corpus_char_ratio_r": 0.1991,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "徵女王紀",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000001",
+      "prov_raw_locator": "seg:1([2a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "徵王",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000002",
+      "prov_raw_locator": "seg:2([2a*2*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "在位三年",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000003",
+      "prov_raw_locator": "seg:3([2a*2*3])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王甚雄勇逐蘇定建國稱王然以女主不能成再造之功",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000004",
+      "prov_raw_locator": "seg:4([2a*3*1])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "諱側姓徵",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000005",
+      "prov_raw_locator": "seg:5([2a*4*1])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "本姓雒峯州麋冷縣雒將之女朱鳶縣詩索之妻也",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000006",
+      "prov_raw_locator": "seg:6([2a*4*5])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "詩索亦雒將子两家子相爲婚姻綱目集覧以雒爲姓誤矣都麋冷麋音縻",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000007",
+      "prov_raw_locator": "seg:7([2a*5*9])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "庚子元年漢建武十六年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000008",
+      "prov_raw_locator": "seg:8([2a*7*1])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春二月王苦太守蘇定绳以法及讐定之殺其夫乃與其妹貳舉兵攻陷州治",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000009",
+      "prov_raw_locator": "seg:9([2a*7*11])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "定奔還",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000010",
+      "prov_raw_locator": "seg:10([2a*8*19])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "南海九真日南合浦皆應之畧定嶺南六十五城自立爲王始稱徵姓焉",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000011",
+      "prov_raw_locator": "seg:11([2a*9*3]+[2b*1*1])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辛丑二年漢建武十七年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000012",
+      "prov_raw_locator": "seg:12([2b*2*1])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春二月晦日食",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000013",
+      "prov_raw_locator": "seg:13([2b*2*11])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢以徵氏稱王舉兵攻陷城邑邊郡苦之乃命長沙合浦及我交州具車船修橋道通障溪儲粮榖拜馬援爲伏波將軍以扶樂侯刘隆爲副來侵",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000014",
+      "prov_raw_locator": "seg:14([2b*2*17])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "壬寅三年漢建武十八年",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000015",
+      "prov_raw_locator": "seg:15([2b*6*1])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春正月馬援沿海而進隨山刊道千餘里至浪泊上羅城西街之西名浪泊與王戰",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000016",
+      "prov_raw_locator": "seg:16([2b*6*11])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王見虜𱐬大張自度烏合之󰕛恐不能支退保禁溪禁溪史作金溪󰕛亦以王女子慮不能勝敵遂走散",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000017",
+      "prov_raw_locator": "seg:17([2b*7*22])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "國統復絶",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_lzh_original_000018",
+      "prov_raw_locator": "seg:18([2b*9*17])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KỶ TRƯNG NỮ VƯƠNG.",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "TRƯNG VƯƠNG.",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở ngôi 3 năm.",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua rất hùng dũng, đuổi Tô Định, dựng nước xưng vương, nhưng vì là vua đàn bà, không thể làm nên công tái tạo.",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tên huý là Trắc, họ Trưng.",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nguyên là họ Lạc, con gái của Lạc tướng huyện Mê Linh, Phong Châu, vợ của Thi Sách ở huyện Chu Diên.",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Thi Sách cũng là con Lạc tướng, con hai nhà tướng kết hôn với nhau.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sách Cương mục tập lãm lấy Lạc làm họ là lầm).",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đóng đô ở Mê Linh.",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Canh Tý, năm thứ 1, (Hán Kiến Vũ năm thứ 16).",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 2, vua khổ vì Thái thú Tô Định dùng pháp luật trói buộc, lại thù Định giết chồng mình, mới cùng với em gái là Nhị nổi binh đánh hãm trị sở ở châu.",
+      "char_len": 162,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Định chạy về nước.",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các quận Nam Hải, Cửu Chân, Nhật Nam, Hợp Phố đều hưởng ứng, lấy được 65 thành ở Lĩnh Nam, tự lập làm vua, mới xưng là họ Trưng.",
+      "char_len": 128,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tân Sửu, năm thứ 2, (Hán Kiến Vũ năm thứ 17).",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 2, ngày 30, nhật thực.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Hán thấy họ Trưng xưng vương, dấy quân đánh lấy các thành ấp, các quận biên thuỳ bị khổ, mới hạ lệnh cho Trường Sa, Hợp Phố và Giao Châu ta sắp sẵn xe thuyền, sửa sang cầu đường, thông các núi khe, chứa thóc lương, cho Mã Viện làm Phục Ba tướng quân, Phù Lạc hầu Lưu Long làm phó sang xâm lược.",
+      "char_len": 298,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhâm Dần, năm thứ 3 42], (Hán Kiến Vũ năm thứ 18).",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, Mã Viện theo ven biển mà tiến, san núi làm đường hơn nghìn dặm, đến Lãng Bạc (ở phía tây Tây Nhai của La Thành, gọi là Lãng Bạc) đánh nhau với vua.",
+      "char_len": 170,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua thấy thế giặc mạnh lắm, tự nghĩ quân mình ô hợp, sợ không chống nổi, lui quân về giữ Cấm Khê (Cấm Khê, sử chép là Kim Khê).",
+      "char_len": 127,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân cũng cho vua là đàn bà, sợ không đánh nổi địch, bèn tan chạy.",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quốc thống lại mất.",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_5_ky_trung_nu_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    }
+  ]
+}

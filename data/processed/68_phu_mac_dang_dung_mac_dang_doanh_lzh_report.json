@@ -1,0 +1,29 @@
+{
+  "doc_id": "dvsktt_68_phu_mac_dang_dung_mac_dang_doanh",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ban_ky_thuc_luc/68_phu_mac_dang_dung_mac_dang_doanh.json",
+  "total_loaded": 54,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 54,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 10,
+  "unique_rare_cjk_sample": [
+    "㱕",
+    "䏻",
+    "𡸈",
+    "𦾔",
+    "𨿽",
+    "𬋩",
+    "𭁈",
+    "𱑏",
+    "𱖨",
+    "𱝅"
+  ],
+  "pua_char_count": 1,
+  "pua_unique_count": 1,
+  "pua_unique_sample": [
+    "U+F060A"
+  ]
+}

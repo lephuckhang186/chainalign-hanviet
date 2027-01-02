@@ -1,0 +1,322 @@
+{
+  "doc_id": "dvsktt_104_toan_thu_pham_le",
+  "slug": "104-Toan-thu-pham-le",
+  "title": "Toàn thư phàm lệ",
+  "page_title": "Toàn thư phàm lệ [ 10 trang ]",
+  "hierarchy": [
+    "Quyển Thủ"
+  ],
+  "section": "Quyển Thủ",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/104-Toan-thu-pham-le?uiLang=vn",
+  "total_pages_crawled": 10,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "1a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/104_toan_thu_pham_le_pages/page_000.html",
+      "raw_html_sha256": "6be8be80cdee203a2ea3a2cecf238a58b44b81b2b2bd38cf369589940b0b0939"
+    },
+    {
+      "curPg": "1",
+      "page_label": "1b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/104_toan_thu_pham_le_pages/page_001.html",
+      "raw_html_sha256": "d2360390b6d13d0df49caa9ee2cc95f4f031d5b1cdd15a1ab9f617bf6d9d1fdc"
+    },
+    {
+      "curPg": "2",
+      "page_label": "2a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/104_toan_thu_pham_le_pages/page_002.html",
+      "raw_html_sha256": "551c1da960c28ca2ab69ec8c8bcc23768e1f27b46a1c118cd9dddd4283ceba57"
+    },
+    {
+      "curPg": "3",
+      "page_label": "2b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/104_toan_thu_pham_le_pages/page_003.html",
+      "raw_html_sha256": "fdb9ddc16126deb06af39454f59ae034fcca6c8186908441bc185aed39bcbf26"
+    },
+    {
+      "curPg": "4",
+      "page_label": "3a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/104_toan_thu_pham_le_pages/page_004.html",
+      "raw_html_sha256": "d3456eaaed7192e45316e63358e8ca48bebce383aaf13d4f70053712697d8e85"
+    },
+    {
+      "curPg": "5",
+      "page_label": "3b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/104_toan_thu_pham_le_pages/page_005.html",
+      "raw_html_sha256": "c6d6dd790b3f57980cffdae4bf41b34fd8edefec4ec2d71e5c1cd6288dc59c32"
+    },
+    {
+      "curPg": "6",
+      "page_label": "4a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/104_toan_thu_pham_le_pages/page_006.html",
+      "raw_html_sha256": "71867365099b88f66c31739dc0ac82137a3d3d52c5ff26c87aaa8d582f5b5c1a"
+    },
+    {
+      "curPg": "7",
+      "page_label": "4b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/104_toan_thu_pham_le_pages/page_007.html",
+      "raw_html_sha256": "55e646a132d79728a991c71722cdc0115c85b71a50393607b6e21d6950bb4757"
+    },
+    {
+      "curPg": "8",
+      "page_label": "5a",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/104_toan_thu_pham_le_pages/page_008.html",
+      "raw_html_sha256": "80459de8b904a866244aca4ccf90de7efce90ee928988c2bf63f46698bc76000"
+    },
+    {
+      "curPg": "9",
+      "page_label": "5b",
+      "raw_html_path": "data/raw/dvsktt/quyen_thu/104_toan_thu_pham_le_pages/page_009.html",
+      "raw_html_sha256": "e2c612cbb62698f94ee2e262cb54fdb5b44c26cfbb9ae16f0519bd3daf7e9503"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "篡修大越史記全書凣例",
+      "folio_ref": "[1a*01*01]",
+      "phien_am_raw": "Soán tu Đại Việt sử kí toàn thư phàm lệ."
+    },
+    {
+      "lzh_raw": "一是書之作本黎文休潘孚先大越史記二書參以北史野史傳至諸本及所傳授見聞考技編輯爲之",
+      "folio_ref": "[1a*02*01]",
+      "phien_am_raw": "Nhất thị thư chi tác, bản Lê Văn Hưu, Phan Phu Tiên Đại Việt sử ký nhị thư, tham dĩ Bắc sử, dã sử truyện chí chư bản, cập sở truyền thụ kiến văn, khảo kĩ biên tập vi chi."
+    },
+    {
+      "lzh_raw": "其記始於吳王者王我越人當南北分争之時䏻󰈫亂興󰘊以繼䧺王趙武之統故也今依武瓊所󰖠著本紀全書水自丁先皇以明其大一統也",
+      "folio_ref": "[1a*04*05]",
+      "phien_am_raw": "Kì kí thuỷ ư Ngô Vương giả, vương ngã Việt nhân đương Nam Bắc phân tranh chi thời, năng phát loạn hưng bang, dĩ kế Hùng Vương, Triệu Vũ chi thống cố dã [kim y Vũ Quỳnh sở thuật trước bản kỉ toàn thư, tự Đinh Tiên Hoàng dĩ minh kì đại nhất thống dã]."
+    },
+    {
+      "lzh_raw": "一歷代帝王在位久近前帝前王於某年創業以是年爲在位之首年至某年崩薨禪讓或弑後帝後王即位改元則是年猶爲前帝前王在位",
+      "folio_ref": "[1a*07*01]",
+      "phien_am_raw": "Nhất lịch đại đế vương tại vị cửu cận, tiền đế tiền vương ư mỗ niên sáng nghiệp dĩ thị niên vi tại vị chi thủ niên, chí mỗ niên băng hoăng, thiền nhượng, hoặc thí, hậu đế hậu vương tức vị cải nguyên, tắc thị niên do vi tiền đế tiền vương tại vị"
+    },
+    {
+      "lzh_raw": "之末年",
+      "folio_ref": "[1b*01*01]",
+      "phien_am_raw": "chi mạt niên."
+    },
+    {
+      "lzh_raw": "其或崩薨禪讓在某年之春夏則是年爲後帝後王在位之首年而春夏之月爲前帝前王之奇零月如崩薨禪讓在嵗終逆數在位之年猶有不盡之月亦爲奇零月",
+      "folio_ref": "[1b*01*4]",
+      "phien_am_raw": "Kì hoặc băng hoăng thiền nhượng tại mỗ niên chi xuân hạ, tắc thị niên vi hậu đế hậu vương tại vị chi thủ niên, nhi xuân hạ chi nguyệt vi tiền đế tiền vương chi kì linh nguyệt, như băng hoăng thiền nhượng tại tuế chung, nghịch số tại vị chi niên do bất tận chi nguyệt, diệc vi kì linh nguyệt."
+    },
+    {
+      "lzh_raw": "至若楊日禮僣位雖已逾年然陳家曆數猶相接故以前年属裕宗後年属藝宗而通計焉附録日禮",
+      "folio_ref": "[1b*4*15]",
+      "phien_am_raw": "Chí nhược Dương Nhật Lễ tiếm vị, dĩ du niên, nhiên Trần gia lịch số do tương tiếp, cố dĩ tiền niên thuộc Dụ Tông, hậu niên thuộc Nghệ Tông nhi thông kế yên [phụ lục Nhật Lễ]."
+    },
+    {
+      "lzh_raw": "一涇陽王爲大越始封之王與帝宜同時故紀元與帝宜初年同",
+      "folio_ref": "[1b*7*1]",
+      "phien_am_raw": "Nhất Kinh Dương Vương vi Đại Việt thuỷ phong chi vương, dữ Đế Nghi đồng thời, cố kỷ nguyên dữ Đế Nghi sơ niên đồng."
+    },
+    {
+      "lzh_raw": "一外紀所載本之野史其甚恠𧩙者?之不録",
+      "folio_ref": "[1b*9*1]",
+      "phien_am_raw": "Nhất ngoại kỉ sở tải bản chi dã sử, kì thậm quái đản giả [?] chi bất lục."
+    },
+    {
+      "lzh_raw": "䧺",
+      "folio_ref": "[1b*9*19]",
+      "phien_am_raw": "Hùng"
+    },
+    {
+      "lzh_raw": "䧺王以上無年表者世主傳序不可得而知也或云十八世恐未必然",
+      "folio_ref": "[2a*1*1]",
+      "phien_am_raw": "Hùng Vương dĩ thượng, vô niên biểu giả, thế chủ truyền tự bất khả đắc nhi tri dã, hoặc vân thập bát thế khủng vị tất nhiên."
+    },
+    {
+      "lzh_raw": "一趙紀當北朝漢高惠文景之世以建亥爲嵗首者庶考之朱子綱目不爲謬矣",
+      "folio_ref": "[2a*3*1]",
+      "phien_am_raw": "Nhất Triệu kỷ đương Bắc triều Hán Cao, Huệ, Văn, Cảnh chi thế, dĩ kiến hợi vi tuế thủ giả, thứ khảo chi Chu Tử cương mục bất vi mậu hĩ."
+    },
+    {
+      "lzh_raw": "一每年甲子之下分註止書曆代繼正統者其餘列國不書無接我也",
+      "folio_ref": "[2a*5*1]",
+      "phien_am_raw": "Nhất mỗi niên giáp tý chi hạ, phân chú chỉ thư lịch đại kế chính thống giả, kì dư liệt quốc bất thư vố tiếp ngã dã."
+    },
+    {
+      "lzh_raw": "如吳魏南漢事有接我則書某主",
+      "folio_ref": "[2a*6*10]",
+      "phien_am_raw": "Như Ngô, Nguỵ, Nam Hán sự hữu tiếp ngã tắc thư mỗ chủ."
+    },
+    {
+      "lzh_raw": "一凣紀本事而涉前後事本事大書前後事分註庶得耳見無遺",
+      "folio_ref": "[2a*8*1]",
+      "phien_am_raw": "Nhất phàm kỷ bản sự nhị thiệp tiền hậu sự, bản sự đại thư; tiền hậu sự phân chú thứ, đắc nhĩ kiến, vô di."
+    },
+    {
+      "lzh_raw": "一北朝歷代主皆書帝與我各帝一方也",
+      "folio_ref": "[2b*1*1]",
+      "phien_am_raw": "Nhất Bắc triều lịch đại chủ giai thư đế,  dữ ngã các đế nhất phương dã."
+    },
+    {
+      "lzh_raw": "一凣我越人憤北人侵暴因人心甚惡攻弑郡守以自立皆書起兵稱國",
+      "folio_ref": "[2b*2*1]",
+      "phien_am_raw": "Nhất phàm ngã Việt nhân phẫn Bắc nhân xâm bạo, nhân nhân tâm thậm ố, công thí quận thú dĩ tự lập, giai thư khởi binh, xưng quốc."
+    },
+    {
+      "lzh_raw": "不幸而敗亡者亦書起兵以予之",
+      "folio_ref": "[2b*3*11]",
+      "phien_am_raw": "Bất hạnh nhi bại vong giả, diệc thư khởi binh dĩ dư chi."
+    },
+    {
+      "lzh_raw": "一士王之時雖有守任然王以諸侯當國國人皆呼爲王守任徒爲虚設而王之貴重威服百蠻不下趙武後代追封王爵故表而出之𭁈諸王同",
+      "folio_ref": "[2b*5*1]",
+      "phien_am_raw": "Nhất Sĩ Vương chi thời, tuy hữu thú nhiệm, nhiên vương dĩ chư hầu đương quốc, quốc nhân giai hô vi vương, thú nhiệm đồ vi hư thiết, nhi vương chi quý trọng uy phục bách Man bất hạ triệu vũ, hậu đại truy phong vương tước, cố biểu nhi xuất chi dữ chư vương đồng."
+    },
+    {
+      "lzh_raw": "一前後李南帝乃當時稱號非真即皇帝位故生",
+      "folio_ref": "[2b*9*1]",
+      "phien_am_raw": "Nhất tiền hậu Lý Nam Đế nhưng đương thời xưng hiệu, phi chân tức hoàng đế vị, cố sinh"
+    },
+    {
+      "lzh_raw": "則書帝沒則書薨從諸侯例",
+      "folio_ref": "[3a*1*1]",
+      "phien_am_raw": "tắc thư đế, một tắc thư hoăng tòng chư hầu lệ."
+    },
+    {
+      "lzh_raw": "一趙越王時李天寳雖稱王立國然其迹微國統已属趙王故附錄于趙紀",
+      "folio_ref": "[3a*2*1]",
+      "phien_am_raw": "Nhất Triệu Việt Vương thời, Lý Thiên Bảo tuy xưng vương lập quốc, nhiên kì tích vi quốc, quốc thống dĩ thuộc Triệu Vương, cố phụ lục vu Triệu kỷ."
+    },
+    {
+      "lzh_raw": "一布蓋王豪富勇力亦一時之䧺",
+      "folio_ref": "[3a*4*1]",
+      "phien_am_raw": "Nhất Bố Cái Vương hào phú dũng lực, diệc nhất thời chi hùng"
+    },
+    {
+      "lzh_raw": "然乘亂用杜英翰計圍都護府守任官病子乃入居府治未正位號尋沒其子始尊以王爵故微之也",
+      "folio_ref": "[3a*4*14]",
+      "phien_am_raw": "Nhiên thừa loạn, dụng Đỗ Anh Hàn kế vi Đô hộ phủ, thú nhiệm quan bệnh tử, nãi nhập cư phủ trị, vị chính vị hiệu, tầm một, kì tử thuỷ tôn dĩ vương tước, cố vi chi dã."
+    },
+    {
+      "lzh_raw": "一北人守任有政蹟者必書好善惡惡人心所同天下之公也",
+      "folio_ref": "[3a*7*1]",
+      "phien_am_raw": "Nhất Bắc nhân thú nhiệm hữu chính tích giả tất thư hiếu thiện, ố ác, nhân tâm sở đồng, thiên hạ chi công dã."
+    },
+    {
+      "lzh_raw": "一十二使君乘時無主各㨿地自守莫䏻相統然",
+      "folio_ref": "[3a*9*1]",
+      "phien_am_raw": "Nhất thập nhị sứ quân, thừa thời vô chủ, các cứ địa tự thủ, mạc năng tương thống, nhiên"
+    },
+    {
+      "lzh_raw": "吳昌熾以正統書吳是之後也",
+      "folio_ref": "[3b*1*1]",
+      "phien_am_raw": "Ngô Xương Xí dĩ chính thống, thư Ngô thị chi hậu dã."
+    },
+    {
+      "lzh_raw": "一楊三哥前後胡皆以王莽篡例書名者沮僣?也",
+      "folio_ref": "[3b*2*1]",
+      "phien_am_raw": "Nhất Dương Tam Kha tiền hậu Hồ giai dĩ Vương Mãng soán lệ, thư danh giả, trở tiếm [?] dã."
+    },
+    {
+      "lzh_raw": "一黎大行雖承正統然衛王璿猶在紀元分註?宋太祖之於周鄭王也",
+      "folio_ref": "[3b*4*1]",
+      "phien_am_raw": "Nhất Lê Đại Hành tuy thừa chính thống, nhiên Vệ Vương Toản do tại, kỷ nguyên phân chú [?] , Tống Thái Tổ chi ư Chu Trịnh Vương dã."
+    },
+    {
+      "lzh_raw": "一黎中宗即位三日而遇害雖未逾年然諸王争立凣八月實中宗嗣位之年",
+      "folio_ref": "[3b*6*1]",
+      "phien_am_raw": "Nhất Lê Trung Tông tức vị tam nhật nhi ngộ hại, tuy vị du niên, nhiên chư vương tranh lập phàm bát nguyệt, thực Trung Tông tự vị chi."
+    },
+    {
+      "lzh_raw": "故書之爲君以正臥朝篡弑之罪而以嗣位一年數焉",
+      "folio_ref": "[3b*7*13]",
+      "phien_am_raw": "Cố thư chi vi quân, dĩ chính Ngoạ Triều soán thí chi tội, nhi dĩ tự vị nhất niên số yên."
+    },
+    {
+      "lzh_raw": "一衛王靈德前已即帝位後降王爵從史法書曰",
+      "folio_ref": "[3b*9*1]",
+      "phien_am_raw": "Nhất Vệ Vương Linh Đức, tiền dĩ tức đế vị, hậu giáng vương tước, tòng sử pháp thư viết"
+    },
+    {
+      "lzh_raw": "廢帝",
+      "folio_ref": "[4a*1*1]",
+      "phien_am_raw": "Phế Đế."
+    },
+    {
+      "lzh_raw": "一簡定即位建元在丁亥年十月而稱一年者尊正統黜僣僞與紹慶元年同",
+      "folio_ref": "[4a*2*1]",
+      "phien_am_raw": "Nhất Giản Định tức vị, kiến nguyên tại Đinh Hợi niên, thập nguyệt, nhi xưng nhất niên giả, tôn chính thống, truất tiếm nguỵ, dữ Thiệu Khang nguyên niên đồng."
+    },
+    {
+      "lzh_raw": "一陳末二胡之後明人併㨿凣二十年止以四年属明者盖癸巳以前簡定重光猶係陳緒戊戌以後我朝太祖高皇帝已起義兵故不以属明書正國統也",
+      "folio_ref": "[4a*4*1]",
+      "phien_am_raw": "Nhất Trần mạt, nhị triều chi hậu, Minh nhân tính cứ phàm nhị thập niên, chỉ dĩ tứ niên thuộc Minh giả, cái Quý Tỵ dĩ tiền, Giản Định, Trùng Quang do hệ Trần tự, Mậu Tuất dĩ hậu Ngã triều Thái Tổ Cao Hoàng Đế dĩ khởi nghĩa binh, cố bất dĩ thuộc Minh, thư chính quốc thống dã."
+    },
+    {
+      "lzh_raw": "一人名地名有考㨿分註其下無則闕之",
+      "folio_ref": "[4a*9*1]",
+      "phien_am_raw": "Nhất nhân danh địa danh, hữu khảo cứ phân chú kì hạ, vô tắc khuyết chi."
+    },
+    {
+      "lzh_raw": "一凣書日舊史甲子有闕依日庶書之",
+      "folio_ref": "[4b*1*1]",
+      "phien_am_raw": "Nhất phàm thư nhật, cựu sử giáp tý, hữu khuyết y nhật thứ thư chi."
+    },
+    {
+      "lzh_raw": "一凣正誤必分註所由庶無惑於舊史間猶謬誤知者幸正之",
+      "folio_ref": "[4b*2*1]",
+      "phien_am_raw": "Nhất phàm chính ngộ tất phân chú sở do, thứ vô hoặc ư cựu sử,  gián do mậu ngộ tri giả, hạnh chính chi."
+    },
+    {
+      "lzh_raw": "續編凣例",
+      "folio_ref": "[4b*4*1]",
+      "phien_am_raw": "Tục biên phàm lệ"
+    },
+    {
+      "lzh_raw": "一外紀全書自鴻庞氏至吳使君舊史編爲一集并本己全書自李太祖至昭皇編爲一集自陳太宗至明宗編爲一集陳憲宗至重光帝編爲一集及本己實錄國朝聖宗淳皇帝?載爲一集",
+      "folio_ref": "[4b*5*1]",
+      "phien_am_raw": "Nhất Ngoại kỷ toàn thư tự Hồng Bàng thị chí Ngô Sứ quân, cựu sử biên vi nhất tập, tịnh bản kỷ toàn thư tự Lý Thái Tổ chí Chiêu Hoàng biên vi nhất tập, tự Trần Thái Tông chí Minh Tông biên vi nhất tập, Trần Hiến Tông chí Trùng Quang Đế biên vi nhất tập, cập bản kỷ thực lục quốc triều Thánh Tông Thuần Hoàng Đế [?] tải vi nhất tập."
+    },
+    {
+      "lzh_raw": "兹以其刪繁每",
+      "folio_ref": "[4b*9*14]",
+      "phien_am_raw": "Tư dĩ kì san phồn mỗi"
+    },
+    {
+      "lzh_raw": "一集分爲上下二集以便觀覽",
+      "folio_ref": "[5a*1*1]",
+      "phien_am_raw": "nhất tập phân vi thượng hạ nhị tập dĩ tiện quan lãm."
+    },
+    {
+      "lzh_raw": "一恭皇爲權神莫登庸篡弑自丁亥至壬辰九六年無有位號則以次年紀之",
+      "folio_ref": "[5a*2*1]",
+      "phien_am_raw": "Nhất Cung Hoàng vi quyền thần Mạc Đăng Dung soán thí, tự Đinh Hợi chí Nhâm Thìn cửu lục niên vô hữu vị hiệu, tắc dĩ thứ niên kỷ chi."
+    },
+    {
+      "lzh_raw": "其莫僣則两行分註於次年之下以尊正統沮僣竊也",
+      "folio_ref": "[5a*3*13]",
+      "phien_am_raw": "Kì Mạc tiếm tắc lưỡng hàng phân chú ư thứ niên chi hạ, dĩ tôn chính thống trở tiếm thiết dã."
+    },
+    {
+      "lzh_raw": "一莊宗自癸巳年起義即位于行在萬賴𱏺雖未混一中元亦以正統書之明其爲帝胄承大統也",
+      "folio_ref": "[5a*5*1]",
+      "phien_am_raw": "Nhất Trang Tông tự Quý Tỵ niên khởi nghĩa, tức vị vu hành tại Vạn Lại sách, tuy vị hỗn nhất trung nguyên diệc dĩ chính thống thư chi minh kì vi đế trụ thừa đại thống dã."
+    },
+    {
+      "lzh_raw": "一中宗英宗起義即位並以繼統書之明國緒相傳也",
+      "folio_ref": "[5a*8*1]",
+      "phien_am_raw": "Nhất Trung Tông, Anh Tông khởi nghĩa, tức vị tịnh dĩ kế thống thư chi, minh quốc tự tương truyền dã."
+    },
+    {
+      "lzh_raw": "一神宗在位二十五年書爲神宗上其遜位六年書在真宗紀又復帝位十三年書爲神宗下",
+      "folio_ref": "[5b*1*1]",
+      "phien_am_raw": "Nhất Thần Tông tại vị nhị thập ngũ niên, thư vi Thần Tông thượng, kì tốn vị lục niên thư tại Chân Tông kỷ, hựu phục đế vị thập tam niên, thư vi Thần Tông hạ."
+    },
+    {
+      "lzh_raw": "凣例畢",
+      "folio_ref": "[5b*9*1]",
+      "phien_am_raw": "Phàm lệ tất."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "Phàm lệ về việc biên soạn Đại Việt sử kí toàn thư  Sách này làm ra, gốc ở hai bộ Đại Việt sử ký của Lê Văn Hưu và của Phan Phu Tiên, tham khảo thêm Bắc sử, dã sử, các bản truyện chí và những việc nghe thấy truyền lại, rồi khảo đính, biên tập mà thành.  Chép bắt đầu từ Ngô Vương, vì vương là người nước Việt ta đương lúc Nam Bắc phân tranh, đã dẹp loạn, dựng nước, để nối đại thống của Hùng Vương và Triệu Vũ [đế] (Nay theo Bản kỷ toàn thư của Vũ Quỳnh, bắt đầu từ Đinh Tiên Hoàng, là để nêu rõ đại nhất thống).  Đế vương của các đời ở ngôi lâu hay chóng, đế vương trước sáng nghiệp năm nào thì lấy năm ấy làm năm bắt đầu ở ngôi, đến năm nào chết, nhường ngôi, hoặc bị giết, đế vương sau lên ngôi đổi niên hiệu, thì năm ấy hãy còn là  năm cuối cùng ở ngôi của đế vương trước.",
+    "Hoặc là bị chết hay nhường ngôi vào mùa xuân, mùa hạ năm nào đó, thì năm ấy là năm đầu ở ngôi vị sau, mà những tháng mùa xuân, mùa hạ ấy là tháng còn lẻ lại của vị trước; nếu chết hay nhường ngôi vào cuối năm, tính lại những năm ở ngôi còn có tháng chưa hết, thì cũng tính là tháng lẻ.  Còn như Dương Nhật Lệ tiếm ngôi, tuy đã hơn một năm, nhưng lịch số của nhà Trần còn nối tiếp cho nên lấy năm trước thuộc Dụ Tông, năm sau thuộc về Nghệ Tông mà tính gồm cả (Nhật Lễ thì chép phụ)  Kinh Dương Vương là vua bắt đầu được phong của nước Đại Việt, cùng với Đế Nghi đồng thời, cho nên chép năm đầu ngang với năm đầu của Đế Nghi  Những việc chép trong ngoại kỷ là gốc ở dã sử, những việc quá quái đản thì bỏ đi không chép  Từ Hùng Từ Hùng Vương trở về trước, không có niên biểu, thứ tự các đời vua truyền nhau không thể biết được, có thuyết  nói là 18 đời, sợ chưa chắc đã đúng  Kỷ nhà Triệu tương đương với đời vua Cao Tổ, Huệ Đế, Văn Đế, Cảnh Đế nhà Hán của Bắc triều, lấy tháng Hợi làm tháng đầu năm, khảo với Cương mục của Chu Tử [Chú giải] thì không phải là sai lầm  Mỗi năm dưới tên can chi, chỉ chú thích các đời nối chính thống, ngoài ra đối với các nước khác thì không chép những nước không có giao tiếp với ta  Như nước Ngô, Nguỵ, Nam Hán có giao giao tiếp với ta thì chép tên vua nước ấy  Phàm chép một việc nào mà có dính đến việc trước việc sau, thì việc ấy viết to; còn việc trước, việc sau thì chia ra hai dòng mà chú thích, để có thể đều thấy cả không sót Các đời vua Bắc triều đều chép là đế, vì là cùng với ta đều làm đế một phương  Phàm người nước Việt ta căm giận người Bắc triều xâm lược tàn bạo, nhân lòng người căm ghét, đánh giết quận thú để tự lập, thì đều chép là khởi binh, xưng quốc hiệu  Không may mà bại vong thì cũng chép là khởi binh, để tỏ lòng khen ngợi  Thời Sĩ Vương[Chú giải] tuy có chức thái thú, nhưng vương là chư hầu coi một nước, người trong nước ai cũng gọi là vương, chức thái thú chỉ là đặt hão, mà sự quý trọng của vương uy phục các Man không kém gì Triệu Vũ [Đế], đời sau truy phong tước vương, cho nên nêu ra ngang với các vương  Tiền, hậu Lý Nam Đế chỉ là xưng hiệu lúc bấy giờ, không phải thực có lên ngôi hoàng đế, cho nên còn sống thì chép là đế, chết thì chép chữ hoăng[Chú giải] là theo lệ chư hầu  Thời Triệu Việt Vương, Lý Thiên Bảo tuy xưng vương dựng nước, nhưng công tích nhỏ mọn, mà quốc thống đã thuộc về Triệu Vương rồi, cho nên chép phụ vào kỷ nhà Triệu  Bố Cái Vương hào phú dũng lực, cũng là anh hùng một thời  Nhưng nhân khi loạn lạc, dùng kế của Đỗ Anh Hàn vây phủ Đô hộ, thái thú ốm chết, bèn  vào ở phủ trị, chưa chính vị hiệu, rồi chết, con mới truy tôn tước vương, cho nên chép  nhỏ thôi  Thái thú người Bắc triều, người nào có chính tích đều chép cả, ưa người thiện, ghét kẻ ác, lòng người ai cũng thế, [đó là] đạo của thiên hạ vậy  Mười hai sứ quân, nhân lúc không có chủ, mỗi người đều chiếm đất để tự giữ, không ai thống nhiếp được nhau, nhưng Ngô Xương Xí là chính thống, nên chép ở sau họ Ngô  Dương Tam Kha và họ Hồ trước, họ Hồ sau [Chú giải], đều theo như lệ Vương Mãng cướp ngôi [nhà Hán], chỉ chép tên, là để nén kẻ tiếm nghịch  Lê Đại Hành tuy là nối chính thống, nhưng Vệ Vương Toàn vẫn còn, cho nên chỗ chép niên hiệu chia đôi mà chua, cũng như Tống Thái Tổ đối với Trịnh Vương nhà [Hậu] Chu  Lê Trung Tông lên ngôi được 3 ngày thị bị giết, tuy chưa được một năm, nhưng các vương tranh nhau làm vua tất cả đến 8 tháng, thực đó là năm Trung Tông nối ngôi  Cho nên chép Trung Tông là vua, để nêu tội của Ngoạ triều cướp ngôi giết anh, mà kể là Trung Tông nối ngôi được một năm  Vệ Vương [Chú giải] và Linh Đức Vương [Chú giải], trước đã lên ngôi hoàng đế, sau bị giáng xuống tước vương, theo phép chép sử, chép là Phế Đế  Giản Định lên ngôi, đặt niên  hiệu vào tháng 10 năm Đinh Hợi [1407], cũng tính là một năm, là để tôn chính thống, truất kẻ tiếm nguỵ, cũng giống như việc chép năm Thiệu Khánh thứ 1 [1370][Chú giải]  Cuối thời Trần, sau hai họ Hồ, người Minh xâm chiếm tất cả 20 năm, nhưng chỉ để 4 năm thuộc Minh, là vì từ năm Quý Tỵ [1413] về trước, Giản Định và Trùng Quang vẫn là dòng mối nhà Trần, từ năm Mậu Tuất [1418] về sau thì Thái Tổ Cao Hoàng Đế triều ta đã dấy nghĩa binh rồi, cho nên không cho là thuộc nhà Minh, là để chính quốc thống vậy  Về tên người tên đất, xét có căn cứ thì cước chú ở dưới, nếu không thì thôi Phàm chép ngày, sử cũ có hoặc không ghi ngày can chi, đều căn cứ theo thứ tự ngày mà chép  Phàm đính chính chỗ sai tất có cước chú lý do, ngõ hầu khỏi bị lầm theo sử cũ; gián hoặc còn có chỗ sai lầm, vị nào biết xin sửa cho  Phàm lệ phần tục biên  Ngoại kỷ toàn thư từ Hồng Bàng thị đến Ngô Sứ Quân, sử cũ chép làm một tập, và bản kỷ toàn thư từ Lý Thái Tổ đến Chiêu Hoàng chép làm một tập, từ Trần Thái Tông đến Minh Tông chép làm một tập, từ Trần Hiến Tông đến Trùng Quang Đế chép làm một tập; cùng là Bản kỷ thực lục về đời Thánh Tông Thuần Hoàng Đế của quốc triều, chép làm một tập.  Nay san cho gọn, mỗi  tập đều chia làm hai tập thượng, hạ để tiện xem đọc.",
+    "Cung Hoàng bị quyền thần Mạc Đăng Dung cướp ngôi giết chết, từ năm Đinh Hợi [1527] đến năm Nhâm Thìn [1532], cộng 6 năm không có vị hiệu, thì theo thứ tự năm mà chép.   Còn Mạc tiếm ngôi thì chia làm hai dòng mà chua ở dưới thứ tự năm, thế là để tôn chính thống mà ném tiếm nghịch.  Trang Tông khởi nghĩa từ năm Quý Tỵ [1533], lên ngôi  ở hành tại sách Vạn Lại, tuy chưa thống nhất được cả nước cũng chép là chính thống, để tỏ là dòng vua nối đại thống.  Trung Tông, Anh Tông khởi nghĩa binh, lên ngôi đều chép là nối tiếp chính thống để tỏ quốc thống truyền nhau.",
+    "Thần Tông ở ngôi 25 năm thì chép là Thần Tông thượng, nhường ngôi 6 năm thì chép ở kỷ của Chân Tông, sau lại lên làm vua13 năm nữa, thì chép là thần Tông hạ.  Hết Phàm lệ."
+  ]
+}

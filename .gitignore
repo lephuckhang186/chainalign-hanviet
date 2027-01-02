@@ -15,9 +15,16 @@ build/
 .mypy_cache/
 .ruff_cache/
 
-# --- Data & Large Artifacts (chỉ giữ manifest/sample nhỏ) ---
-data/raw/*
-!data/raw/.gitkeep
+# --- Data & Large Artifacts ---
+# Giữ lại: data/manifest.json, data/gold/, data/processed/ (độc nhất) và data/raw/dvsktt/**/*.json (~8.6 MB)
+# Bỏ qua: HTML thô từng trang (~130 MB), bản lưu cũ _archive/, bản trùng _duplicates/, và workspace trung gian gold_work/
+data/raw/_archive/
+data/raw/**/*_pages/
+data/raw/**/*.html
+data/processed/_duplicates/
+data/gold_work/
+
+# Dữ liệu benchmark bài báo gốc (không đẩy lên Git)
 data/Text-Berg/
 data/MAC-Test/
 data/OPUS/
@@ -60,6 +67,4 @@ tree.txt
 /data/chainalign-paper-benchmarks/
 
 /configs/experiments/materialized/
-/data/processed/*
-!/data/processed/.gitkeep
 /explain.md

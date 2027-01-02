@@ -1,0 +1,20 @@
+{
+  "doc_id": "dvsktt_5_ky_trung_nu_vuong",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ngoai_ky_toan_thu/5_ky_trung_nu_vuong.json",
+  "total_loaded": 18,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 18,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 1,
+  "unique_rare_cjk_sample": [
+    "𱐬"
+  ],
+  "pua_char_count": 2,
+  "pua_unique_count": 1,
+  "pua_unique_sample": [
+    "U+F055B"
+  ]
+}

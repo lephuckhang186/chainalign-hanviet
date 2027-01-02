@@ -1,0 +1,374 @@
+{
+  "doc_id": "dvsktt_74_trung_tong_vu_hoang_de",
+  "slug": "74-Trung-Tong-Vu-Hoang-De",
+  "title": "Trung Tông Vũ Hoàng Đế",
+  "page_title": "Trung Tông Vũ Hoàng Đế [ 9 trang ]",
+  "hierarchy": [
+    "Bản kỷ tục biên"
+  ],
+  "section": "Bản kỷ tục biên",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/74-Trung-Tong-Vu-Hoang-De?uiLang=vn",
+  "total_pages_crawled": 9,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "9a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_tuc_bien/74_trung_tong_vu_hoang_de_pages/page_000.html",
+      "raw_html_sha256": "77432b69851f54c8d7ba69f41e77791cdd7c053d6b572a7b9812aa5f242865d6"
+    },
+    {
+      "curPg": "1",
+      "page_label": "9b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_tuc_bien/74_trung_tong_vu_hoang_de_pages/page_001.html",
+      "raw_html_sha256": "81c59882bfa4258d548d932a2a0f20da6e5e87f932adcd5b697174d457fa7418"
+    },
+    {
+      "curPg": "2",
+      "page_label": "10a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_tuc_bien/74_trung_tong_vu_hoang_de_pages/page_002.html",
+      "raw_html_sha256": "e7c11654ab6d7357ed74fef83715d2d283d5f8b89370c5cf52663feeefca47a8"
+    },
+    {
+      "curPg": "3",
+      "page_label": "10b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_tuc_bien/74_trung_tong_vu_hoang_de_pages/page_003.html",
+      "raw_html_sha256": "cdb68130cfd7d3725af64344a6865a067de73c3e6f9d8e3c8dc7eb1b511694ed"
+    },
+    {
+      "curPg": "4",
+      "page_label": "11a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_tuc_bien/74_trung_tong_vu_hoang_de_pages/page_004.html",
+      "raw_html_sha256": "281e0ba2732be41fc4eca5c166571ef23c2602f7b8dd91874c8c20c0593da147"
+    },
+    {
+      "curPg": "5",
+      "page_label": "11b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_tuc_bien/74_trung_tong_vu_hoang_de_pages/page_005.html",
+      "raw_html_sha256": "42bd3e8e8cdbd046e07d9326c0829cbcc095198e22731f6b2e7cefe5ad103404"
+    },
+    {
+      "curPg": "6",
+      "page_label": "12a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_tuc_bien/74_trung_tong_vu_hoang_de_pages/page_006.html",
+      "raw_html_sha256": "385e2a733ebf0d3acbb5995e875c92e619c6f9ceddc178e1fbcaa4f0c947c3d0"
+    },
+    {
+      "curPg": "7",
+      "page_label": "12b",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_tuc_bien/74_trung_tong_vu_hoang_de_pages/page_007.html",
+      "raw_html_sha256": "9a78beb9841d443159c46f36d901a8ece2bc549d607f84b37a23e6e7e603d18f"
+    },
+    {
+      "curPg": "8",
+      "page_label": "13a",
+      "raw_html_path": "data/raw/dvsktt/ban_ky_tuc_bien/74_trung_tong_vu_hoang_de_pages/page_008.html",
+      "raw_html_sha256": "bf5a28f16d79887439237070cb7ee985d63372c3ca504df14fcabdb8d709d849"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "戊申十六年莫改永定爲景曆元年明嘉靖二十七年春正月二十九日帝崩",
+      "folio_ref": "[9a*1*1]",
+      "phien_am_raw": "Mậu Thân thập lục niên, [Mạc cải Vĩnh Định vi Cảnh Lịch nguyên niên, Minh Gia Tĩnh nhị thập thất niên,]  xuân chính nguyệt, nhị thập cửu nhật, Đế băng."
+    },
+    {
+      "lzh_raw": "太子暄立以明年爲順平元年",
+      "folio_ref": "[9a*2*5]",
+      "phien_am_raw": "Thái tử Huyên lập, dĩ minh niên vi Thuận Bình nguyên niên."
+    },
+    {
+      "lzh_raw": "上大行皇帝尊號曰裕皇帝廟號荘宗",
+      "folio_ref": "[9a*2*17]",
+      "phien_am_raw": "Thượng Đại Hành Hoàng đế tôn hiệu viết Dụ Hoàng Đế, miếu hiệu Trang Tông."
+    },
+    {
+      "lzh_raw": "莫封范瓊爲榮郡公及其子瑤爲富州侯",
+      "folio_ref": "[9a*4*1]",
+      "phien_am_raw": "Mạc phong Phạm Quỳnh vi Vinh quận công, cập kì tử Dao vi Phú Châu hầu."
+    },
+    {
+      "lzh_raw": "瓊青池盛烈人〇",
+      "folio_ref": "[9a*4*17]",
+      "phien_am_raw": "[Quỳnh Thanh Trì, Thịnh Liệt nhân.] ."
+    },
+    {
+      "lzh_raw": "莫遣黎光賁如明歲貢",
+      "folio_ref": "[9a*5*4]",
+      "phien_am_raw": "Mạc khiến Lê Quang Bí như Minh tuế cống."
+    },
+    {
+      "lzh_raw": "中宗武皇帝諱暄莊宗長子在位八年壽二十二歲附莫福原八年帝委任忠謀勦誅僣簒可謂有帝王之畧然享齡不久先王境土未盡克復惜哉己酉順平元年莫景曆二年>>明嘉靖二十八年莫以東道将缺名爲經國公北道将莫廷科爲嘉國公西道将阮敬爲太尉西國公阮凱康爲太尉端國公並賜姓莫",
+      "folio_ref": "[9a*6*1]+[9b*1*1]",
+      "phien_am_raw": "Trung Tông Vũ Hoàng Đế [Huý Huyên Trang Tông trưởng tử. Tại vị bát niên thọ nhị thập nhị tuế.] Phụ Mạc [Phúc Nguyên bát niên,] [Đế uỷ nhiệm trung mưu, tiễu tru tiếm soán, khả vị hữu đế vương chi lược, nhiên hưởng linh bất cửu, tiên vương cảnh thổ vị tận khắc phục. Tích tai!] Kỷ Dậu Thuận Bình nguyên niên, [Mạc Cảnh Lịch nhị niên,  Minh Gia Tĩnh nhị thập bát niên,] Mạc dĩ Đông Đạo tướng [khuyết danh,] vi Kinh quốc công, Bắc Đạo tướng Mạc Đình Khoa vi Gia quốc công, Tây đạo tướng Nguyễn Kính vi thái uý Tây quốc công, Nguyễn Khải Khang vi Thái uý Đoan quốc công, tịnh tứ tính Mạc."
+    },
+    {
+      "lzh_raw": "南道将黎伯驪爲太宰奉國公及上下臣属皆受封以圖保守境土〇",
+      "folio_ref": "[9b*2*1]",
+      "phien_am_raw": "Nam Đạo tướng Lê Bá Li vi Thái tể Phụng quốc công, cập thượng hạ thần thuộc giai thụ phong dĩ đồ bảo thủ cảnh thổ ."
+    },
+    {
+      "lzh_raw": "莫福原棄昇龍城正殿移居外境内騷動",
+      "folio_ref": "[9b*3*10]",
+      "phien_am_raw": "Mạc Phúc Nguyên khí Thăng Long thành chính điện, di cư ngoại cảnh nội tao động."
+    },
+    {
+      "lzh_raw": "三月以范篤爲金吾衛掌事封廣郡公",
+      "folio_ref": "[9b*5*1]",
+      "phien_am_raw": "Tam nguyệt, dĩ Phạm Đốc vi Kim Ngô vệ chưởng sự phong Quảng quận công."
+    },
+    {
+      "lzh_raw": "篤永福土山人庚戌二年莫景曆三年〇",
+      "folio_ref": "[9b*5*16]",
+      "phien_am_raw": "[Đốc Vĩnh Phúc Thổ Sơn nhân,] Canh Tuất nhị niên, [Mạc Cảnh Lịch tam niên ."
+    },
+    {
+      "lzh_raw": "明嘉靖二十九年莫開會試科",
+      "folio_ref": "[9b*6*11]",
+      "phien_am_raw": "Minh Gia Tĩnh nhị thập cửu niên,] Mạc khai Hội thí khoa."
+    },
+    {
+      "lzh_raw": "賜陳文寶陳聞阮明揚等進士及第黎欽等四人進士出身阮承休等十八人同進士出身",
+      "folio_ref": "[9b*6*24]",
+      "phien_am_raw": "Tứ Trần Văn Bảo Trần Văn, Nguyễn Minh Dương, đẳng tiến sĩ cập đệ, Lê Khâm đẳng tứ nhân tiến sĩ xuất thân, Nguyễn Thừa Hưu đẳng thập bát nhân đồng tiến sĩ xuất thân."
+    },
+    {
+      "lzh_raw": "時莫福原聽范瓊范瑤父子讒言",
+      "folio_ref": "[9b*9*1]",
+      "phien_am_raw": "Thời, Mạc Phúc Nguyên thính Phạm Quỳnh, Phạm Dao phụ tử sàm ngôn."
+    },
+    {
+      "lzh_raw": "南道将太宰奉國公黎伯驪及其子普郡公黎克慎文臣吏部尙書御史𱼫都御史東閣大學士八侍經筵舒郡公阮倩及其子阮倦阮俛等各率本部兵百餘夜遁入清華隘䦕請降",
+      "folio_ref": "[9b*9*14]+[10a*1*1]",
+      "phien_am_raw": "Nam Đạo tướng Thái tể Phụng quốc công Lê Bá Li cập kì tử Phổ quận công Lê Khắc Thận, văn thần Lại bộ thượng thư ngự sử đài đô ngự sử Đông Các đại học sĩ bát thị kinh diên Thư quận công Nguyễn Thiến cập kì tử Nguyễn Quyện, Nguyễn Phủ, đẳng các suất bản bộ binh bách dư dạ độn nhập Thanh Hoa ải quan thỉnh hàng."
+    },
+    {
+      "lzh_raw": "許之",
+      "folio_ref": "[10a*4*12]",
+      "phien_am_raw": "Hứa chi."
+    },
+    {
+      "lzh_raw": "因詣闕拜謁",
+      "folio_ref": "[10a*4*14]",
+      "phien_am_raw": "Nhân nghệ khuyết bái yết."
+    },
+    {
+      "lzh_raw": "帝大喜賞賜慰勞",
+      "folio_ref": "[10a*5*1]",
+      "phien_am_raw": "Đế đại hỉ, thưởng tứ uý lạo."
+    },
+    {
+      "lzh_raw": "自是豪傑之士雲集響應莫不歡心",
+      "folio_ref": "[10a*5*8]",
+      "phien_am_raw": "Tự thị, hào kiệt chi sĩ vân tập hưởng ứng, mạc bất hoan tâm."
+    },
+    {
+      "lzh_raw": "辛亥三年莫景曆四年明嘉靖三十年莫使敬典等督兵討莫正中及范子儀于安廣逐之獲子儀送赴京斬之傅首于明",
+      "folio_ref": "[10a*7*1]",
+      "phien_am_raw": "Tân Hợi tam niên, [Mạc Cảnh Lịch tứ niên Minh Gia Tĩnh tam thập niên,] Mạc sử Kính Điển đẳng đốc binh thảo Mạc Chính Trung, cập Phạm Tử Nghi vu Yên Quảng, trục chi, hoạch Tử Nghi tống phó kinh trảm chi, phó thủ vu Minh."
+    },
+    {
+      "lzh_raw": "明人不受遂還之",
+      "folio_ref": "[10a*9*5]",
+      "phien_am_raw": "Minh nhân bất thụ toại hoàn chi."
+    },
+    {
+      "lzh_raw": "正中奔入明國境死于明",
+      "folio_ref": "[10a*9*12]+[10b*1*1]",
+      "phien_am_raw": "Chính Trung bôn nhập Minh quốc cảnh, tử vu Minh."
+    },
+    {
+      "lzh_raw": "本紀云初范子儀常欲立弘王正中爲莫嗣而莫諸宗王大臣謀立福原正中不得立乃與子儀作乱入寇于明明人多被其害至此明青于莫曰藩臣無禮容縱刼人侵掠大國可興兵致討以免邊釁時明欲起兵來莫氏大恐密使小卒拎獲之斬首使人送于明至其地常爲瘟災人畜病瘴因此明人還之太師諒國公鄭檢使莫降将黎伯驪與武文密等進迫京師",
+      "folio_ref": "[10b*1*3]",
+      "phien_am_raw": "[Bản kỷ vân: Sơ Phạm Tử Nghi thường dục lập Hoằng Vương Chính Trung vi Mạc tự, nhi Mạc chư tông vương đại thần mưu lập Phúc Nguyên. Chính Trung bất đắc lập nãi dữ Tử Nghi tác loạn nhập khấu vu Minh. Minh nhân đa bị kì hại Chí thử Minh Thanh vu mạc viết Phiên thần vô lễ dung túng kiếp nhân xâm lược đại quốc khả hưng binh trí thảo dĩ miễn biên hấn. Thời Minh dục khởi binh lai Mạc thị đại khủng mật sử tiểu tốt linh hoạch chi trảm thủ sử nhân tống vu Minh Chí kì địa thường vi ôn tai nhân súc bệnh chướng, nhân thử Minh nhân hoàn chi.] Thái sư Lượng quốc công Trịnh Kiểm sử Mạc hàng tướng Lê Bá Li dữ Võ Văn Mật đẳng tiến bách kinh sư."
+    },
+    {
+      "lzh_raw": "莫福原奔金城留莫敬典爲都總師将兵拒守",
+      "folio_ref": "[10b*6*5]",
+      "phien_am_raw": "Mạc Phúc Nguyên bôn Kim Thành, lưu Mạc Kính Điển vi Đô tổng sư tướng binh cự thủ."
+    },
+    {
+      "lzh_raw": "壬子四年莫景曆五年>>明嘉靖三十一年太師鄭檢領兵畧定西南",
+      "folio_ref": "[10b*8*1]",
+      "phien_am_raw": "Nhâm Tí tứ niên, [Mạc Cảnh Lịch ngũ niên   Minh Gia Tĩnh tam thập nhất niên,] Thái sư Trịnh Kiểm lĩnh binh lược định Tây Nam."
+    },
+    {
+      "lzh_raw": "莫西道将太尉端郡公阮凱康率兵歸順至安場帝慰勞賞賜仍其職爵",
+      "folio_ref": "[10b*8*29]+[11a*1*1]",
+      "phien_am_raw": "Mạc Tây Đạo tướng Thái uý Đoan quận công Nguyễn Khải Khang suất binh quy thuận, chí Yên Trường Đế uý lạo thưởng tứ những kì chức tước."
+    },
+    {
+      "lzh_raw": "癸丑五年莫景曆六年>>明嘉靖三十二年帝移立行在于安場〇",
+      "folio_ref": "[11a*2*1]",
+      "phien_am_raw": "Quý Sửu ngũ niên, [Mạc Cảnh Lịch lục niên   Minh Gia Tĩnh tam thập nhị niên,] Đế di lập hành tại vu Yên Trường ."
+    },
+    {
+      "lzh_raw": "莫開會試科",
+      "folio_ref": "[11a*2*28]",
+      "phien_am_raw": "Mạc khai Hội thí khoa."
+    },
+    {
+      "lzh_raw": "賜阮亮采黄珣陳永綏等進士及第阮義立等五人進士出身阮公族等十二人同進士出身",
+      "folio_ref": "[11a*3*5]",
+      "phien_am_raw": "Tứ Nguyễn Lượng Thái, Hoàng Tuân, Trần Vĩnh Tuy đẳng tiến sĩ cập đệ Nguyễn Nghĩa Lập đẳng ngũ nhân tiến sĩ xuất thân, Nguyễn Công Tộc đẳng thập nhị nhân đồng tiến sĩ xuất thân."
+    },
+    {
+      "lzh_raw": "甲寅六年莫改景曆爲光寶元年明嘉靖三十三年太師諒國公鄭檢移行營于汴上軍氣增銳四方賢士多來歸附〇",
+      "folio_ref": "[11a*6*1]",
+      "phien_am_raw": "Giáp Dần lục niên, [Mạc cải Cảnh Lịch vi Quang Bảo nguyên niên, Minh Gia Tĩnh tam thập tam niên,] Thái sư Lượng quốc công Trịnh Kiểm di hành doanh vu Biện Thượng, quân khí tăng nhuệ, tứ phương hiền sĩ đa lai quy phụ ."
+    },
+    {
+      "lzh_raw": "設制科取士賜丁拨箤等五人第一甲制科出身朱光著等八人第二甲同制科出身",
+      "folio_ref": "[11a*8*2]",
+      "phien_am_raw": "Thiết chế khoa thủ sĩ, tứ Đinh Bạt Tuy đẳng ngũ nhân đệ nhất giáp chế khoa xuất thân, Chu Quang Trứ đẳng bát nhân đệ nhị giáp đồng chế khoa xuất thân."
+    },
+    {
+      "lzh_raw": "十月初一日以金吾衛掌衛事廣郡公范篤爲太保",
+      "folio_ref": "[11b*1*1]",
+      "phien_am_raw": "Thập nguyệt, sơ nhất nhật, dĩ Kim ngô vệ chưởng vệ sự Quảng quận công Phạm Đốc vi Thái bảo."
+    },
+    {
+      "lzh_raw": "乙卯七年莫光寶二年>>明嘉靖三十四年八月莫使謙王莫敬典将兵入寇清華以壽郡公缺名節制南道兵領舟百餘隻爲先鋒進至神符海口駐營",
+      "folio_ref": "[11b*3*1]",
+      "phien_am_raw": "Ất Mão thất niên, [Mạc Quang Bảo nhị niên Minh Gia Tĩnh tam thập tứ niên,] bát nguyệt, Mạc sử Khiêm Vương Mạc Kính Điển tướng binh nhập khấu Thanh Hoa, dĩ Thọ Quận công [khuyết danh,] tiết chế Nam Đạo binh lĩnh chu bách dư chích vi tiên phong tiến chí Thần Phù hải khẩu trú doanh."
+    },
+    {
+      "lzh_raw": "次日敬典率軍會于大頼江使壽郡公督率本部兵前進駐營金山",
+      "folio_ref": "[11b*5*15]",
+      "phien_am_raw": "Thứ nhật, Kính Điển suất quân hội vu Đại Lại giang, sử Thọ quận công đốc suất bản bộ binh tiền tiến trú doanh Kim Sơn."
+    },
+    {
+      "lzh_raw": "太師諒國公鄭檢大會諸将謀曰賊特眾輕我我以伏計待之可成擒矣",
+      "folio_ref": "[11b*7*5]",
+      "phien_am_raw": "Thái sư Lượng quốc công Trịnh Kiểm đại hội chư tướng mưu viết: Tặc đặc chúng khinh ngã, ngã dĩ phục kế đãi chi khả thành cầm hĩ."
+    },
+    {
+      "lzh_raw": "乃使人先戒沿江两岸民人不得驚動各相接堵如故",
+      "folio_ref": "[11b*8*14]",
+      "phien_am_raw": "Nãi sử nhân tiên giới duyên giang lưỡng ngạn dân nhân bất đắc kinh động, các tương tiếp đổ như cố."
+    },
+    {
+      "lzh_raw": "又使中官太尉䧺國公丁公督諸行将黎伯驪阮凱康阮倩黎克慎等及本部兵象先伏于江之南上自安定山下至軍安山",
+      "folio_ref": "[11b*9*17]+[12a*1*1]",
+      "phien_am_raw": "Hựu sử trung quan thái uý Hùng quốc công Đinh Công đốc chư hàng tướng Lê Bá Li, Nguyễn Khải Khang, Nguyễn Thiến, Lê Khắc Thận, đẳng cập bản bộ binh tượng tiên phục vu giang chi Nam, thượng tự Yên Định sơn hạ chí Quân Yên sơn."
+    },
+    {
+      "lzh_raw": "太師鄭檢親督大兵伏于江北上自白石山下至金山復選象五十隻伏于金山之下",
+      "folio_ref": "[12a*3*11]",
+      "phien_am_raw": "Thái sư Trịnh Kiểm thân đốc đại binh phục vu giang Bắc, thượng tự Bạch Thạch sơn hạ chí Kim Sơn phục, tuyển tượng ngũ thập chích phục vu Kim Sơn chi hạ."
+    },
+    {
+      "lzh_raw": "又使廣郡公范篤領水軍及督諸降将阮倦等戰船十餘隻㨿上流自有執江至金盃江徃來爲掎角之勢",
+      "folio_ref": "[12a*5*7]",
+      "phien_am_raw": "Hựu sử Quảng quận công Phạm Đốc lĩnh thuỷ quân cập đốc chư hàng tướng Nguyễn Quyện đẳng chiến thuyền thập dư chích cứ thượng lưu, tự Hữu Chấp giang chí Kim Bôi giang vãng lai vi ỷ giốc chi thế."
+    },
+    {
+      "lzh_raw": "次日巳時賊兵船過金山至翁龔市戰船中聞笙管𰙔弦之聲如入無人之地",
+      "folio_ref": "[12a*7*12]",
+      "phien_am_raw": "Thứ nhật, Tị thời, tặc binh thuyền quá Kim Sơn chí Ông Cung thị chiến thuyền trung văn sênh quản ca huyền chi thanh như nhập vô nhân chi địa."
+    },
+    {
+      "lzh_raw": "日向午聽軍安山炮聲一起沿江两岸各起連炮七響",
+      "folio_ref": "[12a*9*6]+[12b*1*1]",
+      "phien_am_raw": "Nhật hướng Ngọ thính Quân Yên sơn, pháo thanh nhất khởi duyên giang lưỡng ngạn các khởi liên pháo thất hưởng."
+    },
+    {
+      "lzh_raw": "太師鄭檢縱兵大擊下流象已渡河",
+      "folio_ref": "[12b*1*9]",
+      "phien_am_raw": "Thái sư Trịnh Kiểm tung binh đại kích, hạ lưu tượng dĩ độ hà."
+    },
+    {
+      "lzh_raw": "范篤阮倦等船兵亦順流而下两岸兵象奮力爭先",
+      "folio_ref": "[12b*2*4]",
+      "phien_am_raw": "Phạm Đốc, Nguyễn Quyện đẳng thuyền binh diệc thuận lưu nhi hạ lưỡng ngạn binh tượng phấn lực tranh tiên."
+    },
+    {
+      "lzh_raw": "賊兵遂倒戈抛甲棄船下水各自迯生",
+      "folio_ref": "[12b*3*6]",
+      "phien_am_raw": "Tặc binh toại đảo qua phao giáp khí thuyền hạ thuỷ các tự đào sinh."
+    },
+    {
+      "lzh_raw": "壽郡公自料不䏻脱自投于水",
+      "folio_ref": "[12b*4*3]",
+      "phien_am_raw": "Thọ quận công tự liệu bất năng thoát, tự đầu vu thuỷ."
+    },
+    {
+      "lzh_raw": "潮郡公武師鑠獲之俘虜莫兵甚眾",
+      "folio_ref": "[12b*4*15]",
+      "phien_am_raw": "Triều quận công Vũ Sư Thước hoạch chi phù lỗ Mạc binh thậm chúng."
+    },
+    {
+      "lzh_raw": "繋壽郡公于象皆献之營門及生擒賊将大小數十員",
+      "folio_ref": "[12b*5*11]",
+      "phien_am_raw": "Hệ Thọ quận công vu tượng giai hiến chi doanh môn cập sinh cầm tặc tướng đại tiểu số thập viên."
+    },
+    {
+      "lzh_raw": "賊兵死者塞河河水皆赤",
+      "folio_ref": "[12b*6*14]",
+      "phien_am_raw": "Tặc binh tử giả tái hà, hà thuỷ giai xích."
+    },
+    {
+      "lzh_raw": "收獲噐械不可勝數賊兵數萬餘眾死亡畧盡",
+      "folio_ref": "[12b*7*6]",
+      "phien_am_raw": "Thu hoạch khí giới bất khả thắng số, tặc binh số vạn dư chúng tử vong lược tận."
+    },
+    {
+      "lzh_raw": "敬典驚惧破膽自收殘卒回京邑",
+      "folio_ref": "[12b*8*6]",
+      "phien_am_raw": "Kính Điển kinh cụ phá đảm, tự thu tàn tốt hồi kinh ấp."
+    },
+    {
+      "lzh_raw": "太師進捷表以聞悉令斬賊将壽郡公等數十人于同禄山",
+      "folio_ref": "[12b*9*1]+[13a*1*1]",
+      "phien_am_raw": "Thái sư tiến tiệp biểu dĩ văn tất, lệnh trảm tặc tướng Thọ quận công đẳng số thập nhân vu Đồng Lộc Sơn."
+    },
+    {
+      "lzh_raw": "丙辰八年莫光寶三年>>明嘉靖三十五年春正月二十四日帝崩無嗣",
+      "folio_ref": "[13a*2*1]",
+      "phien_am_raw": "Bính Thìn bát niên, [Mạc Quang Bảo tam niên  Minh Gia Tĩnh tam thập ngũ niên,] xuân chính nguyệt, nhị thập tứ nhật, Đế băng, vô tự."
+    },
+    {
+      "lzh_raw": "太師諒國公鄭檢及諸大臣等𬢱曰國不可一日無君",
+      "folio_ref": "[13a*3*2]",
+      "phien_am_raw": "Thái sư Lượng quốc công Trịnh Kiểm cập chư đại thần đẳng nghị viết: Quốc bất khả nhất nhật vô quân."
+    },
+    {
+      "lzh_raw": "乃詔使人訪求黎氏子孫立之尋得藍國公黎除之玄孫黎維邦於東山布衛鄕迎立之",
+      "folio_ref": "[13a*4*5]",
+      "phien_am_raw": "Nãi chiếu sử nhân phỏng cầu Lê thị tử tôn lập chi tầm đắc Lam quốc công Lê Trừ chi huyền tôn Lê Duy Bang ư Đông Sơn, Bố Vệ hương, nghênh lập chi."
+    },
+    {
+      "lzh_raw": "大赦",
+      "folio_ref": "[13a*6*2]",
+      "phien_am_raw": "Đại xá."
+    },
+    {
+      "lzh_raw": "以明年爲天祐元年",
+      "folio_ref": "[13a*6*4]",
+      "phien_am_raw": "Dĩ minh niên vi Thiên Hựu nguyên niên."
+    },
+    {
+      "lzh_raw": "上大行皇帝尊號曰武皇帝廟號中宗〇",
+      "folio_ref": "[13a*6*12]",
+      "phien_am_raw": "Thượng Đại Hành Hoàng Đế, tôn hiệu viết Vũ Hoàng Đế, miếu hiệu Trung Tông ."
+    },
+    {
+      "lzh_raw": "以太保廣郡公范篤爲兵部尙書掌部事",
+      "folio_ref": "[13a*7*10]",
+      "phien_am_raw": "Dĩ Thái bảo Quảng quận công Phạm Đốc vi Binh bộ thượng thư chưởng bộ sự."
+    },
+    {
+      "lzh_raw": "莫開會試科",
+      "folio_ref": "[13a*9*1]",
+      "phien_am_raw": "Mạc khai Hội thí khoa."
+    },
+    {
+      "lzh_raw": "賜范鎮杜汪阮堯佐等進士及第",
+      "folio_ref": "[13a*9*6]",
+      "phien_am_raw": "Tứ Phạm Trấn, Đỗ Uông, Nguyễn Nghiêu Tá đẳng tiến sĩ cập đệ.."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "Mậu Thân, [Nguyên Hoà] năm thứ 16 [1548] , (Mạc đổi Vĩnh Định thành Cảnh Lịch năm thứ 1; Minh Gia Tĩnh năm thứ 27). Mùa xuân, tháng giêng, ngày 29, vua băng, Thái tử Huyên lên ngôi, lấy năm sau làm Thuận Bình năm thứ 1. Dâng tôn hiệu cho Đại Hành Hoàng Đế là Trang Tông.   Họ Mạc phong Phạm Quỳnh làm Vinh quận công, và con là Dao làm Phú xuyên hầu. (Quỳnh người xã Thịnh Liệt[Chú giải] , huyện Thanh Trì).   Họ Mạc sai bọn Lê Tiên Quý sang tuế cống nhà Minh.   Trung Tông Hoàng Đế   (Tên húy là Huyên, là con trưởng của Trang Tông, ở ngôi 8 năm, thọ 22 tuổi)   Phụ: Họ Mạc (Phúc Nguyễn 8 năm)   Vua uỷ nhiệm bậc trung thần mưu lược, đánh giết kẻ tiếm hiệu cướp ngôi, có thể gọi là có tài lược đế vương, song hưởng thọ không lâu, đất đai của tiên vương chưa thu phục được hết, tiếc thay!   Kỷ Dậu, [Thuận Bình] năm thứ 1 [1549] , (Mạc Cảnh Lịch năm thứ 2; Minh Gia Tĩnh năm thứ 28). Họ Mạc lấy tướng Đông đạo (không rõ tên) làm Thiệu quốc công, tướng Bắc đạo Mạc Đình Khoa làm Gi thái uý Tây quốc công, Nguyễn Khải Khang làm thái uý Đoan quốc công, đều cho họ Mạc; tướng Nam đạo Lê Bá Ly[Chú giải] làm thái tể Phụng quốc công, cùng các thần thuộc trên dưới đều được phong để mưu giữ đất đai bờ cõi.   Mạc Phúc Nguyên bỏ chính điện ở thành Thăng Long, dời ra ở ngoại thành, trong cõi rối loạn.   Tháng 3, lấy Phạm Đốc làm Kinh ngô vệ chưởng vệ sự, phong Quảng quận công (Đốc người xã Thổ Sơn, huyện Vĩnh Phúc[Chú giải] ).   Canh Tuất, [Thuận Bình] năm thứ 2 [1550] , (Mạc Cảnh Lịch năm thứ 3; Minh Gia Tĩnh năm thứ 29). Họ Mạc mở khoa thi Hội. Cho bọn Trần Văn Bảo, Trần Văn, Nguyễn Minh Dương đỗ tiến sĩ cập đệ; bọn Lê Khâm 4 người đỗ tiến sĩ xuất thân, bọn Nguyễn Thừa Hưu 18 người đỗ đồng tiến sĩ xuất thân.   Bấy giờ Mạc Phúc Nguyên nghe lời dèm pha của cha con Phạm Quỳnh, Phạm Dao[Chú giải] , cho nên tướng Nam đạo, Thái tể Phụng quốc công Lê Bá Ly và con là Phổ quận công Lê Khắc Thận; văn thần là Lại bộ thượng thư ngự sử đài đô ngự sử, Đông các đại học sĩ nhập thị kinh diên Thư quận công Nguyễn Thiến[Chú giải] và con là Nguyễn Quyện, Nguyễn Phủ, mỗi người đem hơn trăm quân bản bộ đi đêm trốn vào cửa ải Thanh Hoa xin hàng. Vua cho hàng. Bọn họ đến cửa khuyết lạy chào. Vua cả mừng, ban thưởng và uý lạo cho.   Từ đó, hào kiệt các nơi kéo đến hưởng ứng như mây trời quần tụ, ai cũng vui lòng.   Tân Hợi, [Thuận Bình] năm thứ 3 [1551] , (Mạc Cảnh Lịch năm thứ 4; Minh Gia Tĩnh năm thứ 30). Họ Mạc sai bọn Kinh Điển đốc quân đi đánh Mạc Chính Trung và Phạm Tử Nghi ở Yên Quảng. Đuổi đánh và bắt được Tử Nghi đưa về Kinh sư chém lấy đầu gửi sang nước Minh. Người Minh không nhận, trả lại. Chính Trung chạy vào đất Minh rồi chết ở đấy. ( Bản kỷ viết: Trước kia, Phạm Tử Nghi vẫn   định lập Hoằng Vương Chính Trung làm người nối ngôi họ Mạc, nhưng các thân vương trong họ và đại thần của họ Mạc lại mưu lập Phúc Nguyên. Chính Trung không được lập, mới cùng với Tử Nghi nổi loạn, và cướp bên nước Minh, người Minh bị nhiều tai hoạ. Đến đấy, nhà Minh trách họ Mạc là phiên thần vô lễ, dung túng bọn cướp nước sang cướp bóc đại quốc, sẽ phải đem quân sang, họ Mạc rất sợ, liền ngầm sai kẻ tiểu tốt đi bắt được Tử Nghi, chém đầu sai người đưa sang nhà Minh. Nhưng hễ đi tới đâu là hay sinh ôn dịch ở đó, làm chết hại nhiều người và súc vật, nên người Minh phải trả lại).   Thái sư Lượng quốc công sai hàng tướng của họ Mạc là Lê Bá Ly cùng với bọn Vũ Văn Mật[Chú giải] tiến quân sát đến Kinh sư. Mạc Phúc Hải chạy về Kim Thành[Chú giải] , để Mạc Kính Điển làm đô tổng soái ở lại cầm quân chống giữ.   Nhâm Tý, [Thuận Bình] năm thứ 4 [1552] , (Mạc Cảnh Lịch năm thứ 5; Minh Gia Tĩnh năm thứ 31). Thái sư Trịnh Kiểm đem quân đi đánh dẹp miền tây nam vua uý lạo, ban thưởng, vẫn cho giữ chức tước như cũ.   Quý Sửu, [Thuận Bình] năm thứ 5 [1553] , (Mạc Cảnh Lịch năm thứ 6; Minh Gia Tĩnh năm thứ 32). Vua dời hành tại đến Yên Trường.   Họ Mạc mở khoa thi Hội, cho bọn Nguyễn Lượng Thái, Hoàng Tuân, Trần Vĩnh Tuy đỗ tiến sĩ cập đệ; bọn Nguyễn Nghĩa Lập 5 người đỗ tiến sĩ xuất thân, bọn Nguyễn Công Tộc 12 người đỗ đồng tiến sĩ xuất thân.   Giáp Dần, [Thuận Bình] năm thứ 6 [1554] , (Họ Mạc đổi niên hiệu Cảnh Lịch thành Quang Bảo năm thứ 1; Minh Gia Tĩnh năm thứ 33). Thái sư Lượng quốc công Trịnh Kiểm dời hành dinh đến Biện Thượng[Chú giải] . Thế quân thêm mạnh, hiền sĩ bốn phương nhiều người quy phụ.   Mở chế khoa[Chú giải] , chọn kẻ sĩ. Cho bọn Đinh Bạt Tuy 5 người đỗ đệ nhất giáp chế khoa xuất thân[Chú giải] ; bọn Chu Quang Trứ[Chú giải] 8 người đỗ đệ nhị giáp đồng chế khoa xuất thân.",
+    "Tháng 10, ngày mồng 1, lấy Kim ngô vệ chưởng vệ sự Quảng quận công Phạm Đốc làm thái bảo.   Ất Mão, [Thuận Bình] năm thứ 7 [1555] , (Mạc Quang Bảo năm thứ 2; Minh Gia Tĩnh năm thứ 34). Tháng 8, họ Mạc sai Khiêm Vương Mạc Kính Điển đem quân vào cướp Thanh Hoá; lấy Thọ quận công (không rõ tên) tiết chế quân Nam đạo, đem hơn 100 chiếc thuyền làm tiên phong, tiến đến cửa biển Thần Phù đóng dinh.   Hôm sau, Kính Điển đem quân đến hội ở sông Đại Lại[Chú giải] , sai Thọ quận công đốc suất quân bản bộ đi trước, đóng dinh ở núi Kim Sơn[Chú giải] .   Thái sư Lượng quốc công Trịnh Kiểm đại hội các tướng bàn rằng: Giặc cậy đông khinh ta, ta dùng kế mai phục đợi chúng, thế nào cũng bắt được. Bèn sai người dặn trước dân chúng hai bờ sông không được kinh động, ai nấy cứ vững yên như cũ. Lại sai trung quan là Thái uý Hùng quốc công Đình Công đốc suất bọn hàng tướng Lê Bá Ly, Nguyễn Khải Khang, Nguyễn Thiến, Lê Khắc Thận cùng binh tướng bản bộ mai phục sẵn ở phía nam sông, trên từ núi Yên Định, dưới đến núi Quân Yên[Chú giải] . Thái sư Trịnh Kiểm đích thân đốc suất đại quân mai phục ở phía bắc sông, trên từ núi Bạch Thạch[Chú giải] , dưới đến núi Kim Sơn, lại chọn 50 con voi phục ở chân núi Kim Sơn[Chú giải] . Lại sai Quảng quận công Phạm Đốc đem thuỷ quân và chỉ huy bọn hàng tướng Nguyễn Quyện đem hơn 10 chiếc thuyền chiến chiếm cứ mạn thượng lưu từ sông Hữu Chấp đến sông Kim Bôi[Chú giải] , đi đi lại lại làm thế ỷ dốc.   Hôm sau, giờ Tỵ, thuyền giặc qua Kim Sơn, đến chợ Ông Cung[Chú giải] . Trong chiến thuyền, nghe tiếng đàn sáo ca hát, như vào chỗ không người. Gần trưa, nghe một tiếng súng nổ ở núi Quân Sơn, dọc hai bờ sông liên tiếp có bảy tiếng súng đáp lại. Thái sư Trịnh Kiểm tung quân đánh lớn, voi ở hạ lưu đã qua sông. Binh thuyền của bọn Phạm Đốc, Nguyễn Quyện đã thuận dòng mà xuống. Binh tượng hai bên bờ hăng hái tranh nhau tiến lên trước. Quân giặc quay ngược giáo, vứt bỏ áo giáp, chiến thuyền, nhảy xuống sông trốn chạy. Thọ quận công tự liệu không thể thoát được, nhảy xuống sông trốn, bị Triều quận công Vũ Sư Thước bắt sống. Quân Mạc bị bắt rất nhiều. Trói Thọ quận công trên lưng voi đem nộp ở cửa dinh cùng với mấy chục viên tướng giặc lớn nhỏ đã bắt được. Quân giặc chết nhiều, xác nghẹn cả sông, nước sông đỏ lòm. Thu được khí giới nhiều không kể xiết. Mấy vạn quân giặc chết gần hết. Kính Điển sợ vỡ mật, thu nhặt tàn quân quay về Kinh sư. Thái sư dâng biểu báo tin thắng trận, vua sai chém hết vài chục tên tướng giặc như bọn Thọ quận công ở núi Đồng Lộc.   Bính Thìn, [Thuận Bình] năm thứ 8 [1556] , (Mạc Quang Bảo năm thứ 3; Minh Gia Tĩnh năm thứ 35). Mùa xuân, tháng giêng, ngày 24. Vua băng, không có con nối. Thái sư Lượng quốc công Trịnh Kiểm bàn với các đại thần rằng: Nước không thể một ngày không có vua. Liền sai người đi tìm con cháu họ Lê lập lên, tìm được cháu bốn đời của Lam quốc công Lê Trừ là Lê Duy Bang ở hương Bố Vệ[Chú giải] , huyện Đông Sơn, đón về lập làm vua. Đại xá, lấy năm sau làm năm Thiên Hựu thứ 1. Dâng tôn hiệu cho Đại Hành Hoàng Đế và Vũ Hoàng Đế, miếu hiệu là Trung Tông.   Lấy Thái bảo Quảng quận công Phạm Đốc làm Binh bộ thượng thư chưởng bộ sự.   Họ Mạc mở khoa thi Hội. Cho bọn Phạm Trấn, Đỗ Uông và Nguyễn Nghiêu Tá đỗ tiến sĩ cập đệ;"
+  ]
+}

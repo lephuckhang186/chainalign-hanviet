@@ -1,0 +1,4052 @@
+{
+  "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+  "N_source_sentences": 188,
+  "M_target_sentences": 216,
+  "total_src_chars": 4618,
+  "total_tgt_chars": 23245,
+  "corpus_char_ratio_r": 0.1987,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以明年爲陽德元年",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000001",
+      "prov_raw_locator": "seg:1([30b*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大赦〇",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000002",
+      "prov_raw_locator": "seg:2([30b*1*9])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "尊王正妃鄭氏玉瓏爲國太母",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000003",
+      "prov_raw_locator": "seg:3([30b*1*12])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "嘉宗羙皇帝諱維襘神宗次子也初神宗崩帝甫二歲王命正妃鄭氏玉瓏養于宫中玄宗崩無嗣遂登大寶在位四年崩壽十五歲塟福安陵",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000004",
+      "prov_raw_locator": "seg:4([30b*3*1])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝體貌英偉天性寬和有君之德惜夫享國於久未見其有爲也壬子陽德元年清康熙十一年春正月仍給開國功臣黎來祭田孫姪世守祀事〇",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000005",
+      "prov_raw_locator": "seg:5([30b*4*24])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三月以楊㵆爲御史𱼫都御史阮宗澧爲吏部左侍郎阮荗材爲副都御史棃得全爲僉都御史〇",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000006",
+      "prov_raw_locator": "seg:6([30b*7*11])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏四月王以廣南阮福頻久違朝命負固不服告祭于天地神祗聲罪致討〇",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000007",
+      "prov_raw_locator": "seg:7([30b*9*16]+[31a*1*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "命副都将太傅莅郡公鄭棟爲統領預徃乂安屯鎮協與統率少尉當郡公陶光饒䂓料布置控制邊方〇",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000008",
+      "prov_raw_locator": "seg:8([31a*2*11])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以范質爲大理寺卿〇",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000009",
+      "prov_raw_locator": "seg:9([31a*4*16])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "五月鎮守乂安處兼鎮布政州統率官左匡軍營副将少尉當郡公陶光饒卒",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000010",
+      "prov_raw_locator": "seg:10([31a*5*7])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "光饒奉侍王潜邸日久累期討賊安内靖外多有勳勞在鎮凣十八年令行禁止盗賊屏息邊陲晏然年七十一卒于鎮",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000011",
+      "prov_raw_locator": "seg:11([31a*7*1])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "贈太宰賜諡純謹褒",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000012",
+      "prov_raw_locator": "seg:12([31a*9*11])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "封爲福神立祠享祀",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000013",
+      "prov_raw_locator": "seg:13([31b*1*1])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "光饒青威泉甘人〇",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000014",
+      "prov_raw_locator": "seg:14([31b*1*9])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "六月王親扶皇上御駕親征",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000015",
+      "prov_raw_locator": "seg:15([31b*1*18])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "委節制太尉宜國公鄭根總提大兵直進廣南順化地方",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000016",
+      "prov_raw_locator": "seg:16([31b*2*7])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時御駕南征寬郡公武公俊在京遁歸宣光攻刼州民",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000017",
+      "prov_raw_locator": "seg:17([31b*3*11])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "留守京城少傅殿郡公鄭楃差兵追殺之盡獲其黨而還〇",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000018",
+      "prov_raw_locator": "seg:18([31b*4*14])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "副将少尉羙郡公鄭桓卒",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000019",
+      "prov_raw_locator": "seg:19([31b*6*1])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "贈太保〇",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000020",
+      "prov_raw_locator": "seg:20([31b*6*11])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "工部尙書少保錦郡公致仕阮厚眷卒年九十五",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000021",
+      "prov_raw_locator": "seg:21([31b*6*15])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "加贈户部尙書賜諡文斗",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000022",
+      "prov_raw_locator": "seg:22([31b*7*16])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "厚眷至灵樂山人〇",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000023",
+      "prov_raw_locator": "seg:23([31b*8*8])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋閏八月大軍進到布政州差諸将分道進討",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000024",
+      "prov_raw_locator": "seg:24([31b*8*17])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "節制太尉宣國公鄭根親率大兵渡河放曉諭于順化廣南二處民人曰伐罪救民乃王者興師之義",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000025",
+      "prov_raw_locator": "seg:25([31b*9*13]+[32a*1*1])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "爾之二處人民本是皇朝聖祖神宗之土地人民非阮氏開拓之所有",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000026",
+      "prov_raw_locator": "seg:26([32a*2*16])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仰荷先聖王念及莩葭之親奏知先皇帝准許端國公鎮守二處供納貢税以資國用指誓天地期以始終盡節爲臣",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000027",
+      "prov_raw_locator": "seg:27([32a*4*7])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "于時光聖王志厲恢復皇家勦除僞莫端國公居在外鎮曾無汗馬守功及天下大定始赴京拜賀",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000028",
+      "prov_raw_locator": "seg:28([32a*6*16])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先聖王量廣含弘不叙勳勞止以親義仍具本加以職爵寵禄優厚位冠廷臣",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000029",
+      "prov_raw_locator": "seg:29([32a*8*18]+[32b*1*1])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "不意違皆約盟隂圖反側於庚子年誘使姦臣作亂私自迯回有乖臣節正當裁之以法",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000030",
+      "prov_raw_locator": "seg:30([32b*1*12])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先聖王憐愛曲容宥其過失",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000031",
+      "prov_raw_locator": "seg:31([32b*3*10])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "况差官賫捧勑書曉誘事理而焚毀使舘圖奪勑書隂辱使命",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000032",
+      "prov_raw_locator": "seg:32([32b*4*3])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其不軌之心以萌於此",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000033",
+      "prov_raw_locator": "seg:33([32b*5*9])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "自後循習畧不必言",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000034",
+      "prov_raw_locator": "seg:34([32b*5*18])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "上年差官賫諭曉以君臣大義示以禍福两端欲彼革心歸命以免",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000035",
+      "prov_raw_locator": "seg:35([32b*6*8])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "爾民兵戈之苦共享太平之福",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000036",
+      "prov_raw_locator": "seg:36([32b*7*16])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "詎料彼孽不能覺悟更驕慢辭説拒遏欽命行人",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000037",
+      "prov_raw_locator": "seg:37([32b*8*10])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其叛逆不敬之罪孰甚於此",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000038",
+      "prov_raw_locator": "seg:38([32b*9*11]+[33a*1*1])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夫土乃王土民乃王民彼之竊據此土者不知是何名號而深溝髙壘以逆命厚賦重斂以虐民脇爾以執㦸執戈何有乎班聯職秩致爾失學書學禮何有乎科目功名迹其所爲旣負固作逆又拒我朝廷再茶毒我方民彼之罪惡如此容可置而不問乎民之倒懸如此容何恬而不救乎事非得已兵征言興",
+      "char_len": 119,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000039",
+      "prov_raw_locator": "seg:39([33a*1*4])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "兹我恭奉大元帥統國政尙師太父德功仁威明聖西王翊扶皇上飭駕親征專委我以總提大兵號令諸将分道進討期以萬全取勝盡殄逆徒而後以",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000040",
+      "prov_raw_locator": "seg:40([33a*7*14]+[33b*1*1])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "爾二處人等倘能倍暗向明歸人避虐或倒前戈以投降或詣軍門而出首名目則赦過賞功小民則輕徭薄賦倘或别處人民畏罪而逃有爲賊所誘竄居于此如見大兵進至先來歸命亦得赦過録用若執迷不悟則火炎崑崗玉石俱焚",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000041",
+      "prov_raw_locator": "seg:41([33b*2*1])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "到此時節爾等将安迯乎",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000042",
+      "prov_raw_locator": "seg:42([33b*7*3])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "特諭〇",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000043",
+      "prov_raw_locator": "seg:43([33b*7*13])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十一月統率黎時憲督本道官兵直進賊外壘差所属僉掌侯梁登光禎祥侯武俊材承夜奪戰賊徒于多吝處燒毀賊寨斬得賊馘收得賊旗幟噐械調詣軍門獻納〇",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000044",
+      "prov_raw_locator": "seg:44([33b*7*16]+[34a*1*1])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以梁登光爲參督武俊材爲提督賞其能先登破賊也〇",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000045",
+      "prov_raw_locator": "seg:45([34a*2*10])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "副将都督同知衛郡公鄭梐卒",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000046",
+      "prov_raw_locator": "seg:46([34a*3*14])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "贈少保〇",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000047",
+      "prov_raw_locator": "seg:47([34a*4*8])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十二月王以順化地濕又値降冬寒凍士卒難久留遂奏知于帝還師",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000048",
+      "prov_raw_locator": "seg:48([34a*4*12])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "凣俘獲賊人男女老少皆給錢米𤼵回〇",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000049",
+      "prov_raw_locator": "seg:49([34a*6*3])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "命副将少尉豪郡公黎時憲鎮守乂安處兼鎮布政州陪從兵部左侍郎桂海侯黎仕澈爲督視陪從兵部右侍郎海山男阮名實爲副督視控御邊陲保安方民〇",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000050",
+      "prov_raw_locator": "seg:50([34a*7*1]+[34b*1*1])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "追贈南征陣亡将士職爵田禄有差",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000051",
+      "prov_raw_locator": "seg:51([34b*1*10])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "癸丑二年清康熙十二年春正月車駕至京師",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000052",
+      "prov_raw_locator": "seg:52([34b*3*1])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "命阮廷正裴廷員黎公朝等徃闕上候命〇",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000053",
+      "prov_raw_locator": "seg:53([34b*4*1])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三月遣正使阮荗材胡士揚副使陶公正武公道武惟諧等二部如清歲貢附告哀事〇",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000054",
+      "prov_raw_locator": "seg:54([34b*4*18])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賜參督膠璿侯陶登用郡公爵〇",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000055",
+      "prov_raw_locator": "seg:55([34b*6*16])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以潘兼全爲史部左侍郎阮國櫆爲户部左侍郎范質爲副都御史申全爲史部右侍郎黎榮爲户部右侍郎阮廷正爲禮部右侍郎武良爲刑部右侍郎裴廷員爲工部右侍郎〇",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000056",
+      "prov_raw_locator": "seg:56([34b*7*11]+[35a*1*1])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以同存澤爲兵部左侍郎",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000057",
+      "prov_raw_locator": "seg:57([35a*2*8])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先是存澤任御史𱼫勘訟逾期罷職至是復用之〇",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000058",
+      "prov_raw_locator": "seg:58([35a*2*18])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋七月起復參從史部尙書兼東閣大學士國老參預朝政太保燕郡公致仕范公著入朝掌六部事參賛機務〇",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000059",
+      "prov_raw_locator": "seg:59([35a*4*2])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "令文官入王府内閣議事奉侍内閣自是始〇",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000060",
+      "prov_raw_locator": "seg:60([35a*6*10])"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "九月陶光輝有罪伏誅",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000061",
+      "prov_raw_locator": "seg:61([35a*7*10])"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "光輝乃光饒之子籍父功隂蒙加職爵權禄配以郡主而乃驕弄自恣多行悖逆不道又隂營居禁地",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000062",
+      "prov_raw_locator": "seg:62([35a*8*1]+[35b*1*1])"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "有訴告事𤼵付廷臣議盡得情状論梟首以正條律",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000063",
+      "prov_raw_locator": "seg:63([35b*1*4])"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王念彼父多有功勞於國降賜絞死併誅其黨兼禄侯鄭楏〇",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000064",
+      "prov_raw_locator": "seg:64([35b*2*6])"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "鄕試各處士人",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000065",
+      "prov_raw_locator": "seg:65([35b*3*12])"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是時清華處參政武求誨多受銀錢寄托士人爲肆塲奉天府尹吳策論應務試塲潜将文書入塲私使家〇大寫試卷混送入考取中䂓取錢財",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000066",
+      "prov_raw_locator": "seg:66([35b*3*18])"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "事覺並加徒刑",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000067",
+      "prov_raw_locator": "seg:67([35b*7*2])"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "山西處參政黎志道私考士人失實又於塲中以無中卷標名中榜及多寄托士人爲肆塲論罷職",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000068",
+      "prov_raw_locator": "seg:68([35b*7*8])"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其各府縣校僃類士人得實者奬賞失實者貶罰各有差〇",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000069",
+      "prov_raw_locator": "seg:69([35b*9*10]+[36a*1*1])"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十一月會試天下貢士",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000070",
+      "prov_raw_locator": "seg:70([36a*1*15])"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "取合格阮公望等五名",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000071",
+      "prov_raw_locator": "seg:71([36a*2*7])"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及殿試賜裴光運等並同進士出身〇",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000072",
+      "prov_raw_locator": "seg:72([36a*2*16])"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十二月考天下士望",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000073",
+      "prov_raw_locator": "seg:73([36a*3*13])"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "取阮洐等三十名除内外任名職〇",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000074",
+      "prov_raw_locator": "seg:74([36a*4*3])"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "罷參從宰相刑部尙書芳桂侯黎斅東閣校書梅林子張論道等職爵",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000075",
+      "prov_raw_locator": "seg:75([36a*4*17])"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "貶吏部左侍郎瑞郡公潘兼全爲太常寺卿侯爵兵部左侍郎桂海侯黎仕澈爲諒山處憲察使職伯爵以其便許勑旨并憑批各衙門吏應務間有多少故也〇",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000076",
+      "prov_raw_locator": "seg:76([36a*6*8])"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以阮國櫆爲吏部左侍郎阮曰庶爲吏科都給事中〇",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000077",
+      "prov_raw_locator": "seg:77([36a*9*16]+[36b*1*1])"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "參從宰相兵部尙書川郡公陳登選卒",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000078",
+      "prov_raw_locator": "seg:78([36b*2*1])"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "登選爲人沉毅端正學識該搏南征之舉參賛軍務籌畫有功",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000079",
+      "prov_raw_locator": "seg:79([36b*2*16])"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至是卒贈户部尙書少保賜謚雅量",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000080",
+      "prov_raw_locator": "seg:80([36b*4*4])"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "登選安勇黄梅人",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000081",
+      "prov_raw_locator": "seg:81([36b*4*18])"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陪從兵部尙書少保頴郡公致仕阮悌卒",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000082",
+      "prov_raw_locator": "seg:82([36b*5*8])"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "贈户部尙書少傅",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000083",
+      "prov_raw_locator": "seg:83([36b*6*3])"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賜謚惠󰔄",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000084",
+      "prov_raw_locator": "seg:84([36b*6*10])"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "悌玉山禾塲人甲寅三年十月以後改德元元年清康熙十三年春二月令旨訓戒各職司",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000085",
+      "prov_raw_locator": "seg:85([36b*6*14])"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大畧以爲宰相之職在乎進賢退不肖當量才授官度德定立使卿大夫各當其任不得以私心自用",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000086",
+      "prov_raw_locator": "seg:86([36b*8*4]+[37a*1*1])"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吏部之職在乎權衡人物當察言行觀噐識可爲京官者除京官堪爲守令者銓守令不可徇私取舍",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000087",
+      "prov_raw_locator": "seg:87([37a*1*7])"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "刑部襨視之官如見重囚付下襨議合公同審讞務以得情爲本不得󰏲滯逾期",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000088",
+      "prov_raw_locator": "seg:88([37a*3*10])"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "御史耳目之任所以振紀綱而警風采",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000089",
+      "prov_raw_locator": "seg:89([37a*5*5])"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "凣宰執有過将臣有失百司違法時政有闕並許糾劾陳言",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000090",
+      "prov_raw_locator": "seg:90([37a*6*2])"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "提刑監察御史職專諍論審讞案問糾劾察録照刷等事",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000091",
+      "prov_raw_locator": "seg:91([37a*7*7])"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "監察御史彈劾之責如見時政有闕百官有過當陳言糾劾",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000092",
+      "prov_raw_locator": "seg:92([37a*8*11])"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吏科繳駁之任如見吏部銓序非才則論駁封還",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000093",
+      "prov_raw_locator": "seg:93([37a*9*16]+[37b*1*1])"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "刑部亦繳駁之任如見刑部審讞不公亦論駁封還",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000094",
+      "prov_raw_locator": "seg:94([37b*1*17])"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "提領職掌整理畿内橋梁道路開渠决水救火防姦",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000095",
+      "prov_raw_locator": "seg:95([37b*3*1])"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "府尹彈壓之官如見權貴勢家不等員人驕從游俠弗遵法制許得彈糾懲治",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000096",
+      "prov_raw_locator": "seg:96([37b*4*3])"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "鎮守留守職專擒制盗刼防禦姦非當保安方民不得擅置非例職名肆爲民擾",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000097",
+      "prov_raw_locator": "seg:97([37b*5*15])"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "憲司職掌如見本處災異水旱一體陳言",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000098",
+      "prov_raw_locator": "seg:98([37b*7*10])"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "承司府縣肆行違法鎮守留守不禁姦非並許彈劾糾奏又巡行属内兼訪疾苦查勘權勢脅捉諸訟",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000099",
+      "prov_raw_locator": "seg:99([37b*8*8]+[38a*1*1])"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "承司膺方面之重寄如見所属官司政治均平應保舉有不如法者糾舉",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000100",
+      "prov_raw_locator": "seg:100([38a*1*11])"
+    },
+    {
+      "sent_idx": 100,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "郡守民之師帥如見属内縣官有政績稱職者保舉不稱職者糾舉",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000101",
+      "prov_raw_locator": "seg:101([38a*3*3])"
+    },
+    {
+      "sent_idx": 101,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "縣令親民之官當存心撫字勸課農桑興便除害留意敎化使仁讓風行告訐俗易其義婦孝子亦當輔達旌表以厚風俗",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000102",
+      "prov_raw_locator": "seg:102([38a*4*11])"
+    },
+    {
+      "sent_idx": 102,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "凣内外各衙門官如見本吏某人奉公守法廉勤練達年月積累無有過犯者保舉之某人恣行貪冗志在䂓財怠慢廢事有過犯者即糾𮞏斥去〇",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000103",
+      "prov_raw_locator": "seg:103([38a*7*4]+[38b*1*1])"
+    },
+    {
+      "sent_idx": 103,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三月以王嫡孫副将鄭栐爲左都督〇",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000104",
+      "prov_raw_locator": "seg:104([38b*1*7])"
+    },
+    {
+      "sent_idx": 104,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏五月初九日陪從吏部左侍郎蓮池子阮國櫆卒",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000105",
+      "prov_raw_locator": "seg:105([38b*2*4])"
+    },
+    {
+      "sent_idx": 105,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "國櫆爲人慷慨敢言",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000106",
+      "prov_raw_locator": "seg:106([38b*3*6])"
+    },
+    {
+      "sent_idx": 106,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "訃聞上深爲哀悼贈兵部尙書池郡公賜謚剛忠",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000107",
+      "prov_raw_locator": "seg:107([38b*3*14])"
+    },
+    {
+      "sent_idx": 107,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "國櫆青池月盎人〇",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000108",
+      "prov_raw_locator": "seg:108([38b*4*15])"
+    },
+    {
+      "sent_idx": 108,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以黎斅爲兵部左侍郎潘兼全爲刑部左侍郎黎仕澈爲工部左侍郎",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000109",
+      "prov_raw_locator": "seg:109([38b*5*2])"
+    },
+    {
+      "sent_idx": 109,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先是斅等綠事既罷貶",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000110",
+      "prov_raw_locator": "seg:110([38b*6*11])"
+    },
+    {
+      "sent_idx": 110,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至是復用之〇",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000111",
+      "prov_raw_locator": "seg:111([38b*7*2])"
+    },
+    {
+      "sent_idx": 111,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "六月六日太白畫見與日爭光〇",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000112",
+      "prov_raw_locator": "seg:112([38b*7*8])"
+    },
+    {
+      "sent_idx": 112,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賜碩忠侯黎時海郡公爵〇",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000113",
+      "prov_raw_locator": "seg:113([38b*8*3])"
+    },
+    {
+      "sent_idx": 113,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋七月十八日帝以王世子節制太尉宜國公鄭根功望隆重晉封爲元帥典國政定南王",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000114",
+      "prov_raw_locator": "seg:114([38b*8*14]+[39a*1*1])"
+    },
+    {
+      "sent_idx": 114,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其𱏺文曰皇天生賢聖之才所以壽至治人君優尊貴之禮所以表殊勳亶協榖辰載敭華𱏺",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000115",
+      "prov_raw_locator": "seg:115([39a*1*13])"
+    },
+    {
+      "sent_idx": 115,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "特進開府欽差節制各處水部諸營兼總政柄太尉宜國公鄭根英䧺盖世氣象過人",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000116",
+      "prov_raw_locator": "seg:116([39a*3*13])"
+    },
+    {
+      "sent_idx": 116,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "昔先君恢復舊疆多頼前王經綸屯亨之力暨朕躬光膺景命全資師父造就𲬥養之功保國永奠鴻圖傳家深貽燕翼睠",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000117",
+      "prov_raw_locator": "seg:117([39a*5*9])"
+    },
+    {
+      "sent_idx": 117,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "惟王嗣克暢皇猷任征伐則南鋤阮孽北掃莫徒功特髙宇宙總政柄則内安中國外服遠裔德彌暎乾坤",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000118",
+      "prov_raw_locator": "seg:118([39a*8*2]+[39b*1*1])"
+    },
+    {
+      "sent_idx": 118,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "望久孚四海之心位當冠百僚之首",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000119",
+      "prov_raw_locator": "seg:119([39b*1*7])"
+    },
+    {
+      "sent_idx": 119,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "特遣特進金紫榮祿大夫參從吏部尙書兼東閣大學士國老參預朝政掌六部事太保燕郡公范公著捧賫金𱏺玉章普封元帥典國政定南王榮如圭瓚用啓宇田尙其受命承休乘彛慎位政詳典章法度悋守成䂓德得位禄壽名誕膺申眷賛皇家緒綿於有永衍王室業保於無疆",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000120",
+      "prov_raw_locator": "seg:120([39b*2*3])"
+    },
+    {
+      "sent_idx": 120,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王其欽哉〇",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000121",
+      "prov_raw_locator": "seg:121([39b*8*5])"
+    },
+    {
+      "sent_idx": 121,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "旨准目今王府領布命令曰令諭臣民進啓者曰謹啓聞",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000122",
+      "prov_raw_locator": "seg:122([39b*8*10])"
+    },
+    {
+      "sent_idx": 122,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "副王府布令曰令旨進啓者曰謹啓〇",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000123",
+      "prov_raw_locator": "seg:123([39b*9*14]+[40a*1*1])"
+    },
+    {
+      "sent_idx": 123,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "八月王諭定南王曰王者創業垂統必貽厥嘉猷世嫡繼體守成當遵其善法",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000124",
+      "prov_raw_locator": "seg:124([40a*1*11])"
+    },
+    {
+      "sent_idx": 124,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "兹我承家丕緒攬國大權修王業紹先王積累之基興起治功討安天下賛聖皇承列聖繼傳之統謐寧海宇磐奠國家泰山安保鴻圖豊𲃵謀深燕翼",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000125",
+      "prov_raw_locator": "seg:125([40a*3*5])"
+    },
+    {
+      "sent_idx": 125,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "於庚子年已奉加開府位委總政",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000126",
+      "prov_raw_locator": "seg:126([40a*6*9])"
+    },
+    {
+      "sent_idx": 126,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "機乃能志愛君親明習機務典司庶政令簡肅中外悅徒經營四方威震耀藩侯賓服",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000127",
+      "prov_raw_locator": "seg:127([40a*7*4])"
+    },
+    {
+      "sent_idx": 127,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "功寔多社稷寄堪任生民",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000128",
+      "prov_raw_locator": "seg:128([40a*9*1])"
+    },
+    {
+      "sent_idx": 128,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "我仍奏知皇上欽遵勑旨",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000129",
+      "prov_raw_locator": "seg:129([40a*9*11]+[40b*1*1])"
+    },
+    {
+      "sent_idx": 129,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "晉封王爵授以統裁國家庶務内統百官外均四海",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000130",
+      "prov_raw_locator": "seg:130([40b*1*3])"
+    },
+    {
+      "sent_idx": 130,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "位至隆至重謀是訓是行",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000131",
+      "prov_raw_locator": "seg:131([40b*2*5])"
+    },
+    {
+      "sent_idx": 131,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "今其知業保以成幾圖不忽防非室𲃾正心脩身一言一行祖宗之懿德",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000132",
+      "prov_raw_locator": "seg:132([40b*2*15])"
+    },
+    {
+      "sent_idx": 132,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是遵一政一令祖宗之成䂓是述",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000133",
+      "prov_raw_locator": "seg:133([40b*4*7])"
+    },
+    {
+      "sent_idx": 133,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "日與親勳大臣文武百官協同心德共求治理區處世務以興太平",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000134",
+      "prov_raw_locator": "seg:134([40b*5*2])"
+    },
+    {
+      "sent_idx": 134,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "官人則量才能課功狀使官皆稱其職求賢則察言行試政事使賢咸登于朝任",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000135",
+      "prov_raw_locator": "seg:135([40b*6*10])"
+    },
+    {
+      "sent_idx": 135,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "将則御以恩威使将咸樂爲用愛民則省其征役使民皆遂有生",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000136",
+      "prov_raw_locator": "seg:136([40b*8*5])"
+    },
+    {
+      "sent_idx": 136,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "爵賞刑罰之權公操信必禮樂教化之本加務詳明",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000137",
+      "prov_raw_locator": "seg:137([40b*9*12]+[41a*1*1])"
+    },
+    {
+      "sent_idx": 137,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "如是則政事得以脩紀綱得以振文德洽而武功成中國安而外夷服",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000138",
+      "prov_raw_locator": "seg:138([41a*1*14])"
+    },
+    {
+      "sent_idx": 138,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "䂓模混一宗社久長以衍意萬年惟王之業尙其敬之以副我委任傳授之意",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000139",
+      "prov_raw_locator": "seg:139([41a*3*5])"
+    },
+    {
+      "sent_idx": 139,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "兹論",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000140",
+      "prov_raw_locator": "seg:140([41a*4*17])"
+    },
+    {
+      "sent_idx": 140,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝尊封親生母黎氏玉環爲昭儀〇",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000141",
+      "prov_raw_locator": "seg:141([41a*5*2])"
+    },
+    {
+      "sent_idx": 141,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月改元德元",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000142",
+      "prov_raw_locator": "seg:142([41a*5*16])"
+    },
+    {
+      "sent_idx": 142,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大赦〇",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000143",
+      "prov_raw_locator": "seg:143([41a*6*5])"
+    },
+    {
+      "sent_idx": 143,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "旨准推恩武班陞次",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000144",
+      "prov_raw_locator": "seg:144([41a*6*8])"
+    },
+    {
+      "sent_idx": 144,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太傅溪郡公鄭杖秉郡公鄭󱴛莅郡公鄭棟等並爲太宰少尉廉郡公鄭榩豪郡公黎時憲等並爲太傅少尉安郡公鄭橏兼郡公鄭樹少傅奠郡公鄭楃等並爲太保恩郡公鄭棉爲少尉左都督副将良郡公鄭栐爲少傅濯郡公鄭槏禄郡公丁文左等並爲少保詠郡公譚景堅纘郡公鄭𣛧燕郡公鄭柳等並爲右都督副将派澤侯鄭榆爲都督同知郡公爵副将謙郡公鄭椽爲都督僉事",
+      "char_len": 150,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000145",
+      "prov_raw_locator": "seg:145([41a*6*16]+[41b*1*1])"
+    },
+    {
+      "sent_idx": 145,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其餘各陞職爵有差〇",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000146",
+      "prov_raw_locator": "seg:146([41b*6*4])"
+    },
+    {
+      "sent_idx": 146,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "廢潘兼全爲庶人送歸清華鎮居住以其累行事犯故也",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000147",
+      "prov_raw_locator": "seg:147([41b*6*13])"
+    },
+    {
+      "sent_idx": 147,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又以黎斅黎仕澈等黨與兼全貶",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000148",
+      "prov_raw_locator": "seg:148([41b*7*17])"
+    },
+    {
+      "sent_idx": 148,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "斅爲興化處參政仕澈爲太原處憲察使〇",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000149",
+      "prov_raw_locator": "seg:149([41b*8*12])"
+    },
+    {
+      "sent_idx": 149,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十二月吏部右侍郎申全等除内外任各職一千二百三十九員名〇",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000150",
+      "prov_raw_locator": "seg:150([41b*9*11]+[42a*1*1])"
+    },
+    {
+      "sent_idx": 150,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "貶乂安處參政梁實爲東閣校書以其抑取士人銀錢故也",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000151",
+      "prov_raw_locator": "seg:151([42a*2*2])"
+    },
+    {
+      "sent_idx": 151,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乙卯德元二年清康熙十四年春三月使臣阮荗材胡士揚等回國〇",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000152",
+      "prov_raw_locator": "seg:152([42a*4*1])"
+    },
+    {
+      "sent_idx": 152,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏四月三日帝崩",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000153",
+      "prov_raw_locator": "seg:153([42a*5*9])"
+    },
+    {
+      "sent_idx": 153,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "群臣上尊號曰寬明敏達英果徽柔克仁篤義羙皇帝廟號嘉宗〇",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000154",
+      "prov_raw_locator": "seg:154([42a*5*16])"
+    },
+    {
+      "sent_idx": 154,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "論奉使功以阮荗材爲刑部尙書子爵胡士揚爲工部尙書郡公爵陶公正爲刑部右侍郎武公道爲工部右侍郎並男爵武惟諧爲東閣大學士子爵〇",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000155",
+      "prov_raw_locator": "seg:155([42a*7*6]+[42b*1*1])"
+    },
+    {
+      "sent_idx": 155,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "六月奉嘉宗羙皇帝梓宫回塟于福安陵立天寧殿奉事從生母昭儀故鄕也",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000156",
+      "prov_raw_locator": "seg:156([42b*1*11])"
+    },
+    {
+      "sent_idx": 156,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是時王與正妃親行拜哭禮極其哀慟",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000157",
+      "prov_raw_locator": "seg:157([42b*3*5])"
+    },
+    {
+      "sent_idx": 157,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "定南王亦親送至江津行禮曲盡哀敬",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000158",
+      "prov_raw_locator": "seg:158([42b*4*2])"
+    },
+    {
+      "sent_idx": 158,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "文武臣僚見者流涕〇",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000159",
+      "prov_raw_locator": "seg:159([42b*4*17])"
+    },
+    {
+      "sent_idx": 159,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十二日皇弟維祫即皇帝位",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000160",
+      "prov_raw_locator": "seg:160([42b*5*8])"
+    },
+    {
+      "sent_idx": 160,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "初神宗臨崩嘱與王曰宮人鄭氏玉𲃵懷妊方四月間未卜男女尙頼王其保護之",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000161",
+      "prov_raw_locator": "seg:161([42b*6*1])"
+    },
+    {
+      "sent_idx": 161,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及生而體貌奇偉年九歲王育之于府中",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000162",
+      "prov_raw_locator": "seg:162([42b*7*15])"
+    },
+    {
+      "sent_idx": 162,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至是王親扶登殿即皇帝位改元以明年正月爲永治元年",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000163",
+      "prov_raw_locator": "seg:163([42b*8*13])"
+    },
+    {
+      "sent_idx": 163,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大",
+      "char_len": 1,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000164",
+      "prov_raw_locator": "seg:164([42b*9*18])"
+    },
+    {
+      "sent_idx": 164,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "赦〇",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000165",
+      "prov_raw_locator": "seg:165([43a*1*1])"
+    },
+    {
+      "sent_idx": 165,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "定六部職掌事例",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000166",
+      "prov_raw_locator": "seg:166([43a*1*3])"
+    },
+    {
+      "sent_idx": 166,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吏部掌官爵封賜銓選考課黜陟之政填充補給之事",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000167",
+      "prov_raw_locator": "seg:167([43a*1*10])"
+    },
+    {
+      "sent_idx": 167,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "户部掌土地人民倉庫錢糧調𤼵之政禄食貢賦盐鐵之事",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000168",
+      "prov_raw_locator": "seg:168([43a*2*13])"
+    },
+    {
+      "sent_idx": 168,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "禮部掌禮儀祠祭𲟏宴學校科舉之政衣冠印符章表貢使朝覲之節兼總司天醫卜及僧道教坊同文雅樂之属",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000169",
+      "prov_raw_locator": "seg:169([43a*3*18])"
+    },
+    {
+      "sent_idx": 169,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "兵部掌兵戒禁衛車馬儀仗噐械之政邊夷鎮戎驛庯險要緊急之事",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000170",
+      "prov_raw_locator": "seg:170([43a*6*8])"
+    },
+    {
+      "sent_idx": 170,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "刑部掌律令刑法按襨獄訟之政治五刑之罪",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000171",
+      "prov_raw_locator": "seg:171([43a*7*17])"
+    },
+    {
+      "sent_idx": 171,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "工部掌城池橋梁道路土木工匠之政繕修營造之事山林園苑川澤之禁〇",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000172",
+      "prov_raw_locator": "seg:172([43a*8*17]+[43b*1*1])"
+    },
+    {
+      "sent_idx": 172,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋七月以武惟志爲户部尙書阮荗材爲兵部尙書申全為御史𱼫都御史鄧公瓆爲吏部左侍郎黎榮爲户部左侍郎阮公璧爲禮部左侍郎同存澤爲工部左侍郎阮名實爲吏部右侍郎武惟諧爲兵部右侍郎裴廷員爲刑部右侍郎〇",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000173",
+      "prov_raw_locator": "seg:173([43b*1*11])"
+    },
+    {
+      "sent_idx": 173,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "九月鎮守乂安處兼鎮布政州統率官左中軍營副将太尉豪郡公黎時憲卒",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000174",
+      "prov_raw_locator": "seg:174([43b*6*13])"
+    },
+    {
+      "sent_idx": 174,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時憲爲人智畧勇敢有機變才治軍號令嚴肃每出征伐數立奇功年六十有六卒",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000175",
+      "prov_raw_locator": "seg:175([43b*8*7]+[44a*1*1])"
+    },
+    {
+      "sent_idx": 175,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "于鎮贈太宰賜謚嚴智褒封爲福神立祠祭祀",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000176",
+      "prov_raw_locator": "seg:176([44a*1*3])"
+    },
+    {
+      "sent_idx": 176,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時憲雷陽福豪人〇",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000177",
+      "prov_raw_locator": "seg:177([44a*2*3])"
+    },
+    {
+      "sent_idx": 177,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "命右都督燕郡公鄭柳鎮守乂安處兼鎮布政州〇",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000178",
+      "prov_raw_locator": "seg:178([44a*2*12])"
+    },
+    {
+      "sent_idx": 178,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "命阮公璧陶公正入侍經筵〇",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000179",
+      "prov_raw_locator": "seg:179([44a*3*10])"
+    },
+    {
+      "sent_idx": 179,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "貶僉都御史杜善政爲户科都給事中以其勘訟失當故也〇",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000180",
+      "prov_raw_locator": "seg:180([44a*4*4])"
+    },
+    {
+      "sent_idx": 180,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月吏部尙書兼東閣大學士國老參預朝政掌六部事太保燕郡公范公著卒",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000181",
+      "prov_raw_locator": "seg:181([44a*5*10])"
+    },
+    {
+      "sent_idx": 181,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "公著爲人深沉簡重行有操術輔王於潜邸日籌畫居多當國日久法度屢有建明年七十有六卒",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000182",
+      "prov_raw_locator": "seg:182([44a*7*6])"
+    },
+    {
+      "sent_idx": 182,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "贈太宰賜謚忠勤",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000183",
+      "prov_raw_locator": "seg:183([44a*9*8])"
+    },
+    {
+      "sent_idx": 183,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "公著唐豪遼川人",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000184",
+      "prov_raw_locator": "seg:184([44a*9*15])"
+    },
+    {
+      "sent_idx": 184,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十一月鄕試各處士人〇",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000185",
+      "prov_raw_locator": "seg:185([44b*1*2])"
+    },
+    {
+      "sent_idx": 185,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十二月旱〇",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000186",
+      "prov_raw_locator": "seg:186([44b*1*12])"
+    },
+    {
+      "sent_idx": 186,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以范質爲刑部左侍郎武惟諧爲御史𱼫副都御史阮曰庶爲僉都御史韶仕琳爲吏科都給事中",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000187",
+      "prov_raw_locator": "seg:187([44b*1*17])"
+    },
+    {
+      "sent_idx": 187,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記本紀續編卷之十九終",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_lzh_original_000188",
+      "prov_raw_locator": "seg:188([44b*9*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "lấy năm sau làm Dương Đức năm thứ 1.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại xá.",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tôn chính phi của Vương là Trịnh Thị Ngọc Lung làm Quốc thái mẫu.",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Gia Tông Mỹ Hoàng Đế Tên húy là Duy Cối, con thứ của Thần Tông.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi xưa, Thần Tông băng, vua mới 2 tuổi, Vương sai chính phi Trịnh Thị Ngọc Lung nuôi ở trong cung.",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Huyền Tông băng, không có con nối, bèn lên ngôi báu.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở ngôi 4 năm thì băng, thọ 15 tuổi, chôn ở lăng Phúc An.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua tướng mạo anh vĩ, tính thời khoan hoà, có đức độ của người làm vua, tiếc rằng ở ngôi không lâu, chưa thấy sự nghiệp gì.",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhâm Tý, [Cảnh Trị] năm thứ 1, (Thanh Khang Hy năm thứ 11).",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, vẫn cấp ruộng tế cho công thần khai quốc Lê Lai, để lại cho con cháu giữ, đời đời thờ cúng.",
+      "char_len": 114,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 3, lấy Dương Hạo làm Ngự sử đài đô ngự sử, Nguyễn Tông Lễ làm mệnh triều đình đã lâu, hiểm trở không chịu thuần phục, bèn tế cáo trời đất, thần kỳ, kể tội tiến đánh.",
+      "char_len": 171,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 4, Vương thấy Nguyễn Phúc Tần ở Quảng Nam trái mệnh triều đình đã lâu, cậy hiểm trở không chịu thần phục, bèn tế cáo trời đất, thần kỳ, kể tội tiến đánh.",
+      "char_len": 167,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sai Phó đô tướng Thái phó Lý quận công Trịnh Đống làm thống lĩnh, đi trước đến đóng ở Nghệ An, hiệp đồng với thống suất thiếu uý Đương quận công Đào Quang Nhiêu trù tính bố trí để khống chế nơi biên giới!.",
+      "char_len": 205,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Phạm Chất làm Đại lý tự khanh.",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 5, trấn thủ xứ Nghệ An, kiêm trấn châu Bố Chính, Thống suất quan Tả khuông quân dinh phó tướng Thiếu uý Đương quận công Đào Quang Nhiêu chết.",
+      "char_len": 147,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quang Nhiêu theo hầu Vương lâu ngày, từ khi còn ở tiềm để, nhiều lần đánh giặc, yên trong dẹp ngoài, có nhiều công lao.",
+      "char_len": 119,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở trấn được 18 năm, mệnh lệnh được thi hành, lệnh cấm được thực hiện, trộm cướp im hơi, cõi biên thuỳ yên lặng, thọ 71 tuổi, chết ở trấn, tặng thái tể, ban thuỵ hiệu là Thuần Cẩn Bao phong làm phúc thần, lập đền thờ.",
+      "char_len": 216,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Quang Nhiêu người xã Tuyền Cam, huyện Thanh Oai).",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 6, Vương thân phò hoàng thượng ngự giá đi đánh, uỷ cho Tiết chế thái uý Nghi quốc công Trịnh Căn nắm cả đại binh tiến thẳng đến đất Quảng Nam, Thuận Hoá.",
+      "char_len": 159,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi ấy, ngự giá đi đánh phương nam, Khoan quận công Vũ Công Tuấn ở Kinh sư trốn về Tuyên Quang đánh cướp dân châu đó.",
+      "char_len": 117,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lưu thủ kinh thành là Thiếu phó Điện quận công Trịnh Ốc sai quân đuổi theo giết chết, bắt hết bè lũ rồi về.",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phó tướng Thiếu uý Mỹ quận công Trịnh Hoàn chết, tặng thái bảo.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Công bộ thượng thư Thiếu bảo Cẩm quận công trí sĩ Nguyễn Hậu Quyến chết, thọ 95 tuổi, gia tặng Hộ bộ thượng thư, ban thuỵ hiệu là Văn Đẩu.",
+      "char_len": 138,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Hậu Quyến người xã Lạc Sơn, huyện Chí Linh).",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 8 nhuận, đại quân tiến đến châu Bố Chính.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sai các tướng chia đường tiến đánh.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiết chế Thái uý Nghi quốc công Trịnh Căn thân đem đại binh qua sông, ban hiểu dụ cho nhân dân hai xứ Thuận Hoá và Quảng Nam rằng: \"Đánh kẻ có tội để cứu dân là nghĩa dấy binh của bậc vương giả.",
+      "char_len": 194,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhân dân hai xứ các ngươi vốn là nhân dân ở đất Thánh tổ Thần tông hoàng triều, không phải do họ Nguyễn khai thác mà có.",
+      "char_len": 120,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhờ được Tiên thánh vương ta nghĩ tới tình thân họ ngoại, tâu với Tiên hoàng đế chuẩn cho Đoan quốc công trấn thủ hai xứ này, cung nộp cống thuế để chi dùng vào việc nước.",
+      "char_len": 171,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đoan quốc công đã thề với trời đất, hứa trước sau trọn tiết làm tôi.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lúc ấy Tiên thánh vương đang dốc chí khôi phục hoàng gia, tiễu trừ giặc Mạc, Đoan quốc công ở tại trấn ngoài, không có một chút công lao khó nhọc gì.",
+      "char_len": 149,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến khi thiên hạ đã dẹp yên, mới về Kinh lạy mừng.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiên thánh vương lượng cả bao dung, không kể đến có công hay không, chỉ vì tình nghĩa thân thích, vẫn tâu cho thăng chức tước, hưởng bổng lộc ưu hậu, địa vị đứng đầu các đình thần.",
+      "char_len": 180,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Không ngờ trái với lời thề ước, ngầm mưu phản trắc, và năm Canh Tý, dụ dỗ bọn gian thần làm loạn rồi tự tiện trốn về [Thuận Hoá].",
+      "char_len": 129,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đã lỗi đạo làm tôi, đáng trị theo phép nước.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng Tiên thánh vương vẫn thương xót bao dung, khoan tha tội lỗi ấy.",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế mà khi triều đình sai quan đem sắc thư dụ bảo sự tình, lại đốt phá sứ quán, mưu cướp sắc thư, làm nhục sứ thần.",
+      "char_len": 115,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tâm địa chống đối đã manh nha từ ấy.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đó về sau, quen thói càn bậy, không cần phải kể ra nữa.",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm trước sai quan mang dụ vào bảo nghĩa lớn vua tôi, vạch cho đôi đường hoạ phúc, muốn cho nó đổi lòng quy thuận, để nhân dân các người tránh khỏi nạn can qua, cùng hưởng phúc thái bình.",
+      "char_len": 187,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nào ngờ giống ác kia không biết tỉnh ngộ, lại nói năng hỗn xược, ngăn giữ người hành nhân vâng mệnh không cho đi.",
+      "char_len": 113,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cái tội bạo nghịch bất kính thực không gì to bằng.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ôi, đất là đất của vua, dân là dân của vua, kẻ kia liều chiếm cứ chỗ đất này, không biết danh hiệu gì, mà đào hào sâu luỹ cao để chống mệnh, vét sưu cao thuế nặng để hại dân?",
+      "char_len": 174,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bắt các ngươi phải cầm giáo, cầm gươm, có gì là ban liên chức trật, để các người bỏ học thư lễ, còn gì là khoa mục công danh?",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xét những việc làm, vừa cậy hiểm làm phản, vừa chống cự triều đình, lại tàn hại phương dân.",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tội ác kia như thế, có thể bỏ mà không hỏi đến ư?",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dân bị điêu đứng như thế có thể điềm nhiên không cứu vớt ư?",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Việc bởi không thề dừng, quân đáng đem đến đánh.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay ta kính vâng lệnh của Đại nguyên soái chưởng quốc chính Thượng sư thái phụ đức công nhân uy ninh thánh Tây Vương, dực phù hoàng thượng ngự giá thân chinh, chuyên uỷ cho ta nắm cả đại binh, chỉ huy các tướng chia đường tiến đánh, hẹn phải thắng lợi trọn vẹn, giết hết bọn phản nghịch mới thôi.",
+      "char_len": 296,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn dân hai xứ các ngươi, nếu biết chỗ tối quay về nơi sáng, theo điều nhân tránh kẻ bạo tàn, hoặc quay ngược giáo mà đầu hàng, hoặc tới cửa quân mà thú tội, thì kẻ danh mục sẽ được tha tội thưởng công, bọn tiểu dân sẽ được bớt nhẹ phú dịch.",
+      "char_len": 241,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Còn như dân chúng xứ khác sợ tội trốn đi, bị giặc dụ dỗ, nương náu ở đây, nếu thấy đại binh tiến đến mà tới quy thuận trước cũng được tha tội bổ dùng.",
+      "char_len": 150,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu mê muội không tỉnh ngộ, thì khi lửa thiêu núi Côn Cương, ngọc hay đá đều cháy cả.",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến lúc ấy, bọn các ngươi sẽ chạy đi đàng nào?",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vậy có lời dụ\".",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 11, Thống suất Lê Thì Hiến đốc quan quân bản đạo tiến thẳng đến luỹ ngoài của giặc, sai thuộc hạ Thiêm Chưởng hầu Lương Đăng Quang, Trinh Tường hầu Vũ Tuấn Tài nhân đêm đánh chiếm lũ giặc ở xứ Đa Lận, đốt phá trại giặc, chém được đầu giặc, thu được cờ xí khí giới của giặc đem đến cửa quân dâng nộp.",
+      "char_len": 315,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Lương Đăng Quang làm tham đốc, Vũ Tuấn làm đề đốc để thưởng công xông lên trước phá giặc.",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phó tướng đô đốc đồng tri Vệ quận công Trịnh Bệ chết, tặng thiếu bảo.",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 12, Vương thấy đất Thuận Quảng ẩm thấp, lại gặp giữa đường đông giá rét, quân lính khó lòng ở lại lâu ngày được, bèn tâu cho vua biết rồi đem quân về.",
+      "char_len": 156,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người của giặc bắt được, từ trai gái già trẻ đều cấp cho tiền gạo tha về.",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sai phó tướng thái uý Hào quận công Lê Thì Hiến trấn giữ xứ Nghệ An, kiêm trấn châu Bố Chính, Bồi tụng Binh bộ tả thị lang Quế Hải hầu Lê Sĩ Triệt làm đốc thị, Bồi tung Binh bộ hữu thị lang Hải Sơn nam Nguyễn Danh Thực làm phó đô đốc thị, khống chế biên thuỳ, giữ yên dân một phương.",
+      "char_len": 283,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Truy tặng chức tước và điền lộc cho các tướng sĩ Nam chính chết trận theo thứ bậc khác nhau.",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Sửu, [Dương Đức] năm thứ 2, (Thanh Khang Hy năm thứ 12).",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, xa giá về đến Kinh sư.",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sai bọn Nguyễn Đình Chính, Bùi Đình Viên, Lê Công Triều lên cửa quan đợi mệnh.",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 3, sai chánh sứ Nguyễn Mậu Tài và Hồ Sĩ Dương, phó sứ là bọn Đào Công Chính, Vũ Công Đạo, Vũ Duy Hài chia thành hai sứ bộ sang tuế cống nhà Thanh, nhân thể báo tang.",
+      "char_len": 171,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho Tham đốc Giao Toàn hầu Đào Đăng Dung tước quận công.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Phan Kiêm Toàn làm Lại bộ tả thị lang.",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nguyễn Quốc Khôi làm Hộ bộ hữu thị lang, Phạm Chất làm phó đô ngự sử, Thân Toàn làm Lại bộ hữu thị lang, Vũ Lương làm Hình bộ hữu thị lang.",
+      "char_len": 139,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bùi Đình Viên làm Công bộ hữu thị lang, Nguyễn Đình Chính làm Lễ bộ hữu thị lang, Vũ Lương làm Hình bộ hữu thị lang, Bùi Dình Viên làm Công bộ hữu thị lang.",
+      "char_len": 156,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Đồng Tồn Trạch làm Binh bộ hữu thị lang.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước đó, Tồn Trạch giữ Ngự sử đài, xét kiện để chậm quá hạn, bị bãi chức, đến đây lại dùng.",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 7, khởi phục Tham tụng Lại bộ thượng thư kiêm Đông các đại học sĩ quốc lão tham dự triều chính Thái bảo Yên quận công trí sĩ Phạm Công Trứ vào triều giữ việc sáu bộ, tham tán cơ vụ.",
+      "char_len": 196,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hạ lệnh cho các quan văn vào Nội các của Vương phủ để nghị bàn việc nước.",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Việc chầu hầu ở Nội các bắt đầu từ đấy.",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 9, Đào Quang Huy có tội bị giết.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quang Huy là con Quang Nhiêu, nhờ công ấm của cha, được phong chức tước quyền lộc, lấy quận chúa.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng Huy kiêu lộng rông càn, làm nhiều việc bội nghịch vô đạo, lại ngầm làm nhà ở chỗ đất cấm.",
+      "char_len": 95,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có người tố cáo, việc bị phát giác, giao cho đình thần xét hỏi, biết được hết tình trạng, khép vào tội bêu đầu để giữ đúng pháp luật.",
+      "char_len": 133,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vương nghĩ đến cha hắn có nhiều công lao với nước, giảm tội cho thắt cổ chết và giết bọn đồng đảng là Kiêm Lộc hầu Trịnh Khuê.",
+      "char_len": 126,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thi Hương nhân các xứ.",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ tham chính xứ Thanh Hoa Vũ Cầu Hối nhận nhiều tiền bạc, gửi gắm học trò làm kỳ đệ tứ.",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phủ doãn Phùng Thiên Ngô Sách dụ làm việc trong trường thi đã mang giấu sách vở vào trường.",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngầm sai gia nhân làm thay quyển thi đưa lẫn vào chấm lấy đỗ, xoay lấy tiền của.",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Việc phát giác, cả hai đều bị tội đồ.",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tham chính xứ Sơn Tây Lê Chí Đạo lén chấm bài sai cho học trò, lại ở trong trường đem hai quyển không đỗ ghi là đỗ và gửi gắm nhiều sĩ nhân làm kỳ đệ sứ, bị xử bãi chức.",
+      "char_len": 169,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Học quan phủ huyện nào khai các sĩ nhân đúng thì được khen thưởng, khai không đúng thì phải giáng phạt, tuỳ theo mức độ khác nhau.",
+      "char_len": 130,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 11, thi Hội các cống sĩ trong nước.",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy đỗ bọn Nguyễn Công Vọng 5 người.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến khi thi Điện, cho bọn Bùi Quang Vận đều đỗ đồng tiến sĩ xuất thân.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 12, thi Sĩ vọng trong nước.",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy bọn Nguyễn Hành 30 người bổ nhiệm các chức trong ngoài.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bãi chức tước của bọn tham tụng tể tướng Hình bộ thượng thư Phương Quế hầu Lê Hiệu và Đông các hiệu thư Mai Lâm tử Trương Luận Đạo.",
+      "char_len": 131,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáng Lại bộ hữu thị lang Thuỵ quận công Phan Kiêm Toàn làm Thái thường tự khanh, tước hầu, Binh bộ hữu thị lang Quế Hải hầu Lê Sĩ Triệt làm Hiến sát sứ xứ Lạng Sơn, tước bá, vì bọn họ tự tiện cho sắc chỉ và cấp bằng phê cho lại điển các nha môn làm việc có chỗ thêm bớt.",
+      "char_len": 271,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Nguyễn Quốc Khôi làm Lại bổ tả thị lang, Nguyễn Viết Thứ làm Lại khoa đô cấp sự trung.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tham tụng tể tướng Binh bộ thượng thư Xuyên quận công Trần Đăng Tuyển chết.",
+      "char_len": 75,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đăng Tuyển là người trầm nghị đứng đắn, học thức sâu rộng, trong cuộc Nam chinh bàn giúp việc quân, có công trù hoạch.",
+      "char_len": 118,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đây chết, tặng Hộ bộ thượng thư, thiếu bảo, ban thuỵ hiệu là Nhã Lượng (Đăng Tuyển người xã Hoàng Mai, huyện Yên Dũng).",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bồi tụng Binh bộ thượng thư Thiếu bảo Dĩnh quận công trí sĩ Nguyễn Đễ chết, tặng Hộ bộ thượng thư, thiếu phó, ban thuỵ hiệu là Huệ Ngu (Đễ người Hoà Trường huyện Ngọc Sơn).",
+      "char_len": 172,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáp Dần, [Dương Đức] năm thứ 3, (Từ tháng 10 trở đi đổi là Đức Nguyên năm thứ 1; Thanh Khang Hy năm thứ 13).",
+      "char_len": 109,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 2, có lệnh chỉ răn dạy các chức ty, đại lược nói: Chức vụ của tể tướng là ở chỗ tiến cử người hiền, gạt bỏ kẻ xấu, phải tuỳ tài mà trao quan chức, xét đức mà định tước vị, để các khanh đại phu từng người đều được xưng chức, không được lấy lòng riêng tư mà tự chuyên.",
+      "char_len": 282,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 100,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chức vụ của Lại bộ là ở chỗ cân nhắc nhân vật, phải xét lời nói và việc làm, phải xem tài năng và kiến thức, người nào đáng làm quan Kinh thì cho làm quan Kinh, làm được thú lệnh thì bổ làm thú lệnh, không được theo ý riêng mà lấy người nọ bỏ người kia.",
+      "char_len": 253,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 101,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quan xét lại án của Hình bộ, nếu thấy án nặng thì giao xuống bàn lại, phải công đồng thẩm xét, cốt rõ được thực tình là gốc, không được để chậm trễ quá hạn.",
+      "char_len": 156,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 102,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngự sử là chức tai mắt của triều đình cốt để chấn chỉnh kỷ cương và giữ nghiêm phong thái.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 103,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hễ chức tể tướng có lỗi, tướng thần có sai, các quan trái phép, thời chính thiếu sót, đều cho phép hặc tôi tâu bày.",
+      "char_len": 115,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 104,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đề hình giám sát ngự sử thì chuyên giữ các việc can bàn, thẩm xét, xử đoán, củ hặc, xét ghi, soi soát.",
+      "char_len": 102,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 105,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giám sát ngự sử thì giữ việc đàn hặc.",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 106,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu thấy thời chính có thiếu sót, các quan có lỗi lầm thì phải trình bày hặc tội.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 107,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại khoa thì có trách nhiệm biện bác lại.",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 108,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu thấy Hình bộ thẩm xét không công bằng cũng bác đi và gửi trả về.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 109,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chức đề lĩnh giữ việc sửa chữa cầu cống đường sá, khai ngòi tháo nước, cứu hoả phòng gian ở trong Kinh kỳ.",
+      "char_len": 106,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 110,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phủ doãn là quan đàn hặc, trấn áp, nếu thấy các nhà thế gia quyền quý, các viên nhân bất đẳng, kiêu túng du đãng, không theo pháp chế, thì cho được chủ hặc trừng trị.",
+      "char_len": 166,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 111,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chức trấn thủ, lưu thủ thì chuyên nã bắt, đàn áp bọn trộm cướp, phòng ngừa kẻ gian phi, phải giữ yên dân trong hạt, không được tự tiện đặt ra chức danh phi pháp để nhiễu hạt dân.",
+      "char_len": 178,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 112,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chức chưởng của Hiến ty là nếu thấy trong xứ có tai biến khác thường lũ lụt hạn hán thì phải tâu bày hết thảy; thừa ty phủ, huyện ngang ngược phi pháp, trấn thủ, lưu thủ không cấm gian phi, đều cho phép tâu bày, đàn hặc; lại phải tuần hành trong hạt, dò hỏi nỗi đau khổ [của dân], tra xét các vụ kiện nhà quyền thế ức hiếp, bắt người.",
+      "char_len": 334,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 113,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thừa ty thì đảm nhiệm kỳ thác quan trọng ở địa phương, như thấy quan ty sở thuộc, người nào chính tri công bằng, thì nên bảo cử lên, người nào làm không đúng phép thì xét tâu lên.",
+      "char_len": 179,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 114,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quận thú là thầy, là tướng của dân, như thấy huyện quan trong sở thuộc, người nào có thành tích cai trị xứng với chức vụ thì bảo cử lên, người nào không xứng chức thì xét hặc lên.",
+      "char_len": 179,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 115,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Huyện lệnh là quan thân cận với dân, phải để lòng chăm sóc dân, khuyên bảo dân làm ruộng trồng dâu, làm điều lợi, trừ việc hại, lưu ý dạy bảo dân để thành tục nhân ái nhường nhịn, bỏ thói gian phi kiện cáo.",
+      "char_len": 206,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 116,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Những người vợ tiết nghĩa, con hiếu thảo cũng nên chuyển đạt lên để nêu khen cho phong tục thuần hậu.",
+      "char_len": 101,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 117,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các quan nha môn trong ngoài hễ thấy lại điển ở bản nha, người nào công tâm giữ phép, liêm khiết, siêng năng, thạo việc, làm việc lâu năm không có tội lỗi gì thì bảo cử lên, kẻ nào bậy bạ tham nhũng, chỉ lo xoay tiền, lười biếng bỏ việc, có tội lỗi thì lập tức hặc tội đuổi đi.",
+      "char_len": 277,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 118,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 3, lấy cháu đích của Vương là phó tướng Trịnh Vĩnh làm tả đô đốc.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 119,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 5, ngày mồng 9, Bồi tụng Lại bộ hữu thị lang Liên Trì tử Nguyễn Quốc Khôi chết.",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 120,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quốc Khôi là người khảng khái dám nói.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 121,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tin cáo phó đến, Vương thượng thương tiếc lắm, tặng Binh bộ thượng thư Trì quận công, ban thuỵ hiệu là Cương Trung.",
+      "char_len": 115,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 122,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Quốc Khôi người xã Nguyệt Áng, huyện Thanh Trì).",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 123,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Lê Hiệu làm Binh bộ hữu thị lang.",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 124,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phan Kiêm Toàn làm Hình bộ hữu thị lang.",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 125,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lê Sĩ Triệt làm Công bộ hữu thị lang.",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 126,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước đó, bọn Hiệu vì can việc phải giáng bãi.",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 127,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đây được dùng.",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 128,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 6, ngày mồng 6, sao Thái Bạch mọc ban ngày, chọi ánh sáng.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 129,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 6, ngày mồng 6, sao Thái Bạch mọc ban ngày, chói ánh sáng với mặt trời.",
+      "char_len": 77,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 130,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho Thạc Trung hầu Lê Thì Hải tước quận công.",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 131,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 7, ngày 18, vua cho là Vương thế tử thiết chế Thái uý Nghi quốc công Trịnh Căn công lao nhiều, uy vọng lớn, tấn phong làm Nguyên soái điển quốc chính Định Nam Vương.",
+      "char_len": 180,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 132,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lời kim sách viết: \"Trời sinh tài thánh hiền, để vững nền thịnh trị, vua đãi lễ tôn quý, để rạng ngời công to.",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 133,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đã chọn ngày tháng tốt lành, ban xuống sách vàng rực rỡ.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 134,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đặc tiến khai phủ khâm sai tiết chế các xứ thuỷ bộ chư dinh kiêm tổng chính binh Thái uý Nghi quốc công Trịnh Căn anh hùng nhất nước, khí độ hơn người.",
+      "char_len": 151,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 135,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiên quân xưa khôi phục cõi bờ, nhờ nhiều ở sức tiền vương xoay chuyển vận truân chuyên thành hanh thái; đến trẫm nay nối chịu mệnh lớn, đều dựa ở công sư phụ gây dựng nuôi dưỡng tử thuở ấu thơ.",
+      "char_len": 194,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 136,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giữ nước nhà được bền vững cơ đồ, truyền con cháu có mưu xa yên ổn.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 137,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chăm lo vương tự, giúp đỡ hoàng gia.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 138,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đi đánh dẹp thì phía Nam diệt trừ giống Nguyễn, phía Bắc quét tan lũ Mạc, công ngất cao vũ trụ; nắm chính quyền thì trong nước đều được lặng yên, người xa đều phải thuần phục, đức rực sáng đất trời.",
+      "char_len": 198,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 139,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Uy vọng thực thoả lòng bốn biển, vị thứ phải đứng đầu trăm quan.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 140,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vậy đặc sai đặc tiến kiêm tử Vinh lộc đại phu tham tụng Lại bộ thượng thư kiêm Đông các đại học sĩ quốc lão tham dự triều chính chưởng Lục bộ sự Thái bảo Yên quận công Phạm Công Trứ mang sách vàng ấn ngọc tấn phong làm Nguyên soái điển quốc chính Định Nam Vương, vinh ban ngọc báu, mở rộng ấp phong.",
+      "char_len": 299,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 141,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mong rằng nhận mệnh mới, hưởng phúc lành, giữ đạo thường, kính chức vị.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 142,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Làm chính sự theo điển chương pháp đô, kính giữ phép xưa, có đức lớn được vị lộc thọ danh, còn nhiều sủng mệnh.",
+      "char_len": 111,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 143,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giúp nhà vua lâu dài mãi mãi, giữ nghiệp chúa bền vững vô cùng.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 144,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vương hãy kính theo\".",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 145,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có chỉ quy định: Từ nay về sau, Vương phủ ban ra mệnh lệnh gì thì gọi là \"lệnh dụ\"; thần dân dâng khải thì nói là \"cẩn khải văn\"; phủ phó vương ban ra lệnh gì thì gọi là \"lệnh chỉ\", ai dâng khải lên thì nói là \"cẩn khải\".",
+      "char_len": 221,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 146,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 8, Vương dụ Định Nam Vương rằng: \"Bậc vương giả sáng nghiệp, truyền dòng, tất mưu hay để lại; phận đích trưởng nối chí, giữ nếp, phải theo phép tốt lành.",
+      "char_len": 159,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 147,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay ta thừa kế nghiệp cũ của nhà, nắm giữ quyền lớn của nước, sửa nghiệp vương nối cơ đồ tích luỹ của tiên vương; dóng dả công lớn trị bình, kế hay dẹp yên thiên hạ, giúp nhà vua giữ đại thống nối truyền của liệt thánh.",
+      "char_len": 219,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 148,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bờ cõi yên lặng, nhà nước vững bền.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 149,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giữ nghiệp lớn vững như Thái Sơn, giúp con nối có mưu xa rộng.",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 150,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vào năm Canh Tý, người đã được gia phong, mở phủ ly, uỷ cho thâu tóm chính quyền.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 151,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xét ra, biết trung ái với quần thần, biết học tập mọi công việc.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 152,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Coi giữ các việc thì lệnh nghiêm giảm, trong ngoài đều vui theo; đánh dẹp bốn phơng thì oai lẫy lừng, phiên hầu phải quy phục.",
+      "char_len": 126,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 153,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có nhiều công lao với xã tắc, đáng giữ trách nhiệm coi sinh dân.",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 154,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ta đã tâu lên hoàng thượng biết, vâng theo sắc chỉ.",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 155,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tấn phong tước vương, trao cho trông coi bốn biển.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 156,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chức vị rất cao, rất trọng, mưu lược phải theo, phải làm.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 157,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay hãy: Giữ nghiệp đã thành, lo việc chớ lãng; phòng điều sai, nén dục vọng, chính tâm sửa mình.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 158,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mỗi lời nói, mỗi việc làm, phải học đức tốt của tổ tông mỗi chính sách, mỗi mệnh lệnh, phải theo phép xưa của tông tổ.",
+      "char_len": 118,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 159,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hàng ngày cùng với thân huân đại thần, trăm quan văn võ đồng tâm hiệp sức để tìm đạo trị nước, khu xử việc đời, để tiến lên thái bình.",
+      "char_len": 134,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 160,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bổ quan thì tuỳ tài năng, xét công trạng để các quan đều xứng chức; tìm người thì xem ngôn hạnh, thử chính sự, để người hiền đều vào triều.",
+      "char_len": 139,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 161,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Coi tướng thì dùng cả ân uy, để các tướng đều vui lòng làm việc; thương dân thì nhẹ bớt phú dịch, để dân đều sống thảo vui.",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 162,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thưởng phạt quyền ở tay mình phải công bằng, tín thực; lễ nhạc là gốc của giáo hoá, phải đầy đủ, rõ ràng.",
+      "char_len": 105,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 163,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Như thế thì chính sự mới được sửa sang, kỷ cương mới được chấn chỉnh.",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 164,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Văn đức thấm khắp mà vũ công hoàn thành; trong nước bình yên mà rợ ngoài sợ phục.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 165,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cơ đồ thống nhất, tông xã lâu dài, để vương nghiệp truyền đến ức muôn năm.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 166,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mong ngươi hãy kính theo để đáp lại lòng uỷ nhiệm truyền thụ của ta.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 167,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay dụ\".",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 168,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua tôn phong mẹ sinh là Lê Thị Ngọc Hoàn làm Chiêu Nghi.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 169,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, đổi niên hiệu là Đức Nguyên.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 170,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại xá.",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 171,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có chỉ ban ơn, cho võ ban được thăng bậc.",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 172,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn Thái phó Khê quận công Trịnh Đống đều thăng làm thái tể; bọn Thiếu uý Liên quận công Trịnh Trượng, Bỉnh quận công Trịnh Khê, Lý quận công Trịnh Kiền, Hào quận công Lê Thì Hiến đều thăng làm thái phó; bọn Thái uý An quận công Trịnh Thiện, Kiêm quận công Trịnh Thụ, Thiếu phó Điện quận công Trịnh Ốc đều thăng làm thái bảo; Ân quận công Trịnh Miên làm thiếu uý, Tả đô đốc phó tướng Lương quận công Trịnh Vĩnh làm thiếu phó, bọn Trạc quận công Trịnh Kiêm, Lộc quận công Đinh Văn Tả đều làm thiếu bảo; bọn Vịnh quận công Đàm Cảnh Kiên, Toản quận công Trịnh Sâm, Yên quận công Trịnh Liễu đều làm hữu đô đốc; Phó tướng Phái Trạch hầu Trịnh Du làm đô đốc đồng tri, tước quân công; phó tướng Khiêm quận công Trịnh Duyên làm đô đốc thiêm sự.",
+      "char_len": 736,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 173,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Số còn lại đều được thăng chức tước theo thứ bậc khác nhau.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 174,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phế Phan Kiêm Toàn làm dân thường, đưa về ở tại trấn Thanh Hoa vì Toàn làm nhiều việc can phạm.",
+      "char_len": 95,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 175,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại thấy bọn Lê Hiệu, Lê Sĩ Triệt cùng đảng với Kiêm Toàn, giáng Hiệu làm tham chính xứ Hưng Hoá, Sĩ Triệt làm hiết sát sứ xứ Thái Nguyên.",
+      "char_len": 138,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 176,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 12, bọn Lại bộ hữu thị lang Thân toàn bổ nhiệm các chức trong ngoài đến 1.239 viên danh.",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 177,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Biếm Tham chính xứ Nghệ An Lương Thực làm Đông các hiệu thư, vì Thực lấy ức tiền bạc của sĩ nhân.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 178,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ất Mão, [Đức Nguyên] năm thứ 2, (Thanh Khang Hy năm thứ 14).",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 179,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 3, bọn sứ thần Nguyễn Mậu Tài, Hồ Sĩ Dương về nước.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 180,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 4, ngày mồng 3, vua băng.",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 181,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các quan dâng tôn hiệu là Khoan Minh Mẫn Đạt Anh Quả Huy Nhu Khắc Nhân Đốc Nghĩa Mỹ Hoàng Đế, miếu hiệu là Gia Tông.",
+      "char_len": 116,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 182,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xét công đi xứ.",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 183,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Nguyễn Mậu Tài làm Hình bộ thượng thư, tước sử, Hồ Sĩ Dương làm Công bộ thượng thư, tước quận công; Đào Công Chính làm Hình bộ hữu thị lang, Vũ Công Đạo làm Công bộ hữu thị lang, đều tước nam; Vũ Duy Hài làm Đông các đại học sĩ, tước tử.",
+      "char_len": 241,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 184,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 6, rước linh cữu gia Tông Mỹ Hoàng Đế về chôn ở lãng Phúc An, lập điện Thiên Ninh để thờ theo về quê của mẹ sinh là Chiêu Nghi.",
+      "char_len": 133,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 185,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi ấy, Vương và chính phi thân đến làm lễ viếng, khóc rất thương xót.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 186,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Định Nam Vương cũng thân đi đưa đến bến sông làm lễ rất thương kính.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 187,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các quan văn võ trông thấy đều chảy nước mắt.",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 188,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 12, Hoàng đệ là Duy Cáp lên ngôi hoàng đế.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 189,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước kia, khi Thần Tông sắp băng, dặn lại Vương rằng: Cung nhân Trịnh Thị Ngọc Trúc có thai mới được khoảng 4 tháng, chưa biết là con trai hay con gái, nhờ Vương trông nom giúp cho.",
+      "char_len": 182,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 190,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến khi vua sinh ra, hình dáng kỳ vĩ, khi lên 9 tuổi, Vương nuôi ở trong phủ.",
+      "char_len": 77,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 191,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đây, Vương đích thân dìu lên điện, lên ngôi hoàng đế.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 192,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đổi niên hiệu, lấy tháng giêng năm sau làm Vĩnh Trị năm thứ 1.",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 193,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại xá.",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 194,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quy định công việc sáu bộ: Bộ lại giữ các quan tước, phong tặng, tuyển bổ khảo xét, thăng giáng và các việc bổ sung, chu cấp.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 195,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bộ hộ giữ các việc đất đai, nhân dân, kho tàng, tiền tệ, lương thực, vận chuyển và các việc bổng lộc, thuế khoá, cống nộp, muối mắm, gang sắt.",
+      "char_len": 142,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 196,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bộ lễ giữ các việc lễ nghi, cúng tế, chúc tụng, yến ẩm, học đường, các nghi thức về áo mũ, ấn phù, chương biểu, cống sứ, triều cận, kiêm coi các việc về thiên văn, thuốc men, bói toán, và tăng đạo, giáo phường, đồng văn, nhã nhạc.",
+      "char_len": 230,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 197,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bộ hình giữ các việc binh nhung, cấm vệ, xe ngựa, nghi trượng, khí giới và các việc về biên cương, trấn thủ, nhà trạm, nơi hiểm yếu, việc khẩn cấp.",
+      "char_len": 147,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 198,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bộ hình giữ các việc luật lệnh, hình pháp, xét xử ngục tụng, xử tội về ngũ hình.",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 199,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bộ Công giữ các việc về thành trì, cầu cống, đường sá, việc thổ mộc, thuyền thợ và các công việc về xây dựng, sửa chữa, các điều cấm về núi rừng, vườn tược, sông chằm.",
+      "char_len": 167,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 200,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 7, lấy Vũ Duy Chí làm Hộ bộ thượng thư, Nguyễn Mậu Tài làm Binh bộ thượng thư, Thân Toàn làm Ngự sử đài đô ngự sử, Đặng Công Chất làm Lại bộ tả thị lang, Lê Vinh làm Hộ bộ hữu thị lang, Nguyễn Công Bích làm Lễ bộ tả thị lang, Đồng Tồn Trạch làm Công bộ tả thị lang, Nguyễn Danh Thực làm Lại bộ hữu thị lang, Vũ Duy Hài làm Binh bộ hữu thị lang, Bùi Đình Viên làm Hình bộ hữu thị lang.",
+      "char_len": 399,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 201,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 9, trấn thủ xứ Nghệ An kiêm trấn châu Bố Chính thống suất quan Tả trung quân dinh phó tướng Thái phó Hào quận công Lê Thì Hiến chết.",
+      "char_len": 138,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 202,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thì Bà này người làng Đông Khôi, huyện Gia Định (sau đổi là Gia Bình).",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 203,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bà không phải là con Trịnh Tráng cũng tên là Trịnh Thị Ngọc Trúc, hoàng hậu của Thần Tông.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 204,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hiến là người trí lược dũng cảm có tài cơ biến, coi quân thì hiệu lệnh nghiêm túc, mỗi khi đi đánh dẹp, thường lập công to, thọ 66 tuổi, chết tại trấn.",
+      "char_len": 151,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 205,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tặng thái tể, ban thuỵ hiệu là Nghiêm Trí, bao phong làm phúc thần, lập đền thờ (Thì Hiến người xã Phú Hào, huyện Lôi Dương).",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 206,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sai Hữu đô đốc Yên quận công Trịnh Liễu trấn thủ xứ Nghệ An kiêm trấn châu Bố Chính.",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 207,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sai Nguyễn Công Bích và Đào Công Chính vào hầu kinh diên.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 208,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáng Thiêm đô ngự sử Đỗ Thiện Chính làm Hộ Khoa đô cấp sự trung vì Chính xử kiện không đúng.",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 209,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, Lại bộ thượng thư kiêm Đông các đại học sĩ quốc lão tham dự triều chính Chưởng Lục bộ sự thái bảo Yên quận công Phạm Công Trứ chết.",
+      "char_len": 151,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 210,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Công Trứ là người sâu sắc, điềm tĩnh, giản dị, chắc chắn, làm việc có mưu thuật, giúp Vương từ tiềm để, mưu tính nhiều việc, giúp việc nước lâu ngày luật pháp, chế độ có nhiều đổi mới, thọ 76 tuổi: tặng Thái tể ban thuỵ hiệu là Trung Cần (Công Trứ người làng Liêu Xuyên, huyện Đường Hào).",
+      "char_len": 288,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 211,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 11, thi Hương sĩ nhân các xứ.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 212,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 12, hạn hán.",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 213,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Phạm Chất làm Hình bộ tả thị lang.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 214,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vũ Duy Hài làm Ngự sử đài đô ngự sử, Nguyễn Viết Thứ làm thiêm đô ngự sử.",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 215,
+      "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thiểu Sĩ Lâm làm Lại Khoa đô cấp sự trung.",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_86_gia_tong_my_hoang_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    }
+  ]
+}

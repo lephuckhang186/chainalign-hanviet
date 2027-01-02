@@ -1,0 +1,1512 @@
+{
+  "doc_id": "dvsktt_7_ky_si_vuong",
+  "N_source_sentences": 69,
+  "M_target_sentences": 81,
+  "total_src_chars": 1720,
+  "total_tgt_chars": 8859,
+  "corpus_char_ratio_r": 0.1942,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丙寅漢中平三年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000001",
+      "prov_raw_locator": "seg:1([7b*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "黎文休曰觀史至我越無主之時爲北人刺史之無清行者所困",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000002",
+      "prov_raw_locator": "seg:2([7b*2*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "北京地遠無所告訴不覺愧感父集翼見精誠如後唐明宗時焚香祝天願天爲我越早生聖人自帝其國以免北人之侵漁者也",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000003",
+      "prov_raw_locator": "seg:3([7b*3*7])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "右属于漢自癸卯至丙寅凣一百四十四年",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000004",
+      "prov_raw_locator": "seg:4([7b*6*1])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "士王紀",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000005",
+      "prov_raw_locator": "seg:5([7b*7*1])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "士王在位四十年壽九十年王寬厚謙虚人心愛戴保全越之地以當三國之強既明且智足称賢君",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000006",
+      "prov_raw_locator": "seg:6([7b*8*1])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "姓士諱燮字彦威蒼梧廣信人也",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000007",
+      "prov_raw_locator": "seg:7([8a*1*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其先魯國汶陽人也北朝王莽之亂避地于我越六世至王",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000008",
+      "prov_raw_locator": "seg:8([8a*1*14])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "父賜漢桓帝時爲日南太守",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000009",
+      "prov_raw_locator": "seg:9([8a*3*5])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王少游學漢京從穎川劉子奇治左氏春秋爲注解舉孝廉補尙書郎以公事免官父䘮闋音鈌盡也後舉荗才除巫陽令遷交州太守封龍度亭侯都󰱋漊漊一作樓",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000010",
+      "prov_raw_locator": "seg:10([8a*3*16])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "即龍編後陳朝追封善感嘉應靈武大王",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000011",
+      "prov_raw_locator": "seg:11([8a*7*14])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁卯元年漢中平四年王有第三人一鮪武",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000012",
+      "prov_raw_locator": "seg:12([8a*9*1])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時刺史朱符爲夷賊所殺州郡擾亂王乃表一領合浦太守鮪領九真太守武領南海太守",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000013",
+      "prov_raw_locator": "seg:13([8a*9*19]+[8b*1*1])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王噐禮寬厚謙虚下士國人愛之皆呼曰王",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000014",
+      "prov_raw_locator": "seg:14([8b*2*13])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢之名士避難往依者以百數",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000015",
+      "prov_raw_locator": "seg:15([8b*3*11])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "庚辰十四年漢献帝恊刺史李進上言於漢帝曰率土之濱莫非王臣今建安五年",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000016",
+      "prov_raw_locator": "seg:16([8b*5*1])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "登仕朝廷皆中州之士未嘗奬勸遠人",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000017",
+      "prov_raw_locator": "seg:17([8b*6*14])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辭意感切多所援引",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000018",
+      "prov_raw_locator": "seg:18([8b*7*6])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢帝詔我州之有孝廉荗才許除補属州長吏不得任中州",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000019",
+      "prov_raw_locator": "seg:19([8b*7*14])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "進復上疏曰所舉孝廉請與十二州博士以人才專對",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000020",
+      "prov_raw_locator": "seg:20([8b*8*18])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "而有司恐遠人虚誕毀折中朝不許",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000021",
+      "prov_raw_locator": "seg:21([9a*1*1])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時我越人李琴宿衛在臺遂邀鄕人卜龍等五六人當正元萬國朝會之目俯伏殿庭曰皇恩不均",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000022",
+      "prov_raw_locator": "seg:22([9a*1*15])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "有司問其故琴曰南越遷遠不爲皇天所覆后土所載故甘雨不降凉風不飛",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000023",
+      "prov_raw_locator": "seg:23([9a*3*15])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辭意懇苦",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000024",
+      "prov_raw_locator": "seg:24([9a*5*7])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "詔慰勞之以我荗才一人爲夏陽令孝廉一人爲六合令琴交州人後李琴仕至司隷校尉張重爲金城太守",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000025",
+      "prov_raw_locator": "seg:25([9a*5*11])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "則我越人才得與漢人同選者李琴李進有以開之也",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000026",
+      "prov_raw_locator": "seg:26([9a*7*13])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "重日南人初入洛正旦大會晋明帝曰日南北視日耶重對曰今郡中有雲者不必有其實至於風氣暄暖日影仰於生民之上則有之矣按宋文帝元嘉中南征林邑五月立表望之日在表北九寸一分交州影在表南三寸三分交州去洛水六七千餘里表取其絃直當下千里唐開元十二年測交州夏至影在表南三寸三分與元嘉所測同王充論衡曰日南郡去洛且萬里爲日南李筌曰安南府至長安七千二百五十里孟琯云以四方揆之安南適當中國表地耳",
+      "char_len": 181,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000027",
+      "prov_raw_locator": "seg:27([9a*8*15]+[9b*1*1])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰君子於辭不可已也",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000028",
+      "prov_raw_locator": "seg:28([9b*5*1])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "昔𩱛蔑如無辭則終與草木俱腐矣",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000029",
+      "prov_raw_locator": "seg:29([9b*5*15])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "李琴苟無辭何以見用於世而我越英特之才北人安得而知之哉辭之不可已也如此夫",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000030",
+      "prov_raw_locator": "seg:30([9b*6*11])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "雖然此特爲人才論若顔閔則無是言矣",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000031",
+      "prov_raw_locator": "seg:31([9b*8*10])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁亥二十一年漢建安十二年",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000032",
+      "prov_raw_locator": "seg:32([10a*1*1])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢袁徽遺尙書令荀彧書曰交州士府君既學問優博又達於從政處大亂之中保全一郡二十餘年彊場無事民不失業羈旅之徒皆蒙其慶雖竇融保河西曷以加之",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000033",
+      "prov_raw_locator": "seg:33([10a*1*13])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "官事少閑輙玩書傳",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000034",
+      "prov_raw_locator": "seg:34([10a*4*18])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春秋左氏傳凣簡籍無徵輙以咨問即傳諸疑皆有師説意思詳密",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000035",
+      "prov_raw_locator": "seg:35([10a*5*7])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又尙書古今大義詳備",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000036",
+      "prov_raw_locator": "seg:36([10a*6*14])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "兄弟並爲列郡雄長一州偏在萬里威尊無上",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000037",
+      "prov_raw_locator": "seg:37([10a*7*4])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "出入鳴鍾磬備具威儀笳皷箫吹車騎满道胡人夾轂焚香者常有數十妻妾居輜軿子弟從兵騎當時貴重震服百蠻尉佗不能逾也",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000038",
+      "prov_raw_locator": "seg:38([10a*8*3]+[10b*1*1])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "徽時寓交州",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000039",
+      "prov_raw_locator": "seg:39([10b*1*17])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及漢帝遣張津爲刺史津守任在漢津建安六年",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000040",
+      "prov_raw_locator": "seg:40([10b*2*1])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "好鬼神事常著絳鄚頭巾皷琴燒香讀道書云可以助化爲其將區景所殺而荆州牧劉表遣零陵令賴恭代津",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000041",
+      "prov_raw_locator": "seg:41([10b*2*20])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢帝聞津死賜王玺書曰交州絶域南󰅾江海上恩不宣下義壅塞如逆賊劉表又遣賴恭窺看南土今以卿爲綏南中郎將董督七郡領交州太守如故",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000042",
+      "prov_raw_locator": "seg:42([10b*5*2])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王遣吏張旻奉貢請漢京都",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000043",
+      "prov_raw_locator": "seg:43([10b*8*4])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是時天下䘮亂道路斷絶而王不廢職貢",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000044",
+      "prov_raw_locator": "seg:44([10b*8*15])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢帝復下詔拜安遠將軍封龍度亭侯",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000045",
+      "prov_raw_locator": "seg:45([10b*9*12]+[11a*1*1])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後蒼梧太守吳巨與恭相失舉兵逐之恭走還零陵",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000046",
+      "prov_raw_locator": "seg:46([11a*1*8])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "庚寅二十四年漢建安十五年",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000047",
+      "prov_raw_locator": "seg:47([11a*3*1])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳王孫權遣步隲爲交州刺史",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000048",
+      "prov_raw_locator": "seg:48([11a*3*13])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "隲到王率兄弟奉承節度",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000049",
+      "prov_raw_locator": "seg:49([11a*4*3])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳王加王左將軍",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000050",
+      "prov_raw_locator": "seg:50([11a*4*13])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後王遣子𢌃魚錦反入質於吳吳王以爲武昌太守",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000051",
+      "prov_raw_locator": "seg:51([11a*5*1])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王諸子在南者皆拜中郎將",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000052",
+      "prov_raw_locator": "seg:52([11a*6*1])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王又誘導益州豪姓雍闓可亥反等率郡民人使遙東附吳",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000053",
+      "prov_raw_locator": "seg:53([11a*6*12])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳王益嘉之遷衛將軍封龍編侯",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000054",
+      "prov_raw_locator": "seg:54([11a*7*17])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王每遣使請吳𦤶雜香細葛輙以千數",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000055",
+      "prov_raw_locator": "seg:55([11a*8*9])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明珠大貝琉璃翠羽瑇瑁犀象之珍奇及異果蕉椰龍眼之属無歲不至又貢馬凣數百匹",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000056",
+      "prov_raw_locator": "seg:56([11a*9*5]+[11b*1*1])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳王作書後加寵賜以慰答之",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000057",
+      "prov_raw_locator": "seg:57([11b*2*2])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "黎文休曰士王能有寬厚謙下士得人親愛而致一時之貴盛",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000058",
+      "prov_raw_locator": "seg:58([11b*3*1])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又能明義識時雖才勇不及趙武帝而屈節事大以保全疆土可謂智矣",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000059",
+      "prov_raw_locator": "seg:59([11b*4*8])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "惜其嗣子弗克負荷先業使越土宇既皆全盛而復分裂悲夫丙午四十年漢後主禪建興四年吳孫權黄武五年",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000060",
+      "prov_raw_locator": "seg:60([11b*5*18])"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王薨",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000061",
+      "prov_raw_locator": "seg:61([11b*8*21])"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "初王嘗病死三日僊人董奉與藥一丸以水含服捧其頭摇捎之少頃即開目動手顔色漸平復明日旋能起坐四日復能誤遂復常",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000062",
+      "prov_raw_locator": "seg:62([11b*8*24]+[12a*1*1])"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "奉字昌異侯官人見列仙傳候官縣名在福州",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000063",
+      "prov_raw_locator": "seg:63([12a*2*10])"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰我國通詩書習禮樂爲文献之󰘊自士王始其功德𡸈特施於當時而有以遠及於後代𡸈不盛矣哉子之不肖乃子之罪爾",
+      "char_len": 54,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000064",
+      "prov_raw_locator": "seg:64([12a*3*1])"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "世傳王既塟之後至晋末凣百六十餘年林邑人入寇掘發王塚見其體靣如生大惧乃復封瘗土人以爲神立廟事之號士王僊",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000065",
+      "prov_raw_locator": "seg:65([12a*6*1])"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "盖其英氣不朽所以能爲神也",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000066",
+      "prov_raw_locator": "seg:66([12a*8*15])"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "神祠在舊城龍編",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000067",
+      "prov_raw_locator": "seg:67([12a*9*9])"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "右士王起丁卯終丙午凡四十年",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000068",
+      "prov_raw_locator": "seg:68([12b*1*1])"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記外紀全書卷之三終",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_lzh_original_000069",
+      "prov_raw_locator": "seg:69([12b*9*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bính Dần,, (Hán Trung Bình năm thứ 3) Lê Văn Hưu nói: Xem sử đến thời nước Việt ta không có vua, bị bọn thứ sử người Bắc tham tàn làm khổ.",
+      "char_len": 138,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bắc Kinh đường xa, không biết kêu vào đâu, bất giác xen lẫn cảm thương hổ thẹn, muốn tỏ lòng thành như Minh Tông nhà Hậu Đường, thường thắp hương khấn trời: xin trời vì nước Việt ta sớm sinh thánh nhân, tự làm đế nước nhà, để khỏi bị người phương Bắc cướp vét.",
+      "char_len": 260,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trở lên là thời thuộc Hán, từ năm Quý Mão đến năm Bính Dần, tất cả 144 năm [43-186].",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KỶ SĨ VƯƠNG.",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "SĨ VƯƠNG.",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở ngôi 40 năm, thọ 90 tuổi.",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vương là người khoan hậu khiêm tốn, lòng người yêu quý, giữ vẹn đất Việt để đương đầu với sức mạnh của Tam quốc, đã sáng suốt lại mưu trí, đáng gọi là người hiền.",
+      "char_len": 162,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Sĩ, tên huý là Nhiếp79, tự là Ngạn Uy, người huyện Quảng Tín, quận Thương Ngô.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tổ tiên người Vấn Dương nước Lỗ, hồi loạn Vương Mãng ở Bắc triều, tránh sang ở đất Việt ta, đến vương là sáu đời.",
+      "char_len": 113,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cha là Tứ, thời Hán Hoàn Đế làm Thái thú Nhật Nam.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi còn ít tuổi, vương du học ở kinh đô nhà Hán, theo học Lưu Tử Kỳ người Dĩnh Xuyên, chuyên trị sách Tả thị Xuân Thu, có làm chú giải: được cử hiếu liêm, bổ làm Thượng thư lang, vì việc công bị miễn chức; hết tang cha, lại được cử mậu tài, bổ làm Huyện lệnh Vu Dương, đổi làm Thái thú Giao Châu, được tước Long Độ Đình hầu, đóng đô ở Liên Lâu (tức là Long Biên)80.",
+      "char_len": 365,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau nhà Trần truy phong làm Thiên Cảm Gia Ứng Vũ Đại Vương.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Mão, năm thứ 1, (Hán Trung Bình năm thứ 4).",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vương có ba em trai tên là Nhất, Vĩ81 và Vũ.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ Thứ sử Chu Phù bị giặc Di giết chết, châu quận rối loạn, vương bèn dâng biểu cử Nhất làm Thái thú Hợp Phố, Vĩ làm Thái thú Cửu Chân, Vũ làm Thái thú Nam Hải.",
+      "char_len": 165,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vương độ lượng khoan hậu, khiêm tốn, kính trọng kẻ sĩ, người trong nước yêu mến, đều gọi là vương.",
+      "char_len": 98,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Danh sĩ nhà Hán tránh nạn sang nương tựa có hàng trăm người.",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Canh Thìn, năm thứ 14, (Hán Hiến Đế Hiệp, Kiến An năm thứ 5).",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thứ sử Lý Tiến dâng lời tâu lên vua Hán rằng: \"Khắp cả thiên hạ đều là bề tôi của vua, thế mà nay làm quan ở triều đình đều là sĩ phu ở Trung Châu cả, chưa từng khuyến khích người xa\".",
+      "char_len": 184,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lời lẽ thiết tha cảm động, lại viện dẫn nhiều bằng chứng.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán xuống chiếu cho người châu ta ai được cử hiếu liêm mậu tài thì cho phép được bổ trưởng lại trong châu, không được bổ ở Trung châu.",
+      "char_len": 138,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiến lại dâng sớ nói: \"Người được cử làm hiếu liêm xin cho được như bác sĩ ở mười hai châu, căn cứ theo nhân tài mà đối xử\".",
+      "char_len": 124,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng hữu ty sợ rằng người phương xa khoác lác mà chê bai bắt bẻ triều đình, nên không chuẩn cho.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ người nước Việt ta là Lý Cầm làm túc vệ ở đài, bèn rủ người đồng hương là bọn Bốc Long 5, 6 người, giữa ngày đầu năm các nước triều hội, đến quỳ lạy ở sân điện tâu rằng: \"Ơn vua ban không đều\".",
+      "char_len": 201,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hữu ty hỏi vì cớ gì?",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cầm nói: \"Nam Việt ở xa không được trời che, đất chở, cho nên mưa ngọt không xuống, gió mát không đến\".",
+      "char_len": 103,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lời ý khẩn thiết đau đớn.",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán xuống chiếu an ủi, lấy một người mậu tài nước ta làm Huyện lệnh Hạ Dương, một người hiếu liêm làm Huyện lệnh Lục Hợp (Cầm là người Giao Châu).",
+      "char_len": 150,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau Lý Cầm làm quan đến Tư lệ hiệu uý, Trương Trọng làm Thái thú Kim Thành.",
+      "char_len": 75,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Như thế nhân tài nước Việt ta được cùng tuyển dụng như người Hán là mở đầu từ Lý Cầm, Lý Tiến vậy.",
+      "char_len": 98,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Trọng người quận Nhật Nam, khi trước đến Lạc Dương, gặp hội lớn tết Nguyên Đán, Tấn Minh Đế 83 hỏi: \"Ở quận Nhật Nam hướng về phía bắc để trông mặt trời phải không?\"",
+      "char_len": 166,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trọng đáp rằng: \"Nay trong các quận, có quận gọi là Vân Trung (trong mây), là Ki thì vẫn có thế\".",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xét: Khoảng niên hiệu Nguyên Gia [424-454] đời Tống Văn Đế, [quân Tống] đi đánh Lâm Ấp ở phương nam, tháng năm, dựng nêu để đo bóng, thấy mặt trời ở về phía bắc cây nêu 9 tấc 1 phân84 Giao Châu thì bóng ở về phía nam cây nêu 3 tấc 3 phân.",
+      "char_len": 238,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giao Châu cách Lạc Thuỷ hơn 6,7 nghìn dặm.",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chỗ dựng nêu tính đường dây thẳng thì nên bớt đi nghìn dặm.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm Khai Nguyên thứ 12 thời Đường, đo ở Giao Châu vào ngày hạ chí, bóng ở phía nam cây nêu 3 tấc 3 phân, cũng giống số đo năm Nguyên Gia.",
+      "char_len": 137,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sách Luận Hành của Vương Sung nói: \"Quận Nhật Nam ở cách Lạc [Dương] gần vạn dặm về phía nam mặt trời.\"",
+      "char_len": 103,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lý Thuyên nói: \"Từ phủ An Nam đến Trường An cách 7.250 dặm\".",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mạnh Quán nói: \"Lấy bốn phương mà đo thì An Nam đứng vào đất cuối cùng của Trung Quốc\").",
+      "char_len": 88,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Người quân tử đối với lời nói không thể cho qua được.",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngày xưa Tông Miệt85 nếu không có lời nói thì cùng với cỏ cây mục nát mà thôi.",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lý Cầm không có lời nói thì sao được dùng ở đời, mà người tài giỏi của nước Việt ta, người phương bắc Đinh Hợi, năm thứ 21, (Hán Kiến An năm thứ 12).",
+      "char_len": 149,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Viên Huy nhà Hán gửi thư cho Thượng thư lệnh là Tuân Úc rằng: \"Giao Châu Sĩ phủ quân86 đã học vấn sâu rộng lại thông hiểu chính trị, trong thời buổi đại loạn, giữ vẹn được một quận hơn 20 năm, bờ cõi không xảy ra việc gì, dân không mất nghiệp, những bọn khách xa đến trú chân87 đều được nhờ ơn, dẫu Đậu Dung giữ đất Hà Tây cũng không hơn được.",
+      "char_len": 343,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi việc quan có chút nhàn rỗi thì chăm xem các sách thư, truyện.",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phàm những chỗ biên chép không rõ ràng trong sách Xuân Thu Tả thị truyện, [tôi] đem hỏi, đều được ông giảng giải cho những chỗ nghi ngờ, đều có kiến giải của bậc thầy, ý tứ rõ ràng, chặt chẽ.",
+      "char_len": 191,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại như sách Thượng thư, cả cổ văn và kim văn, những ý nghĩa to lớn, ông đều hiểu biết tường tận, đầy đủ.",
+      "char_len": 105,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Anh em ông làm quan coi quận, hùng trưởng một châu, ở lánh ngoài muôn dặm, uy tín không ai hơn.",
+      "char_len": 95,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi ra vào thì đánh chuông khánh, uy nghi đủ hết; kèn sáo thổi vang, xe ngựa đầy đường, người Hồ88 đi sát bánh xe để đốt hương thường có đến mấy mươi người; vợ cả, vợ hầu, người đương thời ai cũng quý trọng, các man di đều sợ phục, dẫu Úy Đà cũng không hơn được\".",
+      "char_len": 263,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Huy bấy giờ ngụ ở Giao Châu).",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau vua Hán sai Trương Tân làm Thứ sử.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Tân nhận chức năm Kiến An thứ 6 thời Hán).",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tân thích việc quỷ thần, thường đội khăn đỏ, gảy đàn, đốt hương, đọc sách Đạo giáo, nói rằng có thể giúp việc giáo hoá, [sau] bị tướng là Khu Cảnh giết, châu mục Kinh Châu là Lưu Biểu sai Huyện lệnh Linh Lăng là Lại Cung thay Tân.",
+      "char_len": 230,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán nghe tin Tân chết, gửi cho vương [Sĩ Nhiếp] bức thư có đóng dấu ấn nói rằng: \"Giao Châu ở cõi xa, một dải sông biển ở phía nam, ơn trên không truyền đến, nghĩa dưới bị nghẽn tắc, thế mà nghịch tặc Lưu Biểu lại sai Lại Cung dòm ngó đất Nam89, nay cho khanh làm Tuy Nam trung lang tướng trông coi bảy quận, lĩnh Thái thú Giao Châu như cũ\".",
+      "char_len": 345,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vương sai thuộc lại là Trương Mân mang đồ cống sang kinh đô nhà Hán.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bây giờ thiên hạ loạn lạc, đường sá đứt nghẽn, nhưng vương vẫn không bỏ việc nộp cống.",
+      "char_len": 86,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán lại xuống chiếu cho làm An Viễn tướng quân, phong tước Long Độ Đình hầu.",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau Thái thú Thương Ngô là Ngô Cự bất hoà với Cung, đem binh đánh đuổi, Cung chạy về Linh Lăng.",
+      "char_len": 95,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Canh Dần, năm thứ 24, (Hán Kiến An năm thứ 15).",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngô Vương là Tôn Quyền sai Bộ Chất làm Thứ sử Giao Châu.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi Chất đến, vương đem anh em đến vâng theo mệnh lệnh.",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngô Vương cho vương làm Tả tướng quân.",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau vương sai con là Ngẩm90 làm con tin ở nước Ngô, Ngô Vương cho làm Thái thú Vũ Xương.",
+      "char_len": 88,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các con của vương ở Nam đều cho làm Trung lang tướng.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vương lại dỗ bảo thổ hào ở Ích Châu là bọn Ung Khải đem dân chúng trong quận phụ thuộc xa với nước Ngô ở miền đông.",
+      "char_len": 115,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngô Vương càng khen, thăng làm Vệ tướng quân, tước Long Biên hầu.",
+      "char_len": 65,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vương thường sai sứ sang nước Ngô dâng các thứ hương liệu, vải mịn, kể số hàng nghìn.",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các thứ quý lạ như ngọc trai, ốc lớn, lưu ly, lông trả, đồi mồi, sừng tê, ngà voi cùng các thứ quả lạ như chuối, dừa, long nhãn, không năm nào không tiến, lại cống ngựa hàng mấy trăm con.",
+      "char_len": 187,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngô Vương viết thư ban cho rất hậu để yên ủi và đáp lại.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lê Văn Hưu nói: Sĩ Vương biết lấy khoan hậu khiêm tốn để kính trọng kẻ sĩ, được người thân yêu mà đạt đến quý thịnh một thời.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại hiểu nghĩa, thức thời, tuy tài và dũng không bằng Triệu Vũ Đế, nhưng chịu nhún mình thờ nước lớn, để giữ vẹn bờ cõi, có thể gọi là người trí.",
+      "char_len": 145,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiếc rằng con nối không gánh vác nổi cơ nghiệp của cha, để cho bờ cõi nước Việt đã toàn thịnh mà lại bị chia cắt, đáng buồn thay!",
+      "char_len": 129,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bính Ngọ, năm thứ 40, (Hán Hậu Chúa Thiện, Kiến Hưng năm thứ 4; Ngô Tôn Quyền, Hoàng Vũ năm thứ 5).",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vương mất.",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước vương ốm, đã chết đi 3 ngày, người tiên là Đổng Phụng cho một viên thuốc hoà vào nước ngậm, rồi đỡ lấy đầu mà lay động, mộc chốc lát mở mắt động tay, sắc mặt bình phục dần dần, ngày hôm sau ngồi dậy được, 4 ngày lại nói được, rồi trở lại bình thường.",
+      "char_len": 256,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Phụng tên tự là Xương Dị, người huyện Hầu Quan, sự tích có chép trong Liệt tiên truyện.",
+      "char_len": 88,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hầu Quan là tên huyện, thuộc Phúc Châu).",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Nước ta thông thi thư, học lễ nhạc, làm một nước văn hiến, là bắt đầu từ Sĩ Vương, công đức ấy không những chỉ ở đương thời mà còn truyền mãi đời sau, há chẳng lớn sao?",
+      "char_len": 193,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Con không hiền là tội của con thôi.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tục truyền rằng sau khi vương chết đã chôn, đến cuối thời nhà Tấn đã hơn 160 năm, người Lâm Ấp vào cướp, đào mộ của vương, thấy mình mặt vẫn như sống, cả sợ lại đắp lại, người địa phương cho là thần, làm miếu để thờ gọi là \"Tiên Sĩ Vương\".",
+      "char_len": 239,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có lẽ là khí tinh anh không nát, cho nên thành thần vậy.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_7_ky_si_vuong",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Đền thờ tại thành cũ Long Biên91) Trở lên là [kỷ] Sĩ Vương, từ năm Đinh Mão đến năm Bính Ngọ, tất cả 40 năm [187-226].",
+      "char_len": 119,
+      "parent_segment_id": "dvsktt_7_ky_si_vuong_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    }
+  ]
+}

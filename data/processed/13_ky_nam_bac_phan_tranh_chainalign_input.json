@@ -1,0 +1,1042 @@
+{
+  "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+  "N_source_sentences": 53,
+  "M_target_sentences": 50,
+  "total_src_chars": 838,
+  "total_tgt_chars": 4535,
+  "corpus_char_ratio_r": 0.1848,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁卯唐天祐四年梁太祖朱全忠更名晃開平元年",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000001",
+      "prov_raw_locator": "seg:1([17b*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "梁以廣州節度使劉隐兼靜海軍節度使封南平王",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000002",
+      "prov_raw_locator": "seg:2([17b*1*21])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時隐據番禺交州人曲顥據州治稱節度使志在相圖",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000003",
+      "prov_raw_locator": "seg:3([17b*2*13])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是歲唐亡",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000004",
+      "prov_raw_locator": "seg:4([17b*3*15])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辛未梁乾化元年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000005",
+      "prov_raw_locator": "seg:5([17b*4*1])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "梁南平王劉隐卒弟巖立",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000006",
+      "prov_raw_locator": "seg:6([17b*4*8])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁丑梁末帝友貞更名瑱貞明三年",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000007",
+      "prov_raw_locator": "seg:7([17b*5*1])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "梁廣州知留後劉巖建國號曰漢即南漢紀元乾亨元年",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000008",
+      "prov_raw_locator": "seg:8([17b*5*15])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "曲顥遣子承美為歡好使如廣州因覘虚實",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000009",
+      "prov_raw_locator": "seg:9([17b*6*13])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "顥卒承美襲位",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000010",
+      "prov_raw_locator": "seg:10([17b*7*9])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "己卯梁貞明五年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000011",
+      "prov_raw_locator": "seg:11([17b*8*1])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "曲承美遣使求節鉞於梁",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000012",
+      "prov_raw_locator": "seg:12([17b*8*8])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "梁授之",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000013",
+      "prov_raw_locator": "seg:13([17b*8*19])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢主大怒",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000014",
+      "prov_raw_locator": "seg:14([17b*8*22])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢主初名岩更名涉又名龔因白龍見故名焉",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000015",
+      "prov_raw_locator": "seg:15([17b*9*4])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至晋天福大年以龔為不利乃自改𪚔字而名之",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000016",
+      "prov_raw_locator": "seg:16([17b*9*21]+[18a*1*1])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "癸未梁龍德三年唐荘宗李存朂同光元年",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000017",
+      "prov_raw_locator": "seg:17([18a*2*1])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是𡻕梁亡",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000018",
+      "prov_raw_locator": "seg:18([18a*2*18])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋七月漢主遣驍将李克正領兵攻交州擒節度使承美以㱕以其将李進代之",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000019",
+      "prov_raw_locator": "seg:19([18a*2*23])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "克正留守州為曲徃将愛州人楊廷藝所逐",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000020",
+      "prov_raw_locator": "seg:20([18a*4*9])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢主授廷藝爵位以李進為交州刺史與李克正守其城謂左右曰交跐民好亂但可覊縻而已",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000021",
+      "prov_raw_locator": "seg:21([18a*5*7])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰劉𪚔當北朝擾亂之時席兄舊業建國紀元與曲顥爭覊卒擒承美取交州䧺據一方與北朝諸僣國相頡頑",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000022",
+      "prov_raw_locator": "seg:22([18a*8*1]+[18b*1*1])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "故前吳王之興雖殲其子殁其軍而不䏻守其地劉氏之綂綿綿不絶至宋祖興而其地始入於宋焉",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000023",
+      "prov_raw_locator": "seg:23([18b*1*13])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辛卯唐明宗嗣原長興二年",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000024",
+      "prov_raw_locator": "seg:24([18b*4*1])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十二月楊廷藝養假子三千人圖恢復",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000025",
+      "prov_raw_locator": "seg:25([18b*4*12])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "李進知之馳以告漢主",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000026",
+      "prov_raw_locator": "seg:26([18b*5*5])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是歲廷藝𭛁兵圍進",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000027",
+      "prov_raw_locator": "seg:27([18b*5*14])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢主遣承旨陳寶将兵救之未至而城𨺻",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000028",
+      "prov_raw_locator": "seg:28([18b*6*3])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "進逃㱕",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000029",
+      "prov_raw_locator": "seg:29([18b*6*19])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "寶至圍城廷藝出戰寶敗死",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000030",
+      "prov_raw_locator": "seg:30([18b*7*3])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "於是廷藝自稱節度使領州事",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000031",
+      "prov_raw_locator": "seg:31([18b*7*14])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丙申唐廢帝從珂清泰三年晋髙祖石敬塘天福元年",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000032",
+      "prov_raw_locator": "seg:32([18b*9*1])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是歲唐亡",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000033",
+      "prov_raw_locator": "seg:33([18b*9*22])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁酉晋天福二年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000034",
+      "prov_raw_locator": "seg:34([19a*1*1])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "春三月廷藝牙将矯公羡綱目作交殺廷藝而代之",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000035",
+      "prov_raw_locator": "seg:35([19a*1*8])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "戊戌晋天福三年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000036",
+      "prov_raw_locator": "seg:36([19a*3*1])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十二月廷藝牙将吳權自愛州舉兵攻公羡",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000037",
+      "prov_raw_locator": "seg:37([19a*3*8])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "公羡遣使以賂求救於漢",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000038",
+      "prov_raw_locator": "seg:38([19a*4*5])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "主龔欲因其亂而取之乃以其子萬王弘操為靜海軍節度使徒封交王将兵救公羡",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000039",
+      "prov_raw_locator": "seg:39([19a*4*15])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢主自将屯海門為之聲援",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000040",
+      "prov_raw_locator": "seg:40([19a*6*11])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "問策於崇文使蕭益益曰今霖雨積旬海道險遠吳權桀黠未可輕也",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000041",
+      "prov_raw_locator": "seg:41([19a*7*3])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大軍當持重多用鄕導然後可進",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000042",
+      "prov_raw_locator": "seg:42([19a*8*11])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "不聽命弘操将舟師自白滕江入欲攻權而權已誅公羡矣",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000043",
+      "prov_raw_locator": "seg:43([19a*9*5]+[19b*1*1])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "權聞弘操且至謂将佐曰弘操一癡兒耳将兵遠來士卒疲弊又聞公羡死無内應氣已先奪",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000044",
+      "prov_raw_locator": "seg:44([19b*1*9])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吾眾以力待疲破之必矣",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000045",
+      "prov_raw_locator": "seg:45([19b*3*7])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然彼利於艦不先為之備則勝負之形未可知也",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000046",
+      "prov_raw_locator": "seg:46([19b*3*17])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "若使人先於海門潜植大杙鉄其首󰱆之以紩彼船隨潮漲入杙内然後我易制無有出此者",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000047",
+      "prov_raw_locator": "seg:47([19b*4*17])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "計定遂植杙海口两徬",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000048",
+      "prov_raw_locator": "seg:48([19b*6*15])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "潮漲權使人以輕舟挑戰佯比以𦤶之",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000049",
+      "prov_raw_locator": "seg:49([19b*7*5])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "弘操果進兵",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000050",
+      "prov_raw_locator": "seg:50([19b*8*1])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至舟師既入杙内",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000051",
+      "prov_raw_locator": "seg:51([19b*8*6])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "潮退杙露權乃進兵擊之皆殊死戰",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000052",
+      "prov_raw_locator": "seg:52([19b*8*13])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "不暇治舟而潮退甚急舟皆着",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_lzh_original_000053",
+      "prov_raw_locator": "seg:53([19b*9*8])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KỶ NAM BẮC PHÂN TRANH.",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Mão, (Đường Thiên Hựu năm thứ 4; Lương Thái Tổ Chu Toàn Trung, đổi tên là Hoảng, Khai Bình năm thứ 1).",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Lương cho Quảng Châu tiết độ sứ là Lưu Ẩn kiêm chức Tĩnh Hải quân tiết độ sứ, tước Nam Bình Vương.",
+      "char_len": 102,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi ấy, Ẩn chiếm giữ Phiên Ngung, người Giao Châu là Khúc Hạo chiếm giữ châu trị, xưng là Tiết độ sứ, có ý mưu đồ lẫn nhau.",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm ấy nhà Đường mất.",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tân Mùi, (Lương Càn Hoá năm thứ 1).",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nam Bình Vương nhà Lương là Lưu Ẩn chết, em là Nham lên thay.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Sửu, (Lương Mạt Đế Hữu Trinh, đổi tên là Chẩn, Trinh Minh năm thứ 3).",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quảng Châu tri lưu hậu nhà Lương là Lưu Nham đặt quốc hiệu là Hán (tức Nam Hán ), niên hiệu Càn Hanh năm thứ 1.",
+      "char_len": 111,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khúc Hạo sai con là Thừa Mỹ làm Hoan hảo sứ sang Quảng Châu để thăm dò tình hình [Nam Hán] hư thực thế nào.",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hạo chết, Khúc Thừa Mỹ lên thay.",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ Mão, (Lương Trinh Minh năm thứ 5).",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khúc Thừa Mỹ sai sứ sang nhà Lương xin được lĩnh tiết việt, nhà Lương trao cho.",
+      "char_len": 79,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua [Nam Hán] cả giận (vua là Nghiễm {216}).",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Mùi, (Lương Long Đức năm thứ 3; Đường Trang Tông Lý Tồn Húc, Đồng Quang năm thứ 1).",
+      "char_len": 87,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm ấy nhà Lương mất.",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 7, vua Hán sai kiêu tướng là Lý Khắc Chính {217} đem quân sang đánh Giao Châu {218}, bắt được Tiết độ sứ là [Khúc] Thừa Mỹ đem về [Khắc Chính] lấy bộ tướng của mình là Lý Tiến thay thế.",
+      "char_len": 200,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lý Khắc Chính ở lại giữ Giao Châu, bị tướng của Khúc Hạo là Dương Đình Nghệ {219} người Ái Châu đánh đuổi.",
+      "char_len": 106,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán trao cho Đình Nghệ tước vị, lấy Lý Tiến làm thứ sử Giao Châu, cùng với Lý Khắc Chính giữ thành, bảo tả hữu rằng: \"Dân Giao Chỉ hay làm loạn, chỉ có thể ràng buộc (ki mi) mà thôi\".",
+      "char_len": 187,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Lưu Nghiễm đương lúc triều đình phương Bắc rối loạn, nhờ nghiệp cũ của anh {220 mà dựng nước, đặt niên hiệu, cùng với Khúc Hạo tranh bá, rồi bắt Thừa Mỹ, lấy Giao Châu, hùng cứ một phương, cùng xuýt xoát với các nước tiếm ngôi ở Bắc triều.",
+      "char_len": 264,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho nên, Tiền Ngô Vương nổi lên, tuy giết được con, phá được quân [của Nghiễm], nhưng không giữ được đất, quốc thống họ Lưu kéo dài không dứt, mãi đến khi Tống [Thái] Tổ dấy lên thì đất ấy mới nhập vào nhà Tống.",
+      "char_len": 211,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tân Mão, (Đường Minh Tông Tự Nguyên, Trường Hưng năm thứ 2).",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 12, Dương Đình Nghệ nuôi 3 nghìn con nuôi, mưu đồ việc khôi phục.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lý Tiến biết, sai chạy ngựa báo cho vua Hán.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm ấy, Đình Nghệ đem quân vây Tiến.",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán sai Thừa chỉ Trần Bảo đem quân sang cứu, chưa đến nơi, thành đã mất.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiến trốn về nước.",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bảo đến vây thành, Đình Nghệ đưa quân ra đánh, Bảo thua chết.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đó Đình Nghệ tự xưng là Tiết độ sứ, trông coi việc châu.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bính Thân, (Đường Phế Đế Tông Kha, Thanh Thái năm thứ 3, Tấn Cao Tổ Thạch Kim Đường, Thiên Phúc năm thứ 1).",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm ấy nhà [Hậu] Đường mất.",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Dậu, (Tấn Thiên Phúc năm thứ 2).",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 3, nha tướng của Đình Nghệ là Kiều Công Tiễn (Cương mục [Trung Quốc] chép _____) giết Đình Nghệ để thay chức.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mậu Tuất, (Tấn Thiên Phúc năm thứ 3).",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 12, nha tướng của Đình Nghệ là Ngô Quyền từ Ái Châu cất quân đánh Công Tiễn.",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Công Tiễn sai sứ sang đút lót để cầu cứu với nhà Hán.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán là Cung muốn nhân khi nước ta có loạn chiếm lấy nước, bèn cho con là Vạn Vương Hoằng Tháo làm Tĩnh Hải quân tiết độ sứ, đổi tước phong là Giao Vương, đem quân sang cứu Công Tiễn.",
+      "char_len": 186,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán tự làm tướng, đóng ở Hải Môn để làm thanh viện.",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán hỏi kế ở Sùng văn sứ là Tiêu Ích, Ích nói: \"Nay mưa dầm đã mấy tuần, đường biển thì xa xôi nguy hiểm, Ngô Quyền lại là người kiệt hiệt, không thể khinh suất được.",
+      "char_len": 170,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại quân phải nên thận trọng chắc chắn, dùng nhiều người hướng đạo rồi sau mới nên tiến\".",
+      "char_len": 89,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua Hán không nghe, sai Hoằng Tháo đem chiến thuyền theo sông Bạch Đằng mà vào, muốn đánh Quyền, nhưng Quyền đã giết Kiều Công Tiễn rồi.",
+      "char_len": 136,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quyền nghe tin Hoằng Tháo sắp đến, bảo các tướng tá rằng: \"Hoằng Tháo là đứa trẻ khờ dại, đem quân từ xa đến, quân lính còn mỏi mệt, lại nghe Công Tiễn đã chết, không có người làm nội ứng, đã mất vía trước rồi.",
+      "char_len": 210,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân ta lấy sức còn khỏe địch với quân mỏi mệt, tất phá được.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng bọn chúng có lợi ở chiến thuyền, ta không phòng bị trước thì thế được thua chưa biết ra sao.",
+      "char_len": 98,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu sai người đem cọc lớn vạt nhọn đầu bịt sắt đóng ngầm ở trước cửa biển, thuyền của bọn chúng theo nước triều lên vào trong hàng cọc thì sau đó ta dễ bề chế ngự, không cho chiếc nào ra thoát\".",
+      "char_len": 194,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Định kế rồi, bèn cho đóng cọc ở hai bên cửa biển.",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi nước triều lên, Quyền sai người đem thuyền nhẹ ra khiêu chiến, giả thua chạy để dụ địch đuổi theo.",
+      "char_len": 102,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hoằng Tháo quả nhiên tiến quân vào.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi binh thuyền đã vào trong vùng cắm cọc, nước triều rút, cọc nhô lên, Quyền bèn tiếng quân ra đánh, ai nấy đều liều chết chiến đấu.",
+      "char_len": 133,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_13_ky_nam_bac_phan_tranh",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "[Quân Hoằng Tháo] không kịp sửa thuyền mà nước triều rút xuống rất gấp, t",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_13_ky_nam_bac_phan_tranh_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    }
+  ]
+}

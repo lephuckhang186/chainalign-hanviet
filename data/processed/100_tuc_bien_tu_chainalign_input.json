@@ -1,0 +1,822 @@
+{
+  "doc_id": "dvsktt_100_tuc_bien_tu",
+  "N_source_sentences": 42,
+  "M_target_sentences": 39,
+  "total_src_chars": 938,
+  "total_tgt_chars": 4397,
+  "corpus_char_ratio_r": 0.2133,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記續編序",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000001",
+      "prov_raw_locator": "seg:1([1a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "國之有史尙矣",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000002",
+      "prov_raw_locator": "seg:2([1a*2*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "我越歷代史記先正黎文休潘孚先作之於前吳士連武瓊述之於後",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000003",
+      "prov_raw_locator": "seg:3([1a*2*7])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其間事蹟之詳畧政治之得失莫不悉備於記载之中",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000004",
+      "prov_raw_locator": "seg:4([1a*4*8])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "但未行鋟梓更手傳筆因循抄録不䏻無陶陰帝乕之疑",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000005",
+      "prov_raw_locator": "seg:5([1a*6*3])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "迨至我朝玄宗穆皇帝臨御之𥘉頼弘祖陽王興建治平造就𭓇問命宰臣范公著等參考𦾔史有如史記外紀本紀全書本紀實録並依前史名例又參究編述自國朝荘宗裕皇帝至神宗渊皇帝增入國史命曰本紀續編付諸刊刻十纔五六",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000006",
+      "prov_raw_locator": "seg:6([1a*7*12]+[1b*1*1]+[2a*1*1])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "第事未告竣猶藏於秘閣",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000007",
+      "prov_raw_locator": "seg:7([2a*2*10])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "求䏻繼其志而述其事纂其要而集其成盖必有待於今日矣",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000008",
+      "prov_raw_locator": "seg:8([2a*3*7])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "欽帷皇上陛下理會道源緝熙敬學寔頼大元帥綂國政上聖父師盛功仁明威德定王整頓乾坤綱維治教專委欽差節制各處水歩諸營兼掌政權太尉晉國公鄭柄賛㐮治化振作文風深帷史記之中明是非而公好惡森乎華衮斧鉞之榮嚴寔為萬世衡鑑",
+      "char_len": 101,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000009",
+      "prov_raw_locator": "seg:9([2a*5*5]+[2b*1*1])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃於事幾之暇特命臣等訂考𦾔史訛者正之純者録之",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000010",
+      "prov_raw_locator": "seg:10([2b*6*5])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其世次凣例年表一如前所著述",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000011",
+      "prov_raw_locator": "seg:11([3a*1*1])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又蓃獵𦾔跡參諸野史類編自玄宗穆皇帝景治之𥘉年至嘉宗羙皇帝德元之二年凣十有三載事實亦命曰本紀續編",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000012",
+      "prov_raw_locator": "seg:12([3a*2*1])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "書成上進御覽遂命工刊刻頒布天下使徔前千百年未集之事績遹底于成",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000013",
+      "prov_raw_locator": "seg:13([3a*5*11]+[3b*1*1])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "天下之人目是編者豁然如覩青天坦然如循大路",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000014",
+      "prov_raw_locator": "seg:14([3b*1*13])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "善者知所激昂惡者知所懲𠬠",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000015",
+      "prov_raw_locator": "seg:15([3b*3*7])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "推而為脩齊治平之極功綏来動和之大效端在是矣",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000016",
+      "prov_raw_locator": "seg:16([3b*4*6])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "謹序",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000017",
+      "prov_raw_locator": "seg:17([3b*6*1])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "𠱾正和十八年嵗在丁丑仲冬榖日",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000018",
+      "prov_raw_locator": "seg:18([3b*7*1]+[4a*4*1])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "奉㫖考編特進金紫榮禄大夫參從刑部尙書知中書監萊山子臣黎僖",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000019",
+      "prov_raw_locator": "seg:19([4b*1*1])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "光進慎禄大夫陪從户部右侍郎廉堂男臣阮貴德",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000020",
+      "prov_raw_locator": "seg:20([4b*5*1])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "弘信大夫陪從太僕寺卿知侍内書寫兵番臣阮公董",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000021",
+      "prov_raw_locator": "seg:21([4b*7*1])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "弘信大夫陪從鴻矑寺卿知侍内書寫户番臣武城",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000022",
+      "prov_raw_locator": "seg:22([4b*9*1]+[5a*1*1])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "弘信大夫陪從奉天府尹知水師臣何宗穆",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000023",
+      "prov_raw_locator": "seg:23([5a*2*1])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "進功郎陪從吏科級事中知侍内書寫户番臣阮行",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000024",
+      "prov_raw_locator": "seg:24([5a*3*1])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "進功郎户科給事中臣阮致中",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000025",
+      "prov_raw_locator": "seg:25([5a*5*1])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "進功郎工科給事中臣阮當褒",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000026",
+      "prov_raw_locator": "seg:26([5a*6*1])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "謹事郎翰林院校理臣阮邁",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000027",
+      "prov_raw_locator": "seg:27([5a*7*1])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "謹事佐郎翰林院校討臣阮湖",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000028",
+      "prov_raw_locator": "seg:28([5a*8*1])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "謹事佐郎翰林院校討臣吳公擢",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000029",
+      "prov_raw_locator": "seg:29([5a*9*1])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "進功郎昭文舘司訓臣陳附翼",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000030",
+      "prov_raw_locator": "seg:30([5b*1*1])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "進功郎昭文舘司訓臣杜公弼",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000031",
+      "prov_raw_locator": "seg:31([5b*2*1])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "内差特進金紫榮禄大夫司禮監總太監副知侍内書寫兵番寬海侯臣范廷僚奉監謄刊",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000032",
+      "prov_raw_locator": "seg:32([5b*3*1])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "内差特進金紫榮禄大夫司禮監同知監事僉知歩兵書寫令史校義侯臣阮成名奉監謄刊",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000033",
+      "prov_raw_locator": "seg:33([5b*6*1])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "内差特進金紫榮禄大夫司禮監左監丞珪祥侯臣阮俊堂奉監謄刊",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000034",
+      "prov_raw_locator": "seg:34([5b*9*1]+[6a*1*1])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "内差特進金紫縈禄大夫司禮監左監丞望祥侯臣吳冠倫奉監謄刊",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000035",
+      "prov_raw_locator": "seg:35([6a*2*1])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "特進金紫縈禄大夫少卿副勾󰧇将臣吏燿堂子臣吳德勝奉㸔謄寫",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000036",
+      "prov_raw_locator": "seg:36([6a*4*1])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "副該合将臣吏少卿洪江男臣棃仕勳奉属㸔謄",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000037",
+      "prov_raw_locator": "seg:37([6a*6*1])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "優中侍内書寫兵番臣髙登朝奉謄",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000038",
+      "prov_raw_locator": "seg:38([6a*8*1])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "優中侍内書寫兵番臣杜公廉奉謄",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000039",
+      "prov_raw_locator": "seg:39([6a*9*1])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "優中侍内書寫水兵番臣鄧有斐奉謄",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000040",
+      "prov_raw_locator": "seg:40([6b*1*1])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "優中都吏臣阮有德奉謄",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000041",
+      "prov_raw_locator": "seg:41([6b*2*1])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "梓人紅录柳幢等社人奉刊",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_lzh_original_000042",
+      "prov_raw_locator": "seg:42([6b*7*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nước có sử đã từ lâu.",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nước Việt ta, sử ký các đời do các tiên hiền Lê Văn Hưu, Phan Phu Tiên làm ra trước, Ngô Sĩ Liên, Vũ Quỳnh soạn tiếp sau.",
+      "char_len": 121,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trong đó sự tích rõ hay lược, chính trị hay hoặc dở, không điều gì không ghi chép đủ.",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng vì chưa khắc in, qua tay viết lại, theo nhau biên chép, không thể không có chỗ đáng ngờ \"đào-âm, đế-hổ\".",
+      "char_len": 110,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kịp đến triều ta, Huyền Tông Mục Hoàng Đế khi mới lên ngôi, nhờ có Hoằng Tổ Dương Vương [Trịnh Tạc] dấy nghiệp trị bình, tạo nền học vấn, sai tể thần là bọn Phạm Công Trứ kham khảo sử cũ như Sử ký ngoại kỷ, Bản kỷ toàn thư, Bản kỷ thực lục, đều y theo danh lệ của các sử trước, lại tham sét biên soạn từ quốc triều Trang Tông Dụ Hoàng Đế đến Thần Tông Uyên Hoàng Đế [1533 - 1662] để thêm vào quốc sử, đặt tên là Bản kỷ tục biên, giao cho khắc in, mười phần mới được chừng năm, sáu.",
+      "char_len": 481,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng công việc chưa xong, sách còn cất giữ ở Bí các.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mong nối chí người xưa, thuật lại việc trước, tóm gọn điều cốt yếu, tập hợp cho hoàn thành, tất còn phải đợi đến ngày nay.",
+      "char_len": 122,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kính nghĩ: Hoàng thượng bệ hạ hiểu thấu nguồn đạo, kính học nối sáng, thực là nhờ Đại nguyên suý thống quốc chính thượng thánh phụ sư thịnh công nhân minh uy đức Định Vương [Trịnh Căn] chỉnh đốn càn khôn, xếp đặt trị giáo, riêng uỷ thác cho Khâm sai tiết chế các xứ thuỷ bộ chư doanh, kiêm Chưởng chính quyền thái uý Tấn quốc công Trịnh Bính giúp đỡ chính trị giáo hoá, chấn hưng phong tục văn minh, nghĩ sâu sắc rằng những điều ghi chép trong sử tỏ rõ phải trái, công bằng yêu ghét, vinh hơn hoa cổn, nghiêm hơn búa rìu, thực là cái cân, cái gương của muôn đời.",
+      "char_len": 562,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn nhân lúc công việc nhàn rỗi, sai bọn thần khảo đính sử cũ, chỗ nào sai thì sửa lại, chỗ nào đúng thì chép lấy.",
+      "char_len": 114,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Về thế thứ, phàm lệ, niên biểu, hết thảy đều theo như thời trước đã trước thuật.",
+      "char_len": 80,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại sưu tầm sự tích cũ, tham khảo các dã sử, loại biên từ Huyền Tông Mục Hoàng Đế niên hiệu Cảnh Trị năm đầu đến Gia Tông Mỹ Hoàng Đế năm Đức Nguyên thứ 2 tất cả sự thực trong 13 năm, cũng gọi là bản kỷ tục biên.",
+      "char_len": 212,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sách làm xong, dâng lên ngự lãm, bèn sai thợ khắc in, ban bố trong thiên hạ, khiến cho những sự tích trước đây trăm ngàn năm chưa tập hợp lại, nay được hoàn thành.",
+      "char_len": 163,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người trong thiên hạ ai trông thấy sách này đều được tỏ rạng như thấy trời xanh, yên tâm như đi đường cái.",
+      "char_len": 106,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người thiện biết là được khuyến khích, kẻ ác cũng biết là bị răn ngừa.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Suy ra mà làm thì công dụng rất mực đối với tu bề trị bình, hiệu quả to lớn trong việc vỗ yên kẻ xa, hành động dàn hoà, đều khởi mối ở đấy cả.",
+      "char_len": 142,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kính cẩn viết tựa.",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Niên hiệu Chính Hoà thứ 18 năm Đinh Sửu, trọng đông [tháng 11], ngày lành.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vâng chỉ khảo biên: -Đặc tiến kim tử Vinh lộc đại phu, Tham tụng, Hình bộ thượng thư tri Trung thư giám, Lai Sơn tử, thần Lê Hy.",
+      "char_len": 128,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Quang tiến Thuận lộc đại phu, Bồi tụng, Hộ bộ hữu thị lang, Liêm Đường nam, thần Nguyễn Quý Đức.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Hoằng tín đại phu, Bồi tụng, Thái bộc tự khanh, tri Thị nội thư tả, Binh phiên, thần Nguyễn Công Đổng.",
+      "char_len": 103,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Hoằng tín đại phu, Bồi tụng, Hồng lô tự khanh, tri Thị nội thư tả, Hộ phiên, thần Vũ Thạnh.",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Hoằng tín đại phu, Bồi tụng, Phụng Thiên phủ doãn, tri Thuỷ sư, thần Hà Tông Mục.",
+      "char_len": 82,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Tiến công lang, Bồi tụng, Lại khoa cấp sự trung, tri Thị nội thư tả, Hộ phiên, thần Nguyễn Hành.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Tiến công lang, Hộ khoa cấp sự trung, thần Nguyễn Trí Trung.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Tiến công lang, Công khoa cấp sự trung, thần Nguyễn Đương Bao.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Cẩn sự lang, Hàn lâm viện hiệu lý, thần Nguyễn Mại.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Cẩn sự tá lang, Hàn lâm viện hiệu thảo, thần Nguyễn Hồ.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Cẩn sự tá lang, Hàn lâm viện hiệu thảo, thần Ngô Công Trạc.",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Tiến công lang, Chiêu Văn quán tư huấn, thần Trần Phụ Dực.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Tiến công lang, Chiêu Văn quán tư huấn, thần Đỗ Công Bật.",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Nội sai đặc tiến kim tử Vinh Lộc đại phu, Tư lễ giám tổng thái gia Khuê Tường hầu, thần Nguyễn Tuấn Đường phụng giám đằng san.",
+      "char_len": 127,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Nội sai đặc tiến kim tử Vinh Lộc đại phu, Tư lễ giám tả giám thừa, Vọng Tường hầu, thần Ngô Quán Luân phụng giám đằng san.",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Nội sai đặc tiến kim tử Vinh Lộc đại phu, Thiếu khanh, phó câu kê tướng thần lại, Diệu Đường tử, thần Ngô Đức Thắng phụng khán đằng tả (vâng mệnh trông coi việc viết chữ).",
+      "char_len": 172,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "- Phó cai hợp tướng thần lại, Thiếu khanh, Hồng Giang nam, thần Lê Sĩ Huân phụng thuộc khán đằng.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Ưu trúng thị nội thư tả, Binh phiên, thần Cao Đăng Triều phụng đằng (vâng mệnh viết chữ).",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Ưu trúng thị nội thư tả, Binh phiên, thần Đỗ Công Liêm phụng đằng.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Ưu trúng thị nội thư tả, Thuỷ binh phiên, thần Đặng Hữu Phỉ, phụng đằng.",
+      "char_len": 73,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "-Ưu trúng đô lại, thần Nguyễn Hữu Đức phụng đằng.",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_100_tuc_bien_tu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thợ khắc ở các xã Hồng Lục, Liễu Chàng vâng lệnh khắc in.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_100_tuc_bien_tu_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    }
+  ]
+}

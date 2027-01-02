@@ -1,0 +1,452 @@
+{
+  "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+  "N_source_sentences": 21,
+  "M_target_sentences": 23,
+  "total_src_chars": 319,
+  "total_tgt_chars": 1592,
+  "corpus_char_ratio_r": 0.2004,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記外紀全書卷之三",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000001",
+      "prov_raw_locator": "seg:1([1a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "屬西漢紀",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000002",
+      "prov_raw_locator": "seg:2([1a*2*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辛未漢元封元年",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000003",
+      "prov_raw_locator": "seg:3([1a*3*1])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "我越既属于漢漢以石戴爲九郡太守漢制以州領郡除珠崖耳皆在海中餘七郡属交州戴爲州太守西漢守任治所在龍淵即龍編東漢在麋冷即安朗及戴卒漢昭帝以周章代之",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000004",
+      "prov_raw_locator": "seg:4([1a*3*8])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至王莽末交州牧鄧讓及諸郡閉境自守漢將岑彭素厚善讓與讓書陳漢家威德",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000005",
+      "prov_raw_locator": "seg:5([1a*5*22])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "於是率交趾太守錫光及諸郡太守杜穆等遣使貢献于漢",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000006",
+      "prov_raw_locator": "seg:6([1a*7*11])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢悉封爲列侯",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000007",
+      "prov_raw_locator": "seg:7([1a*8*15])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "當時漢光武建武五年己丑也",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000008",
+      "prov_raw_locator": "seg:8([1a*9*2])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "錫光漢中人在交止敎民以禮義",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000009",
+      "prov_raw_locator": "seg:9([1a*9*14]+[1b*1*1])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "復以任延爲九真太守",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000010",
+      "prov_raw_locator": "seg:10([1b*1*8])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "延宛人",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000011",
+      "prov_raw_locator": "seg:11([1b*1*17])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "九真俗以漁獵爲業不事耕種",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000012",
+      "prov_raw_locator": "seg:12([1b*2*1])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "延乃敎民墾闢歲歲耕種百姓充給",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000013",
+      "prov_raw_locator": "seg:13([1b*2*13])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "貧民無聘禮者延令長吏以下省俸祿以賑助之同時娶者二千人",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000014",
+      "prov_raw_locator": "seg:14([1b*3*8])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "視事四年召還",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000015",
+      "prov_raw_locator": "seg:15([1b*4*15])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "九真人爲之立祠",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000016",
+      "prov_raw_locator": "seg:16([1b*5*2])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其生子置名皆曰任焉",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000017",
+      "prov_raw_locator": "seg:17([1b*5*9])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "嶺南文風始二守焉",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000018",
+      "prov_raw_locator": "seg:18([1b*5*18])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "己亥漢光武劉秀建武十五年",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000019",
+      "prov_raw_locator": "seg:19([1b*7*1])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "交趾太守蘇定爲政貪暴徵女王起兵攻之",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000020",
+      "prov_raw_locator": "seg:20([1b*7*13])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "右属于漢自辛未至己亥凣一百四十九年",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_lzh_original_000021",
+      "prov_raw_locator": "seg:21([1b*9*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "KỶ THUỘC TÂY HÁN.",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Hán cho Thạch Đái làm Thái Thú 9 quận.",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Chế độ nhà Hán lấy châu lãnh quận, trừ hai quận Châu Nhai, Đạm Nhĩ đều ở giữa biển, còn 7 quận thuộc về Giao Châu, Đái làm châu Thái thú.",
+      "char_len": 138,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thời Tây Hán, trị sở của Thái Thú đặt tại Long Uyên, tức là Long Biên, thời Đông Hán đặt tại Mê Linh tức là Yên Lăng.",
+      "char_len": 117,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến khi Đái chết, Hán Chiêu Đế lấy Chu Chương thay.",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến cuối đời Vương Mãng, châu mục Giao Châu là Đặng Nhượng cùng các quận đóng chặn bờ cõi để tự giữ.",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tướng nhà Hán là Sầm Bành vốn quen thân với Nhượng, gửi thư cho Nhượng bày tỏ uy đức của nhà Hán.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế rồi [Nhượng] bảo Thái thú Giao Chỉ là Tích Quang và Thái thú các quận là bọn Đỗ Mục sai sứ sang cống hiến nhà Hán.",
+      "char_len": 118,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Hán đều phong cho những người ấy tước hầu.",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ là năm Kỷ Sửu thời Hán Quang Vũ năm Kiến Vũ thứ 5.",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tích Quang người quận Hán Trung, khi ở Giao Chỉ, lấy lễ nghĩa dạy dân.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại lấy Nhâm Diên làm Thái thú Cửu Chân.",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Diên là người Uyển [huyện].",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tục người Cửu Chân chỉ làm nghề đánh cá, đi săn, không biết cày cấy.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Diên mới dạy dân khai khẩn ruộng đất, hàng năm cày trồng, trăm họ no đủ.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dân nghèo không có sính lễ cưới vợ, Diên bảo các trưởng lại trở xuống bớt bổng lộc ra để giúp đỡ, cùng một lúc lấy vợ có đến 2.000 người.",
+      "char_len": 137,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Diên coi việc được 4 năm thì bị gọi về.",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người Cửu Chân làm đền thờ.",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Những người đẻ con đều đặt tên là Nhâm.",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phong tục văn minh của đất Lĩnh Nam bắt đầu từ hai thái thú ấy.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ Hợi,, (Hán Quang Vũ Lưu Tú, Kiến Vũ năm thứ 15).",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái thú Giao Chỉ là Tô Định chính sự tham lam tàn bạo, Trưng Nữ Vương dấy binh đánh.",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_4_ky_thuoc_tay_han",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trở lên là [kỷ] thuộc nhà Hán, từ năm Tân Mùi đến năm Kỷ Hợi, cộng 149 năm [110 TCN - 39].",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_4_ky_thuoc_tay_han_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "doc_id": "dvsktt_86_gia_tong_my_hoang_de",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ban_ky_tuc_bien/86_gia_tong_my_hoang_de.json",
+  "total_loaded": 188,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 188,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 13,
+  "unique_rare_cjk_sample": [
+    "㦸",
+    "㵆",
+    "䂓",
+    "䧺",
+    "𣛧",
+    "𤼵",
+    "𮞏",
+    "𱏺",
+    "𱼫",
+    "𲃵",
+    "𲃾",
+    "𲟏",
+    "𲬥"
+  ],
+  "pua_char_count": 3,
+  "pua_unique_count": 3,
+  "pua_unique_sample": [
+    "U+F03F2",
+    "U+F0504",
+    "U+F1D1B"
+  ]
+}

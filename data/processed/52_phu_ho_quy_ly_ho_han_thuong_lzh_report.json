@@ -1,0 +1,27 @@
+{
+  "doc_id": "dvsktt_52_phu_ho_quy_ly_ho_han_thuong",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ban_ky_toan_thu/ky_nha_tran/52_phu_ho_quy_ly_ho_han_thuong.json",
+  "total_loaded": 62,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 62,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 8,
+  "unique_rare_cjk_sample": [
+    "䏻",
+    "𠬧",
+    "𡧸",
+    "𤂬",
+    "𥘾",
+    "𭴣",
+    "𱑏",
+    "𱻊"
+  ],
+  "pua_char_count": 1,
+  "pua_unique_count": 1,
+  "pua_unique_sample": [
+    "U+F0504"
+  ]
+}

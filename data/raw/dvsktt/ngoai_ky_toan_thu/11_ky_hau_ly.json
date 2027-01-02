@@ -1,0 +1,268 @@
+{
+  "doc_id": "dvsktt_11_ky_hau_ly",
+  "slug": "11-Ky-hau-Ly",
+  "title": "Kỷ Hậu Lý",
+  "page_title": "Kỷ Hậu Lý [ 6 trang ]",
+  "hierarchy": [
+    "Ngoại kỷ toàn thư"
+  ],
+  "section": "Ngoại kỷ toàn thư",
+  "source_url": "https://nomfoundation.org/nom-project/history-of-greater-vietnam/Fulltext/11-Ky-hau-Ly?uiLang=vn",
+  "total_pages_crawled": 6,
+  "pages": [
+    {
+      "curPg": "0",
+      "page_label": "20b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/11_ky_hau_ly_pages/page_000.html",
+      "raw_html_sha256": "3056e6231a6ff5dbbb8eb9e98b40e9b57d7b3b3e523092ea86cb0a386b40e4b0"
+    },
+    {
+      "curPg": "1",
+      "page_label": "21a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/11_ky_hau_ly_pages/page_001.html",
+      "raw_html_sha256": "578fb36f9c22dbcb46605340705aa195d598ec56691074efbc1e05b4b1731b43"
+    },
+    {
+      "curPg": "2",
+      "page_label": "21b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/11_ky_hau_ly_pages/page_002.html",
+      "raw_html_sha256": "8b3ea506adecb1f0db4835b952717a250420b82b7fff5f64a758f16449ca9118"
+    },
+    {
+      "curPg": "3",
+      "page_label": "22a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/11_ky_hau_ly_pages/page_003.html",
+      "raw_html_sha256": "2034271b7c02e517ac3f0686dcbef133b360489ae87527791109baec6077259f"
+    },
+    {
+      "curPg": "4",
+      "page_label": "22b",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/11_ky_hau_ly_pages/page_004.html",
+      "raw_html_sha256": "ed90d91bc5de70d4f28c1e72697768cc4566cff2418948bcb025c5cfc61ed70f"
+    },
+    {
+      "curPg": "5",
+      "page_label": "23a",
+      "raw_html_path": "data/raw/dvsktt/ngoai_ky_toan_thu/11_ky_hau_ly_pages/page_005.html",
+      "raw_html_sha256": "a973931c274901a776885523377778965a3087bf5bae6af4ab7defd77d35cfac"
+    }
+  ],
+  "segments": [
+    {
+      "lzh_raw": "史臣吳士連曰婦人謂嫁曰歸則夫家迺其家也",
+      "folio_ref": "[20b*1*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Phụ nhân vị giá viết \"quy\" tắc phu gia nãi kì gia dã."
+    },
+    {
+      "lzh_raw": "王女既嫁雅郎盍歸諸夫家乎何爲循嬴秦贅壻之俗以𦤶敗亡哉右趙越王起戊辰終庚寅凣二十三年",
+      "folio_ref": "[20b*2*2]",
+      "phien_am_raw": "Vương nữ ký giá Nhã Lang, hạp quy chư phu gia hồ? hà vi tuần Doanh Tần chuế tế chi tục, dĩ trí bại vong tai! Hữu Triệu Việt Vương, khởi Mậu Thìn, chung Canh Dần, phàm nhị thập tam niên."
+    },
+    {
+      "lzh_raw": "後李紀",
+      "folio_ref": "[20b*5*1]",
+      "phien_am_raw": "Hậu Lí KỶ."
+    },
+    {
+      "lzh_raw": "後李南帝",
+      "folio_ref": "[20b*6*1]",
+      "phien_am_raw": "Hậu Lí Nam Đế."
+    },
+    {
+      "lzh_raw": "在位三十二年",
+      "folio_ref": "[20b*6*5]",
+      "phien_am_raw": "Tại vị tam thập nhị niên."
+    },
+    {
+      "lzh_raw": "帝用詐術以併國望賊風而先降終始所行皆非義也",
+      "folio_ref": "[20b*7*1]",
+      "phien_am_raw": "Đế dụng trá thuật dĩ tịnh quốc, vọng tặc phong nhi tiên hàng, chung thuỷ sở hành giai phi nghĩa dã]."
+    },
+    {
+      "lzh_raw": "帝姓李諱佛子前南帝族將也逐趙越王襲南帝位號都嗚鳶遷峯州",
+      "folio_ref": "[20b*8*1]",
+      "phien_am_raw": "Đế tính Lí, huý Phật Tử, tiền Nam Đế tộc tướng dã, trục Triệu Việt Vương tập Nam Đế vị hiệu, đô Ô Diên, thiên Phong Châu."
+    },
+    {
+      "lzh_raw": "辛卯元年陳大建三年",
+      "folio_ref": "[21a*1*1]",
+      "phien_am_raw": "Tân Mão, nguyên niên [Trần Đại Kiến tam niên]."
+    },
+    {
+      "lzh_raw": "帝渝盟舉兵攻趙越王",
+      "folio_ref": "[21a*1*10]",
+      "phien_am_raw": "Đế du minh, cử binh công Triệu Việt Vương."
+    },
+    {
+      "lzh_raw": "越王初不覺其意倉卒督兵披兜鍪立以待",
+      "folio_ref": "[21a*1*20]",
+      "phien_am_raw": "Việt Vương sơ bất giác kì ý, thương tốt đốc binh, phi đâu mâu lập dĩ đãi."
+    },
+    {
+      "lzh_raw": "帝兵益進趙越王自知勢屈不能禦乃携其女子南奔欲擇險地匿跡所至帝兵皆踵後",
+      "folio_ref": "[21a*2*15]",
+      "phien_am_raw": "Đế binh ích tiến, Triệu Việt Vương tự tri thế khuất bất năng ngự, nãi huề kì nữ tử Nam bôn, dục trạch hiểm địa nặc tích, sở chí Đế binh giai chủng hậu."
+    },
+    {
+      "lzh_raw": "越王引馬奔至大鴉海口阻水歎曰吾窮矣遂投于海",
+      "folio_ref": "[21a*4*11]",
+      "phien_am_raw": "Việt Vương dẫn mã bôn chí Đại Nha hải khẩu, trở thuỷ thán viết: \"Ngô cùng hĩ!\", toại đầu vu hải."
+    },
+    {
+      "lzh_raw": "帝躡至沙然不知所之乃還",
+      "folio_ref": "[21a*5*13]",
+      "phien_am_raw": "Đế niếp chí sa nhiên, bất tri sở chi, nãi hoàn."
+    },
+    {
+      "lzh_raw": "趙氏亡",
+      "folio_ref": "[21a*6*5]",
+      "phien_am_raw": "Triệu thị vong."
+    },
+    {
+      "lzh_raw": "後人以其靈異立祠于大鴉海口奉事之",
+      "folio_ref": "[21a*6*8]",
+      "phien_am_raw": "Hậu nhân dĩ kì linh dị, lập từ vu Đại Nha hải khẩu phụng sự chi."
+    },
+    {
+      "lzh_raw": "大鴉今大安縣是也",
+      "folio_ref": "[21a*7*5]",
+      "phien_am_raw": "[Đại Nha kim Đại An huyện thị dã]."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰以覇術觀之",
+      "folio_ref": "[21a*8*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Dĩ bá thuật quan chi."
+    },
+    {
+      "lzh_raw": "後南帝之攻趙越王爲計得矣以王道覌之曾犬彘之不若也",
+      "folio_ref": "[21a*8*12]",
+      "phien_am_raw": "Hậu Nam Đế chi công Triệu Việt Vương vi kế đắc hĩ; dĩ vương đạo quan chi, tằng khuyển trệ chi bất nhược dã."
+    },
+    {
+      "lzh_raw": "何則前南帝在屈獠時以軍事委越王",
+      "folio_ref": "[21a*9*18]+[21b*1*1]",
+      "phien_am_raw": "Hà tắc? Tiền Nam Đế tại Khuất Lạo thời, dĩ quân sự uỷ Việt Vương."
+    },
+    {
+      "lzh_raw": "王收殘卒㨿夜澤沮洳之險當覇先一世之䧺竟獲其將楊孱北人爲之退師",
+      "folio_ref": "[21b*1*15]",
+      "phien_am_raw": "Vương thu tàn tốt cứ Dạ Trạch tự như chi hiểm, đương Bá Tiên nhất thế chi hùng, cánh hoạch kì tướng Dương Sàn, Bắc nhân vi chi thoái sư."
+    },
+    {
+      "lzh_raw": "時帝竄居夷中圖脱虎口而已",
+      "folio_ref": "[21b*3*9]",
+      "phien_am_raw": "Thời đế thoán cư Di trung, đồ thoát hổ khẩu nhi dĩ."
+    },
+    {
+      "lzh_raw": "幸而覇先北歸天寳繼沒乃舉兵攻越王譎計請和約爲婚姻",
+      "folio_ref": "[21b*4*3]",
+      "phien_am_raw": "Hạnh nhi Bá Tiên Bắc quy, Thiên Bảo kế một, nãi cử binh công Việt Vương, quyệt kế thỉnh hoà ước vi hôn nhân."
+    },
+    {
+      "lzh_raw": "王以誠待之割地居之所行皆出於正交好有道朝聘以時𡸈非久安長治之道邪顧乃用雅郎之邪謀拂人倫之正道𢚩功利滅仁義攻取其國雖曰得之而雅郎先子身不免爲俘虜𡸈爲利乎",
+      "folio_ref": "[21b*5*9]",
+      "phien_am_raw": "Vương dĩ thành đãi chi, cát địa cư chi, sở hành giai xuất ư chính, giao hảo hữu đạo, triều sính dĩ thời, khởi phi cửu an trường trị chi đạo? Tà cố nãi dụng Nhã Lang chi tà, mưu phất nhân luân chi chính đạo, cấp công lợi diệt nhân nghĩa, công thủ kì quốc, tuy viết đắc chi nhi Nhã Lang tiên tử, thân bất miễn vi phu lỗ, khởi vi lợi hồ?.."
+    },
+    {
+      "lzh_raw": "壬戌三十二年隋文帝楊堅仁壽元年",
+      "folio_ref": "[22a*1*1]",
+      "phien_am_raw": "Nhâm Tuất, tam thập nhị niên, [Tuỳ Văn Đế Dương Kiên, Nhân Thọ nguyên niên]."
+    },
+    {
+      "lzh_raw": "帝遣其兄子代權㨿龍編城別帥李普鼎㨿嗚鳶城時帝都峯州",
+      "folio_ref": "[22a*1*16]",
+      "phien_am_raw": "Đế khiển kì huynh tử Đại Quyền cứ Long Biên thành, Biệt soái Lí Phổ Đỉnh cứ Ô Diên thành [Thời đế đô Phong Châu]."
+    },
+    {
+      "lzh_raw": "隋楊素薦瓜州刺史長安劉方有將帥之畧",
+      "folio_ref": "[22a*2*18]",
+      "phien_am_raw": "Tuỳ Dương Tố tiến Qua Châu Thứ sử Trường An Lưu Phương, hữu tướng soái chi lược."
+    },
+    {
+      "lzh_raw": "隋帝詔以爲交州道行軍縂管統二十七營來侵",
+      "folio_ref": "[22a*3*15]",
+      "phien_am_raw": "Tuỳ Đế chiếu dĩ vi Giao Châu Đạo hành quân tổng quản, thống nhị thập thất doanh lai xâm."
+    },
+    {
+      "lzh_raw": "方軍令嚴肅有犯必斬",
+      "folio_ref": "[22a*4*15]",
+      "phien_am_raw": "Phương quân lệnh nghiêm túc, hữu phạm tất trảm."
+    },
+    {
+      "lzh_raw": "然性仁愛士卒有疾病者親臨撫養士卒亦以此懷其德而畏其威",
+      "folio_ref": "[22a*5*5]",
+      "phien_am_raw": "Nhiên tính nhân ái, sĩ tốt hữu tật bệnh giả, thân lâm phủ dưỡng sĩ tốt, diệc dĩ thử hoài kì đức nhi uý kì uy."
+    },
+    {
+      "lzh_raw": "至都隆嶺遇草賊擊破之進軍臨帝營先諭以禍福",
+      "folio_ref": "[22a*6*12]",
+      "phien_am_raw": "Chí Đô Long lĩnh ngộ thảo tặc, kích phá chi, tiến quân lâm đế doanh, tiên dụ dĩ hoạ phúc."
+    },
+    {
+      "lzh_raw": "帝惧請降北歸薨",
+      "folio_ref": "[22a*7*13]",
+      "phien_am_raw": "Đế cụ thỉnh hàng, Bắc quy hoăng."
+    },
+    {
+      "lzh_raw": "民爲立祠于小鴉海口以對趙越王祠",
+      "folio_ref": "[22a*8*1]",
+      "phien_am_raw": "Dân vi lập từ vu Tiểu Nha hải khẩu dĩ đối Triệu Việt Vương từ."
+    },
+    {
+      "lzh_raw": "史臣吳士連曰南北強弱各以其時",
+      "folio_ref": "[22a*9*1]",
+      "phien_am_raw": "Sử thần Ngô Sĩ Liên viết: Nam - Bắc Cường nhược các dĩ kì thời."
+    },
+    {
+      "lzh_raw": "當北方之弱則我強北方強則我亦爲之渃",
+      "folio_ref": "[22a*9*15]+[22b*1*1]",
+      "phien_am_raw": "Đương Bắc phương chi nhược tắc ngã cường, Bắc phương cường tắc ngã diệc vi chi nhược."
+    },
+    {
+      "lzh_raw": "天下大勢然也",
+      "folio_ref": "[22b*1*14]",
+      "phien_am_raw": "Thiên hạ đại thế nhiên dã."
+    },
+    {
+      "lzh_raw": "若夫有國家者脩爾甲兵整爾車徒預備無󰔄設險守國事大以禮字小以人",
+      "folio_ref": "[22b*2*2]",
+      "phien_am_raw": "Nhược phù hữu quốc gia giả, tu nhĩ giáp binh, chỉnh nhĩ xa đồ, dự bị vô ngu, thiết hiểm thủ quốc, sự đại dĩ lễ, tự tiểu dĩ nhân."
+    },
+    {
+      "lzh_raw": "及其暇日申之以孝悌忠信使國人知親上死長之義",
+      "folio_ref": "[22b*3*14]",
+      "phien_am_raw": "Cập kì hạ nhật, thân chi dĩ hiếu, đễ, trung, tín sử quốc nhân tri thân thượng tử trượng chi nghĩa."
+    },
+    {
+      "lzh_raw": "或見侵陵修之以文吿之以辭將之以玉帛之禮",
+      "folio_ref": "[22b*4*17]",
+      "phien_am_raw": "Hoặc kiến xâm lăng, tu chi dĩ văn cáo chi, dĩ từ tương chi, dĩ ngọc bạch chi lễ."
+    },
+    {
+      "lzh_raw": "猶不免焉雖至於困背城一戰誓以死守與社稷俱存亡然後爲無愧",
+      "folio_ref": "[22b*5*18]",
+      "phien_am_raw": "Do bất miễn yên, tuy chí ư khốn, bối thành nhất chiến, thệ dĩ tử thủ dữ xã tắc cụ tồn vong, nhiên hậu vi vô quý."
+    },
+    {
+      "lzh_raw": "安有賊人臨境兵内未接乃惧而請降之理哉帝既柔懦而當時將相曾無一言及之可謂國無人矣",
+      "folio_ref": "[22b*7*9]",
+      "phien_am_raw": "An hữu tặc nhân lâm cảnh, binh nội vị tiếp, nãi cụ nhi thỉnh hàng chi lí tai! Đế ký nhu noạ nhi đương thời tướng tướng tăng vô nhất ngôn cập chi, khả vị quốc vô nhân hĩ!.."
+    },
+    {
+      "lzh_raw": "右後南帝起辛卯終壬戌凣三十二年通計前南帝趙越王合六十二年",
+      "folio_ref": "[23a*1*1]",
+      "phien_am_raw": "Hữu Hậu Nam Đế, khởi Tân mão, chung Nhâm Tuất, phàm tam thập nhị niên, thông kế Tiền Nam Đế, Triệu Việt Vương hợp lục thập nhị niên."
+    },
+    {
+      "lzh_raw": "大越史記外紀全書卷之四終",
+      "folio_ref": "[23a*9*1]",
+      "phien_am_raw": "Đại Việt Sử Ký Ngoại Kỷ Toàn Thư quyển chi tứ chung."
+    }
+  ],
+  "dich_nghia_paragraphs": [
+    "Sử thần Ngô Sĩ Liên nói: Đàn bà gọi việc lấy chồng là \"quy\" thì nhà chồng tức là nhà mình. Con gái vua đã gả cho Nhã Lang thì sao không cho về nhà chồng mà lại theo tục ở gửi rể của nhà Doanh Tần để đến nỗi bại vong?  Trở lên là kỷ Triệu Vương, từ năm Mậu Thìn đến năm Canh Dần tất cả 23 năm [548-570].  KỶ HẬU LÝ.  HẬU LÝ NAM ĐẾ.  Ở ngôi 32 năm [571-602].  Vua dùng thuật gian trá để gồm lấy nước, mới thấy bóng giặc đã hàng trước, việc làm trước sau đều phi nghĩa.  Vua họ Lý, tên huý là Phật Tử, là tướng người họ của Tiền [Lý] Nam Đế, đuổi Triệu Việt Vương, nối vị hiệu của Nam Đế, đóng đô ở thành Ô Diên, sau dời đến Phong Châu.",
+    "Tân Mão, năm thứ 1 [571], (Trần Đại Kiến [Chú giải] năm thứ 3). Vua phụ lời thề, đem quân đánh Triệu Việt Vương. Lúc đầu Việt Vương chưa hiểu ý vua, thảng thốt đốc quân, đội mũ đâu mâu đứng chờ. Quân của vua cùng tiến đến, Triệu Việt Vương tự biết thế yếu không thể chống được, bèn đem con gái chạy về phía nam, muốn tìm nơi đất hiểm để ẩn náu tung tích, nhưng đến đâu cũng bị quân của vua đuổi theo sau gót. Việt Vương cưỡi ngựa chạy đến cửa biển Đại Nha, bị nước chắn, than rằng: \"Ta hết đường rồi!\", bèn nhảy xuống biển. Vua đuổi theo đến nơi, thấy mênh mông không biết [Việt Vương] đi đằng nào, bèn trở lại. Họ Triệu mất nước. Người sau cho là linh dị, lập đền thờ ở cửa biển Đại Nha (Đại Nha nay là huyện Đại An) [Chú giải].  Sử thần Ngô Sĩ Liên nói: \"Lấy bá thuật mà xét thì Hậu [Lý] Nam Đế đánh Triệu Việt Vương là đắc kế, lấy vương đạo mà xét thì việc ấy đã từng không bằng chó lợn. Sao thế? Là vì khi Tiền Lý Nam Đế ở động Khuất Lạo đem việc quân uỷ cho Triệu Việt Vương. Việt Vương thu nhặt tàn quân giữ hiểm ở Dạ Trạch bùn lầy, đương đầu với Trần Bá Tiên là người hùng một đời, cuối cùng bắt được tướng của y là Dương Sàn. Tiên, người phương Bắc, phải lui quân. Bấy giờ vua [Hậu Nam Đế] trốn trong đất Di [Lạo], chỉ mong thoát khỏi miệng hùm mà thôi. May mà Bá Tiên về Bắc [Lý] Thiên Bảo chết, mới đem quân đánh [Triệu] Việt Vương, dùng mưu gian trá xin hoà, kết làm thông gia. Việt Vương lấy lòng thành đối đãi, cắt đất cho ở, những việc làm của Việt Vương đều là chính nghĩa, giao hảo phải đạo, thăm viếng phải thời, há chẳng phải là đạo trị yên lâu dài hay sao? Thế mà [Hậu Nam Đế] lại dùng mưu gian của Nhã Lang, vứt bỏ chính đạo nhân luân, kíp tham công lợi mà diệt nhân nghĩa, đánh cướp lấy nước, tuy rằng lấy được, mà Nhã Lang thì chết trước, bản thân cũng không khỏi làm tù, có lợi gì đâu?",
+    "Nhâm Tuất, năm thứ 32 [602], (Tuỳ Văn Đế Dương Kiên, Nhân Thọ năm thứ 1) [Chú giải]. Vua sai con của anh là [Lý] Đại Quyền giữ thành Long Biên, Biệt suý là Lý Phổ Đỉnh giữ thành Ô Diên (bấy giờ vua đóng đô ở Phong Châu).  Dương Tố nhà Tuỳ tiến cử Thứ sử Qua Châu là Lưu Phương người Trường An, có tài lược làm tướng. Vua Tuỳ xuống chiếu lấy Tố làm Giao Châu đạo hành quân tổng quản, thống lĩnh 27 doanh quân sang xâm chiếm. Quân lệnh của Phương rất nghiêm, ai phạm tất chém. Nhưng Phương tính nhân ái, binh sĩ người nào ốm đau đều thân đến thăm viếng nuôi dưỡng, quân lính ai nấy đều mến đức và sợ uy. Đến núi Đô Long gặp giặc cỏ [Chú giải], Phương đánh tan hết, rồi tiến quân sang đến cạnh dinh của vua, trước lấy hoạ phúc mà dụ. Vua sợ xin hàng, bị đưa về Bắc rồi chết. Dân làm đền thờ ở cửa biển Tiểu Nha [Chú giải] để đối với đền thờ Triệu Việt Vương.  Sử thần Ngô Sĩ Liên nói: Nam - Bắc mạnh yếu đều có từng lúc. Đương khi phương Bắc yếu thì ta mạnh, phương Bắc mạnh thì ta cũng thành yếu. Thế lớn trong thiên hạ là như vậy. Phàm kẻ có nước phải sửa sang giáp binh, chỉnh đốn xe cộ quân lính, phòng bị việc bất ngờ, đặt hiểm để giữ nước, lấy lễ mà thờ nước lớn, lấy nhân mà vỗ nước nhỏ. Ngày nhàn rỗi thì dạy điều hiếu, đễ, trung, tín để cho người trong nước biết rõ cái nghĩa kính thân người trên, chịu chết cho người trưởng. Khi có hoạ xâm lăng thì phải dùng lời văn để sửa đổi ý định của họ, dùng lời nói mà bảo họ, lấy lễ vật ngọc lụa mà biếu cho họ. Như thế mà vẫn không tránh được, thì dù đến khốn cùng cũng phải quay lưng vào thành mà đánh một trận, thề tử thủ cùng với xã tắc mất còn, rồi sau mới không hổ thẹn. Lẽ nào mới thấy quân giặc đến cõi, chưa xáp binh đao, đã sợ hãi xin hàng! Vua đã hèn nhát mà tướng văn, tướng võ đương thời không ai từng có một lời nào nói đến, có thể bảo là trong nước không có người vậy!",
+    "Trở lên là kỷ Hậu Lý Nam Đế, từ năm Tân Mão đế năm Nhâm Tuất, tất cả 32 năm [571-602], tính chung cả Tiền Nam Đế, Triệu Việt Vương là 62 năm."
+  ]
+}

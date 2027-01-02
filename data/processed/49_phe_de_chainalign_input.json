@@ -1,0 +1,4692 @@
+{
+  "doc_id": "dvsktt_49_phe_de",
+  "N_source_sentences": 226,
+  "M_target_sentences": 242,
+  "total_src_chars": 4025,
+  "total_tgt_chars": 21916,
+  "corpus_char_ratio_r": 0.1837,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大越史記本紀全書卷之八",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000001",
+      "prov_raw_locator": "seg:1([1a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陳紀",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000002",
+      "prov_raw_locator": "seg:2([1a*2*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "廢帝諱晛睿宗長子母嘉慈皇后黎氏以大治四年辛丑三月六日誕生",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000003",
+      "prov_raw_locator": "seg:3([1a*3*1])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及睿宗南征而崩藝宗立之",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000004",
+      "prov_raw_locator": "seg:4([1a*3*29])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後降為灵德王尋令縊殺之在位十二年壽二十八塟安排山",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000005",
+      "prov_raw_locator": "seg:5([1a*4*6])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝昏懦不能有爲威權日歸於下社稷傾危身不能保悲夫",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000006",
+      "prov_raw_locator": "seg:6([1a*4*30])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "戊午昌符二年明洪武十一年春正月選衛士",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000007",
+      "prov_raw_locator": "seg:7([1a*5*24])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "陳宗玩𬋩天丁軍陳忠孝監保捷軍陳世登監神翊軍裴伯昂監神策軍裴翕監天威軍黄奉世監聖翊軍黎𡧸温監華額軍杜也哥監侍衛軍阮小律監天長軍陳那監龍捷軍阮金鰲監神武軍〇",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000008",
+      "prov_raw_locator": "seg:8([1a*6*19]+[1b*1*1])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三月以誕日爲光天節〇",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000009",
+      "prov_raw_locator": "seg:9([1b*2*1])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "詔諸軍造諸戰噐戰船",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000010",
+      "prov_raw_locator": "seg:10([1b*2*11])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏五月五日占城引御溝降王朂藝安府僣號以招人民多受僞命者",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000011",
+      "prov_raw_locator": "seg:11([1b*3*3])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "六月犯大黄江帝命行遣杜子平禦之",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000012",
+      "prov_raw_locator": "seg:12([1b*4*13])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "官軍自潰賊遂犯京師擄掠而還",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000013",
+      "prov_raw_locator": "seg:13([1b*5*10])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "安撫使黎桷爲賊所獲逼令桷拜",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000014",
+      "prov_raw_locator": "seg:14([1b*6*5])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "桷曰我大國臣何拜汝爲賊大怒殺之",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000015",
+      "prov_raw_locator": "seg:15([1b*6*18])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "桷罵不絶口",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000016",
+      "prov_raw_locator": "seg:16([1b*7*15])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "事聞追封桷罵賊忠武侯以其子芮為近侍祗候四局正掌",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000017",
+      "prov_raw_locator": "seg:17([1b*8*2])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "桷故入内行遣尙書右弼黎括之子也",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000018",
+      "prov_raw_locator": "seg:18([1b*9*7]+[2a*1*1])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰舍生取義有甚於生也",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000019",
+      "prov_raw_locator": "seg:19([2a*2*1])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "求生而受辱君子不爲也",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000020",
+      "prov_raw_locator": "seg:20([2a*2*16])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "易曰君子致命遂志",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000021",
+      "prov_raw_locator": "seg:21([2a*3*9])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "桷有焉",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000022",
+      "prov_raw_locator": "seg:22([2a*3*17])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋七月大水",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000023",
+      "prov_raw_locator": "seg:23([2a*5*1])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "杜子平建議微丁男户輸錢三鏹",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000024",
+      "prov_raw_locator": "seg:24([2a*5*6])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "從之",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000025",
+      "prov_raw_locator": "seg:25([2a*6*1])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時軍旅方興帑藏空之子平因建是議",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000026",
+      "prov_raw_locator": "seg:26([2a*6*3])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "故事諸鎮有兵役某縣𱏺田額若干出金銀錢絹",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000027",
+      "prov_raw_locator": "seg:27([2a*6*18])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "若干人兵生者不計死者不除倘有軍旅徭役亦以田數用之",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000028",
+      "prov_raw_locator": "seg:28([2a*8*1])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "諸路有單兵但供徭役世世為兵不得出仕",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000029",
+      "prov_raw_locator": "seg:29([2a*9*7]+[2b*1*1])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "如有田𤱈桑洲漁潭則有税無則否",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000030",
+      "prov_raw_locator": "seg:30([2b*1*6])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至是子平倣唐庸法行之賦加重矣〇",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000031",
+      "prov_raw_locator": "seg:31([2b*2*2])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月選諸衛軍勇健通武藝者入為衛士",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000032",
+      "prov_raw_locator": "seg:32([2b*2*17])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以同乳阮八索𬋩鉄鎗軍阮雲兒管鉄甲軍阮罅黎勤𬋩鉄鐮軍阮聖俞管鉄虎軍陳國興管於󰲢軍〇",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000033",
+      "prov_raw_locator": "seg:33([2b*3*17])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "是歲上皇子顒生",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000034",
+      "prov_raw_locator": "seg:34([2b*6*3])"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "即順宗也",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000035",
+      "prov_raw_locator": "seg:35([2b*6*10])"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "己未三年明洪武十二年春二月以黎季犛爲小司空兼行樞𡧸大使如故",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000036",
+      "prov_raw_locator": "seg:36([2b*7*1])"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛薦阮多方為将軍",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000037",
+      "prov_raw_locator": "seg:37([2b*8*8])"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "多方師齊之子也",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000038",
+      "prov_raw_locator": "seg:38([2b*8*17])"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛少時學於師齊",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000039",
+      "prov_raw_locator": "seg:39([2b*9*6])"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "師齊教於武藝因以多方為弟",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000040",
+      "prov_raw_locator": "seg:40([2b*9*14]+[3a*1*1])"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "多方曾為占城所虜後迯㱕",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000041",
+      "prov_raw_locator": "seg:41([3a*1*8])"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至是季犛薦之",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000042",
+      "prov_raw_locator": "seg:42([3a*2*1])"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又有主書侍御史范巨論能謀畫季犛薦之為權都事",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000043",
+      "prov_raw_locator": "seg:43([3a*2*7])"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時人謂季犛有方圓佐慮〇",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000044",
+      "prov_raw_locator": "seg:44([3a*3*10])"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏旱",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000045",
+      "prov_raw_locator": "seg:45([3a*4*3])"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大饑〇",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000046",
+      "prov_raw_locator": "seg:46([3a*4*5])"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋八月北江路人阮補稱為唐郎紫衣以法術僣號稱王作亂",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000047",
+      "prov_raw_locator": "seg:47([3a*4*8])"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "伏誅〇",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000048",
+      "prov_raw_locator": "seg:48([3a*5*14])"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "九月令軍民󰰻運銅錢藏天健山天健前名地覲俗傳有古松能蟠其上陳太宗建行宫于此〇",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000049",
+      "prov_raw_locator": "seg:49([3a*5*17])"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月藏諒山可浪龕懲占人焚宫殿之變也",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000050",
+      "prov_raw_locator": "seg:50([3a*7*12])"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰天子富有四海倉廪府庫莫非其有也",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000051",
+      "prov_raw_locator": "seg:51([3a*9*1]+[3b*1*1])"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "當國家閒暇之時明其政刑脩其禮儀徹彼桑土綢繆户牖󰰽得而侮之哉乃懲占城焚掠之變搬運泉貨藏之深山窮谷為避敵之計為致㓂之謀取天下後世非笑",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000052",
+      "prov_raw_locator": "seg:52([3b*1*5])"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "國可謂無人矣右相國恭信王天澤卒",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000053",
+      "prov_raw_locator": "seg:53([3b*5*1])"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "庚申四年明洪武十三年春二月占人誘使新平順化人㓂乂安演州擄掠人〇",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000054",
+      "prov_raw_locator": "seg:54([3b*7*1])"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三月㓂清化等處",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000055",
+      "prov_raw_locator": "seg:55([3b*8*10])"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "上皇命黎季犛領水軍杜子平領步軍以禦之",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000056",
+      "prov_raw_locator": "seg:56([3b*8*17])"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至󰔄江植樁與占人相持〇",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000057",
+      "prov_raw_locator": "seg:57([3b*9*17]+[4a*1*1])"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏五月季犛領神武軍将阮金鰲侍衛軍将杜也哥出戰",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000058",
+      "prov_raw_locator": "seg:58([4a*1*10])"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "金鰲旅舟以避賊鋒",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000059",
+      "prov_raw_locator": "seg:59([4a*2*14])"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛斬之以徇諸軍",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000060",
+      "prov_raw_locator": "seg:60([4a*3*4])"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "皷噪而前占主制蓬莪戰敗遁歸",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000061",
+      "prov_raw_locator": "seg:61([4a*3*12])"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "子平自是稱疾解兵權",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000062",
+      "prov_raw_locator": "seg:62([4a*4*7])"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "惟季犛專領元戎行海西都統制〇",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000063",
+      "prov_raw_locator": "seg:63([4a*4*16])"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十一月以杜子平為入内行遣左參知政事領諒江鎮經畧使數年卒",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000064",
+      "prov_raw_locator": "seg:64([4a*5*12])"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "贈少保從祀文廟",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000065",
+      "prov_raw_locator": "seg:65([4a*7*4])"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "潘孚先曰歴代名儒有能排異端傳道統方得從祀文廟明道學之有原也",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000066",
+      "prov_raw_locator": "seg:66([4a*8*1])"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "藝宗以朱安張漢超杜子平預之",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000067",
+      "prov_raw_locator": "seg:67([4a*9*13]+[4b*1*1])"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢超為人骨鯁議斥佛法安清脩苦節不務顯達亦庶幾矣",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000068",
+      "prov_raw_locator": "seg:68([4b*1*9])"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "若子平之曲學悅人聚歛多?乃是誤國之姦臣安得厠於其間哉史臣吳士連曰子平盗隐蓬莪貢金欺君妄奏致使睿宗南廵不返國家自是屡有占城入㓂之患罪不容誅矣其曲學悅人夫又",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000069",
+      "prov_raw_locator": "seg:69([4b*2*15])"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "何誅",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000070",
+      "prov_raw_locator": "seg:70([4b*7*17])"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "辛酉五年明洪武十四年春二月試太學生〇",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000071",
+      "prov_raw_locator": "seg:71([4b*8*1])"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三月命大灘國師督率天下僧人及山林無度僧壮者權為軍擊占城",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000072",
+      "prov_raw_locator": "seg:72([4b*8*19]+[5a*1*1])"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "复四月斬演州人胡術以其因占城賊誘人掠財也〇",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000073",
+      "prov_raw_locator": "seg:73([5a*1*6])"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "五月以陶師錫為入内行遣右司郎中",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000074",
+      "prov_raw_locator": "seg:74([5a*2*10])"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "師錫父全斌知審刑院事",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000075",
+      "prov_raw_locator": "seg:75([5a*3*7])"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "六月奉引欔音角鄕太堂及龍興建昌諸陵神像㱕安生大陵避占城人也〇",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000076",
+      "prov_raw_locator": "seg:76([5a*3*17])"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋九月以阮然為入内行遣右司",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000077",
+      "prov_raw_locator": "seg:77([5a*5*11])"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然僊遊人天𲟏中為祗候内人知日禮欲害陳氏𡧸吿上皇",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000078",
+      "prov_raw_locator": "seg:78([5a*6*6])"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至是上皇念其功故授是職",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000079",
+      "prov_raw_locator": "seg:79([5a*7*11])"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月嘉慈皇后崩于龍潭鄕昭𲟏寺今肇𲟏寺是也",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000080",
+      "prov_raw_locator": "seg:80([5a*8*4])"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "西庵",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000081",
+      "prov_raw_locator": "seg:81([5a*9*8])"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝誘殺冠服侯大王頊壬戌六年明洪武十五年春二月占城入㓂清化",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000082",
+      "prov_raw_locator": "seg:82([5a*9*10]+[5b*1*1])"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "命季犛領軍禦之",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000083",
+      "prov_raw_locator": "seg:83([5b*1*20])"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "屯龍岱山以神魁軍将阮多方守神投海樁",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000084",
+      "prov_raw_locator": "seg:84([5b*2*5])"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "占人水步俱進在山上以石投下軍船多損𱖨",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000085",
+      "prov_raw_locator": "seg:85([5b*3*4])"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "多方不待季犛令自開樁出戰一時取勝",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000086",
+      "prov_raw_locator": "seg:86([5b*4*4])"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "諸軍乘勝攻之占城大敗散入山林",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000087",
+      "prov_raw_locator": "seg:87([5b*5*2])"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "我軍圍山三日賊多餓死",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000088",
+      "prov_raw_locator": "seg:88([5b*5*16])"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "燒尽舟船餘眾奔北",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000089",
+      "prov_raw_locator": "seg:89([5b*6*8])"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三月追至乂安城而還〇",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000090",
+      "prov_raw_locator": "seg:90([5b*6*16])"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏四月捷報拜多方金吾衛大将軍",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000091",
+      "prov_raw_locator": "seg:91([5b*7*8])"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋七月大水〇",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000092",
+      "prov_raw_locator": "seg:92([5b*8*4])"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月詔乂安演州軍民浚海西諸港",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000093",
+      "prov_raw_locator": "seg:93([5b*8*10])"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "癸亥七年明洪武十六年春正月命黎季犛領舟師伐占城",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000094",
+      "prov_raw_locator": "seg:94([6a*1*1])"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時新造大艘有艶治玉突牙捷等號行至吏部娘彎烏蹲等被風濤折?",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000095",
+      "prov_raw_locator": "seg:95([6a*2*2])"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "引軍還",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000096",
+      "prov_raw_locator": "seg:96([6a*3*13])"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏六月占城主制蓬莪與首将羅皚引眾陵行山脚由廣威鎮哨路屯孔目𱏺",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000097",
+      "prov_raw_locator": "seg:97([6a*3*17])"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "京師震駭",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000098",
+      "prov_raw_locator": "seg:98([6a*5*11])"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "上皇命華額軍将黎𡧸温将兵禦之",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000099",
+      "prov_raw_locator": "seg:99([6a*5*15])"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "𡧸温至三岐洲今廣威府是欲列陣拒戰",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000100",
+      "prov_raw_locator": "seg:100([6a*6*11])"
+    },
+    {
+      "sent_idx": 100,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賊先設伏兵象俱起官軍敗比",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000101",
+      "prov_raw_locator": "seg:101([6a*7*7])"
+    },
+    {
+      "sent_idx": 101,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "𡧸温為賊所擒",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000102",
+      "prov_raw_locator": "seg:102([6a*8*1])"
+    },
+    {
+      "sent_idx": 102,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "占城自黎李以來兵眾脆怯我師至則挈家奔遁或聚哭㱕降",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000103",
+      "prov_raw_locator": "seg:103([6a*8*7])"
+    },
+    {
+      "sent_idx": 103,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至蓬莪羅皚生聚教訓漸革舊俗勇悍耐苦故常入㓂為我國患〇",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000104",
+      "prov_raw_locator": "seg:104([6a*9*13]+[6b*1*1])"
+    },
+    {
+      "sent_idx": 104,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "阮多方督軍立柵於京城日夜守僃",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000105",
+      "prov_raw_locator": "seg:105([6b*2*3])"
+    },
+    {
+      "sent_idx": 105,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "上皇幸東岸江以避賊",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000106",
+      "prov_raw_locator": "seg:106([6b*2*17])"
+    },
+    {
+      "sent_idx": 106,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時有士人阮夢華衣冠下水牽挽御舟請留討賊",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000107",
+      "prov_raw_locator": "seg:107([6b*3*8])"
+    },
+    {
+      "sent_idx": 107,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "不聽",
+      "char_len": 2,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000108",
+      "prov_raw_locator": "seg:108([6b*4*9])"
+    },
+    {
+      "sent_idx": 108,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰藝皇無勇賊未至而先避其如國人何夢華一士人也猶能留之",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000109",
+      "prov_raw_locator": "seg:109([6b*5*1])"
+    },
+    {
+      "sent_idx": 109,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "肉食者可鄙也哉讀簿陳公𱏕騎馬廵柵賊追之奔至葛江界阻溝丈許馬躍過之得脱因名其馬曰子不齊〇",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000110",
+      "prov_raw_locator": "seg:110([6b*6*15])"
+    },
+    {
+      "sent_idx": 110,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十二月占城引眾還",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000111",
+      "prov_raw_locator": "seg:111([7a*1*1])"
+    },
+    {
+      "sent_idx": 111,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "上皇居葆和宫命僉知内𡧸院事阮茂先禮部郎中潘義及僊遊武德侯家臣缺名輪直",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000112",
+      "prov_raw_locator": "seg:112([7a*1*10])"
+    },
+    {
+      "sent_idx": 112,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賜食詢以故事逐日記錄編成八卷目曰葆和餘筆令陶師錫序其端以教訓官家",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000113",
+      "prov_raw_locator": "seg:113([7a*3*8])"
+    },
+    {
+      "sent_idx": 113,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "甲子八年明洪武十七年春二月上皇於僊遊山萬福寺試太學生",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000114",
+      "prov_raw_locator": "seg:114([7a*6*1])"
+    },
+    {
+      "sent_idx": 114,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "段春雷黄晦卿等三十名〇",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000115",
+      "prov_raw_locator": "seg:115([7a*7*5])"
+    },
+    {
+      "sent_idx": 115,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夏五月選太學生餘數為葆和宫書史〇",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000116",
+      "prov_raw_locator": "seg:116([7a*7*16])"
+    },
+    {
+      "sent_idx": 116,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋九月明初征雲南",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000117",
+      "prov_raw_locator": "seg:117([7a*8*14])"
+    },
+    {
+      "sent_idx": 117,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "遣楊盤許原等賫户部咨文來求粮給臨安守兵",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000118",
+      "prov_raw_locator": "seg:118([7a*9*4]+[7b*1*1])"
+    },
+    {
+      "sent_idx": 118,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十一月遣朝奉大夫黎亞夫少中大夫杜子澄報云已差行遣司陳堯俞督諸路轉運使司運粮至水尾縣界首交割",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000119",
+      "prov_raw_locator": "seg:119([7b*1*5])"
+    },
+    {
+      "sent_idx": 119,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時差官多因瘴死",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000120",
+      "prov_raw_locator": "seg:120([7b*3*15])"
+    },
+    {
+      "sent_idx": 120,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乙丑九年明洪武十八年春正月閲定文武從官帳籍〇",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000121",
+      "prov_raw_locator": "seg:121([7b*5*1])"
+    },
+    {
+      "sent_idx": 121,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三月明遣使來求僧人二十名",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000122",
+      "prov_raw_locator": "seg:122([7b*6*1])"
+    },
+    {
+      "sent_idx": 122,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "初我國送内人阮宗道阮筭等至金陵",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000123",
+      "prov_raw_locator": "seg:123([7b*6*13])"
+    },
+    {
+      "sent_idx": 123,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明帝以為近臣遇之甚厚",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000124",
+      "prov_raw_locator": "seg:124([7b*7*10])"
+    },
+    {
+      "sent_idx": 124,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "宗道等言南國僧解建道塲愈於北方僧",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000125",
+      "prov_raw_locator": "seg:125([7b*8*2])"
+    },
+    {
+      "sent_idx": 125,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至是求之〇",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000126",
+      "prov_raw_locator": "seg:126([7b*8*18])"
+    },
+    {
+      "sent_idx": 126,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋七月司徒章肃國上侯元旦致仕歸昆山寄友僚詩有云今古興亡真可鍳諸公何忍諫書稀",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000127",
+      "prov_raw_locator": "seg:127([7b*9*5]+[8a*1*1])"
+    },
+    {
+      "sent_idx": 127,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太尉莊定王𩖀有詩贈云我是當年棄物公非大厦其才",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000128",
+      "prov_raw_locator": "seg:128([8a*2*6])"
+    },
+    {
+      "sent_idx": 128,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "會取一般老病",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000129",
+      "prov_raw_locator": "seg:129([8a*3*10])"
+    },
+    {
+      "sent_idx": 129,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "田園早辨歸來",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000130",
+      "prov_raw_locator": "seg:130([8a*3*16])"
+    },
+    {
+      "sent_idx": 130,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "盖季犛時方用事賢人軍子憫時憂世不得不形於詩𩖀又作國語歇後詩以諷元旦",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000131",
+      "prov_raw_locator": "seg:131([8a*4*4])"
+    },
+    {
+      "sent_idx": 131,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "元旦謀結婚姻圖免後患以其子夢與托于季犛",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000132",
+      "prov_raw_locator": "seg:132([8a*6*1])"
+    },
+    {
+      "sent_idx": 132,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛以故宗室仁榮女黄中公主妻之",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000133",
+      "prov_raw_locator": "seg:133([8a*7*2])"
+    },
+    {
+      "sent_idx": 133,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後季犛當國以夢與為東宫判首夢與弟叔瑤叔瓊為将軍",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000134",
+      "prov_raw_locator": "seg:134([8a*7*17])"
+    },
+    {
+      "sent_idx": 134,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "元旦子孫皆免患",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000135",
+      "prov_raw_locator": "seg:135([8a*9*4])"
+    },
+    {
+      "sent_idx": 135,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "元旦有二女長曰太次曰台令儒生以文學教之",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000136",
+      "prov_raw_locator": "seg:136([8a*9*11]+[8b*1*1])"
+    },
+    {
+      "sent_idx": 136,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "阮應龍教太阮漢英教台",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000137",
+      "prov_raw_locator": "seg:137([8b*1*12])"
+    },
+    {
+      "sent_idx": 137,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "應龍因狎近作國語詩𰙔挑太通焉",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000138",
+      "prov_raw_locator": "seg:138([8b*2*4])"
+    },
+    {
+      "sent_idx": 138,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "漢英亦作國語詩效之",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000139",
+      "prov_raw_locator": "seg:139([8b*2*18])"
+    },
+    {
+      "sent_idx": 139,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "太有娠應龍迯避",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000140",
+      "prov_raw_locator": "seg:140([8b*3*9])"
+    },
+    {
+      "sent_idx": 140,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "至産日元旦曰應龍何在家人對以畏罪去",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000141",
+      "prov_raw_locator": "seg:141([8b*3*16])"
+    },
+    {
+      "sent_idx": 141,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "元旦曰國治短矣安知非天使然未必不為福也",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000142",
+      "prov_raw_locator": "seg:142([8b*4*15])"
+    },
+    {
+      "sent_idx": 142,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃召二生來曰古人有之矣",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000143",
+      "prov_raw_locator": "seg:143([8b*5*16])"
+    },
+    {
+      "sent_idx": 143,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "不見文君相如之事乎能知相如名傳後世我之願也",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000144",
+      "prov_raw_locator": "seg:144([8b*6*9])"
+    },
+    {
+      "sent_idx": 144,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "二生深以為德勤於學問試各中科",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000145",
+      "prov_raw_locator": "seg:145([8b*7*12])"
+    },
+    {
+      "sent_idx": 145,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "上皇曰他有富貴之妻以下犯上廢不用",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000146",
+      "prov_raw_locator": "seg:146([8b*8*8])"
+    },
+    {
+      "sent_idx": 146,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後漢英官至轉運應龍至胡朝拨用更名飛卿",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000147",
+      "prov_raw_locator": "seg:147([8b*9*6]+[9a*1*1])"
+    },
+    {
+      "sent_idx": 147,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "飛卿生廌亦中太學生元旦有詩集曰氷胡傳于世",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000148",
+      "prov_raw_locator": "seg:148([9a*1*6])"
+    },
+    {
+      "sent_idx": 148,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時翰林學士胡宗鷟亦有討閑效顰詩集皆感時作也",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000149",
+      "prov_raw_locator": "seg:149([9a*2*4])"
+    },
+    {
+      "sent_idx": 149,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丙寅十年明洪武十九年春二月明遣林孛來求檳榔茘枝波羅𡧸龍眼等𣗳子以内人阮宗道言南方花果多佳種故也",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000150",
+      "prov_raw_locator": "seg:150([9a*4*1])"
+    },
+    {
+      "sent_idx": 150,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝遣員外郎范廷等遣之",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000151",
+      "prov_raw_locator": "seg:151([9a*6*8])"
+    },
+    {
+      "sent_idx": 151,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然木不耐寒途中皆枯死〇",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000152",
+      "prov_raw_locator": "seg:152([9a*6*18])"
+    },
+    {
+      "sent_idx": 152,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "明又遣錦衣衛舍人李英等來假道徃占城索象五十隻自乂安府設站驛給粮草𮞏送至雲南〇",
+      "char_len": 38,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000153",
+      "prov_raw_locator": "seg:153([9a*7*11])"
+    },
+    {
+      "sent_idx": 153,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以胡宗鷟為翰林學士奉旨",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000154",
+      "prov_raw_locator": "seg:154([9a*9*13]+[9b*1*1])"
+    },
+    {
+      "sent_idx": 154,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "宗鷟演州士城人年少登科頗有才名",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000155",
+      "prov_raw_locator": "seg:155([9b*1*6])"
+    },
+    {
+      "sent_idx": 155,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "初未甚顯適遇元宵有道人黎法官者為張燈設席延文客為歡",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000156",
+      "prov_raw_locator": "seg:156([9b*2*1])"
+    },
+    {
+      "sent_idx": 156,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "宗鷟受簡請題席上賦詩百篇眾皆環視歎服自是名震京師以文學為時所重而詩酒無虚日初為安撫有侵於民",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000157",
+      "prov_raw_locator": "seg:157([9b*3*8])"
+    },
+    {
+      "sent_idx": 157,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "事發藝宗恠問之",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000158",
+      "prov_raw_locator": "seg:158([9b*5*17])"
+    },
+    {
+      "sent_idx": 158,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "拜謝曰一子受皇恩全家食天祿",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000159",
+      "prov_raw_locator": "seg:159([9b*6*6])"
+    },
+    {
+      "sent_idx": 159,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝原之",
+      "char_len": 3,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000160",
+      "prov_raw_locator": "seg:160([9b*7*1])"
+    },
+    {
+      "sent_idx": 160,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "累遷至翰林學士奉旨兼審刑院使",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000161",
+      "prov_raw_locator": "seg:161([9b*7*4])"
+    },
+    {
+      "sent_idx": 161,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "年八十餘壽終于家",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000162",
+      "prov_raw_locator": "seg:162([9b*7*18])"
+    },
+    {
+      "sent_idx": 162,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "丁卯十一年明洪武二十年春二月上皇自葆和宫還京",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000163",
+      "prov_raw_locator": "seg:163([9b*9*1])"
+    },
+    {
+      "sent_idx": 163,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "三月以黎季犛同平章事賜釼一把旗一隻題曰文武全才君臣同㥁",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000164",
+      "prov_raw_locator": "seg:164([10a*1*2])"
+    },
+    {
+      "sent_idx": 164,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛作國語詩謝之",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000165",
+      "prov_raw_locator": "seg:165([10a*2*11])"
+    },
+    {
+      "sent_idx": 165,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰亂臣賊子之得行其計非一朝一夕之故其所由來漸矣",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000166",
+      "prov_raw_locator": "seg:166([10a*3*1])"
+    },
+    {
+      "sent_idx": 166,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "故聖人必辨之於早而謹履霜之漸焉胡氏篡陳非特藝皇不謹其漸而又啓其端也",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000167",
+      "prov_raw_locator": "seg:167([10a*4*12])"
+    },
+    {
+      "sent_idx": 167,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "戊戌十二年十一月以後順宗光泰元年明洪武二十一年夏五月以陳杜為宫令",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000168",
+      "prov_raw_locator": "seg:168([10a*7*1])"
+    },
+    {
+      "sent_idx": 168,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "杜乃上位侯鑁之子",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000169",
+      "prov_raw_locator": "seg:169([10a*8*7])"
+    },
+    {
+      "sent_idx": 169,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "其母再嫁季犛故有是命",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000170",
+      "prov_raw_locator": "seg:170([10a*8*15])"
+    },
+    {
+      "sent_idx": 170,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "後改姓胡〇",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000171",
+      "prov_raw_locator": "seg:171([10a*9*7])"
+    },
+    {
+      "sent_idx": 171,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "六月以黎季犛為",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000172",
+      "prov_raw_locator": "seg:172([10a*9*12])"
+    },
+    {
+      "sent_idx": 172,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "判首知左右班事内人阮喟知殿内陳寗知樞𡧸院事",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000173",
+      "prov_raw_locator": "seg:173([10b*1*1])"
+    },
+    {
+      "sent_idx": 173,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "入内行遣左司王汝舟致仕以黎與議代之",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000174",
+      "prov_raw_locator": "seg:174([10b*2*4])"
+    },
+    {
+      "sent_idx": 174,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "秋八月彗星見西方",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000175",
+      "prov_raw_locator": "seg:175([10b*3*4])"
+    },
+    {
+      "sent_idx": 175,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝與太尉𩖀謀曰上皇寵愛外戚季犛肆意任用若不先為之慮後必難制矣",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000176",
+      "prov_raw_locator": "seg:176([10b*3*12])"
+    },
+    {
+      "sent_idx": 176,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "王汝舟子汝梅是學人泄其謀",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000177",
+      "prov_raw_locator": "seg:177([10b*5*6])"
+    },
+    {
+      "sent_idx": 177,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛知之多方勸季犛出大吏山以待變",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000178",
+      "prov_raw_locator": "seg:178([10b*5*18])"
+    },
+    {
+      "sent_idx": 178,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "范巨論曰不可",
+      "char_len": 6,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000179",
+      "prov_raw_locator": "seg:179([10b*6*16])"
+    },
+    {
+      "sent_idx": 179,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "一出亍外難以圖存",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000180",
+      "prov_raw_locator": "seg:180([10b*7*4])"
+    },
+    {
+      "sent_idx": 180,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛曰縱無方策我當自尽不假人手",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000181",
+      "prov_raw_locator": "seg:181([10b*7*12])"
+    },
+    {
+      "sent_idx": 181,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "巨論曰上皇之心深󰲤帝殺冠服大王之故帝頗不諧",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000182",
+      "prov_raw_locator": "seg:182([10b*8*9])"
+    },
+    {
+      "sent_idx": 182,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "今天下權柄在大人而帝又圖之則上皇之疑滋甚",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000183",
+      "prov_raw_locator": "seg:183([10b*9*12]+[11a*1*1])"
+    },
+    {
+      "sent_idx": 183,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "大人冐進叩頭陳其利害必見聽從轉禍為福易如反掌",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000184",
+      "prov_raw_locator": "seg:184([11a*1*13])"
+    },
+    {
+      "sent_idx": 184,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "上皇正嫡聚多大人若曰臣聞里諺曰未有賣子而養姪惟見賣姪而養子𱝅幾感寤改位昭定",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000185",
+      "prov_raw_locator": "seg:185([11a*2*17])"
+    },
+    {
+      "sent_idx": 185,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "縱或不聽死未晚也",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000186",
+      "prov_raw_locator": "seg:186([11a*4*18])"
+    },
+    {
+      "sent_idx": 186,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "季犛從之𡧸奏如巨論言",
+      "char_len": 10,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000187",
+      "prov_raw_locator": "seg:187([11a*5*8])"
+    },
+    {
+      "sent_idx": 187,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "上皇深以為然〇",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000188",
+      "prov_raw_locator": "seg:188([11a*5*18])"
+    },
+    {
+      "sent_idx": 188,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "冬十月望月食既〇",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000189",
+      "prov_raw_locator": "seg:189([11a*6*7])"
+    },
+    {
+      "sent_idx": 189,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "十二月六日早上皇假幸安生令殿後扈衛尋令祗候内人召帝謀國事",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000190",
+      "prov_raw_locator": "seg:190([11a*6*15])"
+    },
+    {
+      "sent_idx": 190,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝未膳而行侍候惟二人而以",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000191",
+      "prov_raw_locator": "seg:191([11a*8*7])"
+    },
+    {
+      "sent_idx": 191,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "既至上皇曰大王來即令人引出",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000192",
+      "prov_raw_locator": "seg:192([11a*9*1])"
+    },
+    {
+      "sent_idx": 192,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "資福寺因之宣内詔曰昨者睿宗南廵不返用嫡為嗣古之道也",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000193",
+      "prov_raw_locator": "seg:193([11a*9*14]+[11b*1*1])"
+    },
+    {
+      "sent_idx": 193,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然官家踐位以來童心益甚乘德不常親暱群小聽黎亞夫黎與議譛誣功臣扇摇社稷可降為灵德大王",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000194",
+      "prov_raw_locator": "seg:194([11b*2*3])"
+    },
+    {
+      "sent_idx": 194,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然國家不可以無主神噐不可以久虚可奉迎昭定入繼大統",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000195",
+      "prov_raw_locator": "seg:195([11b*4*8])"
+    },
+    {
+      "sent_idx": 195,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "市吿中外咸使聞知",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000196",
+      "prov_raw_locator": "seg:196([11b*5*14])"
+    },
+    {
+      "sent_idx": 196,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "乃降其子為順德王舊府軍将督鉄鐮軍阮快阮雲兒管鉄甲軍阮訶黎勒管鉄鎗軍阮八索欲以兵劫出",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000197",
+      "prov_raw_locator": "seg:197([11b*6*4])"
+    },
+    {
+      "sent_idx": 197,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "帝書解甲二字且戒之曰莫違父皇旨眾乃止",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000198",
+      "prov_raw_locator": "seg:198([11b*8*9])"
+    },
+    {
+      "sent_idx": 198,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "有󰟸扶下太陽府縊之",
+      "char_len": 9,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000199",
+      "prov_raw_locator": "seg:199([11b*9*9])"
+    },
+    {
+      "sent_idx": 199,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "仙是省󰱑故事同平章以上得坐黑交椅",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000200",
+      "prov_raw_locator": "seg:200([11b*9*18]+[12a*1*1])"
+    },
+    {
+      "sent_idx": 200,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "時莊定大王𩖀為太尉黎季犛同平章事知審刑院黎亞夫既遣𩖀去黎季犛椅不許同坐",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000201",
+      "prov_raw_locator": "seg:201([12a*1*16])"
+    },
+    {
+      "sent_idx": 201,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "又𡧸奏帝誅季犛",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000202",
+      "prov_raw_locator": "seg:202([12a*3*15])"
+    },
+    {
+      "sent_idx": 202,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "謀泄致敗",
+      "char_len": 4,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000203",
+      "prov_raw_locator": "seg:203([12a*4*4])"
+    },
+    {
+      "sent_idx": 203,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "亞夫快雲兒訶八索勒及所幸學生劉常皆見殺",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000204",
+      "prov_raw_locator": "seg:204([12a*4*8])"
+    },
+    {
+      "sent_idx": 204,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "劉常被刑作詩云殘年四十又餘三忠爱逢誅死正甘抱義生前應不忤暴詩原上更何慚",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000205",
+      "prov_raw_locator": "seg:205([12a*5*9])"
+    },
+    {
+      "sent_idx": 205,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "惟與議流寨頭特與白再授北江路宣撫使建新二年又以黨死",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000206",
+      "prov_raw_locator": "seg:206([12a*7*8])"
+    },
+    {
+      "sent_idx": 206,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "與議亞夫之堂兄也",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000207",
+      "prov_raw_locator": "seg:207([12a*8*15])"
+    },
+    {
+      "sent_idx": 207,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "八索迯匿禁錮其母始出受刑",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000208",
+      "prov_raw_locator": "seg:208([12a*9*5])"
+    },
+    {
+      "sent_idx": 208,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰當時胡氏氣燄人人皆知其将篡莊定王𩖀為太尉且藝皇之子見社稷?傾苟能納約自牖結信於君父乎號有厲致眾於朋來使藝宗之荒耄復回",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000209",
+      "prov_raw_locator": "seg:209([12b*1*1])"
+    },
+    {
+      "sent_idx": 209,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "簡皇之柔懦而立政柄有歸令由上出則胡氏奸情有戢矣",
+      "char_len": 23,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000210",
+      "prov_raw_locator": "seg:210([12b*4*14])"
+    },
+    {
+      "sent_idx": 210,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "荘定計不出此亞夫不度其君非剛斷之才遂勸誅季犛而為謀不𡧸使之先知",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000211",
+      "prov_raw_locator": "seg:211([12b*6*3])"
+    },
+    {
+      "sent_idx": 211,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "莊定又斷之不早失其機會以至事敗身亡及其軍将之良者",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000212",
+      "prov_raw_locator": "seg:212([12b*7*17])"
+    },
+    {
+      "sent_idx": 212,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "可勝歎哉或曰胡氏上得君下主兵雖元旦之有識且老於事猶無祭何况莊定哉曰觀其内不自安而欲自盡則季犛制之易耳",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000213",
+      "prov_raw_locator": "seg:213([12b*9*7]+[13a*1*1])"
+    },
+    {
+      "sent_idx": 213,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先去多方巨論以翦其羽翼則勢孤矣",
+      "char_len": 15,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000214",
+      "prov_raw_locator": "seg:214([13a*3*6])"
+    },
+    {
+      "sent_idx": 214,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "初睿宗后黎氏靈德之母黎季犛之從妹也",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000215",
+      "prov_raw_locator": "seg:215([13a*5*1])"
+    },
+    {
+      "sent_idx": 215,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "睿宗南征不返后遂削髮為尼會藝宗以靈德嗣位后辭讓不𠃔乃涕泣謂親人曰吾兒福簿難堪大任以是取禍耳",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000216",
+      "prov_raw_locator": "seg:216([13a*5*18])"
+    },
+    {
+      "sent_idx": 216,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先皇棄世未亡人惟欲死不欲見世事况見子之将危乎后崩二年而靈德遇害",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000217",
+      "prov_raw_locator": "seg:217([13a*8*9]+[13b*1*1])"
+    },
+    {
+      "sent_idx": 217,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "史臣吳士連曰靈德之立也由藝皇其廢也亦由藝皇",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000218",
+      "prov_raw_locator": "seg:218([13b*2*1])"
+    },
+    {
+      "sent_idx": 218,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "初不聽黎后之辭以義也終納季犛之譛以私也",
+      "char_len": 19,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000219",
+      "prov_raw_locator": "seg:219([13b*3*5])"
+    },
+    {
+      "sent_idx": 219,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "然則初之立也何其明而終之廢也何其暗歟又縊殺之甚矣封太尉𩖀為大王",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000220",
+      "prov_raw_locator": "seg:220([13b*4*7])"
+    },
+    {
+      "sent_idx": 220,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "先是靈德被降季犛揚言立𩖀為嗣",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000221",
+      "prov_raw_locator": "seg:221([13b*6*8])"
+    },
+    {
+      "sent_idx": 221,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "及事濟𩖀辝季犛乘間曰太尉能辝大位是大德也",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000222",
+      "prov_raw_locator": "seg:222([13b*7*4])"
+    },
+    {
+      "sent_idx": 222,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "上皇然其言",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000223",
+      "prov_raw_locator": "seg:223([13b*8*6])"
+    },
+    {
+      "sent_idx": 223,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "故有是命〇",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000224",
+      "prov_raw_locator": "seg:224([13b*8*11])"
+    },
+    {
+      "sent_idx": 224,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "二十七月上皇立少子昭定王顒為皇帝",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000225",
+      "prov_raw_locator": "seg:225([13b*8*16])"
+    },
+    {
+      "sent_idx": 225,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "顒即位改元",
+      "char_len": 5,
+      "parent_segment_id": "dvsktt_49_phe_de_lzh_original_000226",
+      "prov_raw_locator": "seg:226([13b*9*14])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "PHẾ ĐẾ.",
+      "char_len": 7,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tên huý là Hiện, con trưởng của Duệ Tông, mẹ là bà Gia Từ hoàng hậu Lê thị, sinh ngày mồng 6 tháng 3, năm Đại Trị thứ 4, Tân Sửu, đến khi Duệ Tông đi đánh phương Nam rồi mất, được Nghệ Tông lập nên làm vua.",
+      "char_len": 206,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau bị giáng làm Linh Đức Vương, rồi bị thắt cổ chết.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ở ngôi 12 năm, thọ 28 tuổi, chôn ở núi An Bài.",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua u mê, nhu nhược, không làm nổi việc gì, uy quyền ngày càng về tay kẻ dưới, xã tắc lung lay, đến thân mình cũng không giữ được.",
+      "char_len": 130,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thương thay!",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mậu Ngọ, Xương Phù năm thứ 2, (Minh Hồng Vũ năm thứ 11).",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, tuyển chọn vệ sĩ.",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "[Lấy] Trần Tông Ngoạn quản quân Thiên Đinh; Trần Trung Hiếu coi quân Bảo Tiệp; Trần Thế Đăng coi quân Thần Dực; Bùi Bá Ngang coi quân Thần Sách; Bùi Hấp coi quân Thiên Uy; Hoàng Phụng Thế coi quân Thánh Dực; Lê Mật Ôn coi quân Hoa Ngạch; Đỗ Dã Ca coi quân Thị Vệ; Nguyễn Tiểu Luật coi quân Thiên Trường; Trần Na coi quân Long Tiệp; Nguyễn Kim Ngao coi quân Thần Vũ.",
+      "char_len": 365,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 3, lấy ngày sinh làm tiết Quang Thiên.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xuống chiếu cho các quân chế tạo vũ khí và thuyền chiến.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 5, ngày mồng 5, người Chiêm đưa Ngự Câu Vương Húc đã đầu hàng đến cướp phủ Nghệ An, tiếm xưng vị hiệu đề chiêu dụ dân chúng, nhiều người theo lệnh của bọn nguỵ.",
+      "char_len": 174,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 6, giặc đánh vào sông Đại Hoàng Vua sai Hành khiển Đỗ Tử Bình đi chống giữ.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quan quân tan vỡ.",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giặc liền đánh vào kinh sư, bắt người cướp của rồi rút về.",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "An phủ sứ Lê Giốc bị giặc bắt.",
+      "char_len": 30,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giặc buộc Giốc phải lạy, Giốc trả lời chúng: \"Ta là quan của nước lớn, sao phải lạy chúng mày!\".",
+      "char_len": 96,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giặc nổi giận, giết ông.",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giốc luôn miệng chửi chúng.",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Việc này tâu lên, Giốc được truy phong là Mạ Tặc Trung Vũ hầư, cho con ông là Nhuế làm Chánh chưởng bốn cục Cận thị chi hậu, Giốc là con của cố Nhập nội hành khiển thượng thư hữu bật Lê Quát.",
+      "char_len": 191,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Bỏ sống đễ giữ nghĩa còn hơn là sống; cầu sống mà nhục, người quân tử không làm.",
+      "char_len": 105,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kinh dịch nói: Người quân tử thà hy sinh tính mạng để thực hiện chí hướng của mình.",
+      "char_len": 83,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giốc là người như vậy.",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 7, nước lớn.",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đỗ Tử Bình kiến nghị thu mỗi hộ đinh nam 3 quan tiền.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua nghe theo.",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ đương có việc dùng binh mà kho tàng trống rỗng, nên Tử Bình có kiến nghị này.",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Theo lệ cũ, các trấn hễ có việc binh thì lệnh cho mỗi huyện có bao nhiêu ruộng thì phải nộp bao nhiêu vàng, bạc, tiền, lụa, không tính thêm theo số nhân đinh sinh ra, cũng không trừ bớt theo số người đã chết.",
+      "char_len": 208,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu phục dịch việc binh, thì đều thu bổ theo số ruộng cả.",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các lộ có đơn binh, là phải phục dịch việc binh, [những người này] đời đời làm lính, không được ra làm quan.",
+      "char_len": 108,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người nào có ruộng, bãi dâu, đầm cá thì phải đóng thuế, không có thì thôi.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đây, Tử Bình bắt chước phép đánh thuế dung của nhà Đường, thuế má lại nặng thêm.",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, lựa chọn những người khoẻ mạnh, dũng cảm, thông hiểu võ nghệ trong các vệ quân sung làm vệ sĩ.",
+      "char_len": 114,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Nguyễn Bát Sách, người cùng một vú nuôi với nhà vua quản lĩnh quân Thiếu Sang; Nguyễn Văn Nhi quản lĩnh quân Thiết Sang; Nguyễn Văn Nhi quản lĩnh quân Thiết Giáp; Nguyễn Hổ, Lê Lặc quản lĩnh quân Thiết Liêm; Nguyễn Thánh Du quản lĩnh quân Thiết Hổ; Trần Quốc Hưng quản lĩnh quân Ô Đồ.",
+      "char_len": 288,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 34,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm nay, con của Thượng hoàng là Ngung sinh (tức là Thuận Tông).",
+      "char_len": 64,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 35,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kỷ Mùi, [Xương Phù] năm thứ 3, (Minh Hồng Vũ năm thứ 12).",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 36,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 2, Lê Quý Ly làm Tiểu tư không kiêm Hành khu mật đại sứ như cũ.",
+      "char_len": 79,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 37,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly tiến cử Nguyễn Đa Phương làm tướng quân.",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 38,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đa Phương là con của Sư Tề.",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 39,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly hồi nhỏ theo học Sư Tề, Sư Tề dạy cho võ nghệ, nhân đó nhận Đa Phương làm em.",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 40,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đa Phương từng bị Chiêm Thành bắt, sau đó trốn về.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 41,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đây, Quý Ly tiến cử ông ta.",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 42,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại có chủ thư thị ngự sử Phạm Cự Luận giỏi bày mưu tính kế, Quý Ly tiến cử làm quyền đô sự.",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 43,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người bấy giờ bảo Quý Ly có \"phương viên tá lự.",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 44,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, hạn hán, đói to.",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 45,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 8, Nguyễn Bồ, ngưi lộ Bắc Giang tự xưng là Đưởng lang tử y, dùng pháp thuật, tiếm hiệu xưng vương làm loạn, bị giết.",
+      "char_len": 131,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 46,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 9, sai quân dân chở tiền đồng giấu vào núi Thiên Kiện (núi Thiên Kiện trước gọi là núi Địa Cận, tục truyền có cây tùng cổ, rồng quấn ở trên, Trần Thái Tông dựng hành cung ở đó).",
+      "char_len": 183,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 47,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, giấu [tiền] ở khám Khả Lãng, Lạng Sơn, là vì sợ nạn người Chiêm đốt cung điện.",
+      "char_len": 98,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 48,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Thiên tử có cả bốn biển, kho tàng phủ khố đâu chẳng phải là của mình?",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 49,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đương khi nước nhà nhàn hạ thì làm tỏ chính hình, sửa sang lễ nghĩa, ví như con chim đi lấy rễ dâu ràng buộc cửa tổ, thì ai làm nhục mình được?",
+      "char_len": 143,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 50,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế mà sợ tai nạn Chiêm Thành đốt cướp, đem chở tiền của giấu tận hang cùng núi thẳm, làm kế tránh giặc, thực là nhử giặc đến, chuốc lấy tiếng chê cười của đời sau.",
+      "char_len": 164,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 51,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có thể coi là cả nước không còn người nữa vậy!.",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 52,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hữu tướng quốc Cung Tín Vương Thiên Trạch mất.",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 53,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Canh Thân, [Xương Phù] năm thứ 4, (Minh Hồng Vũ năm thứ 13).",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 54,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 2, người Chiêm xúi giục người Tân Bình, Thuận Hoá ra cướp Nghệ An, Diễn Châu, cướp của bắt người.",
+      "char_len": 113,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 55,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 3, [Chiêm Thành lại] cướp các nơi ở Thanh Hoá.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 56,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thượng hoàng sai Lê Quý Ly chỉ huy quân thuỷ, Đỗ Tử Bình chỉ huy quân bộ đi chống giữ.",
+      "char_len": 86,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 57,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến Ngu Giang, đóng cọc ở giữa sông cầm cự với người Chiêm.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 58,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 5, Quý Ly dẫn viên tướng chỉ huy quân Thần Vũ và Nguyễn Kim Ngao và tướng chỉ huy quân Thị vệ là Đỗ Dã Kha ra đánh.",
+      "char_len": 129,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 59,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kim Ngao quay thuyền trở lại để tránh mũi nhọn của giặc.",
+      "char_len": 56,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 60,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly chém Ngao để rao trong quân.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 61,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các quân nổi trống hò reo mà tiến.",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 62,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chúa Chiêm Chế Bồng Nga thua trận rút chạỵ Tử Bình từ đó cáo ốm, không giữ binh quyền nữa.",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 63,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chỉ còn Quý Ly chuyên lãnh chức Nguyên nhung hành Hải Tây đô thống chế.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 64,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 11, lấy Đỗ Tử Bình làm Nhập nội hành khiển tả tham tri chính sự, lĩnh chức Kinh lược sứ Lạng Giang, được vài năm thì chết, được truy tặng Thiếu bảo, và được tòng tự ở Văn Miếu.",
+      "char_len": 192,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 65,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phan Phu Tiên nói: Bậc danh nho các đời có bài trừ được dị đoan, truyền giữ được đạo thống thì mới được tòng tự ở Văn Miếu, thế là để tỏ rõ đạo học có ngọn nguồn.",
+      "char_len": 162,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 66,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nghệ Tông cho Chu An, Trương Hán Siêu, Đỗ Tử Bình được dự vào đó, thì Hán Siêu là người cứng cỏi, bài xích đạo Phật, An sửa mình trong sạch, bền giữ khí tiết, không cầu hiển đạt, thì cũng tạm được.",
+      "char_len": 197,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 67,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến như Tử Bình là hạng học nhảm chiều người, tham lam bòn vét, là kẻ gian thần hại nước, sao lại được len vào chổ đó?",
+      "char_len": 118,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 68,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Tử Bình lén đánh cắp vàng cống của Bồng Nga, tậu bậy lừa vua, để đến nỗi Duệ Tông đi tuần phương nam không trở về nữa, nước nhà từ đó liên tiếp có tai hoạ Chiêm Thành vào cướp, tội ấy giết cũng chưa đáng, còn học nhảm chiều người thì chê trách làm gì?",
+      "char_len": 276,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 69,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tân Dậu, [Xương Phù] năm thứ 5, (Minh Hồng Vũ năm thứ 14).",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 70,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 2, thi thái học sinh.",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 71,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 2, sai quốc sư Đại Than đốc suất tăng nhân trong nước và các tăng nhân không có độ điệp ở rừng núi, người nào khỏe mạnh thì tạm làm quân đi đánh Chiêm Thành.",
+      "char_len": 163,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 72,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 4, chém Hồ Thuật người Diễn Châu, vì nhân giặc Chiêm Thành, Thuật rủ người đi cướp của.",
+      "char_len": 101,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 73,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 5, lấy Đào Sư Tích làm Nhập nội hành khiển hữu ly lang trung, Toàn Bân, cha Sư Tích, làm tri Thẩm hình viện sự.",
+      "char_len": 117,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 74,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 6, rước thần tượng các lăng ở Quắc Hương, Thái Đường, Long Hưng, Kiến Xương đưa về lăng lớn ở Yên Sinh để tránh [nạn] người Chiêm Thành vào cướp.",
+      "char_len": 151,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 75,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 9, lấy Nguyễn Nhiên làm Nhập nội hành khiển hữu ty.",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 76,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhiên người Tiên Du.",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 77,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trong năm Thiên Khánh làm Chi hậu nội nhân, biết Nhật Lễ định giết hại họ Trần, mật báo cho Thượng hoàng.",
+      "char_len": 105,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 78,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đây, Thượng hoàng nhớ công ấy, nên trao cho ông chức đó.",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 79,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, hoàng hậu Gia Từ băng ở am Tây chùa Chiêu Khánh (nay là chùa Triệu Khánh) hương Long Đàm.",
+      "char_len": 109,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 80,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua dụ giết Quan phục hầu đại vương Húc.",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 81,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhâm Tuất, [Xương Phù] năm thứ 6, (Minh Hồng Vũ năm thứ 15).",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 82,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 2, Chiêm Thành vào cướp Thanh Hoá.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 83,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "[Vua] sai Quý Ly đem quân đi chống giữ.",
+      "char_len": 39,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 84,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "[Quý Ly] đóng quân ở núi Long Đại.",
+      "char_len": 34,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 85,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho tướng coi quân Thần Khôi là Nguyễn Đa Phương giữ hàng cọc đóng ở [cửa] biển Thần Đầư.",
+      "char_len": 89,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 86,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người Chiêm tiến đến bằng cả hai đường thuỷ bộ.",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 87,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "[Quân giặc] ở trên núi lấy đá ném xuống, thuyền quân ta bị hỏng nhiều.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 88,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đa Phương không đợi lệnh của Quý Ly, tự ý cho mở hàng cọc xông ra đánh, một chốc thì thắng.",
+      "char_len": 91,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 89,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các quan thừa thắng tấn công.",
+      "char_len": 29,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 90,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chiêm Thành thua to, chạy tán loạn vào rừng núi.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 91,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quân ta vây núi ba ngày, giặc nhiều tên bị chết đói.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 92,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ta đốt hết thuyền bè của giặc, tàn quân giặc chạy trốn cả.",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 93,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 3, đuổi giặc đến thành Nghệ An rồi về.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 94,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 4, tin thắng trận báo về, phong Nguyễn Đa Phương làm Kim ngô vệ đại tướng quân.",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 95,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 7, nước to.",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 96,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, xuống chiếu cho quân dân Nghệ An, Diễn Châu đào các kênh ở Hải Tây.",
+      "char_len": 87,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    },
+    {
+      "sent_idx": 97,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Hợi, [Xương Phù] năm thứ 7, (Minh Hồng Vũ năm thứ 16).",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 98,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, sai Lê Quý Ly thống lĩnh thuỷ quân đi đánh Chiêm Thành.",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 99,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ mới đóng xong các thuyền lớn có tên là Diễm Trị, Ngọc Đột, Nha Tiệp.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 100,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thuyền tới vùng biển Lại Bộ Nương và Ô Tôn bị sóng gió đánh hư hỏng.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 101,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dẫn quân về.",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 102,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 6, chúa Chiêm Thành là Chế Bồng Nga cùng với thủ tướng La Ngai dẫn quân đi bộ theo chân núi, từ trấn Quảng Oai dò đưng đến đóng ở sách Khổng Mục.",
+      "char_len": 159,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 103,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kinh sư kinh động.",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 104,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thượng hoàng sai tướng chỉ huy quân Hoa Ngạch là Lê Mật Ôn đem quân đi chống giữ.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 105,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mật Ôn đến chân Tam Kỳ (nay là phủ Quảng Oai) định bày trận chống giữ.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 106,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng giặc đã mai phục từ trước, quân voi đều xông ra, quan quân thua chạy, Mật Ôn bị giặc bắt sống.",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 107,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chiêm Thành từ đi Lê, Lý tới đây, quân lính hèn nhát, hễ quân ta đến là đem cả nhà chạy trốn hoặc họp nhau khóc lóc xin hàng.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 108,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến Bồng Nga, La Ngai mới tập họp dân họ lại, bảo ban dạy dỗ, thay đổi dần dần thói cũ, trở nên can đảm, hăng hái, chịu được gian khổ, nên thường hay sang cướp, trở thành tai hoạ của nước ta.",
+      "char_len": 191,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 109,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nguyễn Đa Phương đôn đốc quân lính dựng rào trại ở kinh thành, ngày đêm phòng giữ.",
+      "char_len": 82,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 110,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thượng hoàng ngự sang sông Đông Ngàn để lánh giặc.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 111,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi ấy có người học trò là Nguyễn Mộng Hoa để cả áo mũ lội xuống nước kéo thuyền ngự lại, xin [thượng hoàng] ở lại đánh giặc, nhưng (thượng hoàng) không nghe.",
+      "char_len": 158,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 112,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Nghệ Tông thiếu can đảm.",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 113,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giặc chưa tới đã lánh trước, thì người trong nước như thế nào?",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 114,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mộng Hoa là một người học trò, còn biết giữ Nghệ Tông lại, những kẻ ăn thịt thực đáng khinh thay!.",
+      "char_len": 98,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 115,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Độc bạ Trần Công Niếu cưỡi ngựa tuần tra, giặc đuổi theo, đến địa hạt Cát Giang, bị ngăn cách con ngòi rộng đến một trượng.",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 116,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngựa nhảy qua ngòi thoát được, bèn đặt tên cho con ngựa là Tử Bất Tề.",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000004",
+      "prov_raw_locator": "para:4"
+    },
+    {
+      "sent_idx": 117,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 12, Chiêm Thành dẫn quân về.",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 118,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thượng hoàng ở cung Bảo Hoà, sai Thiêm tri nội mật viện sự Nguyễn Mậu Tiên, Lễ bộ lang trung Phan Nghĩa và gia thần Vũ Hiếu hầu (không rõ tên) ở Tiên Du thay phiên nhau chầu chực.",
+      "char_len": 179,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 119,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "[Thượng hoàng] ban cho ăn và hỏi các việc cũ, ghi chép từng ngày, biên soạn thành 8 quyển, đầu đề là Bảo Hoà dư bút, sai Đào Sư Tích đề tựa ở đầu sách để dạy bảo Quan gia.",
+      "char_len": 171,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 120,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáp Tý, [Xương Phù] năm thứ 8, (Minh Hồng Vũ năm thứ 17).",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 121,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 2, Thượng hoàng cho thi thái học sinh ở chùa Vạn Phúc núi Tiên Du, [lấy đỗ] bọn Đoàn Xuân Lôi, Hoàng Hối Khanh... 30 người.",
+      "char_len": 139,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 122,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 5, chọn số thái học sinh còn lại cho làm thư sử ở cung Bảo Hoà.",
+      "char_len": 77,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 123,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 9, nhà Minh bắt đầu đánh Vân Nam, sai bọn Dương Bàn, Hứa Nguyên mang tờ tư của bộ Hộ sang đòi lương để cấp cho binh lính đóng ở Lâm An.",
+      "char_len": 150,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 124,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 11, sai Triều phụng đại phu Lê Á Phu, Thiếu trung đại phu Đỗ Tử Trừng trả lời rằng: Đã sai Hành khiển ty Trần Nghiêu Du đôn đốc Chuyển vận sứ ty các lộ vận chuyển lương thực tới địa đầu huyện Thuỷ Vĩ giao nộp rồi.",
+      "char_len": 229,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 125,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ các quan sai đi, nhiều người nhiễm lam chướng mà chết.",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 126,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ất Sửu, [Xương Phù] năm thứ 9, (Minh Hồng Vũ năm thứ 18).",
+      "char_len": 57,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 127,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng giêng, xét duyệt sổ sách quan văn võ.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 128,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 3, nhà Minh sai sứ sang đòi 20 tăng nhân.",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 129,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước đây, nước ta đưa bọn nội nhân Nguyễn Tông Đạo, Nguyễn Toán đến Kim Lăng, vua Minh dùng làm cận thần, đãi ngộ rất hậu.",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 130,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bọn Tông Đạo tâu: \"Tăng nhân nước Nam biết dựng đạo tràng giỏi hơn tăng nhân phương Bắc\".",
+      "char_len": 89,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 131,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến đây [nhà Minh cho sứ] sang đòi.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 132,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 7, tư đồ Chương Túc Quốc thượng hầu Nguyên Đán trí sĩ lui về Côn Sơn, gửi cho các bạn làm quan bài thơ, có câu rằng: Kim cổ hưng vong chân khả giám, Chư công hà nhẫn gián thư hy?",
+      "char_len": 193,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 133,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Còn mất xưa nay gương đã rõ, Các ông sao nỡ vắng thư can?).",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 134,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái Úy Trang Định Vương Ngạc có bài thơ tặng rằng: Ngã thị đương niên khí vật, Công phi đại hạ kỳ tài.",
+      "char_len": 103,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 135,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hội thủ nhất ban lão bệnh, Điền viên tảo biện quy lai.",
+      "char_len": 54,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 136,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Ngày nay tôi là đồ bỏ, Ông không tài lạ cứu đời.",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 137,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cùng một lớp già đau ốm, Ruộng vườn sớm liệu về thôi!).",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 138,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bởi vì khi ấy Quý Ly đang giữ quyền binh, các bậc hiền nhân quân tử buồn lo thời thế, không thể không biểu hiện ra câu thơ.",
+      "char_len": 123,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 139,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngạc lại làm bài thơ yết hậu bằng quốc ngữ để châm biếm Nguyên Đán.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 140,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nguyên Đán tính chuyện thông gia để mong tránh mối hoạ sau này, đem con là Mộng Dữ gửi gắm Quý Ly, Quý Ly đem công chúa Hoàng Trung là con gái của cố tôn thất Nhân Vinh gả cho Dữ.",
+      "char_len": 179,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 141,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau Quý Ly trị nước, lấy Mộng Dữ làm Đông cung phán thủ, em Mộng Dữ con thứ tên là Thai, sai nho sinh đem văn học dạy cho hai người.",
+      "char_len": 132,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 142,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nguyễn Ứng Long dạy Thái, Nguyễn Hán Anh dạy Thai.",
+      "char_len": 50,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 143,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ứng Long nhân gần gũi lả lơi, làm thơ ca quốc ngữ khêu gợi Thái, thông dâm với Thái, Hán Anh cũng làm thơ quốc ngữ bắt chước Ứng Long.",
+      "char_len": 134,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 144,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thái có thai, Ứng Long bỏ trốn.",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 145,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến ngày Thái đẻ, Nguyên Đán hỏi Ứng Long ở đâu.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 146,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Người nhà trả lời là Ứng Long sợ tội trốn đi rồi.",
+      "char_len": 49,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 147,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nguyên Đán nói: \"Vận nước sắp hết, biết đâu chẳng phải là trời xui nên thế, vị tất không phải là phúc\".",
+      "char_len": 103,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 148,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn cho gọi hai chàng về bảo rằng: \"Người xưa cũng đã có chuyện này.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 149,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "[Các ngươi] không thấy chuyện Văn Quân với Tương Như hay sao.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 150,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu [các ngươi] làm được như Tương Như, truyền lại danh tiếng cho đời sau thì đó là điều mong muốn của ta\".",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 151,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hai chàng cảm ơn sâu nặng, chăm chỉ học hành.",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 152,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến khi thi, cả hai đều đỗ.",
+      "char_len": 27,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 153,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thượng hoàng nói: \"Bọn chúng có vợ giàu sang, như thế là kẻ dưới mà dám phạm thượng, bỏ không dùng\".",
+      "char_len": 100,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 154,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau Hán Anh làm quan đến chức Chuyển vận.",
+      "char_len": 41,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 155,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ứng Long đế sử dụng, đổi tên là Phi Khanh (Phi Khanh sinh ra [Nguyễn] Trãi, cũng đỗ thái học sinh).",
+      "char_len": 99,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 156,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nguyên Đán có tập thơ tên là Băng Hồ, vài quyển, truyền ở đời.",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 157,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ Hàn lâm học sĩ Hồ Tông Thốc cũng có tập thơ Thảo nhàn hiệu tần thi tập đều là cảm thờI thế mà làm cả.",
+      "char_len": 109,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 158,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bính Dần, [Xương Phù] năm thứ 10, (Minh Hồng Vũ năm thứ 19).",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 159,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 2, nhà Minh sai Lâm Bốt sang đòi giống các loại cây cau, vải, mít, nhãn, vì nội nhân Nguyễn Tông Đạo nói hoa quả phương Nam có nhiều thứ ngon.",
+      "char_len": 158,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 160,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua sai bọn Viên ngoại lang Phạm Đình đem sang, nhưng những cây ấy không chịu được rét, đi nửa đường đều chết khô cả.",
+      "char_len": 117,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 161,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Minh lại sai bọn Cẩm y vệ xá nhân Lý Anh sang mượn đường đánh Chiêm Thành, đòi 50 con voi, đặt các dịch trạm từ phủ Nghệ An cung cấp cỏ, thức ăn, đưa voi đến Vân Nam.",
+      "char_len": 170,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 162,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lấy Hồ Tông Thốc làm Hàn lâm học sĩ phụng chỉ.",
+      "char_len": 46,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 163,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tông Thốc (người Sĩ Thành, Diễn Châu) tuổi trẻ đỗ cao, rất có tài danh.",
+      "char_len": 71,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 164,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước đó, Thốc chưa được nổi tiếng lắm, gặp tết Nguyên tiêu, có đạo nhân là Lê Pháp Quan treo đèn đặt tiệc, mời khách văn chương đến dự làm vui.",
+      "char_len": 144,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 165,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thốc nhận thiếp xin đề thơ, làm xong trăm bài thơ ngay trên bữa tiệc.",
+      "char_len": 69,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 166,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mọi người xúm lại xem, rất thán phục.",
+      "char_len": 37,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 167,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Từ đấy tiếng dậy kinh sư, vì giỏi văn học nên được người đương thời kính trọng, mà thơ rượu thì không ngày nào không có.",
+      "char_len": 120,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 168,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước kia Tông Thốc làm An phủ, có lấy của dân, việc bị phát giác, Nghệ Tông thấy làm lạ hỏi ông chuyện đó.",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 169,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tông Thốc lạy tạ thưa rằng: \"Một con chịu ơn vua, cả nhà ăn lộc trời\", vua tha tội cho.",
+      "char_len": 87,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 170,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau ông được thăng nhiều lần, đến Hàn lâm học sĩ phụng chỉ kiêm Thẩm hình viện sứ, thọ hơn 80 tuổi, mất tại nhà.",
+      "char_len": 112,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 171,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đinh Mão, [Xương Phù] năm thứ 11, (Minh Hồng Vũ năm thứ 20).",
+      "char_len": 60,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 172,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa xuân, tháng 2, Thượng hoàng từ cung Bảo Hoà trở về kinh đô.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000005",
+      "prov_raw_locator": "para:5"
+    },
+    {
+      "sent_idx": 173,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 3, Lấy Lê Quý Ly làm Đồng bình chương sự, ban cho một thanh gươm, một lá cờ đề 8 chữ \"Văn võ toàn tài, quân thần đồng đức\" Quý Ly làm bài thơ quốc ngữ tạ ơn.",
+      "char_len": 163,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 174,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Bọn loạn thần tặc tử mà thực hiện mưu kế của chúng, nguyên nhân không phải là một sớm một chiều.",
+      "char_len": 121,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 175,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Việc đó có ngọn nguồn hình thành dần từ lâu rồi.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 176,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho nên, thánh nhân phải nhận biết âm mưu đó từ sớm và thận trọng phòng giữ như giẫm lên sương..",
+      "char_len": 96,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 177,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Họ Hồ cướp ngôi nhà Trần chẳng những vì Nghệ Hoàng không thận trọng trước âm mưu của nó, mà còn vì đã gây ra đầu mối nữa.",
+      "char_len": 121,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 178,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mậu Thìn, [Xương Phù] năm thứ 12, (từ tháng 11 về sau là Thuận Tông Quang Thái năm thứ 1, Minh Hồng Vũ năm thứ 21).",
+      "char_len": 115,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 179,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa hạ, tháng 5, lấy Trần Đỗ làm cung lệnh.",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 180,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đỗ là con Thượng vị hầu Tông, mẹ Đỗ cải giá lấy Quý Ly, cho nên có lệnh này.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 181,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sau Đỗ đổi làm họ Hồ.",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 182,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 6, lấy Lê Quý Tỳ là phán thủ Tri tả hữu ban sự; nội nhân Nguyễn Vị làm Tri điện nội: Trần Ninh làm tri khu mật viện sự.",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 183,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhập nội hành khiển tả ty Vương Nhữ Chu trí sĩ, lấy Lê Dũ Nghị lên thay.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 184,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa thu, tháng 8, sao Chổi hiện ở phương tây.",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 185,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua bàn mưu với Thái uý Ngạc rằng: \"Thượng hoàng tin yêu ngoại thích là Quý Ly, cho hắn mặc sức làm gì thì làm, nếu không lo trước đi thì sau sẽ rất khó chế ngự\".",
+      "char_len": 162,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 186,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Con Vương Nhữ Chu là hữ Mai hầu vua học, nhân tiết lộ mưu đó.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 187,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly biết được.",
+      "char_len": 17,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 188,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đa Phương khuyên Quý Ly lánh ra núi Đại Lại để đợi biến động.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 189,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phạm Cự Luận nói: \"Không được, một khi đã ra ngoài thì khó lo chuyện sống còn\".",
+      "char_len": 79,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 190,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly nói: \"Nếu không còn phương sách gì thì ta đành tự tử, không để tay kẻ khác giết mình\".",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 191,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cự Luận nói: \"Thượng hoàng trong lòng vẫn căm vua về việc giết Quan Phục Đại Vương, vua rất không hài lòng.",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 192,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay quyền bính trong thiên hạ đều ở đại nhân cả mà vua lại mưu hại ngài thì Thượng hoàng lại càng ngờ lắm.",
+      "char_len": 106,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 193,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đại nhân hãy liều vào lạy Thượng hoàng, bày tỏ lợi hại, thì nhất định Thượng hoàng sẽ nghe theo ngài, chuyển hoạ thành phúc, dễ như trở bàn tay.",
+      "char_len": 144,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 194,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thượng hoàng có nhiều con chính đích, ngài cứ tâu rằng thần nghe ngạn ngữ nói \"Chưa có ai bán con để nuôi cháu, chỉ thấy bán cháu để nuôi con\" may ra thượng hoàng tỉnh ngộ mà đổi lập Chiêu Định Vương là Thuận Tông.",
+      "char_len": 214,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 195,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nếu thượng hoàng không nghe thì chết cũng chưa muộn\".",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 196,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Quý Ly nghe theo, bí mật tâu với Thượng hoàng như lời Cự Luận.",
+      "char_len": 62,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 197,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thượng hoàng cho là phải.",
+      "char_len": 25,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 198,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mùa đông, tháng 10, ngày rằm, nguyệt thực toàn phần.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 199,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tháng 12, ngày mồng 6, sáng sớm, Thượng hoàng vờ ngự về Yên Sinh, sai điện hậu hộ vệ, rồi sai chi hậu nội nhân gọi vua tới bàn việc nước.",
+      "char_len": 137,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 200,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua chưa kịp ăn, vội đi ngay, chỉ có hai người theo hầu thôi.",
+      "char_len": 61,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 201,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến nơi, Thượng hoàng bảo vua: \"Đại Vương lại đây!\", rồi lập tức sai người đem vua ra giam ở chùa Tư Phúc tuyên đọc nội chiếu rằng: \"Trước đây, Duệ Tông đi tuần phương Nam không trở về, lấy con đích để nối ngôi, đó là đạo từ xưa.",
+      "char_len": 229,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 202,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhưng từ khi Quan gia lên ngôi đến nay, lòng dạ trẻ con, giữ đức không thường, gần gũi bọn tiểu nhân, nghe lời Lê Á Phu, Lê Dữ Nghị gièm pha vu hãm công thần, làm lung lay xã tắc, phải giáng làm Linh Đức Đại Vương.",
+      "char_len": 214,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 203,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Song quốc gia không thể không có chủ, ngôi báu không thể bỏ trống lâu, nên hãy đón Chiêu Định vào nối đại thống.",
+      "char_len": 112,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 204,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bá cáo trong ngoài để mọi người đều biết\".",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 205,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bèn giáng con của vua làm Thuận Đức Vương.",
+      "char_len": 42,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 206,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Các tướng chỉ huy các phủ quân cũ như tướng chỉ huy quân Thiết Liêm là Nguyễn Khoái, Nguyễn Vân Nhi, tướng chỉ huy quân Thiết Giáp là Nguyễn Kha, Lê Lặc, tướng chỉ huy quân Thiết Sang là Nguyễn Bát Sách định đem quân vào cướp lấy vua đem ra.",
+      "char_len": 241,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 207,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Vua viết hai chữ \"Giải giáp\" đưa cho các tướng và răn bảo họ không được trái ý vua cha, các tướng mới thôi.",
+      "char_len": 107,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 208,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lát sau, [thượng hoàng sai] dìu vua xuống phủ Thái Dương thắt cổ cho chết.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 209,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước đó, theo lệ cũ của sảnh, đài, từ chức Đồng bình chương trở lên được ngồi ghế tựa sơn đen.",
+      "char_len": 95,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 210,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bấy giờ Trang Định Đại Vương Ngạc làm Thái uý, Lê Quý Ly làm Đồng bình chương sự.",
+      "char_len": 81,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 211,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tri thẩm hình viện Lê Á Phu đã bảo Ngạc bỏ ghế của Lê Quý Ly đi, không cho ngồi cùng, lại bí mật tâu vua giết Quý Ly.",
+      "char_len": 117,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 212,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mưu cơ tiết lộ, đến nỗi thất bại, bọn Á Phu, Khoái, Vân Nhi, Kha, Bát Sách, Lặc và người học sinh được tin yêu là Lưu Thường đều bị giết cả.",
+      "char_len": 140,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 213,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lưu Thường khi bị hành hình có làm thơ rằng: Tàn niên tứ thập hựu dư tam, Trung ái phùng chu tử chính cam.",
+      "char_len": 106,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 214,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Báo nghĩa sinh tiền ưng bất ngỗ, Bộc thi nguyên thượng cách hà tàm.",
+      "char_len": 67,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 215,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "(Tuổi tàn bốn chục lại thừa ba, Bị giết vì trung, chết đáng mà!",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 216,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi sống không sai điều giữ nghĩa, Phơi thây đồng nội thẹn gì ta).",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 217,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Duy có Dữ Nghị là bị đày ra Trại Đầu, sau xét không có tội, lại được bổ làm Tuyên phủ sứ lộ Bắc Giang.",
+      "char_len": 102,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 218,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến năm Kiến Tân thứ 2, lại vì việc bè cánh bị giết.",
+      "char_len": 52,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 219,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dữ Nghị là anh họ của Á Phu.",
+      "char_len": 28,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 220,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bát Sách chạy trốn, sau Sử thần Ngô Sĩ Liên nói: Khi ấy khí thế của họ Hồ đang mạnh, mọi người đều biết là nó sẽ cướp ngôi, Trang Định Vương Ngạc là Thái uý, lại là con của Nghệ hoàng, thấy xã tắc sắp nghiêng đổ, nếu biết hướng vua làm điều phải, gây niềm tin ở vua cha, hiệu lệnh nghiêm ngặt, để nhiều người theo về mình, khiến cho Nghệ Tông già lẫn phải tỉnh lại.",
+      "char_len": 365,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 221,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giản hoàng nhút nhát phải tự lập, quyền bính về tay hết, mệnh lệnh ban từ trên, thì lòng gian của họ Hồ cũng phải tự ngừng lại.",
+      "char_len": 127,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 222,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trang Định không mưu tính đến việc đó, Á Phu không lường được vu mình chẳng có tài cương đoán, lại khuyên vua giết Quý Ly, mà cơ mưu không cẩn mật, để cho nó biết trước.",
+      "char_len": 169,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 223,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trang Định lại không sớm quyết đoán, bỏ lỡ cơ hội, đến nỗi công việc thất bại, thân mình bị giết, lại giết lây cả đến những quân tướng tài giỏi, thực đáng than thở biết bao!",
+      "char_len": 173,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 224,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Có người hỏi: Họ Hồ trên được vua tin, dưới nắm binh quyền, dẫu đến Nguyên Đán là người có kiến thức, lại lão luyện sự đời còn không làm gì được, huống chi là Trang Định!",
+      "char_len": 170,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 225,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Xin thưa: Cứ xem nói trong lòng lo sợ mà định tự tử, thì việc chế ngự Quý Ly cũng dễ thôi!",
+      "char_len": 90,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 226,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước hết hãy trừ bọn Đa Phương, Cự Luận để chặt vây cánh của nó đi, thì thế nó phải cô ngay.",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 227,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước đây, bà Lê thị, hoàng hậu của Duệ Tông là mẹ Linh Đức Vương, em họ của Quý Ly, Duệ Tông đi đánh phương Nam không trở về, bà cắt tóc làm ni cô.",
+      "char_len": 148,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 228,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Khi Duệ Tông lập Linh Đức lên ngôi, hậu từ chốic không được, bèn khóc lóc nói với những người thân thích rằng: \"Con ta phúc bạc, khó lòng gánh vác nổi trách nhiệm lớn, nói phải tai hoạ vì việc đó thôi.",
+      "char_len": 201,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 229,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tiên hoàng xa lìa cõi thế, kẻ chưa chết này chỉ muốn chết theo, không muốn trông thấy việc đời nữa, huống chi lại phải nhìn thấy con mình sắp bị nguy hiểm nữa\".",
+      "char_len": 160,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 230,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bà mất được hai năm thì Linh Đức bị hại.",
+      "char_len": 40,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 231,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sử thần Ngô Sĩ Liên nói: Linh Đức được lập lên là do Nghê Hoàng, bị phế bỏ cũng do Nghệ Hoàng.",
+      "char_len": 94,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 232,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước không nghe lời bà hoàng hậu Lê thị là vì nghĩa, sau nghe lời gièm của Quý Ly là vì tư tình.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 233,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thế thì khi trước lập lên sao sáng suốt thế!",
+      "char_len": 44,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 234,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Mà sau phế bỏ sao mà ngu tối thế!",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 235,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Lại còn thắt cổ chết Linh Đức thì thực quá lắm!",
+      "char_len": 47,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 236,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phong Thái uý Ngạc làm Đại Vương.",
+      "char_len": 33,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 237,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Trước đó, Linh Đức bị giáng, Quý Ly nói phao là lập Ngạc lên nối ngôi.",
+      "char_len": 70,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 238,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đến khi xong công việc, Ngạc từ chối không nhận, Quý Ly nhân dịp ấy tâu rằng: \"Thái uý biết từ chối ngôi báu, đó là đức lớn\".",
+      "char_len": 125,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 239,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thượng hoàng cho lời ấy là phải nên có lệnh này.",
+      "char_len": 48,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 240,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngày 27, Thượng hoàng lập con út là Chiêm Định Vương Ngung làm Hoàng đế.",
+      "char_len": 72,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    },
+    {
+      "sent_idx": 241,
+      "doc_id": "dvsktt_49_phe_de",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ngung lên ngôi, đổi niên hiệu là",
+      "char_len": 32,
+      "parent_segment_id": "dvsktt_49_phe_de_vi_dich_nghia_000006",
+      "prov_raw_locator": "para:6"
+    }
+  ]
+}

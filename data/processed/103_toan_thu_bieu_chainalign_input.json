@@ -1,0 +1,692 @@
+{
+  "doc_id": "dvsktt_103_toan_thu_bieu",
+  "N_source_sentences": 34,
+  "M_target_sentences": 34,
+  "total_src_chars": 615,
+  "total_tgt_chars": 3015,
+  "corpus_char_ratio_r": 0.204,
+  "source": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "擬進大越史記全書",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000001",
+      "prov_raw_locator": "seg:1([1a*1*1])"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "禮部右侍郎朝列大夫兼國子監司業兼史官修撰臣吳士連兹者伏𫎇聖恩除臣舘職臣取前大越史記二書參以野史輯成大越史記全書謹謄為十五卷奏進",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000002",
+      "prov_raw_locator": "seg:2([1a*3*1])"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "臣吳士連成惶誠恐󰏲首頓首上言伏以文風大振適當景運之興史筆重修載纂歷朝之紀",
+      "char_len": 36,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000003",
+      "prov_raw_locator": "seg:3([1a*8*2]+[1b*1*1])"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "俯殫管見󰱆達隆知",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000004",
+      "prov_raw_locator": "seg:4([1b*2*3])"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "臣竊惟古有信書國之大典所以紀國綂之離所以明治化之隆污",
+      "char_len": 26,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000005",
+      "prov_raw_locator": "seg:5([1b*3*3])"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "盖欲垂監戒於将來𡸈特著幾徵於既徃",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000006",
+      "prov_raw_locator": "seg:6([1b*4*11])"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "必善惡具形褒貶始足示於勸懲",
+      "char_len": 13,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000007",
+      "prov_raw_locator": "seg:7([1b*5*9])"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "必翰墨久役心神方可觀於著述非苟作者𡸈易言哉",
+      "char_len": 21,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000008",
+      "prov_raw_locator": "seg:8([1b*6*4])"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "鷖大越史記之書載前代帝王之正",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000009",
+      "prov_raw_locator": "seg:9([1b*7*7])"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "粤肇南󰘊之繼嗣實與北朝而抗衡",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000010",
+      "prov_raw_locator": "seg:10([1b*8*14])"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "綂緒之傳億萬年與天罔極英明之君六七作于古有光",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000011",
+      "prov_raw_locator": "seg:11([1b*9*9]+[2a*1*1])"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "雖強弱時或不同而豪傑世未嘗乏",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000012",
+      "prov_raw_locator": "seg:12([2a*1*15])"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "觀之在昔厥有可󰏲",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000013",
+      "prov_raw_locator": "seg:13([2a*2*10])"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "吳氏以前慨亂多而治少李氏而後漸世变以風移",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000014",
+      "prov_raw_locator": "seg:14([2a*2*18])"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "夫極治者亂生而履霜者氷至",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000015",
+      "prov_raw_locator": "seg:15([2a*4*2])"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "賊臣因之盜㨿敵國以是來侵",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000016",
+      "prov_raw_locator": "seg:16([2a*4*14])"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "满地干戈莫匪狂明之㓂一國圖籍翻為洁劫之灰",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000017",
+      "prov_raw_locator": "seg:17([2a*5*8])"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "欲求事跡於煨烬之餘難免是非於亥豕之辨",
+      "char_len": 18,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000018",
+      "prov_raw_locator": "seg:18([2a*6*10])"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "於皇昭代思釆陳編下明詔以購求蒐散書而萃集",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000019",
+      "prov_raw_locator": "seg:19([2a*7*10])"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "既命朝士檢閲討論又勑儒臣縂裁潤色",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000020",
+      "prov_raw_locator": "seg:20([2a*8*12]+[2b*1*1])"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "務兹簡實捐彼浮華",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000021",
+      "prov_raw_locator": "seg:21([2b*1*8])"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "臣當直舘之初得預濡毫之列",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000022",
+      "prov_raw_locator": "seg:22([2b*1*16])"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "倐遭家禍莫覩成書",
+      "char_len": 8,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000023",
+      "prov_raw_locator": "seg:23([2b*2*9])"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "念夙志之未酧釆羣言而增校",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000024",
+      "prov_raw_locator": "seg:24([2b*2*17])"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "僃歷代君臣之蹟明古今治亂之原",
+      "char_len": 14,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000025",
+      "prov_raw_locator": "seg:25([2b*3*11])"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "歳周於上而天道明統正於下而人紀立",
+      "char_len": 16,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000026",
+      "prov_raw_locator": "seg:26([2b*4*7])"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "以至禮樂征伐與夫制度紀綱莫不正其謬訛補其闕畧",
+      "char_len": 22,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000027",
+      "prov_raw_locator": "seg:27([2b*5*12])"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "間有䦕於風化附臆説以𭛁明",
+      "char_len": 12,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000028",
+      "prov_raw_locator": "seg:28([2b*6*15])"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "名曰大越史記全書增入鴻庞蜀王外紀總若干卷今已成編",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000029",
+      "prov_raw_locator": "seg:29([2b*7*9])"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "效馬史之編年第慚補綴法麟經之比事敢望謹嚴",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000030",
+      "prov_raw_locator": "seg:30([2b*9*4]+[3a*1*1])"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "但於彜倫日用之常與其致知格物之學嘗於燕暇少僃覽觀",
+      "char_len": 24,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000031",
+      "prov_raw_locator": "seg:31([3a*1*6])"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "傳信傳疑期汗青之無愧繁辝繁事庶文献之足徵",
+      "char_len": 20,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000032",
+      "prov_raw_locator": "seg:32([3a*2*12])"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "臣吳士連下情無任瞻天仰聖激切屏營之至謹装潢成帙封全隨表上進以聞",
+      "char_len": 31,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000033",
+      "prov_raw_locator": "seg:33([3a*3*14])"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "lzh",
+      "variant": "original",
+      "text": "洪德十年歳在己亥冬至節",
+      "char_len": 11,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_lzh_original_000034",
+      "prov_raw_locator": "seg:34([3b*5*1])"
+    }
+  ],
+  "target": [
+    {
+      "sent_idx": 0,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Biểu Dâng Sách Đại Việt Sử Ký Toàn Thư Lễ bộ hữu thị lang, triều liệt đại phu kiêm Quốc tử giám tư nghiệp, kiêm Sử quan tu soạn, thần Ngô Sĩ Liên nay đội ơn thánh thượng cất nhắc cho thần chức vụ ở Sử quán, thần đem hai bộ Đại Việt Sử Ký trước đây, tham khảo thêm các dã sử, soạn thành sách Đại Việt Sử Ký Toàn Thư, kính cẩn chép làm 15 quyển dâng tiến.",
+      "char_len": 353,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 1,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần Ngô Sĩ Liên thật là sợ hãi, cúi đầu, rập đầu dâng lời tâu: \"Cúi nghĩ:",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000001",
+      "prov_raw_locator": "para:1"
+    },
+    {
+      "sent_idx": 2,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Văn phong nổi mạnh, vừa khi vận lớn dấy lên, sử bút trau rồi, soạn chép mối rường đời trước.",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 3,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cúi thấp nhìn hẹp, mạo muội dâng đạt bệ rồng xét soi.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 4,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần trộm nghĩ: Ngày xưa sách làm tin là điển lớn của nước, để ghi chép quốc thống lúc lìa, lúc hợp, để tỏ rõ trị hoá khi thịnh khi suy.",
+      "char_len": 136,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 5,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ấy là muốn treo gương răn cho đời sau, há chỉ chép cơ vi về dĩ vãng.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 6,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ắt là thiện ác phải làm rõ ràng trong khen chê, thì người sau mới biết ý khuyên răn.",
+      "char_len": 84,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 7,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Ắt là bút mực phải phục dịch nhiều cho tâm thần, thì trước thuật mới gọi là xem được, không thể làm cẩu thả, há đâu nói dễ dàng.",
+      "char_len": 128,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 8,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Sách Đại Việt Sử Ký chép chính sự của đế vương thời trước.",
+      "char_len": 58,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 9,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kể từ khi kế nối mở cõi nước Nam, thật đối ngang triều Bắc.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 10,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Dòng mối ức vạn năm, với trời không cùng; vua giỏi sáu bảy vị, so xưa có sáng.",
+      "char_len": 78,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 11,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tuy mạnh yếu có lúc khác nhau, mà hào kiệt đời nào cũng có.",
+      "char_len": 59,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 12,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thử xem thời trước, có thể xét tra.",
+      "char_len": 35,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 13,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nhà Ngô về trước, đại khái loạn nhiều mà trị ít; nhà Lý về sau, dần dần thời đổi mà tục dời.",
+      "char_len": 92,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 14,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Phàm tột trị thì loạn sinh, giẫm sương ắt giá buốt.",
+      "char_len": 51,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 15,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Kể tặc thần nhân đó mà chiếm cướp, nước thù địch lấy cớ đến xâm lấn.",
+      "char_len": 68,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 16,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Giáo mác đầy đường, đâu chẳng bọn cuồng bạo giặc Minh; sách vở cả nước đều thành tro tàn tai hoạ.",
+      "char_len": 97,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 17,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Muốn tìm sự tích trong dấu than tro, khó tránh phân biệt \"hợi-thỉ\" đúng sai.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 18,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Nay buổi đời rạng đẹp, nghĩ kiếm sách xưa, ban chiếu dụ để tìm mua, nhặt sách rời mà gom góp.",
+      "char_len": 93,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 19,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Đã sai triều sĩ kiểm duyệt luận bàn, lại khiến cho thần chủ trì nhuận sắc.",
+      "char_len": 74,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 20,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cốt thiết thực gọn gàng, bỏ rườm rà hoa mỹ.",
+      "char_len": 43,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 21,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần khi mới sung vào sử quán, được dự hàng nhúng mực bút lông.",
+      "char_len": 63,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 22,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Bỗng gặp lúc hoạ nhà, chưa thấy sách trọn bộ.",
+      "char_len": 45,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 23,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tự nghĩ chí xưa chưa thoả, bèn tìm các thuyết sửa thêm.",
+      "char_len": 55,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 24,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chép đủ sự tích vua tôi các triều đại, làm rõ nguồn gốc trị loạn từ xưa nay.",
+      "char_len": 76,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 25,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Can chi ở trên mà đạo trời sáng tỏ, chính thống ở dưới mà chép người lập nên.",
+      "char_len": 77,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 26,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Cho đến lễ nhạc chinh phạt, cùng là chế độ kỷ cương, chẳng điều gì lầm sai mà không sửa đổi, chẳng điều gì thiếu sót mà không bổ thêm.",
+      "char_len": 134,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 27,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Hoặc có việc liên quan phong hoá thì phụ thêm ức thuyết phát minh.",
+      "char_len": 66,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 28,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Tên gọi Đại Việt Sử Ký Toàn Thư, soạn thêm Hồng Bàng, Thục Vương là phần Ngoại Kỷ, cả thảy mấy quyển, nay đã biên xong.",
+      "char_len": 119,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 29,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Theo Mã Sử biên niên, nhưng thẹn vì chắp vá còn thô, học Lân Kinh so việc, đâu dám mong cẩn nghiêm sánh kịp.",
+      "char_len": 108,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 30,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Chỉ là về luân thường nhật dụng, cách vật trí tri, vào lúc thư nhàn, sẵn đem xem đọc.",
+      "char_len": 85,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 31,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Truyền tin truyền ngờ, mong sao khỏi thẹn với sử xanh; chép lời chép việc, ngõ hầu đủ bằng cho văn hiến.",
+      "char_len": 104,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 32,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Thần Ngô Sĩ Liên tình dưới khôn xiết, trông trời ngước thánh, cảm kích sợ hãi rất mực, kính cẩn sửa đóng thành pho, gói kín toàn bộ, kèm theo tờ biểu dâng lên.",
+      "char_len": 159,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000002",
+      "prov_raw_locator": "para:2"
+    },
+    {
+      "sent_idx": 33,
+      "doc_id": "dvsktt_103_toan_thu_bieu",
+      "lang": "vi",
+      "variant": "dich_nghia",
+      "text": "Năm Kỷ Hợi, niên hiệu Hồng Đức thứ 10, tiết đông chí.",
+      "char_len": 53,
+      "parent_segment_id": "dvsktt_103_toan_thu_bieu_vi_dich_nghia_000003",
+      "prov_raw_locator": "para:3"
+    }
+  ]
+}

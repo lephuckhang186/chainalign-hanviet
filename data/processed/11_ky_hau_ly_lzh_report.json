@@ -1,0 +1,24 @@
+{
+  "doc_id": "dvsktt_11_ky_hau_ly",
+  "lang": "lzh",
+  "variant": "original",
+  "input_path": "data/raw/dvsktt/ngoai_ky_toan_thu/11_ky_hau_ly.json",
+  "total_loaded": 42,
+  "dropped_empty_after_clean": 0,
+  "duplicates_detected": 0,
+  "total_exported": 42,
+  "total_footnotes_extracted": 0,
+  "unique_rare_cjk_count": 5,
+  "unique_rare_cjk_sample": [
+    "㨿",
+    "䧺",
+    "𡸈",
+    "𢚩",
+    "𦤶"
+  ],
+  "pua_char_count": 1,
+  "pua_unique_count": 1,
+  "pua_unique_sample": [
+    "U+F0504"
+  ]
+}
